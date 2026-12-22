@@ -1,0 +1,9 @@
+.env
+data/
+*.log
+state.json
+paper_journal.csv
+__pycache__/
+venv/
+.venv/
+*.pyc
