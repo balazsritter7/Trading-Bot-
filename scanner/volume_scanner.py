@@ -22,8 +22,8 @@ Detection (recency-weighted: the closer past has the higher weight)
 ------------------------------------------------------------------
   Baseline = exponentially weighted mean of prior 1h volumes, half-life 12 bars,
   excluding the bar being evaluated.  vol_ratio = bar_volume / ewma_volume.
-  Crypto : vol_ratio >= 3.0 AND |bar_return| >= 2.0% AND bar USD volume >= 2,000,000
-  Stocks : vol_ratio >= 2.5 AND |bar_return| >= 1.5%
+  Crypto : vol_ratio >= 2.2 AND |bar_return| >= 1.5% AND bar USD volume >= 2,000,000
+  Stocks : vol_ratio >= 2.0 AND |bar_return| >= 1.2%
 
   Two candidate bars are evaluated per symbol: the latest completed 1h bar and,
   if one is forming, the active bar. The triggered candidate with the highest
@@ -68,11 +68,11 @@ EWMA_HALF_LIFE_BARS = 12.0
 ATR_BARS = 14
 RANGE_BARS = 24
 
-CRYPTO_MIN_RATIO = 3.0
-CRYPTO_MIN_ABS_RET_PCT = 2.0
+CRYPTO_MIN_RATIO = 2.2
+CRYPTO_MIN_ABS_RET_PCT = 1.5
 CRYPTO_MIN_USD_VOLUME = 2_000_000.0
-STOCK_MIN_RATIO = 2.5
-STOCK_MIN_ABS_RET_PCT = 1.5
+STOCK_MIN_RATIO = 2.0
+STOCK_MIN_ABS_RET_PCT = 1.2
 
 DEFAULT_COOLDOWN_HOURS = 6.0
 COOLDOWN_OVERRIDE_MULT = 1.8
