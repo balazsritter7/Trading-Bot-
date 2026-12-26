@@ -1,0 +1,56 @@
+# Hyperliquid Core12 RS Long/Short — Paper & Testnet Bot
+
+Production paper/shadow trading bot (with optional Hyperliquid Testnet mirroring) for the calibrated **Core12 Risk-Adjusted Relative Strength Long/Short** strategy.
+
+## Safety Guarantee
+- **ZERO real-money orders.** Mainnet (`https://api.hyperliquid.xyz/info`) is accessed strictly read-only for live candles, mark/oracle prices, L2 orderbook spreads, and exact historical hourly funding rates.
+- Testnet execution (`https://api.hyperliquid-testnet.xyz`) is disabled by default and activates **only** if both `--testnet` is passed and `HL_TESTNET_PRIVATE_KEY` is set in the environment.
+
+## Calibrated Live Strategy
+- **Universe (Core12):** `BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO`
+- **Signal:** 14-day return / 20-day annualized volatility (strictly completed UTC daily bars, zero lookahead)
+- **Portfolio:** Long Top 3 (+60%, +20% each) / Short Bottom 3 (-40%, -13.33% each)
+- **Regime Filter:** Active only when `BTC completed 1d close > SMA20` (otherwise 100% Cash)
+- **Risk Sizing:** `VT35 / 1.00x` leverage, daily `R1` rebalance (hard gross leverage cap `3.0x`)
+- **Paper Execution Realism:** Live HL L2 top-of-book bid/ask + `1.5 bps` extra slippage + `3.5 bps` HL taker fee + exact hourly funding settlement from `/info fundingHistory`.
+
+## CLI Usage
+Run from the repository root:
+
+```bash
+pip install -r requirements.txt
+
+# 1. Dry-run (live signals + macro readout + proposed orders, no state mutation)
+python3 hyperliquid_bot/hl_rs_bot.py --mode dry-run
+
+# 2. Execute daily paper rebalance (idempotent per completed UTC daily bar)
+python3 hyperliquid_bot/hl_rs_bot.py --mode execute
+
+# 3. Print Go/No-Go Paper Scorecard (add --live-mark to refresh live prices)
+python3 hyperliquid_bot/hl_rs_bot.py --mode report --live-mark
+```
+
+The default paper state directory is `hyperliquid_bot/state/`, resolved from the script location so GitHub Actions can invoke the bot from the repo root.
+
+## State & Ledger Files (`state/`)
+- `state/portfolio.json` — Persistent positions, cash, realized/unrealized PnL, cumulative funding & fees, peak equity, max DD, and idempotency markers.
+- `state/trades.csv` — Append-only paper execution log with live bid/ask spread, slippage, and fees.
+- `state/equity_curve.csv` — Daily equity curve (showing both `$10,000` full paper scale and `35% / $3,500` allocation scale).
+
+## Daily GitHub Actions Schedule
+Hyperliquid daily candles close at `00:00 UTC`. The workflow runs 10 minutes later:
+- **UTC:** `00:10` daily (`10 0 * * *`)
+- Manual test: **Actions → Hyperliquid Daily Paper Rebalance → Run workflow**
+
+## Plugging In a Hyperliquid Testnet Wallet Later (Optional)
+1. Create a **dedicated throwaway Ethereum wallet** (never use a mainnet wallet with real funds).
+2. Claim free Mock USDC on the Hyperliquid Testnet faucet (`https://app.hyperliquid-testnet.xyz/drip`).
+3. Install the optional SDK:
+   ```bash
+   pip install hyperliquid-python-sdk eth-account
+   ```
+4. Export the testnet-only key and run with `--testnet`:
+   ```bash
+   export HL_TESTNET_PRIVATE_KEY="0x..."
+   python3 hyperliquid_bot/hl_rs_bot.py --mode execute --testnet
+   ```

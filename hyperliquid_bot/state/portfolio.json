@@ -1,0 +1,73 @@
+{
+  "mode": "paper_mainnet_data",
+  "strategy": "Core12_RiskAdj_RS_L14_K3_NL60_40_R1",
+  "created_at_utc": "2026-12-22T16:26:35Z",
+  "last_run_utc": "2026-12-26T17:08:42Z",
+  "last_rebalance_date_utc": "2026-12-25",
+  "last_funding_ts_ms": 1798304400096,
+  "starting_capital_usd": 10000.0,
+  "cash_usd": 9969.94687,
+  "equity_usd": 10508.894,
+  "peak_equity_usd": 10512.5736,
+  "max_drawdown_pct": -0.0376,
+  "realized_pnl_usd": -15.969471,
+  "unrealized_pnl_usd": 538.9471,
+  "cumulative_fees_usd": 8.836847,
+  "cumulative_funding_usd": -5.246815,
+  "total_trades": 20,
+  "total_volume_usd": 25248.13,
+  "positions": {
+    "HYPE": {
+      "qty": 38.04,
+      "avg_entry_px": 67.65414660000002,
+      "mark_px": 70.026,
+      "unrealized_pnl_usd": 90.2253,
+      "notional_usd": 2663.79
+    },
+    "TAO": {
+      "qty": 14.926000000000002,
+      "avg_entry_px": 165.564831,
+      "mark_px": 178.48,
+      "unrealized_pnl_usd": 192.7718,
+      "notional_usd": 2663.99
+    },
+    "VVV": {
+      "qty": 79.97,
+      "avg_entry_px": 29.104365000000005,
+      "mark_px": 33.313,
+      "unrealized_pnl_usd": 336.5645,
+      "notional_usd": 2664.04
+    },
+    "BTC": {
+      "qty": -0.03598,
+      "avg_entry_px": 47131.92915,
+      "mark_px": 49362.0,
+      "unrealized_pnl_usd": -80.2379,
+      "notional_usd": -1776.04
+    },
+    "DOGE": {
+      "qty": -36049.0,
+      "avg_entry_px": 0.04925960995,
+      "mark_px": 0.049267,
+      "unrealized_pnl_usd": -0.2664,
+      "notional_usd": -1776.03
+    },
+    "SUI": {
+      "qty": -3125.3,
+      "avg_entry_px": 0.5682347520000001,
+      "mark_px": 0.56827,
+      "unrealized_pnl_usd": -0.1102,
+      "notional_usd": -1776.01
+    }
+  },
+  "last_regime": "RISK-ON (BTC > SMA20)",
+  "config": {
+    "vt": 0.35,
+    "lev": 1.0,
+    "cadence": "R1",
+    "max_gross_lev": 3.0,
+    "taker_fee_bps": 3.5,
+    "extra_slippage_bps": 1.5,
+    "allocation_scale_ref": 0.35
+  }
+}
