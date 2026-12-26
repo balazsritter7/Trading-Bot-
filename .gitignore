@@ -1,0 +1,11 @@
+.env
+data/
+*.log
+__pycache__/
+venv/
+.venv/
+*.pyc
+*.tmp
+
+# Track scanner cooldown state used by GitHub Actions
+!scanner/state.json

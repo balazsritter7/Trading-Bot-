@@ -1,0 +1,33 @@
+{
+  "tranches": [
+    {
+      "UUP": 0.5,
+      "BIL": 0.5
+    },
+    {
+      "UUP": 0.5,
+      "BIL": 0.5
+    },
+    {
+      "UUP": 0.5,
+      "BIL": 0.5
+    },
+    {
+      "UUP": 0.5,
+      "BIL": 0.5
+    }
+  ],
+  "last_rebal_week": 52,
+  "crypto_positions": {},
+  "equity_history": [
+    {
+      "date": "2026-12-22",
+      "equity": 100000.0
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 100106.7
+    }
+  ],
+  "errors": 0
+}

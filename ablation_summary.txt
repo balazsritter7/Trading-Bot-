@@ -1,0 +1,34 @@
+=== V-MASTER ABLATION & IMPROVEMENT STUDY (2016-2026, ZERO SURVIVORSHIP BIAS) ===
+Best G8 Variant (selected strictly on Train+Val): G8_U12_4Tranche_CG
+InvVol 3-Sleeve Weights (2016-2024): G8_U12_4Tranche_CG=30.1%, J3_Alpaca_Crypto=31.9%, C_ETF_IBS=38.1%
+Best V-Master Ensemble (selected strictly on Train+Val): VM1_50G8_50Crypto
+
+  G8_Baseline_Monthly    | 10Y:+19.2% Shp:1.03 DD: -25.9% Cal:0.74 | 2022: -5.0% | ValShp:0.66 | OOS:+31.3% Shp:1.13 DD:-25.9% | MC95:-24.6% | $1.2k:$6,241 ($2.4k:$12,482, OOS$1.2k:$3,831)
+  G8_U1_CrashGuard       | 10Y:+15.4% Shp:1.01 DD: -21.2% Cal:0.72 | 2022: +1.8% | ValShp:0.98 | OOS:+25.3% Shp:1.13 DD:-21.2% | MC95:-21.4% | $1.2k:$7,811 ($2.4k:$15,623, OOS$1.2k:$4,741)
+  G8_U2_4Tranche_Wkly    | 10Y:+16.8% Shp:0.95 DD: -28.5% Cal:0.59 | 2022: +2.0% | ValShp:1.01 | OOS:+30.4% Shp:1.23 DD:-24.2% | MC95:-25.4% | $1.2k:$7,162 ($2.4k:$14,325, OOS$1.2k:$3,950)
+  G8_U12_4Tranche_CG     | 10Y:+12.3% Shp:0.91 DD: -18.1% Cal:0.68 | 2022: +7.1% | ValShp:1.40 | OOS:+24.6% Shp:1.23 DD:-18.1% | MC95:-19.7% | $1.2k:$9,747 ($2.4k:$19,493, OOS$1.2k:$4,870)
+  U3_J3_Alpaca_Crypto    | 10Y:+18.8% Shp:1.63 DD: -16.1% Cal:1.17 | 2022: -4.6% | ValShp:1.38 | OOS: +3.9% Shp:0.53 DD: -4.5% | MC95:-11.4% | $1.2k:$6,369 ($2.4k:$12,738, OOS$1.2k:$31,171)
+  U4_C_ETF_IBS           | 10Y: +7.8% Shp:0.82 DD: -14.7% Cal:0.53 | 2022: +1.7% | ValShp:0.55 | OOS: +4.2% Shp:0.45 DD: -6.6% | MC95:-14.7% | $1.2k:$15,325 ($2.4k:$30,651, OOS$1.2k:$28,447)
+  VM1_50G8_50Crypto      | 10Y:+16.0% Shp:1.69 DD: -10.4% Cal:1.53 | 2022: +1.2% | ValShp:1.94 | OOS:+14.4% Shp:1.31 DD: -9.0% | MC95:-10.3% | $1.2k:$7,518 ($2.4k:$15,036, OOS$1.2k:$8,345)
+  VM2_40G8_35Cry_25IBS   | 10Y:+13.8% Shp:1.69 DD: -11.2% Cal:1.24 | 2022: +1.7% | ValShp:1.87 | OOS:+12.4% Shp:1.29 DD: -7.2% | MC95: -9.5% | $1.2k:$8,661 ($2.4k:$17,322, OOS$1.2k:$9,647)
+  VM3_InvVol_3Sleeve     | 10Y:+13.0% Shp:1.69 DD: -11.1% Cal:1.18 | 2022: +1.4% | ValShp:1.74 | OOS:+10.4% Shp:1.21 DD: -5.7% | MC95: -9.1% | $1.2k:$9,208 ($2.4k:$18,417, OOS$1.2k:$11,507)
+  BM_SPY_BuyHold         | 10Y:+14.2% Shp:0.83 DD: -33.7% Cal:0.42 | 2022:-18.2% | ValShp:0.57 | OOS:+13.2% Shp:0.79 DD:-18.8% | MC95:-26.4% | $1.2k:$8,460 ($2.4k:$16,921, OOS$1.2k:$9,067)
+
+=== PAIRWISE DAILY CORRELATION (3 V-Master Sleeves, 2016-2026) ===
+                    G8_U12_4Tranche_CG  J3_Alpaca_Crypto  C_ETF_IBS
+G8_U12_4Tranche_CG                1.00              0.04       0.25
+J3_Alpaca_Crypto                  0.04              1.00       0.09
+C_ETF_IBS                         0.25              0.09       1.00
+
+=== YEAR-BY-YEAR RETURNS (V-Master vs G8 Baseline vs SPY) ===
+  2016: VM1_50G8_50Crypto=  +7.2% | VM1_50_50=  +7.2% | G8_Base= +11.4% | SPY= +12.0%
+  2017: VM1_50G8_50Crypto= +13.2% | VM1_50_50= +13.2% | G8_Base= +23.6% | SPY= +21.7%
+  2018: VM1_50G8_50Crypto=  +6.4% | VM1_50_50=  +6.4% | G8_Base= +22.6% | SPY=  -4.6%
+  2019: VM1_50G8_50Crypto= +15.5% | VM1_50_50= +15.5% | G8_Base= +28.5% | SPY= +31.2%
+  2020: VM1_50G8_50Crypto= +34.8% | VM1_50_50= +34.8% | G8_Base= +34.4% | SPY= +18.3%
+  2021: VM1_50G8_50Crypto= +17.4% | VM1_50_50= +17.4% | G8_Base=  +5.5% | SPY= +28.7%
+  2022: VM1_50G8_50Crypto=  +1.2% | VM1_50_50=  +1.2% | G8_Base=  -5.0% | SPY= -18.2%
+  2023: VM1_50G8_50Crypto= +21.0% | VM1_50_50= +21.0% | G8_Base=  +8.6% | SPY= +26.2%
+  2024: VM1_50G8_50Crypto= +34.8% | VM1_50_50= +34.8% | G8_Base= +26.6% | SPY= +24.9%
+  2025: VM1_50G8_50Crypto= +27.9% | VM1_50_50= +27.9% | G8_Base= +61.4% | SPY= +17.7%
+  2026: VM1_50G8_50Crypto=  +1.9% | VM1_50_50=  +1.9% | G8_Base=  +5.8% | SPY=  +8.5%
