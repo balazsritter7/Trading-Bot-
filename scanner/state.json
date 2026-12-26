@@ -1,4 +1,47 @@
 {
   "alerts": {},
+  "last_scan": {
+    "btc_regime": "RISK-ON",
+    "btc_vs_sma20_pct": 5.256,
+    "crypto_evaluated": 20,
+    "errors": [],
+    "sent": [],
+    "stocks_evaluated": 0,
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-24T16:30:00Z, older than 90 min)",
+    "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.221,
+        "symbol": "AAVE",
+        "vol_ratio": 3.784
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.039,
+        "symbol": "TAO",
+        "vol_ratio": 3.451
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.7,
+        "symbol": "VVV",
+        "vol_ratio": 1.847
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.238,
+        "symbol": "XRP",
+        "vol_ratio": 1.008
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.75,
+        "symbol": "OP",
+        "vol_ratio": 0.966
+      }
+    ],
+    "triggered": []
+  },
+  "last_scan_utc": "2026-12-26T17:54:59Z",
   "version": 1
 }
