@@ -2,7 +2,7 @@
   "alerts": {},
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 5.256,
+    "btc_vs_sma20_pct": 5.353,
     "crypto_evaluated": 20,
     "errors": [],
     "sent": [],
@@ -11,37 +11,37 @@
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.221,
-        "symbol": "AAVE",
-        "vol_ratio": 3.784
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.039,
+        "bar_return_pct": -1.102,
         "symbol": "TAO",
-        "vol_ratio": 3.451
+        "vol_ratio": 2.341
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.7,
-        "symbol": "VVV",
-        "vol_ratio": 1.847
+        "bar_return_pct": 0.345,
+        "symbol": "NEAR",
+        "vol_ratio": 1.308
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.238,
-        "symbol": "XRP",
-        "vol_ratio": 1.008
+        "bar_return_pct": -0.162,
+        "symbol": "INJ",
+        "vol_ratio": 1.206
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.75,
-        "symbol": "OP",
-        "vol_ratio": 0.966
+        "bar_return_pct": 0.392,
+        "symbol": "UNI",
+        "vol_ratio": 1.065
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.109,
+        "symbol": "AVAX",
+        "vol_ratio": 0.873
       }
     ],
     "triggered": []
   },
-  "last_scan_utc": "2026-12-26T17:54:59Z",
+  "last_scan_utc": "2026-12-26T21:02:26Z",
   "version": 1
 }
