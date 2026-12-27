@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-27T13:25:00Z",
+  "updated_at": "2026-12-27T18:48:39.380Z",
   "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
   "items": [
+    {
+      "id": "2137256720963616807",
+      "timestamp_utc": "2026-12-27T18:38:00Z",
+      "source_handle": "@FinMarketAlive",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Axios: az USA szerint a chip-törvény elkerülhetetlenné teszi Kína támadását Tajvan ellen",
+      "summary_hu": "Geopolitikai sokk-headline: amerikai figyelmeztetés szerint a chip-törvény miatt egy kínai csapás Tajvanra elkerülhetetlenné válik. Félvezető szektor (TSM, NVDA, SMH) és kockázati eszközök számára negatív kockázat; hétfői nyitáskor figyelendő.",
+      "raw_text": "*US WARNS CHIP BILL MAKES CHINA HIT ON TAIWAN INEVITABLE: AXIOS",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "SMH",
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://x.com/i/status/2137256720963616807",
+      "volume_reaction_note": "Hyperliquid (~18:48 UTC): BTC $50,154 (1h -0,05%), 1h forgalom ~$81M vs 24h átlag ~$68M; ETH $1,605 (1h -0,22%), 1h forgalom ~$28M vs átlag ~$12,6M (már az előző órában is emelkedett). Nincs pánik-esés; részvénypiac zárva."
+    },
     {
       "id": "2137161877754949873",
       "timestamp_utc": "2026-12-27T12:21:00Z",
@@ -11,7 +30,11 @@
       "title_hu": "SK Hynix felgyorsítja a HBM4E AI-memória tömeggyártását ($MU / Samsung verseny)",
       "summary_hu": "Bloomberg headline: az SK Hynix előrehozza a HBM4E AI-memória gyártását, ami közvetlenül érinti a Micron ($MU) és a félvezető szektor kilátásait.",
       "raw_text": "$MU - SK HYNIX EXPEDITES HBM4E MASS PRODUCTION TO GAIN EDGE OVER SAMSUNG",
-      "tickers": ["MU", "NVDA", "SMH"],
+      "tickers": [
+        "MU",
+        "NVDA",
+        "SMH"
+      ],
       "url": "https://x.com/DeItaone/status/2137161877754949873",
       "volume_reaction_note": "Részvénypiac hétvégén zárva; hétfői nyitáskor figyelt ticker."
     },
@@ -24,7 +47,9 @@
       "title_hu": "Bálna kivonás: 359,3 BTC ($17,68M) távozott az OKX tőzsdéről",
       "summary_hu": "Egy nagy on-chain tárca újabb 359,3 BTC-t (~$17,68M) vont ki az OKX-ről — tőzsdei kínálatcsökkenés.",
       "raw_text": "Whale withdrew 359.3 BTC ($17.68M) from OKX.",
-      "tickers": ["BTC"],
+      "tickers": [
+        "BTC"
+      ],
       "url": "https://x.com/lookonchain/status/2137146446415826969",
       "volume_reaction_note": "Normál hétvégi likviditás, nincs pánik-spike."
     },
@@ -37,7 +62,12 @@
       "title_hu": "Kína lezárta az amerikai kereskedelmi korlátozások vizsgálatát",
       "summary_hu": "US–Kína vám- és kereskedelmi feszültség headline a Bloomberg terminálról — kihat a technológiai és export-érzékeny részvényekre.",
       "raw_text": "China concludes investigation into US trade barriers.",
-      "tickers": ["SPY", "QQQ", "FXI", "NVDA"],
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "FXI",
+        "NVDA"
+      ],
       "url": "https://x.com/DeItaone/status/2137128213033730453",
       "volume_reaction_note": "Hétvégi hír; hétfői futures nyitásnál releváns."
     },
@@ -50,7 +80,9 @@
       "title_hu": "Kibertámadás érte Kanada 2. legnagyobb távközlési cégét (Rogers)",
       "summary_hu": "Ügyféladatok (nevek, címek, emailek, telefonszámok, számlaszámok) kerülhettek veszélybe a Rogers elleni támadásban.",
       "raw_text": "JUST IN: Canada's second-largest telecom company 'Rogers' hit by cyberattack potentially exposing customers' names, addresses, emails, phone numbers and account numbers.",
-      "tickers": ["RCI"],
+      "tickers": [
+        "RCI"
+      ],
       "url": "https://x.com/WatcherGuru/status/2136858691148361931",
       "volume_reaction_note": "Telekom / kiberbiztonsági szektor hír."
     },
@@ -63,7 +95,10 @@
       "title_hu": "50+ kínai fizetési céget ért AI kibertámadás",
       "summary_hu": "Több mint 50 kínai fizetési szolgáltatót támadtak meg AI-alapú kibertámadással, milliókban mérhető jüan kárral.",
       "raw_text": "JUST IN: Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan.",
-      "tickers": ["FXI", "KWEB"],
+      "tickers": [
+        "FXI",
+        "KWEB"
+      ],
       "url": "https://x.com/WatcherGuru/status/2136852555804348517",
       "volume_reaction_note": "Pénzügyi / fintech szektor figyelendő."
     },
@@ -76,7 +111,11 @@
       "title_hu": "Coinbase $80M hack / wallet drain megerősítve",
       "summary_hu": "Egy tárca ~$80M-t (USDC + cbBTC) vont ki a Coinbase-ről egy azóta javított bugon keresztül, majd 38 191 ETH-ra ($61M) és 18,7M DAI-ra váltotta. A Coinbase megerősítette a $80M céges készpénz ellopását.",
       "raw_text": "#PeckShieldAlert A wallet withdrew ~$80 million from @coinbase over the past few hours, mostly in USDC with a small amount of cbBTC, then swapped the funds for 38,191.9 $ETH ($61 million) and 18.7 million $DAI.",
-      "tickers": ["COIN", "ETH", "BTC"],
+      "tickers": [
+        "COIN",
+        "ETH",
+        "BTC"
+      ],
       "url": "https://x.com/PeckShieldAlert/status/2136455952996143234",
       "volume_reaction_note": "Kiemelt kripto-biztonsági riasztás — COIN és ETH likviditás figyelendő."
     }
