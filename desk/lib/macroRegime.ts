@@ -1,3 +1,5 @@
+import { ewmaZ as sharedEwmaZ, MODEL_VERSION, riskOffRaw } from "./macroMath";
+
 const YAHOO_CHART = "https://query1.finance.yahoo.com/v8/finance/chart";
 const STOOQ_CSV = "https://stooq.com/q/d/l/";
 const FETCH_TIMEOUT_MS = 12_000;
@@ -33,7 +35,7 @@ export const REGIME_META: Record<
   risk_on_disinflation: {
     label: "Risk-On Disinflation",
     labelHu: "Kockázatvállaló dezinfláció",
-    color: "#60a5fa",
+    color: "#A1A1AA",
     growth: 1,
     inflation: -1,
   },
@@ -47,7 +49,7 @@ export const REGIME_META: Record<
   risk_off_disinflation: {
     label: "Risk-Off Disinflation",
     labelHu: "Kockázatkerülő dezinfláció",
-    color: "#8b5cf6",
+    color: "#71717A",
     growth: -1,
     inflation: -1,
   },
@@ -123,6 +125,9 @@ export type MacroPayload = {
   proxies: MacroProxy[];
   warnings: string[];
   error?: string;
+  modelVersion?: string;
+  modelWeightLabel?: string;
+  riskOffProbabilityRaw?: number;
   guidance: {
     title: string;
     body: string;
@@ -256,61 +261,8 @@ function aligned(series: Map<string, number> | undefined, dates: string[]): numb
   return out;
 }
 
-function ewma(values: number[], span: number, minPeriods: number): number[] {
-  const alpha = 2 / (span + 1);
-  const out = new Array<number>(values.length).fill(Number.NaN);
-  let prev = Number.NaN;
-  let seen = 0;
-  for (let i = 0; i < values.length; i += 1) {
-    const x = values[i];
-    if (!Number.isFinite(x)) {
-      out[i] = prev;
-      continue;
-    }
-    seen += 1;
-    prev = Number.isFinite(prev) ? alpha * x + (1 - alpha) * prev : x;
-    out[i] = seen >= minPeriods ? prev : Number.NaN;
-  }
-  return out;
-}
-
-function ewmaStd(values: number[], span: number, minPeriods: number): number[] {
-  const alpha = 2 / (span + 1);
-  const out = new Array<number>(values.length).fill(Number.NaN);
-  let mean = Number.NaN;
-  let variance = 0;
-  let seen = 0;
-  for (let i = 0; i < values.length; i += 1) {
-    const x = values[i];
-    if (!Number.isFinite(x)) {
-      out[i] = seen >= minPeriods && Number.isFinite(mean) ? Math.sqrt(Math.max(variance, 0)) : Number.NaN;
-      continue;
-    }
-    seen += 1;
-    if (!Number.isFinite(mean)) {
-      mean = x;
-      variance = 0;
-    } else {
-      const delta = x - mean;
-      mean += alpha * delta;
-      variance = (1 - alpha) * (variance + alpha * delta * delta);
-    }
-    out[i] = seen >= minPeriods ? Math.sqrt(Math.max(variance, 0)) : Number.NaN;
-  }
-  return out;
-}
-
 function ewmaZ(values: number[]): number[] {
-  const smooth = ewma(values, SMOOTH_SPAN, 5);
-  const mu = ewma(smooth, Z_SPAN, Z_MIN_PERIODS);
-  const sd = ewmaStd(smooth, Z_SPAN, Z_MIN_PERIODS);
-  return smooth.map((value, index) => {
-    if (!Number.isFinite(value) || !Number.isFinite(mu[index]) || !Number.isFinite(sd[index]) || sd[index] <= 1e-12) {
-      return Number.NaN;
-    }
-    const z = (value - mu[index]) / sd[index];
-    return Math.max(-Z_CLIP, Math.min(Z_CLIP, z));
-  });
+  return sharedEwmaZ(values, SMOOTH_SPAN, Z_SPAN, Z_MIN_PERIODS, Z_CLIP);
 }
 
 function logRatio(numer: number[], denom: number[]): number[] {
@@ -352,7 +304,7 @@ function meanAvailable(columns: number[][], length: number): number[] {
   });
 }
 
-function softmaxQuadrants(growthZ: number, inflationZ: number): Record<RegimeKey, number> {
+function softmaxQuadrants(growthZ: number, inflationZ: number, roundDisplay = true): Record<RegimeKey, number> {
   const logits = REGIME_KEYS.map((key) => {
     const meta = REGIME_META[key];
     return (growthZ * meta.growth + inflationZ * meta.inflation) / SOFTMAX_TEMPERATURE;
@@ -364,6 +316,7 @@ function softmaxQuadrants(growthZ: number, inflationZ: number): Record<RegimeKey
     RegimeKey,
     number
   >;
+  if (!roundDisplay) return raw;
   const rounded = Object.fromEntries(REGIME_KEYS.map((key) => [key, Math.round(raw[key] * 10) / 10])) as Record<
     RegimeKey,
     number
@@ -388,7 +341,7 @@ function huPct(value: number): string {
 }
 
 function guidanceFor(dominant: RegimeKey, riskOff: number): MacroPayload["guidance"] {
-  const throttle = riskOff >= 60;
+  const throttle = riskOff >= 60; // display helper; business rules use full precision elsewhere
   const byRegime: Record<RegimeKey, { title: string; body: string }> = {
     risk_on_inflation: {
       title: "Kockázatvállaló inflációs környezet",
@@ -436,8 +389,8 @@ function fallbackPayload(error: string, warnings: string[]): MacroPayload {
     growthZ: 0,
     inflationZ: 0,
     dominant: "risk_off_disinflation",
-    dominantLabel: REGIME_META.risk_off_disinflation.label,
-    dominantLabelHu: REGIME_META.risk_off_disinflation.labelHu,
+    dominantLabel: "Nincs értelmezhető rezsim",
+    dominantLabelHu: "Nincs értelmezhető rezsim",
     probabilities,
     riskOffProbability: 50,
     riskOnProbability: 50,
@@ -446,7 +399,15 @@ function fallbackPayload(error: string, warnings: string[]): MacroPayload {
     proxies: [],
     warnings: [...warnings, error],
     error,
-    guidance: guidanceFor("risk_off_disinflation", 50),
+    modelVersion: MODEL_VERSION,
+    modelWeightLabel: "modell szerinti súly",
+    riskOffProbabilityRaw: 50,
+    guidance: {
+      title: "A makróadat hiányos",
+      body: "Adathiány miatt a négy 25%-os technikai alapértékből nem jelölünk ki domináns rezsimet.",
+      vmaster: "A makró overlay nem értelmezhető, amíg a modell ok=false.",
+      hyperliquid: "A makrószorzó nem értelmezhető, amíg a modell ok=false.",
+    },
   };
 }
 
@@ -557,6 +518,7 @@ function buildPayload(closes: SeriesMap, fetchWarnings: string[]): MacroPayload 
   }
 
   const last = history[history.length - 1];
+  const rawLast = softmaxQuadrants(growth[dates.indexOf(last.date)] ?? growth.filter(Number.isFinite).at(-1) ?? 0, inflation[dates.indexOf(last.date)] ?? 0, false);
   const probabilities = {
     risk_on_inflation: last.riskOnInflation,
     risk_on_disinflation: last.riskOnDisinflation,
@@ -564,10 +526,11 @@ function buildPayload(closes: SeriesMap, fetchWarnings: string[]): MacroPayload 
     risk_off_disinflation: last.riskOffDisinflation,
   };
   const dominant = REGIME_KEYS.reduce(
-    (best, key) => (probabilities[key] > probabilities[best] ? key : best),
+    (best, key) => (rawLast[key] > rawLast[best] ? key : best),
     REGIME_KEYS[0],
   );
-  const riskOffProbability = Math.round((probabilities.risk_off_inflation + probabilities.risk_off_disinflation) * 10) / 10;
+  const riskOffProbabilityRaw = riskOffRaw(rawLast.risk_off_inflation, rawLast.risk_off_disinflation);
+  const riskOffProbability = Math.round(riskOffProbabilityRaw * 10) / 10;
   const riskOnProbability = Math.round((probabilities.risk_on_inflation + probabilities.risk_on_disinflation) * 10) / 10;
   const inflationProbability = Math.round((probabilities.risk_on_inflation + probabilities.risk_off_inflation) * 10) / 10;
 
@@ -588,7 +551,10 @@ function buildPayload(closes: SeriesMap, fetchWarnings: string[]): MacroPayload 
     history,
     proxies,
     warnings,
-    guidance: guidanceFor(dominant, riskOffProbability),
+    modelVersion: MODEL_VERSION,
+    modelWeightLabel: "modell szerinti súly",
+    riskOffProbabilityRaw,
+    guidance: guidanceFor(dominant, riskOffProbabilityRaw),
   };
 }
 

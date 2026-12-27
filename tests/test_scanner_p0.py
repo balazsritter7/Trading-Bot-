@@ -1,0 +1,183 @@
+"""Scanner delivery, flash-crash lookback, and paper pullback tests."""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scanner"))
+sys.path.insert(0, str(ROOT))
+
+import delivery
+import paper_trader as pt
+import volume_scanner as vs
+
+
+class DeliveryTests(unittest.TestCase):
+    def test_invalid_url_does_not_need_secret(self):
+        ok, reason = delivery.validate_webhook_url("not-a-url")
+        self.assertFalse(ok)
+        self.assertEqual(reason, "invalid_webhook_url")
+        ok, reason = delivery.validate_webhook_url("")
+        self.assertEqual(reason, "missing_webhook_url")
+
+    def test_failed_send_keeps_error_on_empty_run(self):
+        state = {}
+        payload = {"event": "volume_spike", "spikes": [{"symbol": "NEAR"}]}
+        delivery.enqueue(state, payload, datetime(2026, 12, 27, 14, 17, tzinfo=timezone.utc))
+
+        def fail(_payload):
+            return False, "MissingSchema"
+
+        delivery.deliver_queue(state, fail, datetime(2026, 12, 27, 14, 17, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        self.assertEqual(state["last_delivery_error"]["error"], "MissingSchema")
+        delivery.deliver_queue(state, fail, datetime(2026, 12, 27, 19, 0, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        self.assertEqual(state["last_delivery_error"]["error"], "MissingSchema")
+
+    def test_success_timeout_and_dedup(self):
+        state = {}
+        payload = {"event": "volume_spike", "n": 1}
+        delivery.enqueue(state, payload)
+        calls = {"n": 0}
+
+        def flaky(_payload):
+            calls["n"] += 1
+            if calls["n"] == 1:
+                return False, "Timeout"
+            return True, "HTTP 200"
+
+        delivery.deliver_queue(state, flaky, sleeper=lambda _s: None)
+        self.assertEqual(state["delivery_queue"][0]["status"], "sent")
+        seen = set()
+        eid = state["delivery_queue"][0]["event_id"]
+        self.assertTrue(delivery.receiver_accept(seen, eid))
+        self.assertFalse(delivery.receiver_accept(seen, eid))
+
+
+class FlashCrashLookbackTests(unittest.TestCase):
+    def test_hour_roll_does_not_hide_prior_drop(self):
+        now = datetime(2026, 12, 27, 19, 1, tzinfo=timezone.utc)
+        now_ms = int(now.timestamp() * 1000)
+        prev_start = int(datetime(2026, 12, 27, 18, 0, tzinfo=timezone.utc).timestamp() * 1000)
+        new_start = int(datetime(2026, 12, 27, 19, 0, tzinfo=timezone.utc).timestamp() * 1000)
+        bars = [
+            {"t": prev_start, "T": prev_start + vs.HOUR_MS - 1, "o": 100.0, "h": 100.0, "l": 88.0, "c": 99.0, "v": 10.0},
+            {"t": new_start, "T": new_start + vs.HOUR_MS - 1, "o": 99.0, "h": 99.0, "l": 99.0, "c": 99.0, "v": 1.0},
+        ]
+        latest = vs.latest_1h_bar(bars, now_ms)
+        self.assertEqual(latest["o"], 99.0)
+        self.assertAlmostEqual(vs.adverse_1h_pct("LONG", 99.0, latest), 0.0)
+        positions = [{"symbol": "AAA", "side": "LONG", "qty": 1.0, "entry_price": 100.0, "notional": 99.0, "saved_mark_px": 99.0, "opened_at_ms": prev_start}]
+        health, hits, errors = vs.evaluate_position_health(
+            positions,
+            {"AAA": {"markPx": 99.0}},
+            {"AAA": bars},
+            [],
+            now_ms,
+            now,
+            hl=None,
+            fetch_missing=False,
+            last_check_ms=prev_start,
+        )
+        self.assertEqual(errors, [])
+        self.assertEqual(health["status"], "CRITICAL")
+        self.assertGreaterEqual(health["positions"][0]["adverse_1h_pct"], 10.0)
+        self.assertEqual(health["label"], "Riasztás – nincs automatikus zárás")
+
+    def test_missing_portfolio_is_unknown(self):
+        health, _, _ = vs.evaluate_position_health(
+            [], {}, {}, [], 0, datetime.now(timezone.utc), hl=None, fetch_missing=False, portfolio_status="missing"
+        )
+        self.assertEqual(health["status"], "UNKNOWN")
+
+    def test_verified_empty_book(self):
+        health, _, _ = vs.evaluate_position_health(
+            [], {}, {}, [], 0, datetime.now(timezone.utc), hl=None, fetch_missing=False, portfolio_status="empty"
+        )
+        self.assertEqual(health["status"], "NO_POSITION")
+        self.assertEqual(health["label"], "Riasztás – nincs automatikus zárás")
+
+
+class PaperTraderTests(unittest.TestCase):
+    def test_corrupt_portfolio_halts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "paper_portfolio.json"
+            path.write_text("{not-json", encoding="utf-8")
+            with self.assertRaises(pt.CorruptPortfolioError):
+                pt.load_portfolio(path)
+            self.assertEqual(path.read_text(encoding="utf-8"), "{not-json")
+
+    def test_pullback_does_not_fill_at_signal_mid(self):
+        now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+        portfolio = pt.new_portfolio(now)
+        spike = {
+            "symbol": "AAA",
+            "asset_class": "crypto",
+            "direction": "UP",
+            "price": 100.0,
+            "pullback_entry": 99.0,
+            "stop_loss": 96.0,
+            "target_2r": 105.0,
+            "bar_status": "closed",
+        }
+        pt.queue_signal(portfolio, spike, now)
+        later = datetime(2026, 12, 27, 12, 15, tzinfo=timezone.utc)
+        pt.try_fill_pending(portfolio, {"AAA": {"h": 100.2, "l": 99.8, "c": 100.0, "t": "2026-12-27T12:15:00Z"}}, later)
+        self.assertEqual(portfolio["open_positions"], [])
+        pt.try_fill_pending(portfolio, {"AAA": {"h": 100.0, "l": 98.9, "c": 99.2, "t": "2026-12-27T12:30:00Z"}}, later)
+        self.assertEqual(len(portfolio["open_positions"]), 1)
+        pos = portfolio["open_positions"][0]
+        self.assertLess(pos["entry"], 100.0)
+        self.assertAlmostEqual(pos["planned_r"], 2.0)
+        self.assertIsNotNone(pos["actual_r"])
+
+    def test_short_unfilled_limit_and_expiry(self):
+        now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+        portfolio = pt.new_portfolio(now)
+        pt.queue_signal(
+            portfolio,
+            {
+                "symbol": "BBB",
+                "asset_class": "crypto",
+                "direction": "DOWN",
+                "price": 100.0,
+                "pullback_entry": 101.0,
+                "stop_loss": 104.0,
+                "target_2r": 95.0,
+            },
+            now,
+        )
+        pt.try_fill_pending(portfolio, {"BBB": {"h": 100.4, "l": 99.5, "c": 100.1}}, now)
+        self.assertEqual(portfolio["open_positions"], [])
+        expired = datetime(2026, 12, 29, 12, 0, tzinfo=timezone.utc)
+        pt.try_fill_pending(portfolio, {"BBB": {"h": 102.0, "l": 100.0, "c": 101.0}}, expired)
+        self.assertEqual(portfolio["pending_signals"], [])
+
+    def test_same_bar_stop_and_target_is_uncertain(self):
+        now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+        portfolio = pt.new_portfolio(now)
+        portfolio["open_positions"] = [{
+            "symbol": "AAA",
+            "side": "LONG",
+            "qty": 1.0,
+            "entry": 99.0,
+            "stop": 96.0,
+            "target": 105.0,
+            "opened_at_utc": pt.iso(now),
+        }]
+        later = datetime(2026, 12, 27, 13, 0, tzinfo=timezone.utc)
+        pt.evaluate_open_positions(portfolio, {"AAA": {"h": 106.0, "l": 95.0, "c": 100.0}}, later)
+        self.assertTrue(portfolio["closed_trades"][0]["uncertain"])
+        self.assertEqual(portfolio["closed_trades"][0]["reason"], "stop_and_target_same_bar")
+
+    def test_example_2r_cost_model(self):
+        fill = pt.apply_slippage(100.0, "LONG", True)
+        self.assertAlmostEqual(fill, 100.05, places=4)
+
+
+if __name__ == "__main__":
+    unittest.main()

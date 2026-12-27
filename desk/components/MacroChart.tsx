@@ -110,7 +110,7 @@ export function MacroChart({ points }: Props) {
             </text>
           ))}
         </svg>
-        <div className="glass-tooltip" style={{ left: `${tooltipLeft}%`, top: 12 }}>
+        <div className="glass-tooltip macro-tooltip" style={{ left: `${tooltipLeft}%`, top: 12 }}>
           <strong>{formatBudapestDate(active.date)}</strong>
           {SERIES.map((series) => (
             <div key={series.key} style={{ color: REGIME_META[series.regime].color }}>

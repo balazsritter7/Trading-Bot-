@@ -49,7 +49,7 @@ export function GoLivePanel({ data }: { data: DeskPayload }) {
           <article className="go-live-card" key={strategy.id}>
             <div className="strategy-card-head">
               <h3>{strategy.name}</h3>
-              <span className={`status-pill ${strategy.status === "Kész valódi tőkére" ? "gate-pass" : strategy.status === "Óvatos / Felülvizsgálat" ? "gate-fail" : "gate-wait"}`}>
+              <span className={`status-pill ${strategy.status === "Kézi felülvizsgálatra kész" ? "gate-pass" : strategy.status === "Felülvizsgálat szükséges" || strategy.status === "Óvatos / Felülvizsgálat" ? "gate-fail" : "gate-wait"}`}>
                 {strategy.status}
               </span>
             </div>

@@ -38,7 +38,9 @@ export function NewsFeed({ feed }: { feed: BreakingNewsFeed }) {
           <p className="hint">Kiemelt piaci és biztonsági események. A desk ettől nem kereskedik, csak jelez.</p>
         </div>
         <div className="news-status">
-          <span className="status-chip">Élő X eseményfigyelő aktív · 0 alapjárati token</span>
+          <span className="status-chip">
+            {feed.live ? `Forrás: ${feed.source}` : "Tartalék hírlista · a figyelő működése nem igazolt"}
+          </span>
           <span className="tabular muted">Frissítve: {formatBudapestShort(feed.updatedAtUtc)}</span>
         </div>
       </div>
@@ -104,17 +106,12 @@ export function LatestNewsStrip({
     );
   }
   return (
-    <section className="panel news-strip">
-      <div>
-        <span className="micro">Legutóbbi kiemelt hír / hack riasztás</span>
-        <strong>{item.titleHu}</strong>
-        <p className="hint">
-          {item.sourceHandle} · {formatBudapestShort(item.timestampUtc)}
-        </p>
-      </div>
-      <button className="refresh-btn" onClick={onOpenNews}>
-        Hírek és hackek
-      </button>
-    </section>
+    <button className="panel news-strip news-compact" onClick={onOpenNews}>
+      <span className="micro">Hírek</span>
+      <strong>{item.titleHu}</strong>
+      <span className="hint">
+        {item.sourceHandle} · {formatBudapestShort(item.timestampUtc)}
+      </span>
+    </button>
   );
 }

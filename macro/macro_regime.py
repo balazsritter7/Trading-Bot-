@@ -208,7 +208,7 @@ def _mean_available(parts: Iterable[pd.Series]) -> pd.Series:
     return stacked.mean(axis=1, skipna=True)
 
 
-def _softmax_quadrants(growth_z: float, inflation_z: float) -> Dict[str, float]:
+def _softmax_quadrants(growth_z: float, inflation_z: float, round_display: bool = True) -> Dict[str, float]:
     logits = []
     for key in REGIME_KEYS:
         proto_g, proto_i = PROTOTYPES[key]
@@ -217,6 +217,8 @@ def _softmax_quadrants(growth_z: float, inflation_z: float) -> Dict[str, float]:
     exps = [math.exp(value - peak) for value in logits]
     total = sum(exps) or 1.0
     raw = {key: (value / total) * 100.0 for key, value in zip(REGIME_KEYS, exps)}
+    if not round_display:
+        return raw
     rounded = {key: round(raw[key], 1) for key in REGIME_KEYS}
     drift = round(100.0 - sum(rounded.values()), 1)
     if abs(drift) >= 0.1:
@@ -238,13 +240,17 @@ def _neutral_fallback(error: str, warnings: Optional[List[str]] = None) -> dict:
         "as_of": None,
         "growth_z": 0.0,
         "inflation_z": 0.0,
-        "dominant": "risk_off_disinflation",
-        "dominant_label": REGIME_LABELS["risk_off_disinflation"],
-        "dominant_label_hu": REGIME_LABELS_HU["risk_off_disinflation"],
         "probabilities": probabilities,
+        "probabilities_raw": dict(probabilities),
         "risk_off_probability": 50.0,
+        "risk_off_probability_raw": 50.0,
         "risk_on_probability": 50.0,
         "inflation_probability": 50.0,
+        "model_weight_label": "modell szerinti súly",
+        "model_version": "macro-ewma-pandas-unbiased-v1",
+        "dominant": None,
+        "dominant_label": "Nincs értelmezhető rezsim",
+        "dominant_label_hu": "Nincs értelmezhető rezsim",
         "history": [],
         "proxies": [],
         "warnings": notes,
@@ -362,9 +368,11 @@ def compute_macro_regime(include_history: bool = True) -> dict:
                 )
 
         last = scored.iloc[-1]
-        probabilities = _softmax_quadrants(float(last["growth_z"]), float(last["inflation_z"]))
-        dominant = _dominant_key(probabilities)
-        risk_off = round(probabilities["risk_off_inflation"] + probabilities["risk_off_disinflation"], 1)
+        raw_probabilities = _softmax_quadrants(float(last["growth_z"]), float(last["inflation_z"]), round_display=False)
+        probabilities = _softmax_quadrants(float(last["growth_z"]), float(last["inflation_z"]), round_display=True)
+        dominant = _dominant_key(raw_probabilities)
+        risk_off_raw = float(raw_probabilities["risk_off_inflation"] + raw_probabilities["risk_off_disinflation"])
+        risk_off = round(risk_off_raw, 1)
         risk_on = round(probabilities["risk_on_inflation"] + probabilities["risk_on_disinflation"], 1)
         infl = round(probabilities["risk_on_inflation"] + probabilities["risk_off_inflation"], 1)
         as_of = scored.index[-1].strftime("%Y-%m-%d")
@@ -378,9 +386,13 @@ def compute_macro_regime(include_history: bool = True) -> dict:
             "dominant_label": REGIME_LABELS[dominant],
             "dominant_label_hu": REGIME_LABELS_HU[dominant],
             "probabilities": probabilities,
+            "probabilities_raw": raw_probabilities,
             "risk_off_probability": risk_off,
+            "risk_off_probability_raw": risk_off_raw,
             "risk_on_probability": risk_on,
             "inflation_probability": infl,
+            "model_weight_label": "modell szerinti súly",
+            "model_version": "macro-ewma-pandas-unbiased-v1",
             "history": history,
             "proxies": proxies,
             "warnings": warnings,
@@ -401,7 +413,9 @@ def snapshot_for_state(result: Optional[dict] = None) -> dict:
         "growth_z": data.get("growth_z"),
         "inflation_z": data.get("inflation_z"),
         "probabilities": data.get("probabilities"),
-        "risk_off_probability": data.get("risk_off_probability"),
+        "risk_off_probability": data.get("risk_off_probability_raw", data.get("risk_off_probability")),
+        "risk_off_probability_display": data.get("risk_off_probability"),
+        "model_version": data.get("model_version"),
         "warnings": data.get("warnings") or [],
         "error": data.get("error"),
     }

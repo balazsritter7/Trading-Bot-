@@ -2,7 +2,7 @@ import type { DeskPayload, EquityPoint, HlTrade } from "./types";
 
 export const PAPER_START = "2026-12-22";
 export const PAPER_TARGET = "2027-06-22";
-export const PAPER_TARGET_DAYS = 180;
+export const PAPER_TARGET_DAYS = 182;
 export const CLOSED_TRADE_TARGET = 50;
 export const MAX_DRAWDOWN_LIMIT = 20;
 export const PROFIT_FACTOR_MIN = 1.3;
@@ -20,7 +20,7 @@ export type GoLiveGate = {
 export type GoLiveStrategy = {
   id: "vmaster" | "hyperliquid";
   name: string;
-  status: "Adatgyűjtés alatt" | "Óvatos / Felülvizsgálat" | "Kész valódi tőkére";
+  status: "Adatgyűjtés alatt" | "Óvatos / Felülvizsgálat" | "Felülvizsgálat szükséges" | "Kézi felülvizsgálatra kész";
   gates: GoLiveGate[];
 };
 
@@ -43,6 +43,10 @@ function budapestToday(now = new Date()): string {
 
 function daysBetween(start: string, end: string): number {
   return Math.round((Date.parse(`${end}T00:00:00Z`) - Date.parse(`${start}T00:00:00Z`)) / 86_400_000);
+}
+
+export function targetDaysBetween(start: string, end: string): number {
+  return daysBetween(start, end);
 }
 
 function profitFactor(trades: HlTrade[]): number | null {
@@ -113,9 +117,9 @@ function ratioGate(label: string, value: number | null, minimum: number): GoLive
 }
 
 function overallStatus(gates: GoLiveGate[], periodComplete: boolean): GoLiveStrategy["status"] {
+  if (gates.some((gate) => gate.status === "fail")) return "Felülvizsgálat szükséges";
   if (!periodComplete || gates.some((gate) => gate.status === "collecting")) return "Adatgyűjtés alatt";
-  if (gates.some((gate) => gate.status === "fail")) return "Óvatos / Felülvizsgálat";
-  return "Kész valódi tőkére";
+  return "Kézi felülvizsgálatra kész";
 }
 
 export function buildGoLiveReport(data: DeskPayload, now = new Date()): GoLiveReport {
@@ -124,12 +128,15 @@ export function buildGoLiveReport(data: DeskPayload, now = new Date()): GoLiveRe
   const periodComplete = daysBetween(today, PAPER_TARGET) <= 0;
   const progressPct = Math.max(0, Math.min(100, (elapsedDays / PAPER_TARGET_DAYS) * 100));
 
-  const hlFactor = profitFactor(data.hyperliquid.trades);
+  const hlFactor = data.hyperliquid.closedTrades >= 10 ? profitFactor(data.hyperliquid.trades) : null;
   const hlSharpe = sharpeFromCurve(data.hyperliquid.equityCurve, 365);
-  const vmSharpe = sharpeFromCurve(
-    data.vmaster.equityCurve.filter((point) => Number.isFinite(point.equityUsd)),
-    252,
-  );
+  const vmSharpe =
+    data.vmaster.reconciliationStatus === "Egyeztetve"
+      ? sharpeFromCurve(
+          data.vmaster.equityCurve.filter((point) => Number.isFinite(point.equityUsd)),
+          252,
+        )
+      : null;
 
   const hlGates: GoLiveGate[] = [
     {
