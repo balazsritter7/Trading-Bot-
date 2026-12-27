@@ -4,7 +4,7 @@ Two production paper-trading bots with daily GitHub Actions execution, plus a 24
 
 1. **V-Master Turbo** (`vmaster/vmaster_bot.py`) — Alpaca Paper multi-sleeve engine, hard-locked to `https://paper-api.alpaca.markets`.
 2. **Hyperliquid Core12 RS Long/Short** (`hyperliquid_bot/hl_rs_bot.py`) — local paper ledger using public Hyperliquid market data. No API keys required.
-3. **Volume Spike Scanner + 4-Role AI Desk** (`scanner/volume_scanner.py`) — zero-token 24/7 scanner over Hyperliquid perps and US stocks/ETFs. New spikes are POSTed to a webhook that feeds the 4-role AI desk.
+3. **Volume Spike Scanner + 4-Role AI Desk** (`scanner/volume_scanner.py`) — zero-token 24/7 scanner over Hyperliquid perps and US stocks/ETFs. New spikes are POSTed to a webhook that feeds the 4-role AI desk. Strategy #3 keeps an independent $10,000 paper portfolio in `scanner/paper_portfolio.json`.
 
 ## V-Master Turbo Architecture (`FB4_VM2x_VT22_RegT`)
 1. **Sleeve 1 (50% base) — Upgraded Keller BAA 2x (`G8_U12_4Tranche_CG`):**
@@ -55,13 +55,15 @@ The scanner uses public Hyperliquid and Yahoo Finance data only. It needs no exc
 1. Scores 1h volume spikes on the top 100 Hyperliquid perps by 24h notional volume and 100 liquid US stocks/ETFs.
 2. Applies a 6-hour per-symbol cooldown stored in `scanner/state.json`.
 3. Runs the **Flash-Crash Circuit Breaker (Vészfék)** on open Hyperliquid paper positions from `hyperliquid_bot/state/portfolio.json`. A CRITICAL `flash_crash_alert` fires when the adverse 1h move is at least 10% (drop for LONG, squeeze for SHORT), or when unrealized PnL is at most −15% with `vol_ratio >= 2.0`. Per-symbol cooldown is 4 hours under `flash_crash_alerts`. The latest `position_health` snapshot is stored in `scanner/state.json`. The breaker never places orders.
-4. POSTs the top 3 new spikes to `VOLUME_WEBHOOK_URL`, signed with `VOLUME_WEBHOOK_SECRET`. Flash-crash alerts use the same webhook with `event: "flash_crash_alert"` and `severity: "CRITICAL"`.
-5. Hands those alerts to the 4-role AI desk through the webhook.
+4. Updates the Strategy #3 paper portfolio (`scanner/paper_trader.py`): mark open positions to Hyperliquid mids or the latest stock 1h close, close on stop / 2R target / 48h time-stop, then open new triggered spikes with 1% equity risk, a 25% notional cap, max 4 positions, and 5 bps fee + 5 bps slippage per side. Paper fills are saved even if the webhook POST fails. This book never places real orders.
+5. POSTs the top 3 new spikes to `VOLUME_WEBHOOK_URL`, signed with `VOLUME_WEBHOOK_SECRET`. Flash-crash alerts use the same webhook with `event: "flash_crash_alert"` and `severity: "CRITICAL"`.
+6. Hands those alerts to the 4-role AI desk through the webhook.
 
 Local dry-run (no POST, no state write):
 ```bash
 python3 scanner/volume_scanner.py --dry-run
 python3 scanner/test_flash_crash.py
+python3 scanner/test_paper_trader.py
 ```
 
 ## Local Quick Start

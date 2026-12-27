@@ -13,7 +13,9 @@ Modes
               state. (default)
   --execute   Scan, apply the per-symbol cooldown, POST new spikes and any
               CRITICAL flash-crash alerts to WEBHOOK_URL (top 3 strongest
-              spikes), then update scanner/state.json.
+              spikes), update the Strategy #3 paper portfolio, then update
+              scanner/state.json. Paper fills are saved even if the webhook
+              POST fails.
 
 Universe
 --------
@@ -49,6 +51,15 @@ Flash-Crash Circuit Breaker (Vészfék)
   unrealized_pnl_pct <= -15% AND vol_ratio >= 2.0. Per-symbol cooldown is 4h
   in scanner/state.json under flash_crash_alerts. The breaker never places
   orders; it only alerts.
+
+Strategy #3 paper portfolio
+---------------------------
+  --execute also updates scanner/paper_portfolio.json: an independent $10,000
+  paper book. Existing positions are marked to Hyperliquid mids (crypto) or
+  the latest 1h close (stocks) and closed on stop, 2R target, or a 48h time
+  stop. New triggered spikes may open a position (1% equity risk, 25% notional
+  cap, max 4 names, 5 bps fee + 5 bps slippage per side). This path never
+  places real or live orders.
 """
 from __future__ import annotations
 
@@ -226,9 +237,11 @@ class HLClient:
                 continue
             try:
                 mark = float(ctx["markPx"])
+                mid = float(ctx["midPx"]) if ctx.get("midPx") is not None else mark
                 oi = float(ctx.get("openInterest") or 0.0)
                 out[u["name"]] = {
                     "markPx": mark,
+                    "midPx": mid,
                     "funding1h": float(ctx.get("funding") or 0.0),
                     "openInterestUsd": oi * mark,
                     "dayNtlVlm": float(ctx.get("dayNtlVlm") or 0.0),
@@ -1114,6 +1127,33 @@ def main() -> int:
         return 2 if not crypto_rows else 0
 
     # ---- execute ----
+    # Paper portfolio is updated and saved before any webhook POST so a
+    # delivery error cannot drop Strategy #3 fills, marks, or exits.
+    try:
+        import paper_trader as pt
+        prices = pt.prices_from_scan(ctxs, stock_rows, crypto_rows)
+        _portfolio, paper_summary = pt.run_execute_cycle(spikes, prices, now=now)
+        metrics = paper_summary.get("metrics") or {}
+        log("")
+        log("Strategy #3 paper portfolio | PAPER ONLY | "
+            f"equity=${float(paper_summary.get('equity_usd') or 0.0):,.2f} | "
+            f"open={paper_summary.get('open_positions', 0)} | "
+            f"closed_now={len(paper_summary.get('closed') or [])} | "
+            f"opened_now={len(paper_summary.get('opened') or [])} | "
+            f"trades={metrics.get('total_trades', 0)} | "
+            f"return={metrics.get('total_return_pct', 0.0)}%")
+        for trade in paper_summary.get("closed") or []:
+            log(f"  paper close {trade['symbol']} {trade['side']} "
+                f"reason={trade['reason']} pnl=${trade['pnl_usd']:+.2f} "
+                f"R={trade.get('r_multiple')}")
+        for pos in paper_summary.get("opened") or []:
+            log(f"  paper open  {pos['symbol']} {pos['side']} "
+                f"qty={pos['qty']} entry={pos['entry']} stop={pos['stop']} "
+                f"target={pos['target']}")
+    except Exception as exc:
+        errors.append(f"paper trader: {exc}")
+        print(f"WARN: paper trader failed ({exc})", file=sys.stderr)
+
     state = load_state()
     fresh, held = [], []
     for s in spikes:

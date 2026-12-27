@@ -33,6 +33,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run volume-spike scanner
+        id: scan
+        continue-on-error: true
         env:
           WEBHOOK_URL: ${{ secrets.VOLUME_WEBHOOK_URL }}
           WEBHOOK_SECRET: ${{ secrets.VOLUME_WEBHOOK_SECRET }}
@@ -40,14 +42,19 @@ jobs:
         run: python scanner/volume_scanner.py --execute
 
       - name: Commit updated scanner state
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scanner/state.json
+          git add scanner/state.json scanner/paper_portfolio.json
           if git diff --cached --quiet; then
             echo "No scanner state changes to commit."
             exit 0
           fi
-          git commit -m "Update volume scanner state [skip ci]"
+          git commit -m "Update volume scanner state and paper portfolio [skip ci]"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Fail if scanner failed
+        if: always() && steps.scan.outcome == 'failure'
+        run: exit 1
