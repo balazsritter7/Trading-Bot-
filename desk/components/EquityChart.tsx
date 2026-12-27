@@ -7,9 +7,10 @@ import type { EquityPoint } from "@/lib/types";
 type Props = {
   points: EquityPoint[];
   liveEquity: number;
+  liveLabel?: string;
 };
 
-export function EquityChart({ points, liveEquity }: Props) {
+export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }: Props) {
   const [hover, setHover] = useState<number | null>(null);
   const width = 920;
   const height = 280;
@@ -49,7 +50,7 @@ export function EquityChart({ points, liveEquity }: Props) {
           <strong>{formatUsd(active.point.equityUsd)}</strong>
         </div>
         <div>
-          <span className="micro">Élő egyenleg</span>
+          <span className="micro">{liveLabel}</span>
           <strong>{formatUsd(liveEquity)}</strong>
         </div>
         <div>

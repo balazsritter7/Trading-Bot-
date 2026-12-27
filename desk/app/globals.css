@@ -133,6 +133,11 @@ select {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
+.tab-prominent {
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 .top-actions {
   display: flex;
   align-items: center;
@@ -239,10 +244,51 @@ select {
 }
 
 .shell {
-  padding: 16px 18px 36px;
+  padding: 22px 22px 44px;
   display: flex;
   flex-direction: column;
+  gap: 18px;
+}
+
+.answer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
+}
+
+.answer-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 32%), var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 16px 14px;
+  min-width: 0;
+}
+
+.answer-card .value {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+.hint {
+  display: block;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.stat .hint {
+  margin-top: 6px;
+  font-size: 11px;
 }
 
 .kpi-grid {
@@ -760,6 +806,71 @@ th.num {
   color: var(--silver);
 }
 
+.strategy-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.strategy-card-head h2 {
+  margin: 0;
+}
+
+.strategy-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.strategy-summary {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--bg-elev);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.strategy-summary strong {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 18px;
+}
+
+.compare-table td,
+.compare-table th {
+  white-space: normal;
+}
+
+.compare-table td:first-child,
+.compare-table th:first-child {
+  min-width: 180px;
+}
+
+.strategy-module {
+  display: block;
+}
+
+.strategy-module summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+
+.strategy-module h3 {
+  margin-top: 14px;
+}
+
+@media (max-width: 1180px) {
+  .strategy-summary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 1180px) {
   .topbar {
     grid-template-columns: 1fr;
@@ -770,6 +881,7 @@ th.num {
   }
 
   .kpi-grid,
+  .answer-grid,
   .stats-bar,
   .grid-2,
   .schedule,
@@ -789,6 +901,7 @@ th.num {
   }
 
   .kpi-grid,
+  .answer-grid,
   .stats-bar,
   .grid-2,
   .schedule,

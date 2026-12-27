@@ -66,6 +66,33 @@ export type ScannerMover = {
   barReturnPct: number;
 };
 
+export type ScannerAlert = {
+  symbol: string;
+  alertedAtUtc: string | null;
+  volRatio: number | null;
+  barTimeUtc: string | null;
+  direction: string | null;
+};
+
+export type StrategyScorecard = {
+  id: "vmaster" | "hyperliquid" | "scanner";
+  name: string;
+  status: string;
+  universe: string;
+  equityUsd: number | null;
+  netPnlUsd: number | null;
+  netPnlPct: number | null;
+  maxDrawdownPct: number | null;
+  winRatePct: number | null;
+  tradeCount: number | null;
+  closedTrades: number | null;
+  feesUsd: number | null;
+  fundingUsd: number | null;
+  regime: string;
+  schedule: string;
+  lastRunUtc: string | null;
+};
+
 export type DeskPayload = {
   fetchedAtUtc: string;
   cacheTtlSec: number;
@@ -100,6 +127,8 @@ export type DeskPayload = {
     trades: HlTrade[];
     grossExposureUsd: number;
     netExposureUsd: number;
+    winRatePct: number | null;
+    closedTrades: number;
   };
   vmaster: {
     liveAlpaca: boolean;
@@ -114,6 +143,14 @@ export type DeskPayload = {
     journal: VmasterOrder[];
     dashboardUrl: string;
     sourceNote: string;
+    startingEquityUsd: number | null;
+    netPnlUsd: number | null;
+    netPnlPct: number | null;
+    maxDrawdownPct: number | null;
+    winRatePct: number | null;
+    tradeCount: number;
+    equityCurve: EquityPoint[];
+    equitySource: string;
   };
   scanner: {
     lastScanUtc: string | null;
@@ -122,6 +159,12 @@ export type DeskPayload = {
     stocksStatus: string;
     triggeredCount: number;
     top5: ScannerMover[];
+    topMovers: ScannerMover[];
+    universeLabel: string;
+    universeCrypto: number | null;
+    universeStocks: number | null;
+    topVolRatio: number | null;
+    alerts: ScannerAlert[];
     thresholds: {
       cryptoRatio: number;
       cryptoAbsRetPct: number;
@@ -143,4 +186,5 @@ export type DeskPayload = {
     targetLabel: string;
     daysRemaining: number;
   };
+  strategies: StrategyScorecard[];
 };

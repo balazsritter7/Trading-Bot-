@@ -19,11 +19,12 @@ import {
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, VmasterPosition } from "@/lib/types";
 
-type TabId = "overview" | "macro" | "hyperliquid" | "vmaster" | "scanner";
+type TabId = "overview" | "strategies" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6H" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
+  { id: "strategies", label: "Stratégiák" },
   { id: "macro", label: "Makró Rezsim" },
   { id: "hyperliquid", label: "Hyperliquid" },
   { id: "vmaster", label: "V-Master" },
@@ -112,14 +113,14 @@ export function DeskApp() {
           <BrandMark />
           <div>
             <h1>Mio Trading Desk</h1>
-            <p>Papír terminál · Hyperliquid · V-Master · Makró</p>
+            <p>Papírkereskedés · nem valódi pénz</p>
           </div>
         </div>
         <nav className="tabs">
           {TABS.map((item) => (
             <button
               key={item.id}
-              className={`tab ${tab === item.id ? "active" : ""}`}
+              className={`tab ${tab === item.id ? "active" : ""} ${item.id === "strategies" ? "tab-prominent" : ""}`}
               onClick={() => setTab(item.id)}
             >
               {item.label}
@@ -147,19 +148,23 @@ export function DeskApp() {
       </header>
 
       <div className="status-strip">
-        <span className="status-chip">2 aktív bot + 1 Volume Scanner</span>
-        <span className="status-chip">Paper mód</span>
+        <span className="status-chip">2 stratégia + 1 figyelő</span>
+        <span className="status-chip" title="A desk papírszámlákat követ, valódi pénz nem mozog.">Papírkereskedés</span>
         {data ? (
           <span className={`badge ${data.regime.label === "RISK-ON" ? "badge-on" : data.regime.label === "RISK-OFF" ? "badge-off" : "badge-neutral"}`}>
-            BTC {data.regime.label}
+            Bitcoin: {plainRegime(data.regime.label)}
           </span>
         ) : null}
         {macro?.ok ? (
           <span className="badge" style={{ color: REGIME_META[macro.dominant].color }}>
-            {macro.dominantLabel} {formatPctPlain(macro.probabilities[macro.dominant])}
+            {plainMacro(macro.dominantLabel)} · {formatPctPlain(macro.probabilities[macro.dominant])}
           </span>
         ) : null}
-        {data?.hyperliquid.pricesLive ? <span className="status-chip">Élő HL mid</span> : null}
+        {data?.hyperliquid.pricesLive ? (
+          <span className="status-chip" title="A nyitott kriptopozíciók árai a Hyperliquid élő középáraiból jönnek.">
+            Élő kriptóárak
+          </span>
+        ) : null}
       </div>
 
       <main className="shell">
@@ -179,36 +184,15 @@ export function DeskApp() {
 
         {data ? (
           <>
-            <section className="kpi-grid">
-              <article className="kpi">
-                <div className="label">Hyperliquid paper egyenleg</div>
-                <div className="value">{formatUsd(data.hyperliquid.liveEquityUsd)}</div>
-                <div className="sub">
-                  <span className={`delta-pill ${pnlClass(data.hyperliquid.totalPnlUsd)}`}>
-                    {formatUsd(data.hyperliquid.totalPnlUsd)} · {formatPct(data.hyperliquid.totalPnlPct)}
-                  </span>
-                </div>
-              </article>
-              <article className="kpi">
-                <div className="label">V-Master Alpaca paper</div>
-                <div className="value">{formatUsd(data.vmaster.equityUsd)}</div>
-                <div className="sub">
-                  {data.vmaster.liveAlpaca ? "Élő Alpaca Paper" : "Alpaca kulcsok opcionálisak"} · {data.vmaster.mode}
-                </div>
-              </article>
-              <article className="kpi">
-                <div className="label">Nyitott pozíciók</div>
-                <div className="value">{data.totals.openPositions}</div>
-                <div className="sub">Össz-kitettség: {formatUsd(data.totals.grossExposureUsd)}</div>
-              </article>
-              <article className="kpi">
-                <div className="label">6 hónapos teszt</div>
-                <div className="value">{data.countdown.daysRemaining} nap</div>
-                <div className="sub">Céldátum: {data.countdown.targetLabel}</div>
-              </article>
-            </section>
-
-            {tab === "overview" ? <Overview data={data} macro={macro} onOpenMacro={() => setTab("macro")} /> : null}
+            {tab === "overview" ? (
+              <Overview
+                data={data}
+                macro={macro}
+                onOpenMacro={() => setTab("macro")}
+                onOpenStrategies={() => setTab("strategies")}
+              />
+            ) : null}
+            {tab === "strategies" ? <StrategiesView data={data} macro={macro} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
@@ -252,13 +236,73 @@ function Overview({
   data,
   macro,
   onOpenMacro,
+  onOpenStrategies,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
   onOpenMacro: () => void;
+  onOpenStrategies: () => void;
 }) {
   return (
     <div className="grid-2">
+      <section className="answer-grid" style={{ gridColumn: "1 / -1" }}>
+        <AnswerCard
+          question="Mennyit kerestem összesen?"
+          value={formatUsd(knownTotalPnl(data))}
+          tone={knownTotalPnl(data)}
+          hint={
+            data.vmaster.netPnlUsd === null
+              ? "Most csak a Hyperliquid papíreredménye számolható biztosan. A V-Master összesített eredménye addig nem jelenik meg, amíg az egyenlegadat nem megbízható."
+              : "A két papírstratégia indulás óta mért eredménye együtt."
+          }
+        />
+        <AnswerCard
+          question="Melyik stratégia teljesít most a legjobban?"
+          value={bestStrategyName(data)}
+          hint="A jelenleg összevethető papíreredmények közül a magasabb százalékos eredmény."
+        />
+        <AnswerCard
+          question="Milyen a piaci környezet?"
+          value={macro?.ok ? plainMacro(macro.dominantLabel) : plainRegime(data.regime.label)}
+          hint={
+            macro?.ok
+              ? `${macro.dominantLabelHu}. A modell a növekedést és az inflációt nézi, nem egyetlen Bitcoin-jelzést.`
+              : "A Bitcoin a 20 napos átlagához képest mutatja, hogy a kriptostratégia most kockázatot vállal-e."
+          }
+        />
+        <AnswerCard
+          question="Mi van épp nyitva?"
+          value={`${data.totals.openPositions} pozíció`}
+          hint={`A nyitott ügyletek együttes értéke ${formatUsd(data.totals.grossExposureUsd)}.`}
+        />
+      </section>
+      <section className="panel" style={{ gridColumn: "1 / -1" }}>
+        <div className="strategy-card-head">
+          <h2>Stratégiák eredményei</h2>
+          <button className="refresh-btn" onClick={onOpenStrategies}>
+            Stratégiák megnyitása
+          </button>
+        </div>
+        <div className="strategy-summary-grid">
+          {data.strategies.map((strategy) => (
+            <article className="strategy-summary" key={strategy.id}>
+              <span className="micro">{strategy.name}</span>
+              <strong className="tabular">
+                {strategy.equityUsd !== null
+                  ? formatUsd(strategy.equityUsd)
+                  : strategy.id === "scanner"
+                    ? `${strategy.tradeCount ?? "—"} riasztás`
+                    : "Egyenleg most nem megbízható"}
+              </strong>
+              <span className={`tabular ${pnlClass(strategy.netPnlUsd)}`}>
+                {strategy.netPnlUsd !== null
+                  ? `${formatUsd(strategy.netPnlUsd)} · ${formatPct(strategy.netPnlPct)}`
+                  : strategy.status}
+              </span>
+            </article>
+          ))}
+        </div>
+      </section>
       <section className="panel" style={{ gridColumn: "1 / -1" }}>
         <MacroSummary macro={macro} onOpenMacro={onOpenMacro} />
       </section>
@@ -267,7 +311,8 @@ function Overview({
         <EquityChart points={data.hyperliquid.equityCurve} liveEquity={data.hyperliquid.liveEquityUsd} />
       </section>
       <section className="panel">
-        <h2>Allokáció</h2>
+        <h2>Hogyan oszlik meg a pénz?</h2>
+        <p className="hint">A nyitott pozíciók mérete egymáshoz képest. A zöld a long, a piros a short oldal.</p>
         <AllocationBreakdown data={data} />
       </section>
       <section className="panel" style={{ gridColumn: "1 / -1" }}>
@@ -282,10 +327,7 @@ function Overview({
         <h2>Volumen-szkenner pulzus</h2>
         <p className="muted">Utolsó scan: {formatBudapest(data.scanner.lastScanUtc)}</p>
         <p>
-          BTC vs SMA20:{" "}
-          <span className={`tabular ${pnlClass(data.regime.btcVsSma20Pct)}`}>
-            {formatPct(data.regime.btcVsSma20Pct)}
-          </span>
+          A Bitcoin {formatPct(data.regime.btcVsSma20Pct)}-kal van a 20 napos átlagához képest.
         </p>
         <MoversTable movers={data.scanner.top5} />
       </section>
@@ -333,6 +375,213 @@ function AllocationBreakdown({ data }: { data: DeskPayload }) {
   );
 }
 
+function knownTotalPnl(data: DeskPayload): number | null {
+  if (data.vmaster.netPnlUsd === null) return data.hyperliquid.totalPnlUsd;
+  return data.hyperliquid.totalPnlUsd + data.vmaster.netPnlUsd;
+}
+
+function bestStrategyName(data: DeskPayload): string {
+  const ranked = data.strategies
+    .filter((strategy) => strategy.netPnlPct !== null)
+    .sort((a, b) => (b.netPnlPct ?? 0) - (a.netPnlPct ?? 0));
+  return ranked[0]?.name ?? "Még nincs összevethető eredmény";
+}
+
+function plainRegime(label: string): string {
+  if (label.includes("RISK-ON") || label === "RISK-ON") return "Kockázatvállaló";
+  if (label.includes("RISK-OFF") || label === "RISK-OFF") return "Kockázatkerülő";
+  if (label === "DEFENSIVE") return "Védekező";
+  if (label === "OFFENSIVE") return "Támadó";
+  return label;
+}
+
+function plainMacro(label: string): string {
+  const map: Record<string, string> = {
+    "Risk-On Inflation": "Növekvő piac, emelkedő infláció",
+    "Risk-On Disinflation": "Növekvő piac, enyhülő infláció",
+    "Risk-Off Inflation": "Óvatos piac, emelkedő infláció",
+    "Risk-Off Disinflation": "Óvatos piac, enyhülő infláció",
+  };
+  return map[label] ?? label;
+}
+
+function AnswerCard({
+  question,
+  value,
+  hint,
+  tone,
+}: {
+  question: string;
+  value: string;
+  hint: string;
+  tone?: number | null;
+}) {
+  return (
+    <article className="answer-card">
+      <div className="label">{question}</div>
+      <div className={`value ${tone === undefined || tone === null ? "" : pnlClass(tone)}`}>{value}</div>
+      <p className="hint">{hint}</p>
+    </article>
+  );
+}
+
+function dash(value: string | number | null | undefined): string {
+  if (value === null || value === undefined || value === "") return "—";
+  return String(value);
+}
+
+function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayload | null }) {
+  const vm = data.vmaster;
+  const hl = data.hyperliquid;
+  const scanner = data.scanner;
+  return (
+    <>
+      <section className="panel">
+        <h2>Stratégia-összehasonlítás</h2>
+        <div className="table-wrap">
+          <table className="compare-table">
+            <thead>
+              <tr>
+                <th>Stratégia</th>
+                <th>Státusz</th>
+                <th>Univerzum</th>
+                <th className="num">Egyenleg</th>
+                <th className="num" title="Az indulás óta elért nyereség vagy veszteség.">Eredmény</th>
+                <th className="num" title="A legnagyobb esés a korábbi csúcstól.">Legnagyobb visszaesés</th>
+                <th className="num" title="A lezárt kötések közül hány volt nyereséges.">Nyertes kötések</th>
+                <th>Piaci helyzet</th>
+                <th>Ütemezés</th>
+              </tr>
+            </thead>
+            <tbody>
+              {data.strategies.map((strategy) => (
+                <tr key={strategy.id}>
+                  <td>{strategy.name}</td>
+                  <td>{strategy.status}</td>
+                  <td>{strategy.universe}</td>
+                  <td className="num">{strategy.equityUsd !== null ? formatUsd(strategy.equityUsd) : "—"}</td>
+                  <td className={`num ${pnlClass(strategy.netPnlUsd)}`}>
+                    {strategy.netPnlUsd !== null ? `${formatUsd(strategy.netPnlUsd)} · ${formatPct(strategy.netPnlPct)}` : "—"}
+                  </td>
+                  <td className={`num ${pnlClass(strategy.maxDrawdownPct)}`}>
+                    {strategy.maxDrawdownPct !== null ? formatPct(strategy.maxDrawdownPct) : "—"}
+                  </td>
+                  <td className="num">
+                    {strategy.id === "scanner"
+                      ? `${strategy.tradeCount ?? 0} riasztás`
+                      : `${strategy.winRatePct !== null ? formatPctPlain(strategy.winRatePct) : "—"} / ${strategy.closedTrades ?? strategy.tradeCount ?? "—"}`}
+                  </td>
+                  <td>{plainRegime(strategy.regime)}</td>
+                  <td>{strategy.schedule}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <details className="panel strategy-module" open>
+        <summary>V-Master Turbo</summary>
+        <div className="stats-bar">
+          <Stat label="Egyenleg" value={Number.isFinite(vm.equityUsd) ? formatUsd(vm.equityUsd) : "—"} />
+          <Stat label="Eredmény" hint="Indulás óta" value={vm.netPnlUsd !== null ? formatUsd(vm.netPnlUsd) : "—"} tone={vm.netPnlUsd ?? undefined} />
+          <Stat label="Legnagyobb visszaesés" hint="A csúcstól mért legnagyobb esés" value={vm.maxDrawdownPct !== null ? formatPct(vm.maxDrawdownPct) : "—"} tone={vm.maxDrawdownPct ?? undefined} />
+          <Stat label="Nyertes kötések" hint="Még nincs lezárt, eredményes kötés" value="—" />
+          <Stat label="Megbízások" value={String(vm.tradeCount)} />
+          <Stat label="Készpénz" value={formatUsd(vm.cashUsd)} />
+          <Stat label="Adat forrása" value={vm.equitySource} />
+        </div>
+        {vm.equityCurve.length > 1 && !Number.isFinite(vm.equityUsd) ? (
+          <>
+            <p className="hint">A mentett egyenlegtörténet utolsó pontja nem egyezik a nyitott pozíciókkal, ezért a görbe csak a korábbi, összefüggő napokat mutatja.</p>
+            <EquityChart
+              points={vm.equityCurve.slice(0, -1)}
+              liveEquity={vm.equityCurve[vm.equityCurve.length - 2]?.equityUsd ?? 0}
+              liveLabel="Utolsó megbízható pont"
+            />
+          </>
+        ) : vm.equityCurve.length > 0 ? (
+          <EquityChart points={vm.equityCurve} liveEquity={vm.equityUsd} />
+        ) : (
+          <div className="empty-panel">Nincs V-Master egyenlegtörténet.</div>
+        )}
+        <p className="hint">
+          Mód: {plainRegime(vm.mode)}. {vm.sourceNote}
+          {macro?.ok ? ` Piaci környezet: ${plainMacro(macro.dominantLabel)}.` : ""}
+        </p>
+        <h3>Nyitott pozíciók</h3>
+        <VmasterPositions positions={vm.positions} />
+      </details>
+
+      <details className="panel strategy-module" open>
+        <summary>Hyperliquid RS Long/Short</summary>
+        <div className="stats-bar">
+          <Stat label="Élő egyenleg" value={formatUsd(hl.liveEquityUsd)} />
+          <Stat label="Lezárt eredmény" hint="Már lezárt kötések nyeresége vagy vesztesége" value={formatUsd(hl.realizedPnlUsd)} tone={hl.realizedPnlUsd} />
+          <Stat label="Nyitott eredmény" hint="A még nyitott pozíciók papíron számolt eredménye" value={formatUsd(hl.unrealizedPnlUsd)} tone={hl.unrealizedPnlUsd} />
+          <Stat label="Nyertes kötések" hint="A lezárt kötések nyereséges aránya" value={hl.winRatePct !== null ? formatPctPlain(hl.winRatePct) : "—"} />
+          <Stat label="Lezárt kötések" value={String(hl.closedTrades)} />
+          <Stat label="Kereskedési díjak" value={formatUsd(hl.feesUsd)} />
+          <Stat label="Finanszírozási díj" hint="A nyitott határidős pozíciók időszakos díja" value={formatUsd(hl.fundingUsd)} tone={hl.fundingUsd} />
+        </div>
+        <EquityChart points={hl.equityCurve} liveEquity={hl.liveEquityUsd} />
+        <p className="muted" style={{ marginTop: 10 }}>
+          {hl.pricesLive ? "Az árak élő Hyperliquid adatok." : "Az élő ár most nem elérhető, a mentett árat mutatom."} Utolsó futás: {formatBudapest(hl.lastRunUtc)}
+        </p>
+        <h3>Nyitott pozíciók · 3 long / 3 short</h3>
+        <PositionsTable positions={hl.positions} />
+      </details>
+
+      <details className="panel strategy-module" open>
+        <summary>Volume Spike Scanner + 4 szerepes AI Desk</summary>
+        <div className="stats-bar">
+          <Stat label="Szerep" hint="Ez a modul csak figyel és jelez, nem nyit ügyletet." value="Csak jelez" />
+          <Stat label="Átvizsgált kriptók" value={String(scanner.cryptoEvaluated)} />
+          <Stat
+            label="Átvizsgált részvények"
+            value={scanner.stocksEvaluated > 0 ? String(scanner.stocksEvaluated) : "Piac zárva"}
+          />
+          <Stat label="Univerzum" value={scanner.universeLabel} />
+          <Stat label="Riasztások" value={String(scanner.triggeredCount)} />
+          <Stat label="Top volumenarány" value={scanner.topVolRatio !== null ? formatRatio(scanner.topVolRatio) : "—"} />
+          <Stat label="Utolsó scan" value={formatBudapest(scanner.lastScanUtc)} />
+        </div>
+        <h3>Top mozgók</h3>
+        <MoversTable movers={scanner.topMovers} />
+        <h3 style={{ marginTop: 14 }}>Riasztási napló</h3>
+        {scanner.alerts.length === 0 ? (
+          <div className="empty-panel">Most nincs aktív riasztás. A figyelő csak akkor jelez, ha egy eszköz volumene szokatlanul megugrik.</div>
+        ) : (
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Szimbólum</th>
+                  <th>Irány</th>
+                  <th className="num">Volumenarány</th>
+                  <th>Riasztás ideje</th>
+                  <th>Gyertya</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scanner.alerts.map((alert) => (
+                  <tr key={alert.symbol}>
+                    <td>{alert.symbol}</td>
+                    <td>{dash(alert.direction)}</td>
+                    <td className="num">{alert.volRatio !== null ? formatRatio(alert.volRatio) : "—"}</td>
+                    <td className="tabular">{formatBudapest(alert.alertedAtUtc)}</td>
+                    <td className="tabular">{formatBudapest(alert.barTimeUtc)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </details>
+    </>
+  );
+}
+
 function HyperliquidView({
   data,
   trades,
@@ -362,17 +611,17 @@ function HyperliquidView({
         <h2>Hyperliquid paper egyenleggörbe</h2>
         <div className="stats-bar">
           <Stat label="Csúcs egyenleg" value={formatUsd(hl.peakEquityUsd)} />
-          <Stat label="Max. visszaesés" value={formatPct(hl.maxDrawdownPct)} tone={hl.maxDrawdownPct} />
-          <Stat label="Realizált PnL" value={formatUsd(hl.realizedPnlUsd)} tone={hl.realizedPnlUsd} />
-          <Stat label="Nem realizált PnL" value={formatUsd(hl.unrealizedPnlUsd)} tone={hl.unrealizedPnlUsd} />
-          <Stat label="Díjak" value={formatUsd(hl.feesUsd)} />
-          <Stat label="Funding" value={formatUsd(hl.fundingUsd)} tone={hl.fundingUsd} />
+          <Stat label="Legnagyobb visszaesés" hint="A csúcstól mért legnagyobb esés" value={formatPct(hl.maxDrawdownPct)} tone={hl.maxDrawdownPct} />
+          <Stat label="Lezárt eredmény" value={formatUsd(hl.realizedPnlUsd)} tone={hl.realizedPnlUsd} />
+          <Stat label="Nyitott eredmény" value={formatUsd(hl.unrealizedPnlUsd)} tone={hl.unrealizedPnlUsd} />
+          <Stat label="Kereskedési díjak" value={formatUsd(hl.feesUsd)} />
+          <Stat label="Finanszírozási díj" hint="A nyitott határidős pozíciók időszakos díja" value={formatUsd(hl.fundingUsd)} tone={hl.fundingUsd} />
           <Stat label="Kötésszám" value={String(hl.tradeCount)} />
         </div>
         <EquityChart points={hl.equityCurve} liveEquity={hl.liveEquityUsd} />
         <p className="muted" style={{ marginTop: 10 }}>
           Stratégia: {hl.strategy} · Utolsó futás: {formatBudapest(hl.lastRunUtc)} · Árak:{" "}
-          {hl.pricesLive ? "élő Hyperliquid mid" : "mentett mark ár"}
+          {hl.pricesLive ? "élő Hyperliquid árak" : "mentett árak"}
         </p>
       </section>
       <section className="panel">
@@ -409,10 +658,10 @@ function HyperliquidView({
                 <th>Coin</th>
                 <th>Oldal</th>
                 <th className="num">Mennyiség</th>
-                <th className="num">Fill ár</th>
-                <th className="num">Névérték</th>
+                <th className="num">Kötési ár</th>
+                <th className="num">Ügylet értéke</th>
                 <th className="num">Díj</th>
-                <th className="num">Realizált PnL</th>
+                <th className="num">Lezárt eredmény</th>
                 <th>Ok</th>
               </tr>
             </thead>
@@ -550,9 +799,15 @@ function ScannerView({ data }: { data: DeskPayload }) {
           <Stat label="Kriptó értékelve" value={String(scanner.cryptoEvaluated)} />
           <Stat label="Részvény értékelve" value={String(scanner.stocksEvaluated)} />
           <Stat label="Riasztások" value={String(scanner.triggeredCount)} />
-          <Stat label="BTC rezsim" value={data.regime.label} />
+          <Stat label="Bitcoin helyzete" hint="Kockázatvállaló, ha a Bitcoin a 20 napos átlaga fölött van." value={plainRegime(data.regime.label)} />
         </div>
-        {scanner.stocksStatus ? <p className="muted">Részvényscan: {localizeStocksStatus(scanner.stocksStatus)}</p> : null}
+        {scanner.stocksEvaluated === 0 ? (
+          <div className="notice">
+            Az amerikai részvénypiac most zárva van, vagy az utolsó órás adat már nem friss. Ezért a részvénylista üres, nem azért, mert nulla mozgás volt.
+          </div>
+        ) : scanner.stocksStatus ? (
+          <p className="hint">Részvénylista: {localizeStocksStatus(scanner.stocksStatus)}</p>
+        ) : null}
       </section>
       <section className="panel">
         <h2>Top 5 mozgó</h2>
@@ -581,10 +836,10 @@ function PositionsTable({ positions }: { positions: HlPosition[] }) {
             <th>Irány</th>
             <th className="num">Mennyiség</th>
             <th className="num">Belépő</th>
-            <th className="num">Élő mark</th>
+            <th className="num">Élő ár</th>
             <th className="num">Érték $</th>
-            <th className="num">Élő PnL $</th>
-            <th className="num">Élő PnL %</th>
+            <th className="num">Nyitott eredmény $</th>
+            <th className="num">Nyitott eredmény %</th>
           </tr>
         </thead>
         <tbody>
@@ -638,7 +893,7 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
             <th className="num">Belépő</th>
             <th className="num">Ár</th>
             <th className="num">Érték $</th>
-            <th className="num">PnL $</th>
+            <th className="num">Eredmény $</th>
           </tr>
         </thead>
         <tbody>
@@ -724,10 +979,10 @@ function MacroSummary({
       <div className="macro-pill-main">
         <span className="micro">Makró rezsim</span>
         <strong style={{ color: REGIME_META[macro.dominant].color }}>
-          {macro.dominantLabel} · {formatPctPlain(macro.probabilities[macro.dominant])}
+          {plainMacro(macro.dominantLabel)} · {formatPctPlain(macro.probabilities[macro.dominant])}
         </strong>
         <span className="muted">
-          Állapotnap: {formatBudapestDate(macro.asOf)} · Risk-Off összesen {formatPctPlain(macro.riskOffProbability)}
+          Nap: {formatBudapestDate(macro.asOf)} · Óvatos piaci esély összesen {formatPctPlain(macro.riskOffProbability)}
         </span>
       </div>
       <div className="macro-bar" aria-hidden="true">
@@ -777,7 +1032,7 @@ function MacroView({
           </div>
           <div className="macro-badge">
             Aktuális rezsim:{" "}
-            <strong style={{ color: REGIME_META[macro.dominant].color }}>{macro.dominantLabel}</strong>
+            <strong style={{ color: REGIME_META[macro.dominant].color }}>{plainMacro(macro.dominantLabel)}</strong>
           </div>
         </div>
         <div className="quad-matrix" style={{ marginBottom: 14 }}>
@@ -809,7 +1064,7 @@ function MacroView({
         </div>
         <MacroChart points={points} />
         <p className="muted" style={{ marginTop: 10 }}>
-          Növekedési z: {formatNumber(macro.growthZ, 3)} · Inflációs z: {formatNumber(macro.inflationZ, 3)} · Állapotnap:{" "}
+          Növekedési eltérés: {formatNumber(macro.growthZ, 2)} · Inflációs eltérés: {formatNumber(macro.inflationZ, 2)} · Nap:{" "}
           {formatBudapestDate(macro.asOf)}
         </p>
       </section>
@@ -822,7 +1077,7 @@ function MacroView({
                 <th>Proxy</th>
                 <th>Tengely</th>
                 <th className="num">Utolsó érték</th>
-                <th className="num">EWMA z</th>
+                <th className="num" title="Mennyire tér el a mutató a saját szokásos szintjétől. A pozitív érték erősebb, a negatív gyengébb a közelmúlthoz képest.">Eltérés</th>
                 <th>Szerep</th>
               </tr>
             </thead>
@@ -858,11 +1113,12 @@ function MacroView({
   );
 }
 
-function Stat({ label, value, tone }: { label: string; value: string; tone?: number }) {
+function Stat({ label, value, tone, hint }: { label: string; value: string; tone?: number; hint?: string }) {
   return (
-    <div className="stat">
+    <div className="stat" title={hint}>
       <span>{label}</span>
       <strong className={tone === undefined ? undefined : pnlClass(tone)}>{value}</strong>
+      {hint ? <em className="hint">{hint}</em> : null}
     </div>
   );
 }
