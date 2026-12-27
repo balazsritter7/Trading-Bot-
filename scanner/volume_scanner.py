@@ -7,10 +7,17 @@ GitHub Actions (ubuntu-latest).
 
 Modes
 -----
-  --dry-run   Scan, print the top 5 movers by volume ratio and any triggered
+  --dry-run   Scan, print the top movers by volume ratio and any triggered
               spikes. Never POSTs and never writes state. (default)
   --execute   Scan, apply the per-symbol cooldown, POST new spikes to
               WEBHOOK_URL (top 3 strongest), then update scanner/state.json.
+
+Universe
+--------
+  Crypto : top 100 active Hyperliquid perps by 24h notional USD volume
+           (dayNtlVlm from metaAndAssetCtxs), with a curated 100-name fallback.
+  Stocks : 100 highly liquid US stocks and ETFs, fetched from Yahoo Finance
+           in batches. Weekends and off-hours skip cleanly when 1h bars are stale.
 
 Environment
 -----------
@@ -39,6 +46,7 @@ import json
 import math
 import os
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -50,18 +58,58 @@ BASE_DIR = Path(__file__).resolve().parent
 STATE_PATH = BASE_DIR / "state.json"
 
 HL_INFO_URL = "https://api.hyperliquid.xyz/info"
-CRYPTO_SYMBOLS = [
-    "BTC", "ETH", "SOL", "HYPE", "VVV", "SUI", "XRP", "DOGE", "AVAX", "LINK",
-    "AAVE", "TAO", "ARB", "OP", "BNB", "NEAR", "APT", "INJ", "LTC", "UNI",
+CRYPTO_UNIVERSE_SIZE = 100
+STOCK_UNIVERSE_SIZE = 100
+STOCK_BATCH_SIZE = 30
+# Hyperliquid info calls share a 1200 weight/min IP budget. candleSnapshot is
+# weight ~20, so ~0.24s pacing keeps 100+ requests inside a ~25s window with
+# headroom and no 429s. A burst of unpaced requests trips 429 around call 85.
+HL_MIN_INTERVAL_S = 0.24
+
+# Fallback if metaAndAssetCtxs is unavailable. Live scans replace this with the
+# current top 100 by dayNtlVlm.
+CRYPTO_FALLBACK_SYMBOLS = [
+    "BTC", "ETH", "SOL", "ZEC", "HYPE", "XMR", "XRP", "TAO", "STRK", "PUMP",
+    "NEAR", "LIT", "INIT", "kPEPE", "VVV", "WLD", "UNI", "ENA", "BIGTIME", "DOGE",
+    "CHIP", "ONDO", "CRV", "AAVE", "MOVE", "ADA", "BNB", "SUI", "USELESS", "MON",
+    "PONS", "ICP", "AVAX", "kSHIB", "DYM", "LTC", "CASHCAT", "XPL", "kBONK", "TRUMP",
+    "LINK", "CC", "ARB", "FET", "ME", "FOGO", "ALGO", "WLFI", "JUP", "RUNE",
+    "ETHFI", "INJ", "ASTER", "FARTCOIN", "PENGU", "TRX", "VIRTUAL", "GRASS", "XLM", "WIF",
+    "ZRO", "AERO", "KAS", "HBAR", "BCH", "GRAM", "STX", "DOT", "GALA", "APT",
+    "2Z", "DASH", "MEME", "PURR", "MET", "XTEN", "ATOM", "SKY", "PENDLE", "APE",
+    "SPX", "MORPHO", "MNT", "KAITO", "EIGEN", "SKR", "BERA", "RENDER", "RESOLV", "ZETA",
+    "OP", "FIL", "PYTH", "XAI", "TIA", "ANIME", "ZK", "PAXG", "AR", "LDO",
 ]
+
 STOCK_SYMBOLS = [
-    "SPY", "QQQ", "NVDA", "TSLA", "AAPL", "MSFT", "META", "AMZN", "AMD", "PLTR",
-    "COIN", "MSTR", "IBIT", "GLD", "AVGO", "ARM", "HOOD", "NFLX",
+    # Mega-cap tech / AI
+    "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AVGO", "ORCL", "CRM",
+    "ADBE", "NFLX", "AMD", "PLTR", "ARM", "INTU", "NOW", "SHOP", "SNOW", "CRWD",
+    # Semiconductors
+    "TSM", "ASML", "AMAT", "LRCX", "KLAC", "MU", "QCOM", "TXN", "INTC", "MRVL",
+    # Financials
+    "JPM", "BAC", "WFC", "C", "GS", "MS", "BLK", "SCHW", "AXP", "V",
+    "MA", "COIN",
+    # Energy
+    "XOM", "CVX", "COP", "SLB", "EOG", "OXY",
+    # Healthcare
+    "UNH", "JNJ", "LLY", "ABBV", "MRK", "PFE", "TMO", "ABT", "AMGN",
+    # Industrials
+    "CAT", "GE", "HON", "UNP", "BA", "DE", "LMT", "RTX",
+    # Consumer
+    "WMT", "COST", "HD", "MCD", "NKE", "SBUX", "TGT", "PG", "KO", "PEP",
+    # Crypto proxies
+    "MSTR", "HOOD", "IBIT",
+    # Index, sector, commodity, and crypto ETFs
+    "SPY", "QQQ", "IWM", "DIA", "SMH", "XLF", "XLE", "XLK", "XLV", "XLI",
+    "XLY", "XLP", "XLU", "GLD", "TLT", "SLV", "HYG", "ETHA", "ARKK", "XBI",
+    "KRE", "USO",
 ]
 
 HL_1H_LOOKBACK_H = 72
 BTC_DAILY_LOOKBACK_D = 25
 STOCK_FRESH_MINUTES = 90
+STOCK_BATCH_PAUSE_S = 0.45
 HOUR_MS = 3600 * 1000
 
 EWMA_HALF_LIFE_BARS = 12.0
@@ -99,21 +147,47 @@ def ms_to_iso(ms: int) -> str:
 # Hyperliquid public data
 # --------------------------------------------------------------------------- #
 class HLClient:
-    def __init__(self, url: str = HL_INFO_URL):
+    def __init__(self, url: str = HL_INFO_URL, min_interval_s: float = HL_MIN_INTERVAL_S):
         self.url = url
+        self.min_interval_s = min_interval_s
         self.s = requests.Session()
         self.s.headers.update({"Content-Type": "application/json", "User-Agent": "VolumeSpikeScanner/1.0"})
+        self._lock = threading.Lock()
+        self._next_ok = 0.0
+        self.http_429 = 0
+        self.requests_ok = 0
 
-    def post(self, payload: dict, retries: int = 6):
+    def _pace(self) -> None:
+        with self._lock:
+            now = time.monotonic()
+            wait = self._next_ok - now
+            if wait > 0:
+                time.sleep(wait)
+                now = time.monotonic()
+            self._next_ok = now + self.min_interval_s
+
+    def post(self, payload: dict, retries: int = 7):
         last = None
         for attempt in range(retries):
+            self._pace()
             try:
                 r = self.s.post(self.url, json=payload, timeout=20)
-                if r.status_code == 429 or r.status_code >= 500:
+                if r.status_code == 429:
+                    self.http_429 += 1
+                    last = "HTTP 429"
+                    retry_after = r.headers.get("Retry-After")
+                    try:
+                        delay = float(retry_after) if retry_after else 0.0
+                    except ValueError:
+                        delay = 0.0
+                    time.sleep(max(delay, min(12.0, 1.2 * (1.7 ** attempt))))
+                    continue
+                if r.status_code >= 500:
                     last = f"HTTP {r.status_code}"
                     time.sleep(min(10.0, 1.0 * (1.6 ** attempt)))
                     continue
                 r.raise_for_status()
+                self.requests_ok += 1
                 return r.json()
             except Exception as exc:
                 last = str(exc)
@@ -134,6 +208,7 @@ class HLClient:
                     "markPx": mark,
                     "funding1h": float(ctx.get("funding") or 0.0),
                     "openInterestUsd": oi * mark,
+                    "dayNtlVlm": float(ctx.get("dayNtlVlm") or 0.0),
                 }
             except (TypeError, ValueError, KeyError):
                 continue
@@ -278,11 +353,72 @@ def add_levels(r: dict) -> dict:
 # --------------------------------------------------------------------------- #
 # Scans
 # --------------------------------------------------------------------------- #
-def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, List[str]]:
+def rank_crypto_symbols(ctxs: Dict[str, dict]) -> List[str]:
+    ranked = sorted(ctxs.items(), key=lambda kv: float(kv[1].get("dayNtlVlm") or 0.0), reverse=True)
+    return [name for name, _ in ranked]
+
+
+def select_crypto_universe(ctxs: Dict[str, dict], log) -> Tuple[List[str], str]:
+    ranked = rank_crypto_symbols(ctxs)
+    if len(ranked) >= CRYPTO_UNIVERSE_SIZE:
+        chosen = ranked[:CRYPTO_UNIVERSE_SIZE]
+        source = "live dayNtlVlm rank"
+        log(f"Hyperliquid universe: top {len(chosen)} by 24h notional volume "
+            f"(#{1} {chosen[0]} ${ctxs[chosen[0]]['dayNtlVlm']:,.0f} .. "
+            f"#{len(chosen)} {chosen[-1]} ${ctxs[chosen[-1]]['dayNtlVlm']:,.0f})")
+        return ranked, source
+    fallback = [s for s in CRYPTO_FALLBACK_SYMBOLS if s in ctxs]
+    extras = [s for s in ranked if s not in fallback]
+    merged = fallback + extras
+    log(f"Hyperliquid universe: live rank had {len(ranked)} names; using fallback+live ({len(merged)})")
+    return merged, "fallback"
+
+
+def _stock_frame(df, sym: str):
+    cols = df.columns
+    if getattr(cols, "nlevels", 1) > 1:
+        level0 = cols.get_level_values(0)
+        if sym in level0:
+            return df[sym]
+        level1 = cols.get_level_values(1)
+        if sym in level1:
+            return df.xs(sym, axis=1, level=1)
+        return None
+    return df
+
+
+def _download_stock_batch(yf, symbols: List[str], log):
+    last_exc = None
+    for attempt, threads in enumerate((True, False)):
+        try:
+            df = yf.download(symbols, period="5d", interval="1h", group_by="ticker",
+                             auto_adjust=False, progress=False, threads=threads, prepost=False)
+            if df is not None and not df.empty:
+                return df
+            last_exc = "empty frame"
+        except Exception as exc:
+            last_exc = exc
+        if attempt == 0:
+            time.sleep(0.8)
+    log(f"US stocks: batch {symbols[0]}..{symbols[-1]} failed ({last_exc})")
+    return None
+
+
+def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, List[str], dict]:
     hl = HLClient()
     now_ms = int(time.time() * 1000)
     errors: List[str] = []
-    ctxs = hl.meta_and_ctxs()
+    t0 = time.monotonic()
+    try:
+        ctxs = hl.meta_and_ctxs()
+    except Exception as exc:
+        errors.append(f"metaAndAssetCtxs: {exc}")
+        ctxs = {}
+    if ctxs:
+        ranked, source = select_crypto_universe(ctxs, log)
+    else:
+        ranked, source = list(CRYPTO_FALLBACK_SYMBOLS), "fallback"
+        log("Hyperliquid universe: meta unavailable; using curated fallback of 100")
 
     regime = {"regime": "UNKNOWN", "btc_vs_sma20_pct": None, "btc_price": None, "btc_sma20": None}
     try:
@@ -290,7 +426,7 @@ def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, Li
         done = [b for b in daily if b["T"] < now_ms]
         if len(done) >= 20:
             sma20 = sum(b["c"] for b in done[-20:]) / 20.0
-            px = ctxs.get("BTC", {}).get("markPx") or done[-1]["c"]
+            px = (ctxs.get("BTC") or {}).get("markPx") or done[-1]["c"]
             regime = {
                 "regime": "RISK-ON" if px > sma20 else "RISK-OFF",
                 "btc_vs_sma20_pct": round((px / sma20 - 1.0) * 100.0, 3),
@@ -303,22 +439,34 @@ def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, Li
         errors.append(f"BTC daily regime: {exc}")
 
     rows: List[dict] = []
-    for sym in CRYPTO_SYMBOLS:
-        if sym not in ctxs:
+    attempted = 0
+    for sym in ranked:
+        if len(rows) >= CRYPTO_UNIVERSE_SIZE:
+            break
+        if ctxs and sym not in ctxs:
             errors.append(f"{sym}: not listed in Hyperliquid meta")
             continue
+        attempted += 1
         try:
             bars = hl.candles(sym, "1h", now_ms - HL_1H_LOOKBACK_H * HOUR_MS, now_ms)
-            cands = analyze(sym, "crypto", bars, now_ms, ctxs[sym])
+            cands = analyze(sym, "crypto", bars, now_ms, ctxs.get(sym))
             if not cands:
                 errors.append(f"{sym}: not enough 1h candles ({len(bars)})")
                 continue
             rows.append(pick_best(cands, min_cr, min_st))
         except Exception as exc:
             errors.append(f"{sym}: {exc}")
-        time.sleep(0.15)
-    log(f"Hyperliquid: evaluated {len(rows)}/{len(CRYPTO_SYMBOLS)} perps")
-    return rows, regime, errors
+    elapsed = time.monotonic() - t0
+    meta = {
+        "source": source,
+        "attempted": attempted,
+        "elapsed_s": round(elapsed, 2),
+        "http_429": hl.http_429,
+        "requests_ok": hl.requests_ok,
+    }
+    log(f"Hyperliquid: evaluated {len(rows)}/{CRYPTO_UNIVERSE_SIZE} perps "
+        f"({source}, {elapsed:.1f}s, HTTP 429s={hl.http_429})")
+    return rows, regime, errors, meta
 
 
 def scan_stocks(min_cr: float, min_st: float, log) -> Tuple[List[dict], str, List[str]]:
@@ -329,65 +477,75 @@ def scan_stocks(min_cr: float, min_st: float, log) -> Tuple[List[dict], str, Lis
         log("US stocks: skipped (yfinance not installed)")
         return [], "skipped (yfinance not installed)", ["yfinance not installed"]
 
-    try:
-        df = yf.download(STOCK_SYMBOLS, period="5d", interval="1h", group_by="ticker",
-                         auto_adjust=False, progress=False, threads=True, prepost=False)
-    except Exception as exc:
-        log(f"US stocks: skipped (download failed: {exc})")
-        return [], f"skipped (download failed: {exc})", [f"yfinance download: {exc}"]
-    if df is None or df.empty:
-        log("US stocks: skipped (no data returned)")
-        return [], "skipped (no data returned)", ["yfinance returned no data"]
-
     now = utc_now()
     now_ms = int(now.timestamp() * 1000)
     rows: List[dict] = []
     stale = 0
+    missing = 0
     latest_seen: Optional[datetime] = None
-    multi = hasattr(df.columns, "levels")
-    for sym in STOCK_SYMBOLS:
-        try:
-            if multi:
-                if sym not in df.columns.get_level_values(0):
+    batches = [STOCK_SYMBOLS[i:i + STOCK_BATCH_SIZE] for i in range(0, len(STOCK_SYMBOLS), STOCK_BATCH_SIZE)]
+    t0 = time.monotonic()
+
+    for bi, batch in enumerate(batches, 1):
+        df = _download_stock_batch(yf, batch, log)
+        if df is None:
+            errors.append(f"yfinance batch {bi}/{len(batches)} returned no data")
+            missing += len(batch)
+            continue
+        for sym in batch:
+            try:
+                sub = _stock_frame(df, sym)
+                if sub is None or sub.empty:
+                    missing += 1
                     errors.append(f"{sym}: missing in yfinance response")
                     continue
-                sub = df[sym]
-            else:
-                sub = df
-            sub = sub.dropna(subset=["Open", "High", "Low", "Close"])
-            bars = []
-            for idx, row in sub.iterrows():
-                ts = idx.to_pydatetime()
-                if ts.tzinfo is None:
-                    ts = ts.replace(tzinfo=timezone.utc)
-                t = int(ts.timestamp() * 1000)
-                v = row["Volume"]
-                vol = float(v) if v == v else 0.0
-                bars.append({"t": t, "T": t + HOUR_MS - 1, "o": float(row["Open"]), "h": float(row["High"]),
-                             "l": float(row["Low"]), "c": float(row["Close"]), "v": vol})
-            bars.sort(key=lambda b: b["t"])
-            if not bars:
-                errors.append(f"{sym}: no bars")
-                continue
-            last_start = datetime.fromtimestamp(bars[-1]["t"] / 1000.0, tz=timezone.utc)
-            if latest_seen is None or last_start > latest_seen:
-                latest_seen = last_start
-            if (now - last_start).total_seconds() / 60.0 > STOCK_FRESH_MINUTES:
-                stale += 1
-                continue
-            cands = analyze(sym, "stock", bars, now_ms)
-            if not cands:
-                errors.append(f"{sym}: not enough 1h bars ({len(bars)})")
-                continue
-            rows.append(pick_best(cands, min_cr, min_st))
-        except Exception as exc:
-            errors.append(f"{sym}: {exc}")
+                sub = sub.dropna(subset=["Open", "High", "Low", "Close"])
+                bars = []
+                for idx, row in sub.iterrows():
+                    ts = idx.to_pydatetime()
+                    if ts.tzinfo is None:
+                        ts = ts.replace(tzinfo=timezone.utc)
+                    t = int(ts.timestamp() * 1000)
+                    v = row["Volume"]
+                    vol = float(v) if v == v else 0.0
+                    bars.append({"t": t, "T": t + HOUR_MS - 1, "o": float(row["Open"]), "h": float(row["High"]),
+                                 "l": float(row["Low"]), "c": float(row["Close"]), "v": vol})
+                bars.sort(key=lambda b: b["t"])
+                if not bars:
+                    missing += 1
+                    errors.append(f"{sym}: no bars")
+                    continue
+                last_start = datetime.fromtimestamp(bars[-1]["t"] / 1000.0, tz=timezone.utc)
+                if latest_seen is None or last_start > latest_seen:
+                    latest_seen = last_start
+                if (now - last_start).total_seconds() / 60.0 > STOCK_FRESH_MINUTES:
+                    stale += 1
+                    continue
+                cands = analyze(sym, "stock", bars, now_ms)
+                if not cands:
+                    errors.append(f"{sym}: not enough 1h bars ({len(bars)})")
+                    continue
+                rows.append(pick_best(cands, min_cr, min_st))
+            except Exception as exc:
+                errors.append(f"{sym}: {exc}")
+        if bi < len(batches):
+            time.sleep(STOCK_BATCH_PAUSE_S)
 
-    if not rows and stale:
+    elapsed = time.monotonic() - t0
+    if not rows and stale and not missing:
         ls = iso(latest_seen) if latest_seen else "?"
-        status = f"skipped (market closed / stale: latest 1h bar starts {ls}, older than {STOCK_FRESH_MINUTES} min)"
+        status = (f"skipped (market closed / stale: latest 1h bar starts {ls}, "
+                  f"older than {STOCK_FRESH_MINUTES} min; {stale}/{len(STOCK_SYMBOLS)} stale)")
+        errors = [e for e in errors if "not enough 1h bars" not in e]
+    elif not rows and stale:
+        ls = iso(latest_seen) if latest_seen else "?"
+        status = (f"skipped (market closed / stale: latest 1h bar starts {ls}, "
+                  f"older than {STOCK_FRESH_MINUTES} min; {stale} stale, {missing} missing)")
     else:
-        status = f"evaluated {len(rows)}/{len(STOCK_SYMBOLS)} symbols" + (f", {stale} stale" if stale else "")
+        status = (f"evaluated {len(rows)}/{len(STOCK_SYMBOLS)} symbols"
+                  + (f", {stale} stale" if stale else "")
+                  + (f", {missing} missing" if missing else "")
+                  + f", {elapsed:.1f}s")
     log(f"US stocks: {status}")
     return rows, status, errors
 
@@ -512,7 +670,7 @@ def post_webhook(payload: dict) -> Tuple[bool, str]:
 def fmt_row(r: dict, trig: bool) -> str:
     fund = "-" if r["funding_ann_pct"] is None else f"{r['funding_ann_pct']:+.1f}%"
     atr_s = "-" if r["atr_pct"] is None else f"{r['atr_pct']:.2f}%"
-    return (f"{'*' if trig else ' '} {r['symbol']:<6} {r['asset_class']:<6} {r['bar_status']:<9} "
+    return (f"{'*' if trig else ' '} {r['symbol']:<10} {r['asset_class']:<6} {r['bar_status']:<9} "
             f"{r['bar_time_utc']}  px={r['price']:<11.6g} ret={r['bar_return_pct']:+6.2f}%  "
             f"vol_ratio={r['vol_ratio']:5.2f}  usd_vol=" + "$" + f"{r['bar_usd_volume']:>14,.0f}  "
             f"atr={atr_s:>6}  24h=[{r['day_low']:.6g}..{r['day_high']:.6g}] pos={r['range_pos_24h']:.2f}  "
@@ -537,15 +695,18 @@ def main() -> int:
         print(msg, flush=True)
 
     now = utc_now()
+    t_run = time.monotonic()
     log(f"Volume-spike scanner | {iso(now)} | mode={'EXECUTE' if execute else 'DRY-RUN'}")
+    log(f"Universe: {CRYPTO_UNIVERSE_SIZE} Hyperliquid perps + {STOCK_UNIVERSE_SIZE} US stocks/ETFs")
     log(f"Thresholds: crypto vol_ratio>={args.min_crypto_ratio} & |ret|>={CRYPTO_MIN_ABS_RET_PCT}% & usd_vol>="
         + "$" + f"{CRYPTO_MIN_USD_VOLUME:,.0f} | stocks vol_ratio>={args.min_stock_ratio} & "
         f"|ret|>={STOCK_MIN_ABS_RET_PCT}% | EWMA half-life {EWMA_HALF_LIFE_BARS:.0f} bars | "
         f"cooldown {args.cooldown_hours}h")
 
     errors: List[str] = []
+    crypto_meta = {"source": "unknown", "http_429": 0, "elapsed_s": None}
     try:
-        crypto_rows, regime, cerr = scan_crypto(args.min_crypto_ratio, args.min_stock_ratio, log)
+        crypto_rows, regime, cerr, crypto_meta = scan_crypto(args.min_crypto_ratio, args.min_stock_ratio, log)
         errors += cerr
     except Exception as exc:
         crypto_rows, regime = [], {"regime": "UNKNOWN", "btc_vs_sma20_pct": None}
@@ -571,8 +732,8 @@ def main() -> int:
 
     ranked = sorted(rows, key=lambda r: r["vol_ratio"], reverse=True)
     log("")
-    log("Top 5 by vol_ratio (all scanned markets):")
-    for r in ranked[:5]:
+    log("Top 10 by vol_ratio (all scanned markets):")
+    for r in ranked[:10]:
         log(fmt_row(r, is_trigger(r, args.min_crypto_ratio, args.min_stock_ratio)))
     log("")
     log("Top 5 crypto by vol_ratio:")
@@ -596,8 +757,13 @@ def main() -> int:
     else:
         log("Triggered spikes: none")
 
+    elapsed = time.monotonic() - t_run
+    log("")
+    log(f"Scan complete in {elapsed:.1f}s | crypto {len(crypto_rows)}/{CRYPTO_UNIVERSE_SIZE} | "
+        f"stocks {len(stock_rows)}/{STOCK_UNIVERSE_SIZE} ({stock_status}) | "
+        f"errors {len(errors)} | HL HTTP 429s {crypto_meta.get('http_429', 0)}")
+
     if not execute:
-        log("")
         log("Dry-run: no webhook POST, state not modified.")
         return 0
 
@@ -643,6 +809,10 @@ def main() -> int:
         "top5": [{"symbol": r["symbol"], "asset_class": r["asset_class"],
                   "vol_ratio": round(r["vol_ratio"], 3),
                   "bar_return_pct": round(r["bar_return_pct"], 3)} for r in ranked[:5]],
+        "top10": [{"symbol": r["symbol"], "asset_class": r["asset_class"],
+                   "vol_ratio": round(r["vol_ratio"], 3),
+                   "bar_return_pct": round(r["bar_return_pct"], 3)} for r in ranked[:10]],
+        "universe_sizes": {"crypto": CRYPTO_UNIVERSE_SIZE, "stocks": STOCK_UNIVERSE_SIZE},
         "errors": errors[:20],
     }
     cutoff = now.timestamp() - 7 * 86400
