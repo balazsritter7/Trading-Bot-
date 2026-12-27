@@ -31,6 +31,12 @@ from typing import Dict, List, Tuple
 import numpy as np
 import requests
 
+ROOT_DIR = Path(__file__).resolve().parents[1]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from macro.macro_regime import compute_macro_regime, snapshot_for_state
+
 HL_MAINNET_INFO_URL = "https://api.hyperliquid.xyz/info"
 HL_TESTNET_BASE_URL = "https://api.hyperliquid-testnet.xyz"
 
@@ -326,6 +332,7 @@ def init_portfolio(start_capital: float, vt: float, lev: float, testnet: bool) -
         "total_volume_usd": 0.0,
         "positions": {},
         "last_regime": None,
+        "last_macro_regime": None,
         "config": {
             "vt": vt,
             "lev": lev,
@@ -570,6 +577,26 @@ def execute_paper_order(
     }
 
 
+def apply_macro_throttle(sig: dict, macro4: dict) -> dict:
+    """Bound Risk-Off overlay: keep 60/40 RS, scale gross by 0.75x when Risk-Off >= 60%."""
+    out = dict(sig)
+    out["macro_regime"] = macro4
+    throttle = 1.0
+    try:
+        risk_off = float(macro4.get("risk_off_probability") or 0.0)
+        if macro4.get("ok") and risk_off >= 60.0:
+            throttle = 0.75
+    except Exception:
+        throttle = 1.0
+    out["macro_throttle"] = throttle
+    if throttle != 1.0:
+        out["target_weights"] = {coin: float(weight) * throttle for coin, weight in (sig.get("target_weights") or {}).items()}
+        out["effective_scale"] = float(sig.get("effective_scale") or 0.0) * throttle
+        out["target_gross_x"] = float(sig.get("target_gross_x") or 0.0) * throttle
+        out["target_net_x"] = float(sig.get("target_net_x") or 0.0) * throttle
+    return out
+
+
 def print_macro_and_signals(sig: dict) -> None:
     m = sig["macro"]
     print("=" * 78)
@@ -595,6 +622,13 @@ def print_macro_and_signals(sig: dict) -> None:
         f"VT_Mult={sig['vt_mult']:.2f}x | Effective Scale={sig['effective_scale']:.2f}x | "
         f"Target Gross={sig['target_gross_x']:.2f}x | Net={sig['target_net_x']:+.2f}x"
     )
+    macro4 = sig.get("macro_regime") or {}
+    if macro4:
+        print(
+            f"Macro Quad:   {macro4.get('dominant_label', 'N/A')} | "
+            f"Risk-Off={float(macro4.get('risk_off_probability') or 0.0):.1f}% | "
+            f"Throttle={float(sig.get('macro_throttle') or 1.0):.2f}x"
+        )
     print("-" * 78)
     print("Core12 14d Risk-Adjusted RS Ranking (Top 3 = Long, Bottom 3 = Short when RISK-ON):")
     top_str = ", ".join(f"{c}({s:+.2f})" for c, s in sig["ranked_scores"][:3])
@@ -686,6 +720,7 @@ def main() -> int:
     client = HyperliquidInfoClient()
     meta_ctxs = client.get_meta_and_ctxs()
     sig = compute_signals_and_macro(client, meta_ctxs, vt=args.vt, lev=args.lev)
+    sig = apply_macro_throttle(sig, compute_macro_regime(include_history=False))
     print_macro_and_signals(sig)
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -710,6 +745,7 @@ def main() -> int:
     eq_before, gross_x, net_x = mark_portfolio(state, meta_ctxs)
     state["last_run_utc"] = now_iso
     state["last_regime"] = sig["regime_label"]
+    state["last_macro_regime"] = snapshot_for_state(sig.get("macro_regime"))
 
     already_rebalanced = (state.get("last_rebalance_date_utc") == rebal_date) and not args.force
     executed_rows = []

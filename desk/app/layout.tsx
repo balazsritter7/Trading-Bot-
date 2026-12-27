@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Mio Trading Desk",
-  description: "Élő papírkereskedési monitor Hyperliquid, V-Master és volumen-szkenner adatokkal.",
+  description: "Élő papírkereskedési monitor Hyperliquid, V-Master, makró rezsim és volumen-szkenner adatokkal.",
 };
 
 export default function RootLayout({

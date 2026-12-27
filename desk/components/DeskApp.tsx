@@ -2,33 +2,49 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { EquityChart } from "@/components/EquityChart";
+import { MacroChart } from "@/components/MacroChart";
 import {
   formatBudapest,
+  formatBudapestDate,
   formatNumber,
   formatPct,
+  formatPctPlain,
   formatQty,
   formatRatio,
   formatUsd,
   formatUsdCompact,
   pnlClass,
 } from "@/lib/format";
+import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, VmasterPosition } from "@/lib/types";
 
-type TabId = "overview" | "hyperliquid" | "vmaster" | "scanner";
+type TabId = "overview" | "macro" | "hyperliquid" | "vmaster" | "scanner";
+type MacroRange = "6H" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
+  { id: "macro", label: "Makró Rezsim" },
   { id: "hyperliquid", label: "Hyperliquid" },
   { id: "vmaster", label: "V-Master (Alpaca)" },
   { id: "scanner", label: "Volumen-szkenner" },
 ];
 
+const MACRO_RANGES: { id: MacroRange; days: number }[] = [
+  { id: "6H", days: 183 },
+  { id: "1É", days: 365 },
+  { id: "3É", days: 365 * 3 },
+  { id: "5É", days: 365 * 5 },
+];
+
 export function DeskApp() {
   const [data, setData] = useState<DeskPayload | null>(null);
+  const [macro, setMacro] = useState<MacroPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [macroError, setMacroError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [tab, setTab] = useState<TabId>("overview");
+  const [macroRange, setMacroRange] = useState<MacroRange>("5É");
   const [tradeQuery, setTradeQuery] = useState("");
   const [tradeSide, setTradeSide] = useState("ALL");
   const [tradeReason, setTradeReason] = useState("ALL");
@@ -36,13 +52,26 @@ export function DeskApp() {
   const load = useCallback(async (force = false) => {
     if (force) setRefreshing(true);
     try {
-      const response = await fetch(`/api/desk${force ? "?refresh=1" : ""}`, { cache: "no-store" });
-      const body = await response.json();
-      if (!response.ok) {
+      const [deskResponse, macroResponse] = await Promise.all([
+        fetch(`/api/desk${force ? "?refresh=1" : ""}`, { cache: "no-store" }),
+        fetch(`/api/macro${force ? "?refresh=1" : ""}`, { cache: "no-store" }),
+      ]);
+      const body = await deskResponse.json();
+      if (!deskResponse.ok) {
         throw new Error(body.error ?? "Az adatok betöltése nem sikerült.");
       }
       setData(body as DeskPayload);
       setError(null);
+      try {
+        const macroBody = await macroResponse.json();
+        if (!macroResponse.ok) {
+          throw new Error(macroBody.error ?? "A makró rezsim betöltése nem sikerült.");
+        }
+        setMacro(macroBody as MacroPayload);
+        setMacroError(null);
+      } catch (macroErr) {
+        setMacroError(macroErr instanceof Error ? macroErr.message : "A makró rezsim betöltése nem sikerült.");
+      }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Ismeretlen hiba");
     } finally {
@@ -80,13 +109,18 @@ export function DeskApp() {
       <header className="topbar">
         <div className="brand">
           <h1>Mio Trading Desk</h1>
-          <p>Papírkereskedési monitor · Hyperliquid, V-Master, volumen-szkenner</p>
+          <p>Papírkereskedési monitor · Hyperliquid, V-Master, makró rezsim, volumen-szkenner</p>
         </div>
         <div className="top-actions">
           {data ? (
             <span className={`badge ${data.regime.label === "RISK-ON" ? "badge-on" : data.regime.label === "RISK-OFF" ? "badge-off" : "badge-neutral"}`}>
               <span className="live-dot" />
               BTC {data.regime.label}
+            </span>
+          ) : null}
+          {macro?.ok ? (
+            <span className="badge badge-neutral" style={{ color: REGIME_META[macro.dominant].color }}>
+              {macro.dominantLabel} {formatPctPlain(macro.probabilities[macro.dominant])}
             </span>
           ) : null}
           <span className="muted">
@@ -101,6 +135,12 @@ export function DeskApp() {
       <main className="shell">
         {loading && !data ? <div className="panel empty-panel">Élő adatok betöltése…</div> : null}
         {error ? <div className="warning">{error}</div> : null}
+        {macroError && macroError !== error ? <div className="warning">{macroError}</div> : null}
+        {macro?.warnings.map((warning) => (
+          <div className="warning" key={warning}>
+            {warning}
+          </div>
+        ))}
         {data?.warnings.map((warning) => (
           <div className="warning" key={warning}>
             {warning}
@@ -148,7 +188,10 @@ export function DeskApp() {
               ))}
             </nav>
 
-            {tab === "overview" ? <Overview data={data} /> : null}
+            {tab === "overview" ? <Overview data={data} macro={macro} onOpenMacro={() => setTab("macro")} /> : null}
+            {tab === "macro" ? (
+              <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
+            ) : null}
             {tab === "hyperliquid" ? (
               <HyperliquidView
                 data={data}
@@ -171,9 +214,20 @@ export function DeskApp() {
   );
 }
 
-function Overview({ data }: { data: DeskPayload }) {
+function Overview({
+  data,
+  macro,
+  onOpenMacro,
+}: {
+  data: DeskPayload;
+  macro: MacroPayload | null;
+  onOpenMacro: () => void;
+}) {
   return (
     <div className="grid-2">
+      <section className="panel" style={{ gridColumn: "1 / -1" }}>
+        <MacroSummary macro={macro} onOpenMacro={onOpenMacro} />
+      </section>
       <section className="panel">
         <h2>Hyperliquid egyenleggörbe</h2>
         <EquityChart points={data.hyperliquid.equityCurve} liveEquity={data.hyperliquid.liveEquityUsd} />
@@ -533,6 +587,144 @@ function localizeStocksStatus(status: string): string {
     return "kihagyva";
   }
   return status;
+}
+
+function MacroSummary({
+  macro,
+  onOpenMacro,
+}: {
+  macro: MacroPayload | null;
+  onOpenMacro: () => void;
+}) {
+  if (!macro) {
+    return <div className="muted">Makró rezsim betöltése…</div>;
+  }
+  return (
+    <div className="macro-pill">
+      <div className="macro-pill-main">
+        <span className="muted">Makró rezsim</span>
+        <strong style={{ color: REGIME_META[macro.dominant].color }}>
+          {macro.dominantLabel} · {formatPctPlain(macro.probabilities[macro.dominant])}
+        </strong>
+        <span className="muted">
+          Állapotnap: {formatBudapestDate(macro.asOf)} · Risk-Off összesen {formatPctPlain(macro.riskOffProbability)}
+        </span>
+      </div>
+      <div className="macro-bar" aria-hidden="true">
+        {REGIME_KEYS.map((key) => (
+          <span
+            key={key}
+            style={{ width: `${macro.probabilities[key]}%`, background: REGIME_META[key].color }}
+          />
+        ))}
+      </div>
+      <button className="refresh-btn" onClick={onOpenMacro}>
+        Makró Rezsim megnyitása
+      </button>
+    </div>
+  );
+}
+
+function MacroView({
+  macro,
+  range,
+  onRange,
+}: {
+  macro: MacroPayload | null;
+  range: MacroRange;
+  onRange: (value: MacroRange) => void;
+}) {
+  const points = useMemo(() => {
+    if (!macro) return [];
+    const days = MACRO_RANGES.find((item) => item.id === range)?.days ?? 365 * 5;
+    const cutoff = Date.now() - days * 86_400_000;
+    return macro.history.filter((point) => Date.parse(`${point.date}T00:00:00Z`) >= cutoff);
+  }, [macro, range]);
+
+  if (!macro) {
+    return <div className="panel empty-panel">Makró rezsim betöltése…</div>;
+  }
+
+  return (
+    <>
+      <section className="panel">
+        <div className="macro-head">
+          <div>
+            <h2>Makró Rezsim Valószínűségek</h2>
+            <p className="muted">
+              4 negyedes modell, 3–5 év napi piaci proxyból. Utolsó számítás: {formatBudapest(macro.fetchedAtUtc)}
+            </p>
+          </div>
+          <div className="macro-badge">
+            Aktuális rezsim:{" "}
+            <strong style={{ color: REGIME_META[macro.dominant].color }}>{macro.dominantLabel}</strong>
+          </div>
+        </div>
+        <div className="tf-row" style={{ margin: "12px 0" }}>
+          {MACRO_RANGES.map((item) => (
+            <button
+              key={item.id}
+              className={`tf-btn ${range === item.id ? "active" : ""}`}
+              onClick={() => onRange(item.id)}
+            >
+              {item.id}
+            </button>
+          ))}
+        </div>
+        <MacroChart points={points} />
+        <h3 style={{ marginTop: 16 }}>Aktuális rezsim százalékok</h3>
+        <div className="regime-pct-bar">
+          {REGIME_KEYS.map((key) => (
+            <div key={key}>
+              <span style={{ color: REGIME_META[key].color }}>{REGIME_META[key].label}</span>
+              <strong style={{ color: REGIME_META[key].color }}>{formatPctPlain(macro.probabilities[key])}</strong>
+            </div>
+          ))}
+        </div>
+        <p className="muted" style={{ marginTop: 10 }}>
+          Növekedési z: {formatNumber(macro.growthZ, 3)} · Inflációs z: {formatNumber(macro.inflationZ, 3)} · Állapotnap:{" "}
+          {formatBudapestDate(macro.asOf)}
+        </p>
+      </section>
+      <section className="panel">
+        <h2>Piaci proxyk</h2>
+        <div className="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Proxy</th>
+                <th>Tengely</th>
+                <th className="num">Utolsó érték</th>
+                <th className="num">EWMA z</th>
+                <th>Szerep</th>
+              </tr>
+            </thead>
+            <tbody>
+              {macro.proxies.map((proxy) => (
+                <tr key={proxy.name}>
+                  <td>{proxy.name}</td>
+                  <td>{proxy.axis === "growth" ? "Növekedés / kockázat" : "Infláció"}</td>
+                  <td className="num">{formatNumber(proxy.last, 4)}</td>
+                  <td className="num">{formatNumber(proxy.z, 3)}</td>
+                  <td>{proxy.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section className="panel guidance-card">
+        <h2>{macro.guidance.title}</h2>
+        <p>{macro.guidance.body}</p>
+        <p>
+          <strong>V-Master:</strong> {macro.guidance.vmaster}
+        </p>
+        <p>
+          <strong>Hyperliquid:</strong> {macro.guidance.hyperliquid}
+        </p>
+      </section>
+    </>
+  );
 }
 
 function Stat({ label, value, tone }: { label: string; value: string; tone?: number }) {

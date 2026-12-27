@@ -16,7 +16,8 @@ Two production paper-trading bots with daily GitHub Actions execution, plus a 24
    - **Universe:** `BTC/USD`, `ETH/USD`, `SOL/USD`, `LINK/USD`, `XRP/USD`, `AVAX/USD`.
    - **Entry:** 20-day breakout above `SMA(200)` (max 3 positions). **Exit:** `3x ATR(14)` Chandelier stop.
 3. **Turbo overlay:** causal 20-day realized vol targeting at 22%, with a hard live Reg-T cap of 1.50x gross.
-4. **5-pillar macro dashboard:** live telemetry plus an advisory F4 Z-score shadow. Execution stays on pure V-Master Turbo.
+4. **5-pillar macro dashboard:** live telemetry plus an advisory F4 Z-score shadow.
+5. **4-quadrant macro overlay** (`macro/macro_regime.py`): Risk-On/Off × Inflation/Disinflation probabilities from free Yahoo/Stooq daily proxies. If total Risk-Off probability is at least 60%, V-Master forces defensive sizing and Hyperliquid scales target gross exposure by `0.75×`. A missing ticker never crashes the daily run.
 
 ## 10-Year Backtest Results (2016–2026, Strict Train / Val / Untouched OOS)
 These published results are for the earlier `VM1_50G8_50Crypto` ablation study:
@@ -80,6 +81,9 @@ python3 hyperliquid_bot/hl_rs_bot.py --mode report --live-mark
 
 # Volume spike scanner
 python3 scanner/volume_scanner.py --dry-run
+
+# Shared 4-quadrant macro regime
+python3 macro/macro_regime.py
 ```
 
 > **Safety:** V-Master is hard-locked to `https://paper-api.alpaca.markets` and includes a 3% daily loss circuit breaker. Hyperliquid mainnet access is read-only market data; the daily workflow never sends real-money orders.

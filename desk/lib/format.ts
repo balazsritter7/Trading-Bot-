@@ -15,6 +15,18 @@ export function formatBudapest(iso: string | null | undefined): string {
   }).format(date);
 }
 
+export function formatBudapestDate(isoDate: string | null | undefined): string {
+  if (!isoDate) return "—";
+  const date = new Date(`${isoDate}T12:00:00Z`);
+  if (Number.isNaN(date.getTime())) return isoDate;
+  return new Intl.DateTimeFormat("hu-HU", {
+    timeZone: TZ,
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  }).format(date);
+}
+
 export function formatBudapestShort(iso: string | null | undefined): string {
   if (!iso) return "—";
   const date = new Date(iso);
@@ -58,6 +70,15 @@ export function formatQty(value: number | null | undefined): string {
   const abs = Math.abs(value);
   const digits = abs >= 100 ? 2 : abs >= 1 ? 4 : 6;
   return formatNumber(value, digits);
+}
+
+export function formatPctPlain(value: number | null | undefined, digits = 1): string {
+  if (value === null || value === undefined || !Number.isFinite(value)) return "—";
+  const formatted = new Intl.NumberFormat("hu-HU", {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+  }).format(value);
+  return `${formatted}%`;
 }
 
 export function formatPct(value: number | null | undefined, digits = 2): string {
