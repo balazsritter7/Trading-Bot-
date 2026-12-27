@@ -8,8 +8,8 @@ GitHub Actions (ubuntu-latest).
 Modes
 -----
   --dry-run   Scan, print the top movers by volume ratio, any triggered
-              spikes, and the Flash-Crash Circuit Breaker (Vészfék) health of
-              open Hyperliquid paper positions. Never POSTs and never writes
+              spikes, and the alert-only flash-crash health of open
+              Hyperliquid paper positions. Never POSTs and never writes
               state. (default)
   --execute   Scan, apply the per-symbol cooldown, POST new spikes and any
               CRITICAL flash-crash alerts to WEBHOOK_URL (top 3 strongest
@@ -41,14 +41,15 @@ Detection (recency-weighted: the closer past has the higher weight)
   vol_ratio is kept (otherwise the one with the highest vol_ratio). This way a
   spike is not missed just because a run lands a few minutes into a new hour.
 
-Flash-Crash Circuit Breaker (Vészfék)
--------------------------------------
+Alert-only flash-crash watch (Riasztás – nincs automatikus zárás)
+---------------------------------------------------------------
   On every run, open Hyperliquid paper positions are checked against the live
-  mark and the latest 1h candle. A CRITICAL flash_crash_alert fires when
-  adverse_1h_pct >= 10% (drop for LONG, squeeze for SHORT), or when
-  unrealized_pnl_pct <= -15% AND vol_ratio >= 2.0. Per-symbol cooldown is 4h
-  in scanner/state.json under flash_crash_alerts. The breaker never places
-  orders; it only alerts.
+  mark and every 1h candle since the last verified check, using only bars
+  after the position opened. Volume and price use the same window. A CRITICAL
+  flash_crash_alert fires when adverse_1h_pct >= 10% (drop for LONG, squeeze
+  for SHORT), or when unrealized_pnl_pct <= -15% AND vol_ratio >= 2.0.
+  Per-symbol cooldown is 4h in scanner/state.json under flash_crash_alerts.
+  The watch never places orders and never closes positions automatically.
 """
 from __future__ import annotations
 
@@ -66,6 +67,11 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import requests
+
+try:
+    from delivery import deliver_queue, enqueue, validate_webhook_url
+except ImportError:  # imported as scanner.volume_scanner
+    from scanner.delivery import deliver_queue, enqueue, validate_webhook_url
 
 BASE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BASE_DIR.parent
@@ -127,6 +133,7 @@ STOCK_SYMBOLS = [
 HL_1H_LOOKBACK_H = 72
 BTC_DAILY_LOOKBACK_D = 25
 STOCK_FRESH_MINUTES = 90
+SCANNER_STALE_MINUTES = float(os.environ.get("SCANNER_STALE_MINUTES", "30"))
 STOCK_BATCH_PAUSE_S = 0.45
 HOUR_MS = 3600 * 1000
 
@@ -656,8 +663,12 @@ def load_hl_paper_positions(paths: Optional[Tuple[Path, ...]] = None) -> Tuple[L
         for symbol, pos in positions.items():
             parsed = normalize_position(str(symbol), pos)
             if parsed:
+                opened = pos.get("opened_at_utc") or data.get("created_at_utc")
+                if opened:
+                    parsed["opened_at_utc"] = opened
                 out.append(parsed)
-        return out, str(path)
+        status = "empty" if not out else "ok"
+        return out, f"{path}:{status}"
     return [], "missing"
 
 
@@ -701,6 +712,32 @@ def latest_1h_bar(bars: List[dict], now_ms: int) -> Optional[dict]:
         return active[-1]
     completed = [b for b in bars if b["T"] < now_ms]
     return completed[-1] if completed else bars[-1]
+
+
+def bars_since_check(
+    bars: List[dict],
+    now_ms: int,
+    last_check_ms: Optional[int] = None,
+    opened_at_ms: Optional[int] = None,
+) -> List[dict]:
+    start = 0
+    if last_check_ms:
+        start = max(start, int(last_check_ms))
+    if opened_at_ms:
+        start = max(start, int(opened_at_ms))
+    window = [b for b in bars if int(b.get("T") or 0) >= start and int(b.get("t") or 0) <= now_ms]
+    return window or ([latest_1h_bar(bars, now_ms)] if latest_1h_bar(bars, now_ms) else [])
+
+
+def adverse_over_bars(side: str, mark: float, bars: List[dict]) -> Tuple[float, Optional[dict]]:
+    worst = 0.0
+    worst_bar = bars[-1] if bars else None
+    for bar in bars:
+        move = adverse_1h_pct(side, mark, bar)
+        if move >= worst:
+            worst = move
+            worst_bar = bar
+    return worst, worst_bar
 
 
 def adverse_1h_pct(side: str, mark: float, bar: dict) -> float:
@@ -771,6 +808,8 @@ def evaluate_position_health(
     now: datetime,
     hl: Optional[HLClient] = None,
     fetch_missing: bool = True,
+    last_check_ms: Optional[int] = None,
+    portfolio_status: str = "ok",
 ) -> Tuple[dict, List[dict], List[str]]:
     """Score open paper positions. Extra HL candle calls only for coins not already fetched."""
     errors: List[str] = []
@@ -790,7 +829,14 @@ def evaluate_position_health(
             except Exception as exc:
                 errors.append(f"{sym}: flash-crash candles: {exc}")
                 bars = []
-        bar = latest_1h_bar(bars or [], now_ms)
+        opened_at_ms = pos.get("opened_at_ms")
+        if opened_at_ms is None and pos.get("opened_at_utc"):
+            try:
+                opened_at_ms = int(datetime.strptime(pos["opened_at_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp() * 1000)
+            except Exception:
+                opened_at_ms = None
+        window = bars_since_check(bars or [], now_ms, last_check_ms=last_check_ms, opened_at_ms=opened_at_ms)
+        bar = window[-1] if window else latest_1h_bar(bars or [], now_ms)
         if mark is None and bar:
             mark = float(bar["c"])
         if mark is None or mark <= 0 or bar is None:
@@ -810,9 +856,9 @@ def evaluate_position_health(
             })
             continue
 
-        adverse = adverse_1h_pct(pos["side"], mark, bar)
+        adverse, bar = adverse_over_bars(pos["side"], mark, window or [bar])
         pnl_pct = unrealized_pnl_pct(pos["side"], pos["entry_price"], mark)
-        vol_ratio = _vol_ratio_for(sym, bars or [], now_ms, ctx or None, scanned)
+        vol_ratio = _vol_ratio_for(sym, window or bars or [], now_ms, ctx or None, scanned)
         reasons = flash_crash_reasons(adverse, pnl_pct, vol_ratio)
         status = "CRITICAL" if reasons else "OK"
         item = {
@@ -844,9 +890,13 @@ def evaluate_position_health(
     snapshot = {
         "checked_at_utc": iso(now),
         "guard": "flash_crash_circuit_breaker",
-        "label": "Vészfék",
+        "label": "Riasztás – nincs automatikus zárás",
         "open_positions": len(positions),
-        "status": worst if positions else "IDLE",
+        "status": (
+            "UNKNOWN" if portfolio_status == "missing"
+            else "NO_POSITION" if (portfolio_status == "empty" or not positions)
+            else worst
+        ),
         "thresholds": {
             "adverse_1h_pct": FLASH_CRASH_ADVERSE_1H_PCT,
             "unrealized_pnl_pct": FLASH_CRASH_DRAWDOWN_PCT,
@@ -946,8 +996,9 @@ def webhook_url() -> str:
 
 def post_webhook(payload: dict) -> Tuple[bool, str]:
     url = webhook_url()
-    if not url:
-        return False, "WEBHOOK_URL not set"
+    ok_url, url_reason = validate_webhook_url(url)
+    if not ok_url:
+        return False, url_reason
     body = json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8")
     headers = {"Content-Type": "application/json", "User-Agent": "VolumeSpikeScanner/1.0"}
     secret = os.environ.get("WEBHOOK_SECRET", "")
@@ -1062,10 +1113,19 @@ def main() -> int:
         log("Triggered spikes: none")
 
     positions, pos_src = load_hl_paper_positions()
+    portfolio_status = "missing" if pos_src == "missing" else ("empty" if pos_src.endswith(":empty") or not positions else "ok")
     ctxs = crypto_meta.get("ctxs") or {}
     bars_by_sym = dict(crypto_meta.get("bars") or {})
     hl_client = crypto_meta.get("client")
     now_ms = int(crypto_meta.get("now_ms") or time.time() * 1000)
+    preview_for_check = load_state()
+    last_check_ms = None
+    last_health = (preview_for_check.get("position_health") or {}).get("checked_at_utc")
+    if last_health:
+        try:
+            last_check_ms = int(datetime.strptime(last_health, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp() * 1000)
+        except Exception:
+            last_check_ms = None
     if positions and not ctxs:
         try:
             hl_client = hl_client or HLClient()
@@ -1074,10 +1134,11 @@ def main() -> int:
             errors.append(f"flash-crash marks: {exc}")
     health, flash_hits, ferr = evaluate_position_health(
         positions, ctxs, bars_by_sym, crypto_rows, now_ms, now, hl=hl_client, fetch_missing=True,
+        last_check_ms=last_check_ms, portfolio_status=portfolio_status,
     )
     errors += ferr
     log("")
-    log(f"Vészfék / Flash-Crash Circuit Breaker | source={pos_src} | "
+    log(f"Riasztás – nincs automatikus zárás | source={pos_src} | "
         f"open={health['open_positions']} | status={health['status']}")
     if not positions:
         log("  no open Hyperliquid paper positions")
@@ -1114,6 +1175,21 @@ def main() -> int:
         return 2 if not crypto_rows else 0
 
     # ---- execute ----
+    # Paper portfolio is saved before the webhook so a delivery error cannot drop fills.
+    try:
+        import paper_trader as pt
+        paper_bars = pt.bars_from_rows(crypto_rows + stock_rows, bars_by_sym)
+        paper_book = pt.run_execute_cycle(spikes, paper_bars, now=now)
+        log(
+            "Strategy #3 paper portfolio | PAPER ONLY | "
+            f"equity=${float(paper_book.get('equity_usd') or 0.0):,.2f} | "
+            f"open={len(paper_book.get('open_positions') or [])} | "
+            f"pending={len(paper_book.get('pending_signals') or [])}"
+        )
+    except Exception as exc:
+        errors.append(f"paper trader: {exc}")
+        print(f"WARN: paper trader failed ({exc})", file=sys.stderr)
+
     state = load_state()
     fresh, held = [], []
     for s in spikes:
@@ -1134,61 +1210,47 @@ def main() -> int:
     delivered = True
     sent: List[str] = []
     flash_sent: List[str] = []
+    held_symbols = [s["symbol"] for s, _ in held]
     if flash_to_send:
         payload = build_flash_payload(flash_to_send, to_send, regime, now)
-        ok, info = post_webhook(payload)
-        delivered = ok
-        log(f"Webhook: {'sent' if ok else 'NOT sent'} ({info}); "
-            f"event=flash_crash_alert flash={','.join(h['symbol'] for h in flash_to_send)} "
-            f"spikes={','.join(s['symbol'] for s in to_send) or '-'}")
-        if ok:
-            flash_sent = [h["symbol"] for h in flash_to_send]
-            sent = [s["symbol"] for s in to_send]
-            for h in flash_to_send:
-                state.setdefault("flash_crash_alerts", {})[h["symbol"]] = {
-                    "alerted_at_utc": iso(now),
-                    "side": h["side"],
-                    "adverse_1h_pct": h["adverse_1h_pct"],
-                    "unrealized_pnl_pct": h["unrealized_pnl_pct"],
-                    "vol_ratio": h["vol_ratio"],
-                    "reasons": h["reasons"],
-                    "mark_px": h["mark_px"],
-                }
-            for s in to_send:
-                state["alerts"][s["symbol"]] = {
-                    "alerted_at_utc": iso(now),
-                    "vol_ratio": round(s["vol_ratio"], 4),
-                    "bar_time_utc": s["bar_time_utc"],
-                    "direction": s["direction"],
-                    "price": s.get("price"),
-                    "bar_return_pct": _rnd(s.get("bar_return_pct")),
-                    "pullback_entry": s.get("pullback_entry"),
-                    "stop_loss": s.get("stop_loss"),
-                    "target_2r": s.get("target_2r"),
-                    "asset_class": s.get("asset_class"),
-                }
+        enqueue(state, payload, now)
     elif to_send:
         payload = build_payload(to_send, regime, now)
-        ok, info = post_webhook(payload)
-        delivered = ok
-        log(f"Webhook: {'sent' if ok else 'NOT sent'} ({info}); spikes={','.join(s['symbol'] for s in to_send)}")
-        if ok:
-            sent = [s["symbol"] for s in to_send]
-            for s in to_send:
-                state["alerts"][s["symbol"]] = {
-                    "alerted_at_utc": iso(now),
-                    "vol_ratio": round(s["vol_ratio"], 4),
-                    "bar_time_utc": s["bar_time_utc"],
-                    "direction": s["direction"],
-                    "price": s.get("price"),
-                    "bar_return_pct": _rnd(s.get("bar_return_pct")),
-                    "pullback_entry": s.get("pullback_entry"),
-                    "stop_loss": s.get("stop_loss"),
-                    "target_2r": s.get("target_2r"),
-                    "asset_class": s.get("asset_class"),
-                }
+        enqueue(state, payload, now)
     else:
         log("Webhook: nothing new to send")
+    deliver_queue(state, post_webhook, now)
+    delivery_result = state.get("last_delivery_result") or {}
+    delivered = int(delivery_result.get("failed") or 0) == 0
+    if delivered and (flash_to_send or to_send) and int(delivery_result.get("sent") or 0) > 0:
+        flash_sent = [h["symbol"] for h in flash_to_send]
+        sent = [s["symbol"] for s in to_send]
+        for h in flash_to_send:
+            state.setdefault("flash_crash_alerts", {})[h["symbol"]] = {
+                "alerted_at_utc": iso(now),
+                "side": h["side"],
+                "adverse_1h_pct": h["adverse_1h_pct"],
+                "unrealized_pnl_pct": h["unrealized_pnl_pct"],
+                "vol_ratio": h["vol_ratio"],
+                "reasons": h["reasons"],
+                "mark_px": h["mark_px"],
+            }
+        for s in to_send:
+            state["alerts"][s["symbol"]] = {
+                "alerted_at_utc": iso(now),
+                "vol_ratio": round(s["vol_ratio"], 4),
+                "bar_time_utc": s["bar_time_utc"],
+                "direction": s["direction"],
+                "price": s.get("price"),
+                "pullback_entry": s.get("pullback_entry"),
+                "stop_loss": s.get("stop_loss"),
+                "target_2r": s.get("target_2r"),
+                "bar_status": s.get("bar_status"),
+                "asset_class": s.get("asset_class"),
+            }
+    elif flash_to_send or to_send:
+        log(f"Webhook: NOT sent ({(state.get('last_delivery_error') or {}).get('error')})")
+        delivered = False
 
     state["version"] = 1
     state["last_scan_utc"] = iso(now)
@@ -1200,22 +1262,34 @@ def main() -> int:
         "stocks_status": stock_status,
         "stocks_evaluated": len(stock_rows),
         "triggered": [s["symbol"] for s in spikes],
+        "held": held_symbols,
+        "sent": sent,
+        "failed": [] if delivered else [s["symbol"] for s in to_send],
         "spikes": [
             {
                 "symbol": s["symbol"],
-                "asset_class": s.get("asset_class"),
-                "direction": s.get("direction"),
-                "price": s.get("price"),
-                "bar_time_utc": s.get("bar_time_utc"),
-                "bar_return_pct": _rnd(s.get("bar_return_pct")),
-                "vol_ratio": _rnd(s.get("vol_ratio")),
-                "pullback_entry": s.get("pullback_entry"),
-                "stop_loss": s.get("stop_loss"),
-                "target_2r": s.get("target_2r"),
+                "asset_class": s["asset_class"],
+                "direction": s["direction"],
+                "price": s["price"],
+                "bar_status": s["bar_status"],
+                "bar_time_utc": s["bar_time_utc"],
+                "bar_return_pct": round(s["bar_return_pct"], 3),
+                "vol_ratio": round(s["vol_ratio"], 3),
+                "bar_usd_volume": round(s["bar_usd_volume"], 0),
+                "pullback_entry": s["pullback_entry"],
+                "stop_loss": s["stop_loss"],
+                "target_2r": s["target_2r"],
+                "conditions": {
+                    "vol_ratio_ok": s["vol_ratio"] >= (args.min_crypto_ratio if s["asset_class"] == "crypto" else args.min_stock_ratio),
+                    "abs_return_ok": abs(s["bar_return_pct"]) >= (CRYPTO_MIN_ABS_RET_PCT if s["asset_class"] == "crypto" else STOCK_MIN_ABS_RET_PCT),
+                    "usd_volume_ok": (s["bar_usd_volume"] >= CRYPTO_MIN_USD_VOLUME) if s["asset_class"] == "crypto" else True,
+                },
             }
             for s in spikes
         ],
-        "sent": sent,
+        "measure_ok": bool(crypto_rows),
+        "signal_count": len(spikes),
+        "delivery": state.get("last_delivery_result"),
         "flash_crash_triggered": [h["symbol"] for h in flash_hits],
         "flash_crash_sent": flash_sent,
         "top5": [{"symbol": r["symbol"], "asset_class": r["asset_class"],

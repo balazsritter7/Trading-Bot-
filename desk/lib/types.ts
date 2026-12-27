@@ -142,7 +142,13 @@ export type DeskPayload = {
     detail: string;
     btcVsSma20Pct: number | null;
     btcPx: number | null;
+    botDecision: string;
+    botDecisionAtUtc: string | null;
+    instantBtc: string;
+    instantBtcAtUtc: string | null;
+    appliedMacroMultiplier: number | null;
   };
+  goLiveStatus: string;
   hyperliquid: {
     strategy: string;
     lastRunUtc: string | null;
@@ -162,6 +168,10 @@ export type DeskPayload = {
     tradeCount: number;
     volumeUsd: number;
     pricesLive: boolean;
+    freshPriceCount: number;
+    savedPriceCount: number;
+    apiFetchedAtUtc: string | null;
+    marketObservedAtUtc: string | null;
     positions: HlPosition[];
     equityCurve: EquityPoint[];
     trades: HlTrade[];
@@ -169,12 +179,19 @@ export type DeskPayload = {
     netExposureUsd: number;
     winRatePct: number | null;
     closedTrades: number;
+    closedTradeNote: string;
+    executionCount: number;
+    partialReductions: number;
+    fundingComplete: boolean;
+    concentrationNote: string | null;
+    stressPnlUsd: number | null;
+    stressPnlPct: number | null;
   };
   vmaster: {
     liveAlpaca: boolean;
     alpacaOptional: boolean;
     status: string;
-    equityUsd: number;
+    equityUsd: number | null;
     cashUsd: number | null;
     buyingPowerUsd: number | null;
     lastEquityUsd: number | null;
@@ -191,14 +208,19 @@ export type DeskPayload = {
     tradeCount: number;
     equityCurve: EquityPoint[];
     equitySource: string;
+    reconciliationStatus: string;
+    breakpointNote: string | null;
   };
   scanner: {
     lastScanUtc: string | null;
+    measurementStatus: string;
     cryptoEvaluated: number;
     stocksEvaluated: number;
     stocksStatus: string;
     triggeredCount: number;
     spikes: ScannerSpike[];
+    currentSpikes: ScannerAlert[];
+    historyAlerts: ScannerAlert[];
     top5: ScannerMover[];
     topMovers: ScannerMover[];
     universeLabel: string;
@@ -217,6 +239,18 @@ export type DeskPayload = {
       hyperliquid: string;
       vmaster: string;
       scanner: string;
+    };
+    paper: {
+      available: boolean;
+      equityUsd: number | null;
+      cashUsd: number | null;
+      startingEquityUsd: number | null;
+      netPnlUsd: number | null;
+      netPnlPct: number | null;
+      openPositions: number;
+      pendingSignals: number;
+      closedTrades: number;
+      updatedAtUtc: string | null;
     };
   };
   totals: {

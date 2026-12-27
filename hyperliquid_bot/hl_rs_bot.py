@@ -35,6 +35,7 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+from accounting.funding import FEE_PROFILE, accrue_from_history
 from macro.macro_regime import compute_macro_regime, snapshot_for_state
 
 HL_MAINNET_INFO_URL = "https://api.hyperliquid.xyz/info"
@@ -432,34 +433,47 @@ def accrue_real_funding(
 ) -> Tuple[float, int]:
     now_ms = int(time.time() * 1000)
     last_ms = int(state.get("last_funding_ts_ms", now_ms))
-    if not state["positions"] or now_ms <= last_ms + 60_000:
-        state["last_funding_ts_ms"] = now_ms
+    if not state["positions"]:
+        return 0.0, 0
+    if now_ms <= last_ms + 60_000:
         return 0.0, 0
 
     total_funding = 0.0
     max_ts_seen = last_ms
     hours_processed = 0
+    processed = dict(state.get("funding_processed") or {})
+    ledger = list(state.get("funding_ledger") or [])
 
     for coin, pos in state["positions"].items():
         qty = float(pos["qty"])
         if abs(qty) < 1e-12:
             continue
-        prev_mark = float(pos.get("mark_px", pos["avg_entry_px"]))
-        cur_mark = meta_ctxs[coin]["markPx"]
-        ref_mark = 0.5 * (prev_mark + cur_mark)
+        mark = float(meta_ctxs[coin]["markPx"])
         rows = client.get_funding_history(coin, last_ms + 1, now_ms)
-        for row in rows:
-            ts = int(row["time"])
-            fr = float(row["fundingRate"])
-            payment = -qty * ref_mark * fr
-            total_funding += payment
-            hours_processed += 1
-            if ts > max_ts_seen:
-                max_ts_seen = ts
+        payment, coin_ledger, processed = accrue_from_history(
+            coin=coin,
+            qty=qty,
+            rows=rows,
+            processed=processed,
+            mark_px=mark,
+        )
+        total_funding += payment
+        hours_processed += len(coin_ledger)
+        ledger.extend(coin_ledger)
+        for item in coin_ledger:
+            if int(item["time_ms"]) > max_ts_seen:
+                max_ts_seen = int(item["time_ms"])
+
+    if hours_processed == 0:
+        # Keep the previous cursor so a missed hour is retried, not skipped.
+        return 0.0, 0
 
     state["cash_usd"] = round(float(state["cash_usd"]) + total_funding, 6)
     state["cumulative_funding_usd"] = round(float(state["cumulative_funding_usd"]) + total_funding, 6)
-    state["last_funding_ts_ms"] = max_ts_seen if hours_processed > 0 else now_ms
+    state["last_funding_ts_ms"] = max_ts_seen
+    state["funding_processed"] = processed
+    state["funding_ledger"] = ledger[-500:]
+    state["fee_profile"] = FEE_PROFILE
     return total_funding, hours_processed
 
 
@@ -583,7 +597,11 @@ def apply_macro_throttle(sig: dict, macro4: dict) -> dict:
     out["macro_regime"] = macro4
     throttle = 1.0
     try:
-        risk_off = float(macro4.get("risk_off_probability") or 0.0)
+        risk_off = float(
+            macro4.get("risk_off_probability_raw")
+            if macro4.get("risk_off_probability_raw") is not None
+            else (macro4.get("risk_off_probability") or 0.0)
+        )
         if macro4.get("ok") and risk_off >= 60.0:
             throttle = 0.75
     except Exception:

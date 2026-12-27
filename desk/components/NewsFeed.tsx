@@ -38,7 +38,9 @@ export function NewsFeed({ feed }: { feed: BreakingNewsFeed }) {
           <p className="hint">Kiemelt piaci és biztonsági események. A desk ettől nem kereskedik, csak jelez.</p>
         </div>
         <div className="news-status">
-          <span className="status-chip">Élő X eseményfigyelő aktív · 0 alapjárati token</span>
+          <span className="status-chip">
+            {feed.live ? `Forrás: ${feed.source}` : "Tartalék hírlista · a figyelő működése nem igazolt"}
+          </span>
           <span className="tabular muted">Frissítve: {formatBudapestShort(feed.updatedAtUtc)}</span>
         </div>
       </div>

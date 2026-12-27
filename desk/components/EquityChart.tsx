@@ -6,7 +6,7 @@ import type { EquityPoint } from "@/lib/types";
 
 type Props = {
   points: EquityPoint[];
-  liveEquity: number;
+  liveEquity: number | null;
   liveLabel?: string;
 };
 
