@@ -12,6 +12,7 @@ Production paper/shadow trading bot (with optional Hyperliquid Testnet mirroring
 - **Portfolio:** Long Top 3 (+60%, +20% each) / Short Bottom 3 (-40%, -13.33% each)
 - **Regime Filter:** Active only when `BTC completed 1d close > SMA20` (otherwise 100% Cash)
 - **Risk Sizing:** `VT35 / 1.00x` leverage, daily `R1` rebalance (hard gross leverage cap `3.0x`)
+- **Macro throttle:** if the shared 4-quadrant model reports total Risk-Off probability `>= 60%`, target gross exposure is scaled by `0.75×`. The 60/40 RS long-short book stays intact. The snapshot is stored in `portfolio.json` as `last_macro_regime`.
 - **Paper Execution Realism:** Live HL L2 top-of-book bid/ask + `1.5 bps` extra slippage + `3.5 bps` HL taker fee + exact hourly funding settlement from `/info fundingHistory`.
 
 ## CLI Usage

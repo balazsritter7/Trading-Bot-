@@ -17,7 +17,8 @@ Architecture (FB4_VM2x_VT22_RegT — Winner of 10-Year 2016-2026 Train/Val/OOS T
       Idle cash (< 100% non-BIL gross) automatically parked in BIL; never borrows margin to hold BIL.
   - Live 5-Pillar Quantitative Macro Regime Dashboard (Telemetry + Shadow F4 Z-Score):
       142,114-variant macro overlay study showed binary Train+Val #1 rule failed OOS Honest Gate,
-      so execution runs PURE V-Master Turbo while logging live 5-pillar macro telemetry + F4 Z-Score shadow.
+      so the 5-pillar dashboard stays telemetry. A separate 4-quadrant overlay from
+      macro/macro_regime.py can force defensive sizing when Risk-Off probability >= 60%.
 
 Safety:
   - Hard-locked to https://paper-api.alpaca.markets (raises RuntimeError on any non-paper URL).
@@ -37,6 +38,7 @@ import csv
 import json
 import math
 import os
+import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
@@ -44,6 +46,12 @@ from typing import Dict, List, Optional, Tuple
 import numpy as np
 import pandas as pd
 import requests
+
+ROOT_DIR = Path(__file__).resolve().parents[1]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from macro.macro_regime import compute_macro_regime, snapshot_for_state
 
 VM_DIR = Path(__file__).resolve().parent
 STATE_PATH = VM_DIR / "state.json"
@@ -325,6 +333,93 @@ def save_state(state: dict) -> None:
     STATE_PATH.write_text(json.dumps(state, indent=2))
 
 
+def persist_macro_snapshot(macro4: dict, overlay: dict) -> None:
+    state = load_state()
+    state["macro_regime"] = snapshot_for_state(macro4)
+    state["macro_overlay"] = overlay
+    save_state(state)
+
+
+def apply_macro_overlay(
+    final_w: Dict[str, float],
+    info: dict,
+    macro4: dict,
+) -> Tuple[Dict[str, float], dict, dict]:
+    """Paper-only macro overlay. Never raises; a failed feed leaves weights unchanged."""
+    weights = dict(final_w)
+    overlay = {
+        "applied": False,
+        "risk_off_probability": macro4.get("risk_off_probability"),
+        "dominant": macro4.get("dominant"),
+        "dominant_label": macro4.get("dominant_label"),
+        "reason": "A makró overlay nem módosította a V-Master célokat.",
+        "gross_cap": None,
+        "forced_defensive": False,
+        "commodity_tilt": False,
+    }
+    if not macro4.get("ok"):
+        overlay["reason"] = "A 4 negyedes makróadat most nem elérhető, a tiszta V-Master súlyok maradnak."
+        return weights, info, overlay
+
+    risk_off = float(macro4.get("risk_off_probability") or 0.0)
+    dominant = str(macro4.get("dominant") or "")
+
+    if dominant == "risk_on_inflation" and info.get("baa_mode") == "OFFENSIVE":
+        ugl_score = float((info.get("off_scores") or {}).get("UGL", float("nan")))
+        held_off = [sym for sym in OFF_BAA if weights.get(sym, 0.0) > 1e-9]
+        if np.isfinite(ugl_score) and ugl_score > 0 and "UGL" not in held_off and held_off:
+            weakest = min(held_off, key=lambda sym: float((info.get("off_scores") or {}).get(sym, -1e9)))
+            weakest_score = float((info.get("off_scores") or {}).get(weakest, float("nan")))
+            if np.isfinite(weakest_score) and ugl_score >= weakest_score - 0.02:
+                moved = weights.pop(weakest, 0.0)
+                weights["UGL"] = weights.get("UGL", 0.0) + moved
+                overlay["commodity_tilt"] = True
+                overlay["applied"] = True
+                overlay["reason"] = (
+                    f"Risk-On Inflation: teljes trend sleeve, nyersanyag-tudatos csere {weakest} -> UGL."
+                )
+
+    if risk_off >= 60.0:
+        def_scores = info.get("def_scores") or {}
+        best_def = max(DEF_BAA, key=lambda sym: float(def_scores.get(sym, -1e9)))
+        guard_target = best_def if float(def_scores.get(best_def, -1.0)) > 0 else "BIL"
+        for sym in list(weights):
+            if sym in {"QLD", "SSO", "UGL", "QQQ"}:
+                weights[guard_target] = weights.get(guard_target, 0.0) + weights.pop(sym)
+        for sym in ALPACA_CRYPTO:
+            if weights.get(sym, 0.0) > 0:
+                cut = weights[sym] * 0.50
+                weights[sym] -= cut
+                weights["BIL"] = weights.get("BIL", 0.0) + cut
+        non_bil = sum(value for sym, value in weights.items() if sym != "BIL")
+        if non_bil > 1.0:
+            scale = 1.0 / non_bil
+            for sym in list(weights):
+                if sym != "BIL":
+                    weights[sym] *= scale
+        parked = sum(value for sym, value in weights.items() if sym != "BIL")
+        if parked < 1.0:
+            weights["BIL"] = weights.get("BIL", 0.0) + (1.0 - parked)
+        overlay.update(
+            {
+                "applied": True,
+                "forced_defensive": True,
+                "gross_cap": 1.0,
+                "reason": (
+                    f"Risk-Off összesen {risk_off:.1f}% (>= 60%): defenzív kényszer, "
+                    f"kripto sleeve felezve, nem-BIL kitettség sapka 1,00x, parkoló {guard_target}."
+                ),
+            }
+        )
+        info["baa_mode"] = "DEFENSIVE"
+        info["macro_forced_defensive"] = True
+
+    info["non_bil_gross"] = sum(value for sym, value in weights.items() if sym != "BIL")
+    info["total_gross"] = sum(weights.values())
+    info["macro_overlay"] = overlay
+    return weights, info, overlay
+
+
 def append_log(msg: str) -> None:
     ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     with open(LOG_PATH, "a") as f:
@@ -497,6 +592,9 @@ def print_status(final_w: Dict[str, float], info: dict, macro: Optional[dict] = 
     print("  Offensive 13612W : " + " | ".join(f"{k}={v*100:+.2f}%" for k, v in info["off_scores"].items()))
     print("  Defensive 13612W : " + " | ".join(f"{k}={v*100:+.2f}%" for k, v in info["def_scores"].items()))
     print(f"  Turbo Vol-Target : Base 20d Vol={info['rvol_20d']*100:.1f}% -> Target={TARGET_VOL*100:.0f}% -> Mult={info['turbo_mult']:.2f}x (ETF={info['w_etf_sleeve']:.2f}x, Cry={info['w_cry_sleeve']:.2f}x, Non-BIL Gross={info['non_bil_gross']*100:.1f}%, Cap={MAX_GROSS_REG_T:.2f}x)")
+    overlay = info.get("macro_overlay") or {}
+    if overlay:
+        print(f"  Macro Overlay    : {overlay.get('reason')}")
     print(f"  Crash Guard Hits : {len(info['crash_guard_hits'])}")
     for h in info["crash_guard_hits"]:
         print(f"    -> {h}")
@@ -535,7 +633,9 @@ def run_rebalance(execute: bool = False) -> None:
 
     bars = fetch_daily_bars(ALL_ETFS + ALPACA_CRYPTO)
     macro = fetch_macro_dashboard()
+    macro4 = compute_macro_regime(include_history=False)
     target_w, info = compute_vmaster_targets(bars, state, update_tranche=execute)
+    target_w, info, overlay = apply_macro_overlay(target_w, info, macro4)
 
     # Hard Reg-T Buying Power Safety Guard
     max_allowed_notional = min(equity * MAX_GROSS_REG_T, buying_power * 0.98 + sum(cur_vals.values()))
@@ -610,10 +710,19 @@ def run_rebalance(execute: bool = False) -> None:
         state["last_rebal_week"] = info["iso_week"]
         state["crypto_positions"] = info["crypto_positions"]
         state.setdefault("equity_history", []).append({"date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "equity": equity})
+        state["macro_regime"] = snapshot_for_state(macro4)
+        state["macro_overlay"] = overlay
         save_state(state)
+    else:
+        persist_macro_snapshot(macro4, overlay)
 
     m_tag = f"Macro={macro.get('stress_score', '?')}/5" if macro.get("ok") else "Macro=N/A"
-    append_log(f"Mode={mode_lbl} | TurboMult={info['turbo_mult']:.2f}x | BAA={info['baa_mode']} | {m_tag} | Equity=${equity:,.2f} | ProposedOrders={len(deltas)}")
+    q_tag = macro4.get("dominant_label", "N/A") if macro4.get("ok") else "Quad=N/A"
+    append_log(
+        f"Mode={mode_lbl} | TurboMult={info['turbo_mult']:.2f}x | BAA={info['baa_mode']} | {m_tag} | "
+        f"{q_tag} | RiskOff={macro4.get('risk_off_probability', '?')} | Overlay={overlay.get('applied')} | "
+        f"Equity=${equity:,.2f} | ProposedOrders={len(deltas)}"
+    )
     print(f"\nLogged run to {LOG_PATH}")
 
 
@@ -635,6 +744,34 @@ def run_report() -> None:
     print(f"Logged Orders: {n_ord} | Go/No-Go: {'PENDING (Day 0)' if n_ord == 0 else 'IN PROGRESS'}")
     print()
     print_macro_dashboard(macro)
+    macro4 = compute_macro_regime(include_history=False)
+    print_quadrant_dashboard(macro4)
+    persist_macro_snapshot(macro4, {"applied": False, "reason": "report mode only records the live quadrant snapshot"})
+
+
+def print_quadrant_dashboard(macro4: dict) -> None:
+    print("=== 4-QUADRANT MACRO REGIME ===")
+    if not macro4.get("ok"):
+        print(f"  [Quadrant feed unavailable: {macro4.get('error')}]")
+        return
+    probs = macro4.get("probabilities") or {}
+    print(
+        f"  As-Of {macro4.get('as_of')} | Dominant: {macro4.get('dominant_label')} | "
+        f"Growth z={macro4.get('growth_z')} | Inflation z={macro4.get('inflation_z')}"
+    )
+    print(
+        "  "
+        + " | ".join(
+            f"{key}={float(probs.get(key, 0.0)):.1f}%"
+            for key in (
+                "risk_on_inflation",
+                "risk_on_disinflation",
+                "risk_off_inflation",
+                "risk_off_disinflation",
+            )
+        )
+    )
+    print(f"  Risk-Off total: {float(macro4.get('risk_off_probability') or 0.0):.1f}%")
 
 
 def main() -> None:
@@ -644,7 +781,11 @@ def main() -> None:
     if args.mode == "status":
         bars = fetch_daily_bars(ALL_ETFS + ALPACA_CRYPTO)
         macro = fetch_macro_dashboard()
+        macro4 = compute_macro_regime(include_history=False)
         w, info = compute_vmaster_targets(bars, load_state(), update_tranche=False)
+        w, info, overlay = apply_macro_overlay(w, info, macro4)
+        persist_macro_snapshot(macro4, overlay)
+        print_quadrant_dashboard(macro4)
         print_status(w, info, macro=macro)
     elif args.mode == "dry-run":
         run_rebalance(execute=False)
