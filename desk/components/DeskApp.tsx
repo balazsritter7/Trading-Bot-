@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { BrandMark } from "@/components/BrandMark";
 import { EquityChart } from "@/components/EquityChart";
+import { GoLivePanel, GoLiveProgress } from "@/components/GoLivePanel";
+import { MacroCalendarPanel, NextMacroEventPill } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
 import {
   formatBudapest,
@@ -165,6 +167,7 @@ export function DeskApp() {
             Élő kriptóárak
           </span>
         ) : null}
+        <NextMacroEventPill />
       </div>
 
       <main className="shell">
@@ -303,6 +306,9 @@ function Overview({
           ))}
         </div>
       </section>
+      <div style={{ gridColumn: "1 / -1" }}>
+        <GoLiveProgress data={data} />
+      </div>
       <section className="panel" style={{ gridColumn: "1 / -1" }}>
         <MacroSummary macro={macro} onOpenMacro={onOpenMacro} />
       </section>
@@ -436,6 +442,7 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
   const scanner = data.scanner;
   return (
     <>
+      <GoLivePanel data={data} />
       <section className="panel">
         <h2>Stratégia-összehasonlítás</h2>
         <div className="table-wrap">
@@ -1068,6 +1075,7 @@ function MacroView({
           {formatBudapestDate(macro.asOf)}
         </p>
       </section>
+      <MacroCalendarPanel />
       <section className="panel">
         <h2>Piaci proxyk</h2>
         <div className="table-wrap">

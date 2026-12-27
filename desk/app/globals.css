@@ -800,6 +800,111 @@ th.num {
   100% { background-position: -100% 0; }
 }
 
+.calendar-list,
+.gate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.calendar-row,
+.gate-row,
+.go-live-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-elev);
+}
+
+.calendar-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+}
+
+.calendar-row.next {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.calendar-row strong,
+.gate-row strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.calendar-when {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.countdown-pill,
+.status-pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  border: 1px solid var(--line);
+}
+
+.progress-track {
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--green-bright);
+}
+
+.go-live-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.go-live-card {
+  padding: 12px;
+}
+
+.go-live-card h3 {
+  margin: 0;
+}
+
+.gate-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+}
+
+.gate-pass {
+  color: var(--green-bright);
+  background: var(--green-dim);
+  border-color: rgba(16, 185, 129, 0.22);
+}
+
+.gate-fail {
+  color: var(--red);
+  background: var(--red-dim);
+  border-color: rgba(244, 63, 94, 0.22);
+}
+
+.gate-wait {
+  color: #fbbf24;
+  background: var(--amber-dim);
+  border-color: rgba(245, 158, 11, 0.22);
+}
+
 .guidance-card p {
   margin: 0 0 10px;
   line-height: 1.5;
@@ -866,8 +971,17 @@ th.num {
 }
 
 @media (max-width: 1180px) {
-  .strategy-summary-grid {
+  .strategy-summary-grid,
+  .go-live-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .calendar-row {
+    flex-direction: column;
+  }
+
+  .calendar-when {
+    align-items: flex-start;
   }
 }
 
