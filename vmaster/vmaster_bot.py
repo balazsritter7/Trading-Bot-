@@ -51,11 +51,13 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+from accounting.vmaster import client_order_id, risk_reducing_only
 from macro.macro_regime import compute_macro_regime, snapshot_for_state
 
 VM_DIR = Path(__file__).resolve().parent
 STATE_PATH = VM_DIR / "state.json"
 JOURNAL_PATH = VM_DIR / "paper_journal.csv"
+ORDER_LEDGER_PATH = VM_DIR / "order_ledger.jsonl"
 LOG_PATH = VM_DIR / "vmaster.log"
 
 PAPER_BASE_URL = "https://paper-api.alpaca.markets"
@@ -132,6 +134,9 @@ class AlpacaPaper:
 
     def submit_order(self, payload: dict) -> dict:
         return self._req("POST", "/v2/orders", json=payload)
+
+    def get_order(self, order_id: str) -> dict:
+        return self._req("GET", f"/v2/orders/{order_id}")
 
 
 def fetch_daily_bars(symbols: List[str], days: int = 420) -> Dict[str, pd.DataFrame]:
@@ -334,6 +339,7 @@ def save_state(state: dict) -> None:
 
 
 def persist_macro_snapshot(macro4: dict, overlay: dict) -> None:
+    """Write path only. View modes must not call this."""
     state = load_state()
     state["macro_regime"] = snapshot_for_state(macro4)
     state["macro_overlay"] = overlay
@@ -361,7 +367,11 @@ def apply_macro_overlay(
         overlay["reason"] = "A 4 negyedes makróadat most nem elérhető, a tiszta V-Master súlyok maradnak."
         return weights, info, overlay
 
-    risk_off = float(macro4.get("risk_off_probability") or 0.0)
+    risk_off = float(
+        macro4.get("risk_off_probability_raw")
+        if macro4.get("risk_off_probability_raw") is not None
+        else (macro4.get("risk_off_probability") or 0.0)
+    )
     dominant = str(macro4.get("dominant") or "")
 
     if dominant == "risk_on_inflation" and info.get("baa_mode") == "OFFENSIVE":
@@ -388,18 +398,21 @@ def apply_macro_overlay(
                 weights[guard_target] = weights.get(guard_target, 0.0) + weights.pop(sym)
         for sym in ALPACA_CRYPTO:
             if weights.get(sym, 0.0) > 0:
-                cut = weights[sym] * 0.50
-                weights[sym] -= cut
-                weights["BIL"] = weights.get("BIL", 0.0) + cut
+                weights[sym] *= 0.50
+        # Constrain active assets first, then set BIL once to the remainder.
+        # Do not add previously parked BIL weight again. Cash is not BIL.
         non_bil = sum(value for sym, value in weights.items() if sym != "BIL")
         if non_bil > 1.0:
             scale = 1.0 / non_bil
             for sym in list(weights):
                 if sym != "BIL":
                     weights[sym] *= scale
-        parked = sum(value for sym, value in weights.items() if sym != "BIL")
-        if parked < 1.0:
-            weights["BIL"] = weights.get("BIL", 0.0) + (1.0 - parked)
+            non_bil = 1.0
+        remainder = max(0.0, 1.0 - non_bil)
+        if remainder > 1e-15:
+            weights["BIL"] = remainder
+        else:
+            weights.pop("BIL", None)
         overlay.update(
             {
                 "applied": True,
@@ -665,6 +678,10 @@ def run_rebalance(execute: bool = False) -> None:
             continue
         if diff > 0 and halted and sym != "BIL":
             continue
+        current_gross = (sum(abs(v) for v in cur_vals.values()) / equity) if equity else 0.0
+        proposed_gross = current_gross + (diff / equity if equity else 0.0)
+        if overlay.get("forced_defensive") and not risk_reducing_only(current_gross, proposed_gross):
+            continue
         ok_tr, tr_msg = client.is_tradable(sym)
         if not ok_tr:
             tradable_notes.append(f"SKIP {sym}: not tradable ({tr_msg})")
@@ -690,22 +707,52 @@ def run_rebalance(execute: bool = False) -> None:
     if execute:
         ts_now = datetime.now(timezone.utc).isoformat()
         for o in deltas:
+            rebal_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            cid = client_order_id("vmaster-turbo", rebal_date, o["symbol"], o["side"], float(o["qty"]))
+            existing_open = [
+                od for od in open_orders
+                if str(od.get("client_order_id") or "") == cid or (
+                    str(od.get("symbol") or "").replace("/", "") == o["symbol"].replace("/", "")
+                    and str(od.get("side") or "") == o["side"]
+                )
+            ]
+            if existing_open:
+                print(f"  SKIP {o['side'].upper()} {o['symbol']}: matching open order already exists")
+                continue
             payload = {
                 "symbol": o["symbol"],
                 "qty": str(o["qty"]),
                 "side": o["side"],
                 "type": "market",
                 "time_in_force": "gtc" if "/" in o["symbol"] else "day",
+                "client_order_id": cid,
             }
             resp = client.submit_order(payload)
             oid = resp.get("id", "unknown")
-            print(f"  SUBMITTED {o['side'].upper()} {o['symbol']} qty={o['qty']} -> order_id={oid}")
+            status = str(resp.get("status") or "submitted")
+            filled_qty = float(resp.get("filled_qty") or 0.0)
+            filled_avg = resp.get("filled_avg_price")
+            print(f"  SUBMITTED {o['side'].upper()} {o['symbol']} qty={o['qty']} -> order_id={oid} status={status}")
             exists = JOURNAL_PATH.exists()
             with open(JOURNAL_PATH, "a", newline="") as f:
                 w = csv.DictWriter(f, fieldnames=["timestamp", "baa_mode", "side", "symbol", "qty", "est_px", "notional", "order_id"])
                 if not exists:
                     w.writeheader()
                 w.writerow({"timestamp": ts_now, "baa_mode": info["baa_mode"], **o, "order_id": oid})
+            with open(ORDER_LEDGER_PATH, "a", encoding="utf-8") as ledger:
+                ledger.write(json.dumps({
+                    "timestamp": ts_now,
+                    "client_order_id": cid,
+                    "order_id": oid,
+                    "symbol": o["symbol"],
+                    "side": o["side"],
+                    "qty": o["qty"],
+                    "status": status,
+                    "filled_qty": filled_qty,
+                    "filled_avg_price": None if filled_avg in (None, "") else float(filled_avg),
+                    "estimated_px": o["est_px"],
+                    "paper_only": True,
+                }) + "\n")
         state["tranches"] = info["tranches"]
         state["last_rebal_week"] = info["iso_week"]
         state["crypto_positions"] = info["crypto_positions"]
@@ -714,7 +761,7 @@ def run_rebalance(execute: bool = False) -> None:
         state["macro_overlay"] = overlay
         save_state(state)
     else:
-        persist_macro_snapshot(macro4, overlay)
+        print("Dry-run: state.json not modified.")
 
     m_tag = f"Macro={macro.get('stress_score', '?')}/5" if macro.get("ok") else "Macro=N/A"
     q_tag = macro4.get("dominant_label", "N/A") if macro4.get("ok") else "Quad=N/A"
@@ -746,7 +793,7 @@ def run_report() -> None:
     print_macro_dashboard(macro)
     macro4 = compute_macro_regime(include_history=False)
     print_quadrant_dashboard(macro4)
-    persist_macro_snapshot(macro4, {"applied": False, "reason": "report mode only records the live quadrant snapshot"})
+    print("Report: state.json not modified.")
 
 
 def print_quadrant_dashboard(macro4: dict) -> None:
@@ -784,7 +831,7 @@ def main() -> None:
         macro4 = compute_macro_regime(include_history=False)
         w, info = compute_vmaster_targets(bars, load_state(), update_tranche=False)
         w, info, overlay = apply_macro_overlay(w, info, macro4)
-        persist_macro_snapshot(macro4, overlay)
+        print("Status: state.json not modified.")
         print_quadrant_dashboard(macro4)
         print_status(w, info, macro=macro)
     elif args.mode == "dry-run":

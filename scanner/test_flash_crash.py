@@ -130,6 +130,7 @@ class EvaluateAndCooldownTests(unittest.TestCase):
         self.assertEqual(health["status"], "OK")
         self.assertEqual(hits, [])
         self.assertEqual(health["guard"], "flash_crash_circuit_breaker")
+        self.assertEqual(health["label"], "Riasztás – nincs automatikus zárás")
 
     def test_cooldown_dedup_blocks_repeat_within_4h(self):
         state = {"flash_crash_alerts": {}}

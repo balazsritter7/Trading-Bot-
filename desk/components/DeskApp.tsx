@@ -23,7 +23,7 @@ import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, PositionHealth, VmasterPosition } from "@/lib/types";
 
 type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
-type MacroRange = "6H" | "1É" | "3É" | "5É";
+type MacroRange = "6 hó" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
@@ -36,7 +36,7 @@ const TABS: { id: TabId; label: string }[] = [
 ];
 
 const MACRO_RANGES: { id: MacroRange; days: number }[] = [
-  { id: "6H", days: 183 },
+  { id: "6 hó", days: 183 },
   { id: "1É", days: 365 },
   { id: "3É", days: 365 * 3 },
   { id: "5É", days: 365 * 5 },
@@ -55,7 +55,9 @@ export function DeskApp() {
   const [tradeSide, setTradeSide] = useState("ALL");
   const [tradeReason, setTradeReason] = useState("ALL");
 
+  const requestSeq = useMemo(() => ({ current: 0 }), []);
   const load = useCallback(async (force = false) => {
+    const seq = ++requestSeq.current;
     if (force) setRefreshing(true);
     try {
       const [deskResponse, macroResponse] = await Promise.all([
@@ -63,6 +65,7 @@ export function DeskApp() {
         fetch(`/api/macro${force ? "?refresh=1" : ""}`, { cache: "no-store" }),
       ]);
       const body = await deskResponse.json();
+      if (seq !== requestSeq.current) return;
       if (!deskResponse.ok) {
         throw new Error(body.error ?? "Az adatok betöltése nem sikerült.");
       }
@@ -73,9 +76,11 @@ export function DeskApp() {
         if (!macroResponse.ok) {
           throw new Error(macroBody.error ?? "A makró rezsim betöltése nem sikerült.");
         }
+        if (seq !== requestSeq.current) return;
         setMacro(macroBody as MacroPayload);
         setMacroError(null);
       } catch (macroErr) {
+        if (seq !== requestSeq.current) return;
         setMacroError(macroErr instanceof Error ? macroErr.message : "A makró rezsim betöltése nem sikerült.");
       }
     } catch (err) {
@@ -84,7 +89,7 @@ export function DeskApp() {
       setLoading(false);
       setRefreshing(false);
     }
-  }, []);
+  }, [requestSeq]);
 
   useEffect(() => {
     void load(false);
@@ -164,9 +169,9 @@ export function DeskApp() {
             {plainMacro(macro.dominantLabel)} · {formatPctPlain(macro.probabilities[macro.dominant])}
           </span>
         ) : null}
-        {data?.hyperliquid.pricesLive ? (
-          <span className="status-chip" title="A nyitott kriptopozíciók árai a Hyperliquid élő középáraiból jönnek.">
-            Élő kriptóárak
+        {data ? (
+          <span className="status-chip" title="A elszámolás a bot mentett mark árát használja. A középár tájékoztató.">
+            Friss ár: {data.hyperliquid.freshPriceCount}/{data.hyperliquid.positions.length}
           </span>
         ) : null}
         <NextMacroEventPill />
@@ -254,24 +259,30 @@ function Overview({
 }) {
   return (
     <div className="grid-2">
-      <div style={{ gridColumn: "1 / -1" }}>
-        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
-      </div>
+      {data.warnings.length > 0 || data.vmaster.reconciliationStatus !== "Egyeztetve" ? (
+        <div className="warning" style={{ gridColumn: "1 / -1" }}>
+          {data.vmaster.reconciliationStatus !== "Egyeztetve"
+            ? "V-Master egyeztetés alatt. "
+            : ""}
+          {data.scanner.measurementStatus === "Kimaradás" ? "A szkenner mérése kimaradt. " : ""}
+          Az összesített élesítési értékelés: {data.goLiveStatus}.
+        </div>
+      ) : null}
       <section className="answer-grid" style={{ gridColumn: "1 / -1" }}>
         <AnswerCard
-          question="Mennyit kerestem összesen?"
+          question={data.vmaster.netPnlUsd === null ? "Hyperliquid · indulás óta" : "Mennyit kerestem összesen?"}
           value={formatUsd(knownTotalPnl(data))}
           tone={knownTotalPnl(data)}
           hint={
             data.vmaster.netPnlUsd === null
-              ? "Most csak a Hyperliquid papíreredménye számolható biztosan. A V-Master összesített eredménye addig nem jelenik meg, amíg az egyenlegadat nem megbízható."
+              ? `V-Master egyeztetés alatt. Lezárt ügyletek: ${data.hyperliquid.closedTrades}${data.hyperliquid.closedTradeNote ? ` · ${data.hyperliquid.closedTradeNote}` : ""}. A nyitott eredmény még változhat.`
               : "A két papírstratégia indulás óta mért eredménye együtt."
           }
         />
         <AnswerCard
           question="Melyik stratégia teljesít most a legjobban?"
           value={bestStrategyName(data)}
-          hint="A jelenleg összevethető papíreredmények közül a magasabb százalékos eredmény."
+          hint="Rangsor csak azonos időszak, pénznem és hiteles számlabázis mellett készül."
         />
         <AnswerCard
           question="Milyen a piaci környezet?"
@@ -316,6 +327,9 @@ function Overview({
         </div>
       </section>
       <div style={{ gridColumn: "1 / -1" }}>
+        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
+      </div>
+      <div style={{ gridColumn: "1 / -1" }}>
         <GoLiveProgress data={data} />
       </div>
       <section className="panel" style={{ gridColumn: "1 / -1" }}>
@@ -345,7 +359,7 @@ function Overview({
           A Bitcoin {formatPct(data.regime.btcVsSma20Pct)}-kal van a 20 napos átlagához képest.
         </p>
         <MoversTable movers={data.scanner.top5} />
-        <h3 style={{ marginTop: 14 }}>Vészfék</h3>
+        <h3 style={{ marginTop: 14 }}>Riasztás – nincs automatikus zárás</h3>
         <PositionHealthPanel health={data.scanner.positionHealth} />
       </section>
     </div>
@@ -398,10 +412,11 @@ function knownTotalPnl(data: DeskPayload): number | null {
 }
 
 function bestStrategyName(data: DeskPayload): string {
-  const ranked = data.strategies
-    .filter((strategy) => strategy.netPnlPct !== null)
-    .sort((a, b) => (b.netPnlPct ?? 0) - (a.netPnlPct ?? 0));
-  return ranked[0]?.name ?? "Még nincs összevethető eredmény";
+  const ranked = data.strategies.filter((strategy) => strategy.netPnlPct !== null);
+  if (ranked.length < 2 || data.vmaster.reconciliationStatus !== "Egyeztetve") {
+    return "Nincs összevethető győztes";
+  }
+  return ranked.sort((a, b) => (b.netPnlPct ?? 0) - (a.netPnlPct ?? 0))[0]?.name ?? "Még nincs összevethető eredmény";
 }
 
 function plainRegime(label: string): string {
@@ -538,13 +553,13 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
           <Stat label="Lezárt eredmény" hint="Már lezárt kötések nyeresége vagy vesztesége" value={formatUsd(hl.realizedPnlUsd)} tone={hl.realizedPnlUsd} />
           <Stat label="Nyitott eredmény" hint="A még nyitott pozíciók papíron számolt eredménye" value={formatUsd(hl.unrealizedPnlUsd)} tone={hl.unrealizedPnlUsd} />
           <Stat label="Nyertes kötések" hint="A lezárt kötések nyereséges aránya" value={hl.winRatePct !== null ? formatPctPlain(hl.winRatePct) : "—"} />
-          <Stat label="Lezárt kötések" value={String(hl.closedTrades)} />
+          <Stat label="Lezárt kötések" value={`${hl.closedTrades}${hl.closedTradeNote ? ` · ${hl.closedTradeNote}` : ""}`} />
           <Stat label="Kereskedési díjak" value={formatUsd(hl.feesUsd)} />
           <Stat label="Finanszírozási díj" hint="A nyitott határidős pozíciók időszakos díja" value={formatUsd(hl.fundingUsd)} tone={hl.fundingUsd} />
         </div>
         <EquityChart points={hl.equityCurve} liveEquity={hl.liveEquityUsd} />
         <p className="muted" style={{ marginTop: 10 }}>
-          {hl.pricesLive ? "Az árak élő Hyperliquid adatok." : "Az élő ár most nem elérhető, a mentett árat mutatom."} Utolsó futás: {formatBudapest(hl.lastRunUtc)}
+          Elszámolási ár: mentett mark. Friss középár: {hl.freshPriceCount}/{hl.positions.length}. API: {formatBudapest(hl.apiFetchedAtUtc)}. Utolsó futás: {formatBudapest(hl.lastRunUtc)}
         </p>
         <h3>Nyitott pozíciók · 3 long / 3 short</h3>
         <PositionsTable positions={hl.positions} />
@@ -566,7 +581,7 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
         </div>
         <h3>Top mozgók</h3>
         <MoversTable movers={scanner.topMovers} />
-        <h3 style={{ marginTop: 14 }}>Vészfék · Flash-Crash Circuit Breaker</h3>
+        <h3 style={{ marginTop: 14 }}>Riasztás – nincs automatikus zárás</h3>
         <PositionHealthPanel health={scanner.positionHealth} />
         <h3 style={{ marginTop: 14 }}>Riasztási napló</h3>
         {scanner.alerts.length === 0 ? (
@@ -636,7 +651,9 @@ function HyperliquidView({
           <Stat label="Nyitott eredmény" value={formatUsd(hl.unrealizedPnlUsd)} tone={hl.unrealizedPnlUsd} />
           <Stat label="Kereskedési díjak" value={formatUsd(hl.feesUsd)} />
           <Stat label="Finanszírozási díj" hint="A nyitott határidős pozíciók időszakos díja" value={formatUsd(hl.fundingUsd)} tone={hl.fundingUsd} />
-          <Stat label="Kötésszám" value={String(hl.tradeCount)} />
+          <Stat label="Végrehajtások" value={String(hl.executionCount ?? hl.tradeCount)} />
+          <Stat label="Lezárt ügyletek" value={`${hl.closedTrades}${hl.closedTradeNote ? ` · ${hl.closedTradeNote}` : ""}`} />
+          <Stat label="Találati arány" value={hl.winRatePct !== null ? formatPctPlain(hl.winRatePct) : "—"} />
         </div>
         <EquityChart points={hl.equityCurve} liveEquity={hl.liveEquityUsd} />
         <p className="muted" style={{ marginTop: 10 }}>
@@ -834,7 +851,7 @@ function ScannerView({ data }: { data: DeskPayload }) {
         <MoversTable movers={scanner.top5} />
       </section>
       <section className="panel">
-        <h2>Vészfék · nyitott pozíciók védelme</h2>
+        <h2>Riasztás – nincs automatikus zárás</h2>
         <PositionHealthPanel health={scanner.positionHealth} />
       </section>
       <section className="panel">
@@ -853,7 +870,7 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
   if (!health) {
     return (
       <div className="empty-panel">
-        A vészfék még nem futott le ezen a scanner állapoton. Az első execute scan után itt látszik, hogy a nyitott Hyperliquid papírpozíciókat figyeli.
+        A riasztásfigyelő még nem futott le ezen a scanner állapoton. Az első execute scan után itt látszik a nyitott Hyperliquid papírpozíciók állapota. Nincs automatikus zárás.
       </div>
     );
   }
@@ -868,10 +885,10 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
       </div>
       <p className={`hint ${tone}`.trim()}>
         {health.status === "CRITICAL"
-          ? "A vészfék kritikus mozgást lát egy nyitott pozíción. Ez csak riasztás, megbízást nem küld."
+          ? "A figyelő kritikus mozgást lát egy nyitott pozíción. Ez csak riasztás, automatikus zárás nincs."
           : health.openPositions === 0
-            ? "Most nincs nyitott Hyperliquid papírpozíció, a vészfék készenlétben van."
-            : "A vészfék figyeli a nyitott Hyperliquid papírpozíciókat. 10%-os ellenirányú órás mozgásnál, vagy −15%-os veszteségnél erős volumennel jelez."}
+            ? "Nincs nyitott pozíció. A figyelő csak jelez, megbízást nem küld."
+            : "A figyelő a nyitott Hyperliquid papírpozíciókat nézi. 10%-os ellenirányú órás mozgásnál, vagy −15%-os veszteségnél erős volumennel jelez. Automatikus zárás nincs."}
       </p>
       {health.positions.length > 0 ? (
         <div className="table-wrap">
@@ -1109,14 +1126,20 @@ function MacroView({
       <section className="panel">
         <div className="macro-head">
           <div>
-            <h2>Makró Rezsim Valószínűségek</h2>
+            <h2>Makró modell szerinti súlyok</h2>
             <p className="muted">
-              4 negyedes modell, 3–5 év napi piaci proxyból. Utolsó számítás: {formatBudapest(macro.fetchedAtUtc)}
+              4 negyedes modell, 3–5 év napi piaci proxyból. A számok modell szerinti súlyok, nem kalibrált valószínűségek. Utolsó számítás: {formatBudapest(macro.fetchedAtUtc)}
             </p>
           </div>
           <div className="macro-badge">
-            Aktuális rezsim:{" "}
-            <strong style={{ color: REGIME_META[macro.dominant].color }}>{plainMacro(macro.dominantLabel)}</strong>
+            {macro.ok ? (
+              <>
+                Aktuális rezsim:{" "}
+                <strong style={{ color: REGIME_META[macro.dominant].color }}>{plainMacro(macro.dominantLabel)}</strong>
+              </>
+            ) : (
+              <strong>Adathiány · a rezsim most nem értelmezhető</strong>
+            )}
           </div>
         </div>
         <div className="quad-matrix" style={{ marginBottom: 14 }}>

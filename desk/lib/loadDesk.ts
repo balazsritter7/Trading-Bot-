@@ -1,5 +1,9 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { num, parseCsv } from "./csv";
 import { daysUntilBudapest } from "./format";
+import { reconstructLedger } from "./hlLedger";
+import { detectEquityBreaks, reconstructFilledPositions } from "./vmasterReconcile";
 import breakingNewsFallback from "./breakingNewsFallback.json";
 import type {
   BreakingNewsFeed,
@@ -27,7 +31,7 @@ const ALPACA_DASHBOARD = "https://app.alpaca.markets/paper/dashboard/overview";
 const TARGET_DATE = "2027-06-22";
 const CACHE_TTL_MS = 45_000;
 const FETCH_TIMEOUT_MS = 12_000;
-const FALLBACK_VMASTER_EQUITY = 99_998;
+const REPO_ROOT = path.resolve(process.cwd().endsWith("desk") ? path.join(process.cwd(), "..") : process.cwd());
 
 type CacheEntry = { at: number; payload: DeskPayload };
 let cache: CacheEntry | null = null;
@@ -96,6 +100,12 @@ type ScannerJson = {
       crypto?: number;
       stocks?: number;
     };
+    spikes?: Array<{
+      symbol?: string;
+      vol_ratio?: number;
+      bar_time_utc?: string;
+      direction?: string;
+    }>;
   };
   position_health?: {
     checked_at_utc?: string;
@@ -232,56 +242,30 @@ function pickFile(names: string[], preferred: string, fallbackNeedle: string): s
   return match ?? preferred;
 }
 
-function parseRegime(raw: string | undefined, scannerRegime: string | undefined): DeskPayload["regime"]["label"] {
-  const text = `${scannerRegime ?? ""} ${raw ?? ""}`.toUpperCase();
+function parseBotRegime(raw: string | undefined): DeskPayload["regime"]["label"] {
+  const text = (raw ?? "").toUpperCase();
   if (text.includes("RISK-ON")) return "RISK-ON";
   if (text.includes("RISK-OFF")) return "RISK-OFF";
   return "ISMERETLEN";
 }
 
-function reconstructHoldings(journal: VmasterOrder[]): VmasterPosition[] {
-  const qty = new Map<string, number>();
-  const lastPx = new Map<string, number>();
-  const cost = new Map<string, number>();
-  for (const order of journal) {
-    const signed = order.side.toLowerCase() === "sell" ? -order.qty : order.qty;
-    const prevQty = qty.get(order.symbol) ?? 0;
-    const nextQty = prevQty + signed;
-    qty.set(order.symbol, nextQty);
-    lastPx.set(order.symbol, order.estPx);
-    if (signed > 0) {
-      const prevCost = cost.get(order.symbol) ?? 0;
-      cost.set(order.symbol, prevCost + order.qty * order.estPx);
-    } else if (prevQty > 0) {
-      const avg = (cost.get(order.symbol) ?? 0) / prevQty;
-      cost.set(order.symbol, Math.max(0, (cost.get(order.symbol) ?? 0) - order.qty * avg));
-    }
-    if (Math.abs(nextQty) < 1e-9) {
-      qty.delete(order.symbol);
-      cost.delete(order.symbol);
-    }
+async function readRepoText(relativePath: string): Promise<string | null> {
+  try {
+    return await readFile(path.join(REPO_ROOT, relativePath), "utf8");
+  } catch {
+    return null;
   }
-  return [...qty.entries()]
-    .filter(([, amount]) => Math.abs(amount) > 1e-9)
-    .map(([symbol, amount]) => {
-      const px = lastPx.get(symbol) ?? null;
-      const avg = amount !== 0 ? (cost.get(symbol) ?? 0) / Math.abs(amount) : null;
-      const market = px !== null ? amount * px : null;
-      const unrealized =
-        px !== null && avg !== null ? amount * (px - avg) : null;
-      return {
-        symbol,
-        qty: amount,
-        avgEntryPx: avg,
-        livePx: px,
-        marketValueUsd: market,
-        unrealizedPnlUsd: unrealized,
-        unrealizedPnlPct:
-          unrealized !== null && avg && avg !== 0 ? ((px! - avg) / avg) * 100 * Math.sign(amount) : null,
-        side: amount >= 0 ? "Long" : "Short",
-      };
-    })
-    .sort((a, b) => a.symbol.localeCompare(b.symbol));
+}
+
+async function readRepoJson<T>(relativePath: string): Promise<T | null> {
+  const text = await readRepoText(relativePath);
+  if (!text) return null;
+  return JSON.parse(text) as T;
+}
+
+function finitePositive(value: unknown): number | null {
+  const n = typeof value === "number" ? value : Number(value);
+  return Number.isFinite(n) && n > 0 ? n : null;
 }
 
 async function loadAlpaca(): Promise<{
@@ -326,7 +310,7 @@ async function loadAlpaca(): Promise<{
 
   return {
     live: true,
-    equityUsd: num(account.equity, FALLBACK_VMASTER_EQUITY),
+    equityUsd: num(account.equity, Number.NaN),
     cashUsd: account.cash !== undefined ? num(account.cash) : null,
     buyingPowerUsd: account.buying_power !== undefined ? num(account.buying_power) : null,
     lastEquityUsd: account.last_equity !== undefined ? num(account.last_equity) : null,
@@ -351,21 +335,31 @@ async function buildPayload(): Promise<DeskPayload> {
   const equityFile = pickFile(stateFiles, "equity_curve.csv", "equity");
   const tradesFile = pickFile(stateFiles, "trades.csv", "trade");
 
+  const localPortfolio = await readRepoJson<PortfolioJson>("hyperliquid_bot/state/portfolio.json");
+  const localEquity = await readRepoText("hyperliquid_bot/state/equity_curve.csv");
+  const localTrades = await readRepoText("hyperliquid_bot/state/trades.csv");
+  const localJournal = await readRepoText("vmaster/paper_journal.csv");
+  const localScanner = await readRepoJson<ScannerJson>("scanner/state.json");
+  const localVmaster = await readRepoJson<VmasterStateJson>("vmaster/state.json");
+  const apiFetchedAtUtc = new Date().toISOString();
+
   const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, breakingNews, vmasterState, mids] = await Promise.all([
-    fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
-    fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
-    fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
-    fetchText(`${RAW}/vmaster/paper_journal.csv`),
-    fetchJson<ScannerJson>(`${RAW}/scanner/state.json`),
+    localPortfolio ? Promise.resolve(localPortfolio) : fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
+    localEquity ? Promise.resolve(localEquity) : fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
+    localTrades ? Promise.resolve(localTrades) : fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
+    localJournal ? Promise.resolve(localJournal) : fetchText(`${RAW}/vmaster/paper_journal.csv`),
+    localScanner ? Promise.resolve(localScanner) : fetchJson<ScannerJson>(`${RAW}/scanner/state.json`),
     fetchJson<BreakingNewsJson>(`${RAW}/scanner/breaking_news.json`).catch((error: unknown) => {
       console.error("breaking news fetch failed", error instanceof Error ? error.message : "unknown");
       return null;
     }),
-    fetchJson<VmasterStateJson>(`${RAW}/vmaster/state.json`).catch((error: unknown) => {
-      warnings.push("A V-Master state.json most nem érhető el, az egyenlegtörténet hiányozhat.");
-      console.error("vmaster state fetch failed", error instanceof Error ? error.message : "unknown");
-      return {} as VmasterStateJson;
-    }),
+    localVmaster
+      ? Promise.resolve(localVmaster)
+      : fetchJson<VmasterStateJson>(`${RAW}/vmaster/state.json`).catch((error: unknown) => {
+          warnings.push("A V-Master state.json most nem érhető el, az egyenlegtörténet hiányozhat.");
+          console.error("vmaster state fetch failed", error instanceof Error ? error.message : "unknown");
+          return {} as VmasterStateJson;
+        }),
     fetchJson<Record<string, string>>(HL_INFO, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -377,20 +371,21 @@ async function buildPayload(): Promise<DeskPayload> {
     }),
   ]);
 
-  const pricesLive = Boolean(mids);
   const positions: HlPosition[] = Object.entries(portfolio.positions ?? {}).map(([symbol, pos]) => {
-    const liveRaw = mids?.[symbol];
-    const livePx = liveRaw !== undefined ? num(liveRaw, pos.mark_px) : pos.mark_px;
-    const priceSource: "live" | "saved" = liveRaw !== undefined ? "live" : "saved";
-    const unrealized = pos.qty * (livePx - pos.avg_entry_px);
-    const valueUsd = pos.qty * livePx;
+    const livePxCandidate = finitePositive(mids?.[symbol]);
+    const savedPx = finitePositive(pos.mark_px);
+    const livePx = livePxCandidate ?? savedPx ?? 0;
+    const priceSource: "live" | "saved" = livePxCandidate !== null ? "live" : "saved";
+    const settlementPx = savedPx ?? livePx;
+    const unrealized = pos.qty * (settlementPx - pos.avg_entry_px);
+    const valueUsd = pos.qty * settlementPx;
     const cost = Math.abs(pos.qty * pos.avg_entry_px);
     return {
       symbol,
       qty: pos.qty,
       side: pos.qty >= 0 ? "Long" : "Short",
       avgEntryPx: pos.avg_entry_px,
-      livePx,
+      livePx: settlementPx,
       priceSource,
       valueUsd,
       notionalUsd: Math.abs(valueUsd),
@@ -399,6 +394,9 @@ async function buildPayload(): Promise<DeskPayload> {
     };
   });
 
+  const freshPriceCount = positions.filter((pos) => pos.priceSource === "live").length;
+  const savedPriceCount = positions.filter((pos) => pos.priceSource === "saved").length;
+  const pricesLive = positions.length > 0 && freshPriceCount === positions.length;
   const cashUsd = portfolio.cash_usd ?? 0;
   const unrealizedPnlUsd = positions.reduce((sum, pos) => sum + pos.unrealizedPnlUsd, 0);
   const liveEquityUsd = cashUsd + unrealizedPnlUsd;
@@ -454,14 +452,18 @@ async function buildPayload(): Promise<DeskPayload> {
   }));
 
   let vmasterLive = false;
-  let vmasterEquity = FALLBACK_VMASTER_EQUITY;
+  let vmasterEquity: number | null = null;
   let vmasterCash: number | null = null;
   let vmasterBp: number | null = null;
   let vmasterLast: number | null = null;
-  let vmasterStatus = "Napló alapján";
-  let vmasterPositions = reconstructHoldings(journal);
+  let vmasterStatus = "Egyeztetés szükséges";
+  let vmasterPositions: VmasterPosition[] = [];
+  const filledFromJournal = reconstructFilledPositions(
+    journal.map((order) => ({ symbol: order.symbol, side: order.side, qty: order.qty })),
+  );
   let vmasterNote =
-    "Az élő Alpaca Paper kulcsok opcionálisak. Most a GitHub naplóból rekonstruált állást és az utolsó ismert paper egyenleget mutatom.";
+    "A napló beküldött megbízásokat tartalmaz, igazolt teljesítés nélkül. Az egyenleg és a pozíció csak egyeztetés után jelenik meg.";
+  void filledFromJournal;
 
   try {
     const alpaca = await loadAlpaca();
@@ -487,22 +489,15 @@ async function buildPayload(): Promise<DeskPayload> {
       equity: Number(row.equity),
     }));
   const vmasterStart = vmasterHistory[0]?.equity ?? null;
-  const reconstructedGross = vmasterPositions.reduce((sum, pos) => sum + Math.abs(pos.marketValueUsd ?? 0), 0);
-  const lastHistoryEquity = vmasterHistory.at(-1)?.equity ?? null;
-  const historyLooksConsistent =
-    lastHistoryEquity !== null &&
-    (reconstructedGross <= 0 || Math.abs(lastHistoryEquity - reconstructedGross) / Math.max(reconstructedGross, 1) <= 0.4);
-  if (!vmasterLive && lastHistoryEquity !== null && historyLooksConsistent) {
-    vmasterEquity = lastHistoryEquity;
+  const equityBreaks = detectEquityBreaks(vmasterHistory);
+  if (!vmasterLive) {
+    vmasterEquity = null;
+    vmasterStatus = "Egyeztetés szükséges";
+    warnings.push("A V-Master számla egyeztetésre vár. A 100 000 → 10 000 töréspont nincs igazolva, ezért nem számítjuk bele az eredménybe.");
     vmasterNote =
-      "Az élő Alpaca Paper kulcsok opcionálisak. Most a GitHub state.json egyenlegtörténetét és a naplóból rekonstruált állást mutatom.";
-  } else if (!vmasterLive && lastHistoryEquity !== null && !historyLooksConsistent) {
-    vmasterEquity = Number.NaN;
-    warnings.push(
-      "A V-Master utolsó mentett egyenlege nem egyezik a nyitott pozíciók értékével, ezért az egyenleget és az eredményt most nem mutatom.",
-    );
-    vmasterNote =
-      "Az Alpaca kulcsok nélkül a naplóból rekonstruált állást mutatom. Az utolsó mentett egyenleg nem megbízható, ezért az egyenleg és az eredmény helyén gondolatjel áll.";
+      "Egyeztetés szükséges. A naplóból becsült BIL/UUP érték nem igazolt pozíció, és nem kerül az összesített kitettségbe.";
+  } else if (equityBreaks.length > 0) {
+    warnings.push("A V-Master egyenlegtörténetben bizonytalan töréspont van, ezt nem számoljuk bele a hozamba.");
   }
   const vmasterCurve: EquityPoint[] = vmasterHistory.map((row, index) => {
     const peak = Math.max(...vmasterHistory.slice(0, index + 1).map((item) => item.equity));
@@ -515,7 +510,7 @@ async function buildPayload(): Promise<DeskPayload> {
       regime: "",
     };
   });
-  if (vmasterLive && (vmasterCurve.length === 0 || Math.abs(vmasterCurve[vmasterCurve.length - 1].equityUsd - vmasterEquity) > 0.5)) {
+  if (vmasterLive && vmasterEquity !== null && (vmasterCurve.length === 0 || Math.abs(vmasterCurve[vmasterCurve.length - 1].equityUsd - vmasterEquity) > 0.5)) {
     const start = vmasterStart ?? vmasterEquity;
     const peak = Math.max(vmasterEquity, ...vmasterCurve.map((point) => point.equityUsd), start);
     vmasterCurve.push({
@@ -526,19 +521,37 @@ async function buildPayload(): Promise<DeskPayload> {
       regime: "",
     });
   }
-  const vmasterPeak = vmasterCurve.reduce((max, point) => Math.max(max, point.equityUsd), vmasterStart ?? vmasterEquity);
+  const vmasterPeak = vmasterCurve.reduce((max, point) => Math.max(max, point.equityUsd), vmasterStart ?? vmasterEquity ?? 0);
   const vmasterMaxDd =
-    vmasterCurve.length > 0
+    vmasterCurve.length > 0 && vmasterEquity !== null
       ? Math.min(...vmasterCurve.map((point) => point.drawdownPct), vmasterPeak > 0 ? ((vmasterEquity - vmasterPeak) / vmasterPeak) * 100 : 0)
       : null;
-  const vmasterEquityKnown = vmasterLive || historyLooksConsistent;
-  const vmasterNetPnl = vmasterEquityKnown && vmasterStart !== null ? vmasterEquity - vmasterStart : null;
+  const vmasterEquityKnown = Boolean(vmasterLive && vmasterEquity !== null && equityBreaks.length === 0);
+  const vmasterNetPnl = vmasterEquityKnown && vmasterStart !== null && vmasterEquity !== null ? vmasterEquity - vmasterStart : null;
   const vmasterNetPnlPct = vmasterStart && vmasterStart !== 0 && vmasterNetPnl !== null ? (vmasterNetPnl / vmasterStart) * 100 : null;
   const vmasterMaxDdSafe = vmasterEquityKnown ? vmasterMaxDd : null;
 
-  const closedHl = trades.filter((trade) => trade.realizedPnlUsd !== 0);
-  const hlWins = closedHl.filter((trade) => trade.realizedPnlUsd > 0).length;
-  const hlWinRate = closedHl.length > 0 ? (hlWins / closedHl.length) * 100 : null;
+  const ledger = reconstructLedger(
+    trades.map((trade) => ({
+      timestampUtc: trade.timestampUtc,
+      coin: trade.coin,
+      side: trade.side,
+      qty: trade.qty,
+      fillPx: trade.fillPx,
+      feeUsd: trade.feeUsd,
+      realizedPnlUsd: trade.realizedPnlUsd,
+      reason: trade.reason,
+    })),
+  );
+  const hlWinRate = ledger.winRatePct;
+  const longNotional = positions.filter((pos) => pos.qty > 0).reduce((sum, pos) => sum + pos.notionalUsd, 0);
+  const shortNotional = positions.filter((pos) => pos.qty < 0).reduce((sum, pos) => sum + pos.notionalUsd, 0);
+  const unrealizedTotal = positions.reduce((sum, pos) => sum + pos.unrealizedPnlUsd, 0);
+  const vvvTao = positions.filter((pos) => pos.symbol === "VVV" || pos.symbol === "TAO").reduce((sum, pos) => sum + pos.unrealizedPnlUsd, 0);
+  const concentrationNote =
+    unrealizedTotal !== 0 ? `A nyitott eredmény ${((vvvTao / unrealizedTotal) * 100).toFixed(1).replace(".", ",")}%‑át a VVV és a TAO adja.` : null;
+  const stressPnlUsd = -0.05 * longNotional - 0.05 * shortNotional;
+  const stressPnlPct = liveEquityUsd > 0 ? (stressPnlUsd / liveEquityUsd) * 100 : null;
 
   const lastScan = scanner.last_scan ?? {};
   const mapMover = (row: ScannerMoverJson): ScannerMover => ({
@@ -562,6 +575,15 @@ async function buildPayload(): Promise<DeskPayload> {
     barTimeUtc: alert.bar_time_utc ?? null,
     direction: alert.direction ?? null,
   }));
+  const currentSpikes: ScannerAlert[] = ((lastScan as { spikes?: Array<{ symbol?: string; vol_ratio?: number; bar_time_utc?: string; direction?: string }> }).spikes ?? [])
+    .filter((spike) => spike.symbol)
+    .map((spike) => ({
+      symbol: String(spike.symbol),
+      alertedAtUtc: scanner.last_scan_utc ?? null,
+      volRatio: spike.vol_ratio ?? null,
+      barTimeUtc: spike.bar_time_utc ?? null,
+      direction: spike.direction ?? null,
+    }));
   const topVolRatio = topMovers.length > 0 ? Math.max(...topMovers.map((mover) => mover.volRatio)) : null;
   const rawHealth = scanner.position_health;
   const positionHealth: PositionHealth | null = rawHealth
@@ -569,7 +591,7 @@ async function buildPayload(): Promise<DeskPayload> {
         checkedAtUtc: rawHealth.checked_at_utc ?? null,
         status: rawHealth.status ?? "IDLE",
         openPositions: rawHealth.open_positions ?? 0,
-        label: rawHealth.label ?? "Vészfék",
+        label: "Riasztás – nincs automatikus zárás",
         triggered: rawHealth.triggered ?? [],
         positions: (rawHealth.positions ?? []).map((item) => ({
           symbol: item.symbol ?? "—",
@@ -584,23 +606,36 @@ async function buildPayload(): Promise<DeskPayload> {
       }
     : null;
 
-  const vmasterGross = vmasterPositions.reduce(
-    (sum, pos) => sum + Math.abs(pos.marketValueUsd ?? 0),
-    0,
-  );
+  const vmasterGross = vmasterEquityKnown
+    ? vmasterPositions.reduce((sum, pos) => sum + Math.abs(pos.marketValueUsd ?? 0), 0)
+    : 0;
 
-  const btcPx = mids?.BTC !== undefined ? num(mids.BTC) : null;
-  const regimeLabel = parseRegime(portfolio.last_regime, lastScan.btc_regime);
+  const btcPx = finitePositive(mids?.BTC);
+  const botLabel = parseBotRegime(portfolio.last_regime);
+  const instantPct = lastScan.btc_vs_sma20_pct ?? null;
+  const instantText =
+    instantPct === null
+      ? "Pillanatnyi BTC · nincs adat"
+      : `Pillanatnyi BTC · ${Math.abs(instantPct).toFixed(1).replace(".", ",")}%‑kal az SMA20 ${instantPct >= 0 ? "fölött" : "alatt"}`;
+  const appliedMacro = (portfolio as { last_macro_regime?: { risk_off_probability?: number } }).last_macro_regime;
+  const appliedMacroMultiplier =
+    appliedMacro?.risk_off_probability !== undefined && appliedMacro.risk_off_probability >= 60 ? 0.75 : 1;
 
   return {
     fetchedAtUtc: new Date().toISOString(),
     cacheTtlSec: CACHE_TTL_MS / 1000,
     warnings,
+    goLiveStatus: "Felülvizsgálat szükséges",
     regime: {
-      label: regimeLabel,
-      detail: portfolio.last_regime ?? lastScan.btc_regime ?? "Nincs rezsimadat",
+      label: botLabel,
+      detail: portfolio.last_regime ?? "Nincs botdöntés",
       btcVsSma20Pct: lastScan.btc_vs_sma20_pct ?? null,
       btcPx,
+      botDecision: `Napi botdöntés · ${botLabel === "RISK-ON" ? "Risk-On" : botLabel === "RISK-OFF" ? "Risk-Off" : "ismeretlen"}`,
+      botDecisionAtUtc: portfolio.last_run_utc ?? null,
+      instantBtc: instantText,
+      instantBtcAtUtc: scanner.last_scan_utc ?? null,
+      appliedMacroMultiplier,
     },
     hyperliquid: {
       strategy: portfolio.strategy ?? "Hyperliquid paper",
@@ -621,13 +656,24 @@ async function buildPayload(): Promise<DeskPayload> {
       tradeCount: portfolio.total_trades ?? trades.length,
       volumeUsd: portfolio.total_volume_usd ?? 0,
       pricesLive,
+      freshPriceCount,
+      savedPriceCount,
+      apiFetchedAtUtc,
+      marketObservedAtUtc: portfolio.last_run_utc ?? null,
       positions: positions.sort((a, b) => b.notionalUsd - a.notionalUsd),
       equityCurve,
       trades: trades.slice().reverse(),
       grossExposureUsd,
       netExposureUsd,
       winRatePct: hlWinRate,
-      closedTrades: closedHl.length,
+      closedTrades: ledger.closedTrades.length,
+      closedTradeNote: ledger.sampleNote,
+      executionCount: ledger.executionCount,
+      partialReductions: ledger.partialReductionCount,
+      fundingComplete: false,
+      concentrationNote,
+      stressPnlUsd,
+      stressPnlPct,
     },
     vmaster: {
       liveAlpaca: vmasterLive,
@@ -649,18 +695,19 @@ async function buildPayload(): Promise<DeskPayload> {
       winRatePct: null,
       tradeCount: journal.length,
       equityCurve: vmasterCurve,
-      equitySource: vmasterLive
-        ? "Élő Alpaca Paper"
-        : historyLooksConsistent
-          ? "GitHub equity_history"
-          : "A mentett egyenleg most nem megbízható",
+      equitySource: vmasterLive ? "Élő Alpaca Paper" : "Egyeztetés szükséges",
+      reconciliationStatus: vmasterEquityKnown ? "Egyeztetve" : "Egyeztetés szükséges",
+      breakpointNote: equityBreaks.length > 0 ? "Bizonytalan számlatöréspont, a hozamból kihagyva." : null,
     },
     scanner: {
       lastScanUtc: scanner.last_scan_utc ?? null,
+      measurementStatus: scanner.last_scan_utc ? "Mérés kész" : "Kimaradás",
       cryptoEvaluated: lastScan.crypto_evaluated ?? 0,
       stocksEvaluated: lastScan.stocks_evaluated ?? 0,
       stocksStatus: lastScan.stocks_status ?? "",
-      triggeredCount: lastScan.triggered?.length ?? 0,
+      triggeredCount: currentSpikes.length,
+      currentSpikes,
+      historyAlerts: alerts,
       top5,
       topMovers,
       universeLabel,
@@ -705,7 +752,7 @@ async function buildPayload(): Promise<DeskPayload> {
       hlMaxDd: maxDrawdownPct,
       hlWinRate,
       hlTrades: portfolio.total_trades ?? trades.length,
-      hlClosed: closedHl.length,
+      hlClosed: ledger.closedTrades.length,
       hlFees: portfolio.cumulative_fees_usd ?? 0,
       hlFunding: portfolio.cumulative_funding_usd ?? 0,
       hlRegime: portfolio.last_regime ?? "—",

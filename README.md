@@ -19,6 +19,9 @@ Two production paper-trading bots with daily GitHub Actions execution, plus a 24
 4. **5-pillar macro dashboard:** live telemetry plus an advisory F4 Z-score shadow.
 5. **4-quadrant macro overlay** (`macro/macro_regime.py`): Risk-On/Off × Inflation/Disinflation probabilities from free Yahoo/Stooq daily proxies. If total Risk-Off probability is at least 60%, V-Master forces defensive sizing and Hyperliquid scales target gross exposure by `0.75×`. A missing ticker never crashes the daily run.
 
+## Backtest reproducibility
+`backtest_vmaster.py` still depends on external `quant_lab/run_lab.py`, `quant_lab_v2/data`, and `data/AVAX-USD.csv`. Those files are not in this repository, so the 10-year study cannot be reproduced from the repo alone. Use only lawfully obtained market data with documented versions. A small synthetic fixture lives in `tests/fixtures/` for accounting checks. The published VM1 15.96% annualized figure belongs to the earlier ablation, not the current Turbo + macro overlay.
+
 ## 10-Year Backtest Results (2016–2026, Strict Train / Val / Untouched OOS)
 These published results are for the earlier `VM1_50G8_50Crypto` ablation study:
 - **Full 10Y (2016–2026):** **+16.0% CAGR** | **Sharpe 1.69** | **Max DD −10.4%** | **Calmar 1.53** (vs SPY: +14.2% CAGR, 0.83 Sharpe, −33.7% Max DD).
@@ -83,6 +86,7 @@ python3 hyperliquid_bot/hl_rs_bot.py --mode report --live-mark
 
 # Volume spike scanner
 python3 scanner/volume_scanner.py --dry-run
+python3 -m pytest tests scanner/test_flash_crash.py
 
 # Shared 4-quadrant macro regime
 python3 macro/macro_regime.py
