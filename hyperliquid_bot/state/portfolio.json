@@ -2,62 +2,62 @@
   "mode": "paper_mainnet_data",
   "strategy": "Core12_RiskAdj_RS_L14_K3_NL60_40_R1",
   "created_at_utc": "2026-12-22T16:26:35Z",
-  "last_run_utc": "2026-12-26T17:54:53Z",
-  "last_rebalance_date_utc": "2026-12-25",
-  "last_funding_ts_ms": 1798307693606,
+  "last_run_utc": "2026-12-27T05:31:20Z",
+  "last_rebalance_date_utc": "2026-12-26",
+  "last_funding_ts_ms": 1798347600028,
   "starting_capital_usd": 10000.0,
-  "cash_usd": 9969.94687,
-  "equity_usd": 10514.38,
+  "cash_usd": 9922.067489,
+  "equity_usd": 10493.8744,
   "peak_equity_usd": 10514.38,
-  "max_drawdown_pct": -0.0376,
-  "realized_pnl_usd": -15.969471,
-  "unrealized_pnl_usd": 544.4332,
-  "cumulative_fees_usd": 8.836847,
-  "cumulative_funding_usd": -5.246815,
-  "total_trades": 20,
-  "total_volume_usd": 25248.13,
+  "max_drawdown_pct": -0.195,
+  "realized_pnl_usd": -61.223645,
+  "unrealized_pnl_usd": 571.8069,
+  "cumulative_fees_usd": 10.245456,
+  "cumulative_funding_usd": -6.463414,
+  "total_trades": 27,
+  "total_volume_usd": 29272.75,
   "positions": {
     "HYPE": {
-      "qty": 38.04,
+      "qty": 36.19,
       "avg_entry_px": 67.65414660000002,
-      "mark_px": 69.929,
-      "unrealized_pnl_usd": 86.5354,
-      "notional_usd": 2660.1
+      "mark_px": 69.34,
+      "unrealized_pnl_usd": 61.011,
+      "notional_usd": 2509.41
     },
     "TAO": {
-      "qty": 14.926000000000002,
+      "qty": 13.891000000000002,
       "avg_entry_px": 165.564831,
-      "mark_px": 178.35,
-      "unrealized_pnl_usd": 190.8314,
-      "notional_usd": 2662.05
+      "mark_px": 180.64,
+      "unrealized_pnl_usd": 209.4092,
+      "notional_usd": 2509.27
     },
     "VVV": {
-      "qty": 79.97,
+      "qty": 77.05,
       "avg_entry_px": 29.104365000000005,
-      "mark_px": 33.399,
-      "unrealized_pnl_usd": 343.442,
-      "notional_usd": 2670.92
-    },
-    "BTC": {
-      "qty": -0.03598,
-      "avg_entry_px": 47131.92915,
-      "mark_px": 49359.0,
-      "unrealized_pnl_usd": -80.13,
-      "notional_usd": -1775.94
+      "mark_px": 32.567,
+      "unrealized_pnl_usd": 266.796,
+      "notional_usd": 2509.29
     },
     "DOGE": {
-      "qty": -36049.0,
+      "qty": -34527.0,
       "avg_entry_px": 0.04925960995,
-      "mark_px": 0.049129,
-      "unrealized_pnl_usd": 4.7084,
-      "notional_usd": -1771.05
+      "mark_px": 0.048452,
+      "unrealized_pnl_usd": 27.8843,
+      "notional_usd": -1672.9
     },
     "SUI": {
-      "qty": -3125.3,
+      "qty": -2955.8,
       "avg_entry_px": 0.5682347520000001,
-      "mark_px": 0.56854,
-      "unrealized_pnl_usd": -0.954,
-      "notional_usd": -1776.86
+      "mark_px": 0.56597,
+      "unrealized_pnl_usd": 6.6942,
+      "notional_usd": -1672.89
+    },
+    "AVAX": {
+      "qty": -292.36,
+      "avg_entry_px": 5.72214155,
+      "mark_px": 5.7221,
+      "unrealized_pnl_usd": 0.0121,
+      "notional_usd": -1672.91
     }
   },
   "last_regime": "RISK-ON (BTC > SMA20)",
