@@ -208,4 +208,29 @@ export type DeskPayload = {
     daysRemaining: number;
   };
   strategies: StrategyScorecard[];
+  news: BreakingNewsFeed;
+};
+
+export type NewsCategory = "hack" | "macro" | "whale";
+export type NewsSeverity = "critical" | "high" | "medium";
+
+export type BreakingNewsItem = {
+  id: string;
+  timestampUtc: string;
+  sourceHandle: string;
+  category: NewsCategory;
+  severity: NewsSeverity;
+  titleHu: string;
+  summaryHu: string;
+  rawText: string;
+  tickers: string[];
+  url: string | null;
+  volumeReactionNote: string;
+};
+
+export type BreakingNewsFeed = {
+  updatedAtUtc: string | null;
+  source: string;
+  live: boolean;
+  items: BreakingNewsItem[];
 };
