@@ -10,6 +10,7 @@ import type {
   HlTrade,
   NewsCategory,
   NewsSeverity,
+  PositionHealth,
   ScannerAlert,
   ScannerMover,
   StrategyScorecard,
@@ -95,6 +96,23 @@ type ScannerJson = {
       crypto?: number;
       stocks?: number;
     };
+  };
+  position_health?: {
+    checked_at_utc?: string;
+    status?: string;
+    open_positions?: number;
+    label?: string;
+    triggered?: string[];
+    positions?: Array<{
+      symbol?: string;
+      side?: string;
+      mark_px?: number | null;
+      adverse_1h_pct?: number | null;
+      unrealized_pnl_pct?: number | null;
+      vol_ratio?: number | null;
+      status?: string;
+      reasons?: string[];
+    }>;
   };
 };
 
@@ -545,6 +563,26 @@ async function buildPayload(): Promise<DeskPayload> {
     direction: alert.direction ?? null,
   }));
   const topVolRatio = topMovers.length > 0 ? Math.max(...topMovers.map((mover) => mover.volRatio)) : null;
+  const rawHealth = scanner.position_health;
+  const positionHealth: PositionHealth | null = rawHealth
+    ? {
+        checkedAtUtc: rawHealth.checked_at_utc ?? null,
+        status: rawHealth.status ?? "IDLE",
+        openPositions: rawHealth.open_positions ?? 0,
+        label: rawHealth.label ?? "Vészfék",
+        triggered: rawHealth.triggered ?? [],
+        positions: (rawHealth.positions ?? []).map((item) => ({
+          symbol: item.symbol ?? "—",
+          side: item.side ?? "—",
+          markPx: item.mark_px ?? null,
+          adverse1hPct: item.adverse_1h_pct ?? null,
+          unrealizedPnlPct: item.unrealized_pnl_pct ?? null,
+          volRatio: item.vol_ratio ?? null,
+          status: item.status ?? "UNKNOWN",
+          reasons: item.reasons ?? [],
+        })),
+      }
+    : null;
 
   const vmasterGross = vmasterPositions.reduce(
     (sum, pos) => sum + Math.abs(pos.marketValueUsd ?? 0),
@@ -630,6 +668,7 @@ async function buildPayload(): Promise<DeskPayload> {
       universeStocks,
       topVolRatio,
       alerts,
+      positionHealth,
       thresholds: {
         cryptoRatio: 2.2,
         cryptoAbsRetPct: 1.5,

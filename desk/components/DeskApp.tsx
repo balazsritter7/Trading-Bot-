@@ -20,7 +20,7 @@ import {
   pnlClass,
 } from "@/lib/format";
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
-import type { DeskPayload, HlPosition, VmasterPosition } from "@/lib/types";
+import type { DeskPayload, HlPosition, PositionHealth, VmasterPosition } from "@/lib/types";
 
 type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6H" | "1É" | "3É" | "5É";
@@ -345,6 +345,8 @@ function Overview({
           A Bitcoin {formatPct(data.regime.btcVsSma20Pct)}-kal van a 20 napos átlagához képest.
         </p>
         <MoversTable movers={data.scanner.top5} />
+        <h3 style={{ marginTop: 14 }}>Vészfék</h3>
+        <PositionHealthPanel health={data.scanner.positionHealth} />
       </section>
     </div>
   );
@@ -564,6 +566,8 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
         </div>
         <h3>Top mozgók</h3>
         <MoversTable movers={scanner.topMovers} />
+        <h3 style={{ marginTop: 14 }}>Vészfék · Flash-Crash Circuit Breaker</h3>
+        <PositionHealthPanel health={scanner.positionHealth} />
         <h3 style={{ marginTop: 14 }}>Riasztási napló</h3>
         {scanner.alerts.length === 0 ? (
           <div className="empty-panel">Most nincs aktív riasztás. A figyelő csak akkor jelez, ha egy eszköz volumene szokatlanul megugrik.</div>
@@ -830,6 +834,10 @@ function ScannerView({ data }: { data: DeskPayload }) {
         <MoversTable movers={scanner.top5} />
       </section>
       <section className="panel">
+        <h2>Vészfék · nyitott pozíciók védelme</h2>
+        <PositionHealthPanel health={scanner.positionHealth} />
+      </section>
+      <section className="panel">
         <h2>GitHub Actions ütemezés</h2>
         <div className="schedule">
           <Stat label="Hyperliquid" value={scanner.schedule.hyperliquid} />
@@ -837,6 +845,66 @@ function ScannerView({ data }: { data: DeskPayload }) {
           <Stat label="Scanner" value={scanner.schedule.scanner} />
         </div>
       </section>
+    </>
+  );
+}
+
+function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
+  if (!health) {
+    return (
+      <div className="empty-panel">
+        A vészfék még nem futott le ezen a scanner állapoton. Az első execute scan után itt látszik, hogy a nyitott Hyperliquid papírpozíciókat figyeli.
+      </div>
+    );
+  }
+  const tone = health.status === "CRITICAL" ? "neg" : health.status === "OK" || health.status === "IDLE" ? "pos" : "";
+  return (
+    <>
+      <div className="stats-bar">
+        <Stat label="Állapot" value={health.status} />
+        <Stat label="Figyelt pozíciók" value={String(health.openPositions)} />
+        <Stat label="Utolsó ellenőrzés" value={formatBudapest(health.checkedAtUtc)} />
+        <Stat label="Riasztott szimbólumok" value={health.triggered.length ? health.triggered.join(", ") : "nincs"} />
+      </div>
+      <p className={`hint ${tone}`.trim()}>
+        {health.status === "CRITICAL"
+          ? "A vészfék kritikus mozgást lát egy nyitott pozíción. Ez csak riasztás, megbízást nem küld."
+          : health.openPositions === 0
+            ? "Most nincs nyitott Hyperliquid papírpozíció, a vészfék készenlétben van."
+            : "A vészfék figyeli a nyitott Hyperliquid papírpozíciókat. 10%-os ellenirányú órás mozgásnál, vagy −15%-os veszteségnél erős volumennel jelez."}
+      </p>
+      {health.positions.length > 0 ? (
+        <div className="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Szimbólum</th>
+                <th>Oldal</th>
+                <th className="num">Mark</th>
+                <th className="num">Ellen 1ó</th>
+                <th className="num">Nyitott %</th>
+                <th className="num">Vol. arány</th>
+                <th>Állapot</th>
+              </tr>
+            </thead>
+            <tbody>
+              {health.positions.map((item) => (
+                <tr key={item.symbol}>
+                  <td>{item.symbol}</td>
+                  <td>{item.side}</td>
+                  <td className="num">{item.markPx !== null ? formatNumber(item.markPx, item.markPx < 1 ? 5 : 3) : "—"}</td>
+                  <td className="num">{item.adverse1hPct !== null ? formatPctPlain(item.adverse1hPct) : "—"}</td>
+                  <td className={`num ${item.unrealizedPnlPct !== null ? pnlClass(item.unrealizedPnlPct) : ""}`}>
+                    {item.unrealizedPnlPct !== null ? formatPct(item.unrealizedPnlPct) : "—"}
+                  </td>
+                  <td className="num">{item.volRatio !== null ? formatRatio(item.volRatio) : "—"}</td>
+                  <td>{item.status}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : null}
     </>
   );
 }

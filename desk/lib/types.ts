@@ -74,6 +74,26 @@ export type ScannerAlert = {
   direction: string | null;
 };
 
+export type PositionHealthItem = {
+  symbol: string;
+  side: string;
+  markPx: number | null;
+  adverse1hPct: number | null;
+  unrealizedPnlPct: number | null;
+  volRatio: number | null;
+  status: string;
+  reasons: string[];
+};
+
+export type PositionHealth = {
+  checkedAtUtc: string | null;
+  status: string;
+  openPositions: number;
+  label: string;
+  positions: PositionHealthItem[];
+  triggered: string[];
+};
+
 export type StrategyScorecard = {
   id: "vmaster" | "hyperliquid" | "scanner";
   name: string;
@@ -165,6 +185,7 @@ export type DeskPayload = {
     universeStocks: number | null;
     topVolRatio: number | null;
     alerts: ScannerAlert[];
+    positionHealth: PositionHealth | null;
     thresholds: {
       cryptoRatio: number;
       cryptoAbsRetPct: number;
