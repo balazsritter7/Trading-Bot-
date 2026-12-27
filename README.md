@@ -51,7 +51,7 @@ If paper or scanner state files change, each workflow commits them back with `[s
 
 ## Volume Spike Scanner + 4-Role AI Desk
 The scanner uses public Hyperliquid and Yahoo Finance data only. It needs no exchange API keys and spends no AI tokens. Every 15 minutes it:
-1. Scores 1h volume spikes on 20 Hyperliquid perps and 18 US stocks/ETFs.
+1. Scores 1h volume spikes on the top 100 Hyperliquid perps by 24h notional volume and 100 liquid US stocks/ETFs.
 2. Applies a 6-hour per-symbol cooldown stored in `scanner/state.json`.
 3. POSTs the top 3 new spikes to `VOLUME_WEBHOOK_URL`, signed with `VOLUME_WEBHOOK_SECRET`.
 4. Hands those alerts to the 4-role AI desk through the webhook.
