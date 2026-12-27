@@ -36,7 +36,7 @@ export function MacroChart({ points }: Props) {
         .map((point, index) => `${index === 0 ? "M" : "L"}${xAt(index).toFixed(1)},${yAt(point[series.key]).toFixed(1)}`)
         .join(" "),
     }));
-    const ticks = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].filter((tick) => tick % 10 === 0);
+    const ticks = [0, 20, 40, 60, 80, 100];
     const labelIdx = [0, Math.floor((points.length - 1) / 3), Math.floor(((points.length - 1) * 2) / 3), points.length - 1];
     return { pad, innerW, innerH, xAt, yAt, lines, ticks, labelIdx };
   }, [points]);
@@ -47,6 +47,7 @@ export function MacroChart({ points }: Props) {
 
   const activeIndex = hover ?? points.length - 1;
   const active = points[activeIndex];
+  const tooltipLeft = Math.min(72, Math.max(6, (chart.xAt(activeIndex) / width) * 100));
 
   return (
     <div className="macro-chart-wrap">
@@ -56,14 +57,6 @@ export function MacroChart({ points }: Props) {
             <i style={{ background: REGIME_META[series.regime].color }} />
             {REGIME_META[series.regime].label}
           </span>
-        ))}
-      </div>
-      <div className="macro-tooltip">
-        <strong>{formatBudapestDate(active.date)}</strong>
-        {SERIES.map((series) => (
-          <div key={series.key} style={{ color: REGIME_META[series.regime].color }}>
-            {REGIME_META[series.regime].label}: {formatNumber(active[series.key], 1)}%
-          </div>
         ))}
       </div>
       <div className="macro-chart-stage">
@@ -93,7 +86,7 @@ export function MacroChart({ points }: Props) {
             );
           })}
           {chart.lines.map((line) => (
-            <path key={line.key} d={line.d} fill="none" stroke={line.color} strokeWidth="2" />
+            <path key={line.key} d={line.d} fill="none" stroke={line.color} strokeWidth="1.8" />
           ))}
           {hover !== null ? (
             <line
@@ -101,7 +94,7 @@ export function MacroChart({ points }: Props) {
               x2={chart.xAt(hover)}
               y1={chart.pad.top}
               y2={height - chart.pad.bottom}
-              stroke="#8ea0b5"
+              stroke="rgba(255,255,255,0.2)"
               strokeDasharray="3 4"
             />
           ) : null}
@@ -117,6 +110,14 @@ export function MacroChart({ points }: Props) {
             </text>
           ))}
         </svg>
+        <div className="glass-tooltip" style={{ left: `${tooltipLeft}%`, top: 12 }}>
+          <strong>{formatBudapestDate(active.date)}</strong>
+          {SERIES.map((series) => (
+            <div key={series.key} style={{ color: REGIME_META[series.regime].color }}>
+              {REGIME_META[series.regime].label}: {formatNumber(active[series.key], 1)}%
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

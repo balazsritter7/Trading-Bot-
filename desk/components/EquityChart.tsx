@@ -31,7 +31,7 @@ export function EquityChart({ points, liveEquity }: Props) {
     const line = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
     const area = `${line} L${coords[coords.length - 1].x.toFixed(1)},${(height - pad.bottom).toFixed(1)} L${coords[0].x.toFixed(1)},${(height - pad.bottom).toFixed(1)} Z`;
     const ticks = [min, min + span / 2, max];
-    return { coords, line, area, ticks, min, span, innerH, pad };
+    return { coords, line, area, ticks, min, span, innerH, pad, innerW };
   }, [points]);
 
   if (!chart) {
@@ -39,67 +39,88 @@ export function EquityChart({ points, liveEquity }: Props) {
   }
 
   const active = hover !== null ? chart.coords[hover] : chart.coords[chart.coords.length - 1];
+  const tooltipLeft = Math.min(78, Math.max(8, (active.x / width) * 100));
 
   return (
     <div className="chart-wrap">
       <div className="chart-meta">
         <div>
-          <span className="muted">Aktuális pont</span>
+          <span className="micro">{hover !== null ? "Kijelölt pont" : "Aktuális pont"}</span>
           <strong>{formatUsd(active.point.equityUsd)}</strong>
         </div>
         <div>
-          <span className="muted">Élő egyenleg</span>
+          <span className="micro">Élő egyenleg</span>
           <strong>{formatUsd(liveEquity)}</strong>
         </div>
         <div>
-          <span className="muted">Időpont</span>
+          <span className="micro">Időpont</span>
           <strong>{formatBudapestShort(active.point.timestampUtc)}</strong>
         </div>
       </div>
-      <svg
-        viewBox={`0 0 ${width} ${height}`}
-        className="equity-chart"
-        role="img"
-        aria-label="Hyperliquid paper egyenleggörbe"
-        onMouseLeave={() => setHover(null)}
-      >
-        {chart.ticks.map((tick) => {
-          const y = chart.pad.top + (1 - (tick - chart.min) / chart.span) * chart.innerH;
-          return (
-            <g key={tick}>
-              <line x1={chart.pad.left} x2={width - chart.pad.right} y1={y} y2={y} className="chart-grid" />
-              <text x={chart.pad.left - 8} y={y + 4} textAnchor="end" className="chart-label">
-                {new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 0, useGrouping: "always" }).format(Math.round(tick))}
-              </text>
-            </g>
-          );
-        })}
-        <path d={chart.area} className="chart-area" />
-        <path d={chart.line} className="chart-line" />
-        {chart.coords.map((coord, index) => (
-          <circle
-            key={coord.point.timestampUtc + index}
-            cx={coord.x}
-            cy={coord.y}
-            r={hover === index ? 5 : 3.5}
-            className="chart-dot"
-            onMouseEnter={() => setHover(index)}
-          />
-        ))}
-        {chart.coords.map((coord, index) =>
-          index === 0 || index === chart.coords.length - 1 || index === hover ? (
+      <div className="chart-stage">
+        <svg
+          viewBox={`0 0 ${width} ${height}`}
+          className="equity-chart"
+          role="img"
+          aria-label="Hyperliquid paper egyenleggörbe"
+          onMouseLeave={() => setHover(null)}
+          onMouseMove={(event) => {
+            const rect = event.currentTarget.getBoundingClientRect();
+            const x = ((event.clientX - rect.left) / rect.width) * width;
+            const ratio = (x - chart.pad.left) / chart.innerW;
+            const index = Math.round(Math.min(1, Math.max(0, ratio)) * (points.length - 1));
+            setHover(index);
+          }}
+        >
+          <defs>
+            <linearGradient id="equityFill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stopColor="rgba(52,211,153,0.28)" />
+              <stop offset="100%" stopColor="rgba(52,211,153,0.02)" />
+            </linearGradient>
+          </defs>
+          {chart.ticks.map((tick) => {
+            const y = chart.pad.top + (1 - (tick - chart.min) / chart.span) * chart.innerH;
+            return (
+              <g key={tick}>
+                <line x1={chart.pad.left} x2={width - chart.pad.right} y1={y} y2={y} className="chart-grid" />
+                <text x={chart.pad.left - 8} y={y + 4} textAnchor="end" className="chart-label">
+                  {new Intl.NumberFormat("hu-HU", { maximumFractionDigits: 0, useGrouping: "always" }).format(Math.round(tick))}
+                </text>
+              </g>
+            );
+          })}
+          <path d={chart.area} className="chart-area" />
+          <path d={chart.line} className="chart-line" />
+          <circle cx={active.x} cy={active.y} r={4} className="chart-dot" />
+          {hover !== null ? (
+            <line
+              x1={active.x}
+              x2={active.x}
+              y1={chart.pad.top}
+              y2={height - chart.pad.bottom}
+              stroke="rgba(255,255,255,0.18)"
+              strokeDasharray="3 4"
+            />
+          ) : null}
+          {[0, chart.coords.length - 1].map((index) => (
             <text
               key={`label-${index}`}
-              x={coord.x}
+              x={chart.coords[index].x}
               y={height - 10}
-              textAnchor={index === 0 ? "start" : index === chart.coords.length - 1 ? "end" : "middle"}
+              textAnchor={index === 0 ? "start" : "end"}
               className="chart-label"
             >
-              {formatBudapestShort(coord.point.timestampUtc)}
+              {formatBudapestShort(chart.coords[index].point.timestampUtc)}
             </text>
-          ) : null,
-        )}
-      </svg>
+          ))}
+        </svg>
+        {hover !== null ? (
+          <div className="glass-tooltip" style={{ left: `${tooltipLeft}%`, top: 12 }}>
+            <strong>{formatUsd(active.point.equityUsd)}</strong>
+            <div>{formatBudapestShort(active.point.timestampUtc)}</div>
+          </div>
+        ) : null}
+      </div>
     </div>
   );
 }
