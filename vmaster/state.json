@@ -29,9 +29,34 @@
       "equity": 100106.7
     },
     {
-      "date": "2026-12-26",
-      "equity": 10000.0
+      "date": "2026-12-27",
+      "equity": 99998.0
     }
   ],
+  "broker_snapshot": {
+    "source": "alpaca_paper",
+    "status": "ACTIVE",
+    "reconciled_at_utc": "2026-12-27T23:31:00Z",
+    "equity_usd": 99998.0,
+    "last_equity_usd": 99998.0,
+    "cash_usd": 499.04,
+    "buying_power_usd": 100497.04,
+    "positions": [
+      {
+        "symbol": "BIL",
+        "qty": 682,
+        "market_value_usd": 62280.24,
+        "unrealized_pnl_usd": 27.28,
+        "side": "Long"
+      },
+      {
+        "symbol": "UUP",
+        "qty": 1254,
+        "market_value_usd": 37218.72,
+        "unrealized_pnl_usd": -29.0,
+        "side": "Long"
+      }
+    ]
+  },
   "errors": 0
 }

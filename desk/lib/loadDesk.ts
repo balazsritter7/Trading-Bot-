@@ -3,7 +3,12 @@ import path from "node:path";
 import { num, parseCsv } from "./csv";
 import { daysUntilBudapest } from "./format";
 import { reconstructLedger } from "./hlLedger";
-import { detectEquityBreaks, reconstructFilledPositions } from "./vmasterReconcile";
+import {
+  detectEquityBreaks,
+  evaluateBrokerSnapshot,
+  reconstructFilledPositions,
+  type BrokerSnapshot,
+} from "./vmasterReconcile";
 import breakingNewsFallback from "./breakingNewsFallback.json";
 import type {
   BreakingNewsFeed,
@@ -17,6 +22,8 @@ import type {
   PositionHealth,
   ScannerAlert,
   ScannerMover,
+  ScannerPaperFill,
+  ScannerPaperPosition,
   ScannerSpike,
   StrategyScorecard,
   VmasterOrder,
@@ -143,9 +150,39 @@ type PaperPortfolioJson = {
   equity_usd?: number;
   cash_usd?: number;
   starting_equity_usd?: number;
-  open_positions?: unknown[];
+  open_positions?: Array<{
+    symbol?: string;
+    side?: string;
+    qty?: number;
+    entry?: number;
+    stop?: number;
+    target?: number;
+    opened_at_utc?: string;
+    asset_class?: string;
+    mark_px?: number;
+    current_px?: number;
+  }>;
   pending_signals?: unknown[];
-  closed_trades?: unknown[];
+  closed_trades?: Array<{
+    symbol?: string;
+    side?: string;
+    qty?: number;
+    entry?: number;
+    exit?: number;
+    opened_at_utc?: string;
+    closed_at_utc?: string;
+    reason?: string;
+  }>;
+  events?: Array<{
+    type?: string;
+    symbol?: string;
+    fill_px?: number;
+    timestamp_utc?: string;
+    opened_at_utc?: string;
+    queued_at_utc?: string;
+    side?: string;
+    qty?: number;
+  }>;
   updated_at_utc?: string;
   paper_trading_only?: boolean;
 };
@@ -155,6 +192,7 @@ type VmasterStateJson = {
     date?: string;
     equity?: number;
   }>;
+  broker_snapshot?: BrokerSnapshot;
   macro_regime?: {
     dominant_label?: string;
   };
@@ -518,12 +556,60 @@ async function buildPayload(): Promise<DeskPayload> {
     }));
   const vmasterStart = vmasterHistory[0]?.equity ?? null;
   const equityBreaks = detectEquityBreaks(vmasterHistory);
+  const snapshotEval = evaluateBrokerSnapshot(vmasterState.broker_snapshot);
+  let snapshotReconciled = false;
   if (!vmasterLive) {
-    vmasterEquity = null;
-    vmasterStatus = "Egyeztetés szükséges";
-    warnings.push("A V-Master számla egyeztetésre vár. A 100 000 → 10 000 töréspont nincs igazolva, ezért nem számítjuk bele az eredménybe.");
-    vmasterNote =
-      "Egyeztetés szükséges. A naplóból becsült BIL/UUP érték nem igazolt pozíció, és nem kerül az összesített kitettségbe.";
+    if (snapshotEval.ok && equityBreaks.length === 0 && snapshotEval.equityUsd !== null) {
+      snapshotReconciled = true;
+      vmasterEquity = snapshotEval.equityUsd;
+      vmasterCash = snapshotEval.cashUsd;
+      vmasterBp = snapshotEval.buyingPowerUsd;
+      vmasterLast = snapshotEval.lastEquityUsd;
+      vmasterStatus = "Egyeztetve (Alpaca)";
+      vmasterPositions = (vmasterState.broker_snapshot?.positions ?? []).flatMap((pos) => {
+        const symbol = String(pos.symbol ?? "").trim();
+        const qty = Number(pos.qty);
+        const marketValue = Number(pos.market_value_usd);
+        const unrealized = Number(pos.unrealized_pnl_usd);
+        if (!symbol || !Number.isFinite(qty) || !Number.isFinite(marketValue) || !Number.isFinite(unrealized)) {
+          return [];
+        }
+        const livePx = qty !== 0 ? marketValue / qty : null;
+        const cost = marketValue - unrealized;
+        const avgEntryPx = qty !== 0 ? cost / qty : null;
+        const unrealizedPnlPct = Math.abs(cost) > 0 ? (unrealized / Math.abs(cost)) * 100 : null;
+        return [
+          {
+            symbol,
+            qty,
+            avgEntryPx,
+            livePx,
+            marketValueUsd: marketValue,
+            unrealizedPnlUsd: unrealized,
+            unrealizedPnlPct,
+            side: pos.side === "Short" ? "Short" : "Long",
+          },
+        ];
+      });
+      const stamp = snapshotEval.reconciledAtUtc ?? "ismeretlen időpont";
+      vmasterNote = `Egyeztetve (Alpaca). Mentett Alpaca Paper pillanatkép: ${stamp}. A webalkalmazás nem tárol Alpaca kulcsot.`;
+    } else {
+      vmasterEquity = null;
+      vmasterCash = null;
+      vmasterBp = null;
+      vmasterLast = null;
+      vmasterPositions = [];
+      vmasterStatus = "Egyeztetés szükséges";
+      if (equityBreaks.length > 0) {
+        warnings.push("A V-Master számla egyeztetésre vár. Az egyenlegtörténetben igazolatlan töréspont van, ezért nem számítjuk bele az eredménybe.");
+      } else if (!snapshotEval.ok) {
+        warnings.push("A V-Master számla egyeztetésre vár. A mentett Alpaca pillanatkép hiányzik vagy nem egyezik a készpénz és a pozíciók összegével.");
+      } else {
+        warnings.push("A V-Master számla egyeztetésre vár.");
+      }
+      vmasterNote =
+        "Egyeztetés szükséges. A naplóból becsült BIL/UUP érték nem igazolt pozíció, és nem kerül az összesített kitettségbe.";
+    }
   } else if (equityBreaks.length > 0) {
     warnings.push("A V-Master egyenlegtörténetben bizonytalan töréspont van, ezt nem számoljuk bele a hozamba.");
   }
@@ -538,7 +624,7 @@ async function buildPayload(): Promise<DeskPayload> {
       regime: "",
     };
   });
-  if (vmasterLive && vmasterEquity !== null && (vmasterCurve.length === 0 || Math.abs(vmasterCurve[vmasterCurve.length - 1].equityUsd - vmasterEquity) > 0.5)) {
+  if ((vmasterLive || snapshotReconciled) && vmasterEquity !== null && (vmasterCurve.length === 0 || Math.abs(vmasterCurve[vmasterCurve.length - 1].equityUsd - vmasterEquity) > 0.5)) {
     const start = vmasterStart ?? vmasterEquity;
     const peak = Math.max(vmasterEquity, ...vmasterCurve.map((point) => point.equityUsd), start);
     vmasterCurve.push({
@@ -554,7 +640,7 @@ async function buildPayload(): Promise<DeskPayload> {
     vmasterCurve.length > 0 && vmasterEquity !== null
       ? Math.min(...vmasterCurve.map((point) => point.drawdownPct), vmasterPeak > 0 ? ((vmasterEquity - vmasterPeak) / vmasterPeak) * 100 : 0)
       : null;
-  const vmasterEquityKnown = Boolean(vmasterLive && vmasterEquity !== null && equityBreaks.length === 0);
+  const vmasterEquityKnown = Boolean((vmasterLive || snapshotReconciled) && vmasterEquity !== null && equityBreaks.length === 0);
   const vmasterNetPnl = vmasterEquityKnown && vmasterStart !== null && vmasterEquity !== null ? vmasterEquity - vmasterStart : null;
   const vmasterNetPnlPct = vmasterStart && vmasterStart !== 0 && vmasterNetPnl !== null ? (vmasterNetPnl / vmasterStart) * 100 : null;
   const vmasterMaxDdSafe = vmasterEquityKnown ? vmasterMaxDd : null;
@@ -765,7 +851,7 @@ async function buildPayload(): Promise<DeskPayload> {
       winRatePct: null,
       tradeCount: journal.length,
       equityCurve: vmasterCurve,
-      equitySource: vmasterLive ? "Élő Alpaca Paper" : "Egyeztetés szükséges",
+      equitySource: vmasterLive ? "Élő Alpaca Paper" : snapshotReconciled ? "Alpaca pillanatkép" : "Egyeztetés szükséges",
       reconciliationStatus: vmasterEquityKnown ? "Egyeztetve" : "Egyeztetés szükséges",
       breakpointNote: equityBreaks.length > 0 ? "Bizonytalan számlatöréspont, a hozamból kihagyva." : null,
     },
@@ -799,6 +885,8 @@ async function buildPayload(): Promise<DeskPayload> {
         scanner: "*/15 perc",
       },
       paper: paperSummary(paperBook),
+      paperPositions: paperPositions(paperBook),
+      paperFills: paperFills(paperBook),
     },
     totals: {
       openPositions: positions.length + vmasterPositions.length,
@@ -840,6 +928,78 @@ async function buildPayload(): Promise<DeskPayload> {
     }),
     news: normalizeNews(breakingNews ?? (breakingNewsFallback as BreakingNewsJson), Boolean(breakingNews)),
   };
+}
+
+function paperPositions(book: PaperPortfolioJson | null): ScannerPaperPosition[] {
+  if (!book || book.paper_trading_only === false) return [];
+  return (book.open_positions ?? []).flatMap((pos) => {
+    const symbol = String(pos.symbol ?? "").trim();
+    const qty = Number(pos.qty);
+    const entry = Number(pos.entry);
+    if (!symbol || !Number.isFinite(qty) || qty === 0) return [];
+    const side: "Long" | "Short" = String(pos.side ?? "").toUpperCase() === "SHORT" ? "Short" : "Long";
+    const current = Number.isFinite(pos.current_px) ? Number(pos.current_px) : Number.isFinite(pos.mark_px) ? Number(pos.mark_px) : null;
+    const entryPx = Number.isFinite(entry) ? entry : null;
+    const signedQty = side === "Short" ? -Math.abs(qty) : Math.abs(qty);
+    const unrealized = entryPx !== null && current !== null ? signedQty * (current - entryPx) : null;
+    const cost = entryPx !== null ? Math.abs(qty * entryPx) : null;
+    return [
+      {
+        symbol,
+        side,
+        qty: Math.abs(qty),
+        entryPx,
+        currentPx: current,
+        stopPx: Number.isFinite(pos.stop) ? Number(pos.stop) : null,
+        targetPx: Number.isFinite(pos.target) ? Number(pos.target) : null,
+        openedAtUtc: pos.opened_at_utc ?? null,
+        marketValueUsd: current !== null ? Math.abs(qty) * current : null,
+        unrealizedPnlUsd: unrealized,
+        unrealizedPnlPct: unrealized !== null && cost && cost > 0 ? (unrealized / cost) * 100 : null,
+        assetClass: pos.asset_class ?? null,
+      },
+    ];
+  });
+}
+
+function paperFills(book: PaperPortfolioJson | null): ScannerPaperFill[] {
+  if (!book || book.paper_trading_only === false) return [];
+  const fills: ScannerPaperFill[] = [];
+  for (const pos of book.open_positions ?? []) {
+    if (!pos.symbol || !Number.isFinite(pos.entry) || !Number.isFinite(pos.qty)) continue;
+    fills.push({
+      symbol: String(pos.symbol),
+      timestampUtc: pos.opened_at_utc ?? null,
+      side: String(pos.side ?? "").toUpperCase() === "SHORT" ? "SELL" : "BUY",
+      qty: Math.abs(Number(pos.qty)),
+      price: Number(pos.entry),
+      reason: "OPEN",
+    });
+  }
+  for (const trade of book.closed_trades ?? []) {
+    if (!trade.symbol) continue;
+    if (Number.isFinite(trade.entry)) {
+      fills.push({
+        symbol: String(trade.symbol),
+        timestampUtc: trade.opened_at_utc ?? null,
+        side: String(trade.side ?? "").toUpperCase() === "SHORT" ? "SELL" : "BUY",
+        qty: Number.isFinite(trade.qty) ? Math.abs(Number(trade.qty)) : 0,
+        price: Number(trade.entry),
+        reason: "OPEN",
+      });
+    }
+    if (Number.isFinite(trade.exit)) {
+      fills.push({
+        symbol: String(trade.symbol),
+        timestampUtc: trade.closed_at_utc ?? null,
+        side: String(trade.side ?? "").toUpperCase() === "SHORT" ? "BUY" : "SELL",
+        qty: Number.isFinite(trade.qty) ? Math.abs(Number(trade.qty)) : 0,
+        price: Number(trade.exit),
+        reason: trade.reason ?? "CLOSE",
+      });
+    }
+  }
+  return fills.sort((a, b) => String(a.timestampUtc ?? "").localeCompare(String(b.timestampUtc ?? "")));
 }
 
 function paperSummary(book: PaperPortfolioJson | null): DeskPayload["scanner"]["paper"] {

@@ -59,6 +59,30 @@ export type VmasterPosition = {
   side: string;
 };
 
+export type ScannerPaperPosition = {
+  symbol: string;
+  side: Side;
+  qty: number;
+  entryPx: number | null;
+  currentPx: number | null;
+  stopPx: number | null;
+  targetPx: number | null;
+  openedAtUtc: string | null;
+  marketValueUsd: number | null;
+  unrealizedPnlUsd: number | null;
+  unrealizedPnlPct: number | null;
+  assetClass: string | null;
+};
+
+export type ScannerPaperFill = {
+  symbol: string;
+  timestampUtc: string | null;
+  side: string;
+  qty: number;
+  price: number;
+  reason: string;
+};
+
 export type ScannerMover = {
   symbol: string;
   assetClass: string;
@@ -252,6 +276,8 @@ export type DeskPayload = {
       closedTrades: number;
       updatedAtUtc: string | null;
     };
+    paperPositions: ScannerPaperPosition[];
+    paperFills: ScannerPaperFill[];
   };
   totals: {
     openPositions: number;

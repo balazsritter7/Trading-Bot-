@@ -338,6 +338,82 @@ def save_state(state: dict) -> None:
     STATE_PATH.write_text(json.dumps(state, indent=2))
 
 
+def _finite_number(value) -> Optional[float]:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if math.isfinite(number) else None
+
+
+def build_broker_snapshot(acct: dict, positions: List[dict], now: Optional[datetime] = None) -> dict:
+    """Build a desk-readable Alpaca paper snapshot from a live account reading."""
+    now = now or datetime.now(timezone.utc)
+    equity = _finite_number(acct.get("equity"))
+    cash = _finite_number(acct.get("cash"))
+    last_equity = _finite_number(acct.get("last_equity"))
+    buying_power = _finite_number(acct.get("buying_power"))
+    if buying_power is None:
+        buying_power = _finite_number(acct.get("regt_buying_power"))
+    if equity is None or cash is None or buying_power is None:
+        raise RuntimeError("Alpaca paper account reading is incomplete; refusing to write a fallback snapshot.")
+    rows = []
+    for pos in positions:
+        qty = _finite_number(pos.get("qty"))
+        market_value = _finite_number(pos.get("market_value"))
+        unrealized = _finite_number(pos.get("unrealized_pl"))
+        symbol = str(pos.get("symbol") or "").strip()
+        if not symbol or qty is None or market_value is None or unrealized is None:
+            raise RuntimeError(f"Alpaca paper position reading is incomplete for {symbol or 'unknown'}.")
+        side_raw = str(pos.get("side") or ("short" if qty < 0 else "long")).lower()
+        rows.append(
+            {
+                "symbol": symbol,
+                "qty": abs(qty),
+                "market_value_usd": market_value,
+                "unrealized_pnl_usd": unrealized,
+                "side": "Short" if side_raw == "short" or qty < 0 else "Long",
+            }
+        )
+    return {
+        "source": "alpaca_paper",
+        "status": str(acct.get("status") or "ACTIVE"),
+        "reconciled_at_utc": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "equity_usd": equity,
+        "last_equity_usd": last_equity if last_equity is not None else equity,
+        "cash_usd": cash,
+        "buying_power_usd": buying_power,
+        "positions": rows,
+    }
+
+
+def append_live_equity(state: dict, equity: Optional[float], now: Optional[datetime] = None) -> None:
+    """Record a live Alpaca equity. Never invent a 10000 fallback when the broker is unreachable."""
+    live = _finite_number(equity)
+    if live is None:
+        return
+    now = now or datetime.now(timezone.utc)
+    date = now.astimezone(timezone.utc).strftime("%Y-%m-%d")
+    history = state.setdefault("equity_history", [])
+    if history and str(history[-1].get("date") or "") == date:
+        history[-1]["equity"] = live
+        return
+    history.append({"date": date, "equity": live})
+
+
+def persist_live_broker_snapshot(
+    state: dict,
+    acct: dict,
+    positions: List[dict],
+    now: Optional[datetime] = None,
+) -> dict:
+    """Write the live paper snapshot and equity. Call only after a successful Alpaca read."""
+    snapshot = build_broker_snapshot(acct, positions, now=now)
+    state["broker_snapshot"] = snapshot
+    append_live_equity(state, snapshot["equity_usd"], now=now)
+    return snapshot
+
+
 def persist_macro_snapshot(macro4: dict, overlay: dict) -> None:
     """Write path only. View modes must not call this."""
     state = load_state()
@@ -643,6 +719,11 @@ def run_rebalance(execute: bool = False) -> None:
     pos_raw = client.positions()
     cur_vals = {norm_sym(p["symbol"]): float(p["market_value"]) for p in pos_raw}
     open_orders = client.open_orders()
+    if execute:
+        # Live paper execution only. Dry-run stays read-only, and a failed Alpaca
+        # read never reaches this point, so equity_history cannot get a 10000 fallback.
+        persist_live_broker_snapshot(state, acct, pos_raw)
+        save_state(state)
 
     bars = fetch_daily_bars(ALL_ETFS + ALPACA_CRYPTO)
     macro = fetch_macro_dashboard()
@@ -756,7 +837,7 @@ def run_rebalance(execute: bool = False) -> None:
         state["tranches"] = info["tranches"]
         state["last_rebal_week"] = info["iso_week"]
         state["crypto_positions"] = info["crypto_positions"]
-        state.setdefault("equity_history", []).append({"date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "equity": equity})
+        append_live_equity(state, equity)
         state["macro_regime"] = snapshot_for_state(macro4)
         state["macro_overlay"] = overlay
         save_state(state)

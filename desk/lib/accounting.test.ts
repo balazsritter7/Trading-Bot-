@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url";
 import test from "node:test";
 import { equityIdentity, reconstructLedger, type LedgerFill } from "./hlLedger.ts";
 import { decisionRiskOff, ewmaZ, MODEL_VERSION } from "./macroMath.ts";
-import { detectEquityBreaks, reconstructFilledPositions, reconcileAccount } from "./vmasterReconcile.ts";
+import { currentEntryFill, parseCandleSnapshot, tradingViewSymbol } from "./positionEntry.ts";
+import { detectEquityBreaks, evaluateBrokerSnapshot, reconstructFilledPositions, reconcileAccount } from "./vmasterReconcile.ts";
 import { PAPER_START, PAPER_TARGET, targetDaysBetween } from "./goLive.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -91,6 +92,93 @@ test("missing broker data needs reconciliation", () => {
   const result = reconcileAccount({ brokerEquity: null, cash: null, positionsValue: null });
   assert.equal(result.equityUsd, null);
   assert.equal(result.status, "Egyeztetés szükséges");
+});
+
+test("verified broker snapshot reconciles cash plus positions", () => {
+  const state = JSON.parse(readFileSync(join(root, "vmaster/state.json"), "utf8"));
+  const breaks = detectEquityBreaks(state.equity_history);
+  const result = evaluateBrokerSnapshot(state.broker_snapshot);
+  assert.equal(breaks.length, 0);
+  assert.equal(result.ok, true);
+  assert.equal(result.equityUsd, 99998);
+  assert.equal(result.cashUsd, 499.04);
+  assert.equal(Math.abs((result.cashUsd ?? 0) + (result.positionsValue ?? 0) - 99998) < 0.001, true);
+});
+
+test("invalid broker snapshot stays unreconciled", () => {
+  const missing = evaluateBrokerSnapshot(null);
+  assert.equal(missing.ok, false);
+  assert.equal(missing.equityUsd, null);
+  const mismatch = evaluateBrokerSnapshot({
+    source: "alpaca_paper",
+    equity_usd: 99998,
+    cash_usd: 499.04,
+    buying_power_usd: 100497.04,
+    last_equity_usd: 99998,
+    reconciled_at_utc: "2026-12-27T23:31:00Z",
+    positions: [{ symbol: "BIL", qty: 682, market_value_usd: 1000, unrealized_pnl_usd: 0, side: "Long" }],
+  });
+  assert.equal(mismatch.ok, false);
+  assert.equal(mismatch.equityUsd, null);
+  assert.equal(mismatch.status, "Egyeztetés szükséges");
+});
+
+test("hyperliquid entry fill is the open that started the current position", () => {
+  const entry = currentEntryFill(
+    [
+      {
+        timestampUtc: "2026-12-23T00:28:47Z",
+        rebalanceDateUtc: "2026-12-22",
+        coin: "SUI",
+        side: "SELL",
+        qty: 10,
+        fillPx: 1,
+        midPx: 1,
+        spreadBps: 0,
+        slippageBps: 0,
+        notionalUsd: 10,
+        feeUsd: 0,
+        realizedPnlUsd: 0,
+        reason: "OPEN",
+      },
+      {
+        timestampUtc: "2026-12-24T00:26:36Z",
+        rebalanceDateUtc: "2026-12-23",
+        coin: "SUI",
+        side: "BUY",
+        qty: 10,
+        fillPx: 1.1,
+        midPx: 1.1,
+        spreadBps: 0,
+        slippageBps: 0,
+        notionalUsd: 11,
+        feeUsd: 0,
+        realizedPnlUsd: -1,
+        reason: "CLOSE_ROTATION",
+      },
+      {
+        timestampUtc: "2026-12-26T17:08:42Z",
+        rebalanceDateUtc: "2026-12-25",
+        coin: "SUI",
+        side: "SELL",
+        qty: 8,
+        fillPx: 0.9,
+        midPx: 0.9,
+        spreadBps: 0,
+        slippageBps: 0,
+        notionalUsd: 7.2,
+        feeUsd: 0,
+        realizedPnlUsd: 0,
+        reason: "OPEN",
+      },
+    ],
+    "SUI",
+  );
+  assert.equal(entry?.timestampUtc, "2026-12-26T17:08:42Z");
+  assert.equal(entry?.fillPx, 0.9);
+  assert.equal(tradingViewSymbol("BIL", "stock"), "BIL");
+  assert.equal(parseCandleSnapshot([{ t: 1, o: 1, h: 2, l: 0.5, c: 1.5 }]).length, 1);
+  assert.equal(parseCandleSnapshot({ bad: true }).length, 0);
 });
 
 test("target window is 182 calendar days to 22 June 2027", () => {

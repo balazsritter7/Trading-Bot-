@@ -33,6 +33,85 @@ export function detectEquityBreaks(
   return breaks;
 }
 
+export type BrokerSnapshotPosition = {
+  symbol?: string;
+  qty?: number;
+  market_value_usd?: number;
+  unrealized_pnl_usd?: number;
+  side?: string;
+};
+
+export type BrokerSnapshot = {
+  source?: string;
+  status?: string;
+  reconciled_at_utc?: string;
+  equity_usd?: number;
+  last_equity_usd?: number;
+  cash_usd?: number;
+  buying_power_usd?: number;
+  positions?: BrokerSnapshotPosition[];
+};
+
+function finiteNumber(value: unknown): number | null {
+  const n = typeof value === "number" ? value : Number(value);
+  return Number.isFinite(n) ? n : null;
+}
+
+export function snapshotPositionsValue(positions: BrokerSnapshotPosition[] | undefined): number | null {
+  if (!Array.isArray(positions)) return null;
+  let total = 0;
+  for (const pos of positions) {
+    const value = finiteNumber(pos.market_value_usd);
+    if (value === null) return null;
+    total += value;
+  }
+  return total;
+}
+
+export function evaluateBrokerSnapshot(snapshot: BrokerSnapshot | null | undefined): {
+  ok: boolean;
+  status: string;
+  equityUsd: number | null;
+  cashUsd: number | null;
+  buyingPowerUsd: number | null;
+  lastEquityUsd: number | null;
+  reconciledAtUtc: string | null;
+  positionsValue: number | null;
+} {
+  if (!snapshot || snapshot.source !== "alpaca_paper") {
+    return {
+      ok: false,
+      status: "Egyeztetés szükséges",
+      equityUsd: null,
+      cashUsd: null,
+      buyingPowerUsd: null,
+      lastEquityUsd: null,
+      reconciledAtUtc: null,
+      positionsValue: null,
+    };
+  }
+  const equityUsd = finiteNumber(snapshot.equity_usd);
+  const cashUsd = finiteNumber(snapshot.cash_usd);
+  const buyingPowerUsd = finiteNumber(snapshot.buying_power_usd);
+  const lastEquityUsd = finiteNumber(snapshot.last_equity_usd);
+  const positionsValue = snapshotPositionsValue(snapshot.positions);
+  const reconciled = reconcileAccount({
+    brokerEquity: equityUsd,
+    cash: cashUsd,
+    positionsValue,
+  });
+  return {
+    ok: reconciled.ok,
+    status: reconciled.status,
+    equityUsd: reconciled.equityUsd,
+    cashUsd: reconciled.ok ? cashUsd : null,
+    buyingPowerUsd: reconciled.ok ? buyingPowerUsd : null,
+    lastEquityUsd: reconciled.ok ? lastEquityUsd : null,
+    reconciledAtUtc: reconciled.ok ? snapshot.reconciled_at_utc ?? null : null,
+    positionsValue,
+  };
+}
+
 export function reconcileAccount(input: {
   brokerEquity: number | null;
   cash: number | null;
