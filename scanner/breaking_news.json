@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-27T18:48:39.380Z",
+  "updated_at": "2026-12-27T23:48:00Z",
   "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
   "items": [
+    {
+      "id": "2137334413369422279",
+      "timestamp_utc": "2026-12-27T23:48:00Z",
+      "source_handle": "@FinMarketAlive",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Izrael légicsapásokat mért Bejrút Dahiyeh negyedére, drónok köröznek a főváros felett",
+      "summary_hu": "Geopolitikai eszkaláció: egy nappal a Hezbollah katonai vezetőjének (Abu Issa) megölése után Izrael legalább 3 légicsapást hajtott végre Bejrút déli elővárosában, újabb támadáshullám indult; Irán korábban figyelmeztetett. Kockázatkerülő hangulat a kriptóban (BTC ~49,2k, emelkedő forgalom); hétfőn olaj és kockázati eszközök figyelendők.",
+      "raw_text": "ISRAELI DRONES ARE REPORTEDLY CIRCLING OVER BEIRUT AS ISRAEL STEPS UP ITS ATTACKS ON HEZBOLLAH. This is happening just a day after Israel killed Hezbollah's military chief, Abu Issa, in a strike south of the capital. Israeli jets have since launched another wave | ISRAEL HAS REPORTEDLY CARRIED OUT 3 AIRSTRIKES on Beirut's Dahiyeh suburb, possibly targeting an individual for assassination. (also https://x.com/i/status/2137333402772840453)",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "OIL"
+      ],
+      "url": "https://x.com/i/status/2137334413369422279",
+      "volume_reaction_note": "Hyperliquid (~23:48 UTC): BTC $49,226 (1h -0.67%), 1h forgalom ~$222.1M vs 24h órás átlag ~$87.6M; ETH $1,575 (1h -0.71%), ~$62.8M vs ~$21.5M; SOL 1h forgalom ~$16.5M vs ~$4.1M. Risk-off reakció: BTC 20:00 UTC óta ~50,2k-ról ~49,2k-ra esett, forgalom 2,5-4x az átlag felett."
+    },
     {
       "id": "2137256720963616807",
       "timestamp_utc": "2026-12-27T18:38:00Z",
