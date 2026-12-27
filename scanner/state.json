@@ -2,7 +2,7 @@
   "alerts": {},
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 4.873,
+    "btc_vs_sma20_pct": 4.82,
     "crypto_evaluated": 20,
     "errors": [],
     "sent": [],
@@ -11,37 +11,37 @@
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.864,
-        "symbol": "UNI",
-        "vol_ratio": 4.053
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.544,
-        "symbol": "SUI",
-        "vol_ratio": 3.501
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.002,
+        "bar_return_pct": 0.165,
         "symbol": "LTC",
-        "vol_ratio": 1.544
+        "vol_ratio": 4.376
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.017,
-        "symbol": "BNB",
-        "vol_ratio": 1.319
+        "bar_return_pct": 0.248,
+        "symbol": "AVAX",
+        "vol_ratio": 3.254
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.036,
+        "bar_return_pct": 0.083,
+        "symbol": "HYPE",
+        "vol_ratio": 2.158
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.647,
         "symbol": "NEAR",
-        "vol_ratio": 1.165
+        "vol_ratio": 1.422
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.039,
+        "symbol": "ARB",
+        "vol_ratio": 1.12
       }
     ],
     "triggered": []
   },
-  "last_scan_utc": "2026-12-27T00:52:49Z",
+  "last_scan_utc": "2026-12-27T06:55:19Z",
   "version": 1
 }
