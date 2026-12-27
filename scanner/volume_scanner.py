@@ -1160,6 +1160,12 @@ def main() -> int:
                     "vol_ratio": round(s["vol_ratio"], 4),
                     "bar_time_utc": s["bar_time_utc"],
                     "direction": s["direction"],
+                    "price": s.get("price"),
+                    "bar_return_pct": _rnd(s.get("bar_return_pct")),
+                    "pullback_entry": s.get("pullback_entry"),
+                    "stop_loss": s.get("stop_loss"),
+                    "target_2r": s.get("target_2r"),
+                    "asset_class": s.get("asset_class"),
                 }
     elif to_send:
         payload = build_payload(to_send, regime, now)
@@ -1174,6 +1180,12 @@ def main() -> int:
                     "vol_ratio": round(s["vol_ratio"], 4),
                     "bar_time_utc": s["bar_time_utc"],
                     "direction": s["direction"],
+                    "price": s.get("price"),
+                    "bar_return_pct": _rnd(s.get("bar_return_pct")),
+                    "pullback_entry": s.get("pullback_entry"),
+                    "stop_loss": s.get("stop_loss"),
+                    "target_2r": s.get("target_2r"),
+                    "asset_class": s.get("asset_class"),
                 }
     else:
         log("Webhook: nothing new to send")
@@ -1188,6 +1200,21 @@ def main() -> int:
         "stocks_status": stock_status,
         "stocks_evaluated": len(stock_rows),
         "triggered": [s["symbol"] for s in spikes],
+        "spikes": [
+            {
+                "symbol": s["symbol"],
+                "asset_class": s.get("asset_class"),
+                "direction": s.get("direction"),
+                "price": s.get("price"),
+                "bar_time_utc": s.get("bar_time_utc"),
+                "bar_return_pct": _rnd(s.get("bar_return_pct")),
+                "vol_ratio": _rnd(s.get("vol_ratio")),
+                "pullback_entry": s.get("pullback_entry"),
+                "stop_loss": s.get("stop_loss"),
+                "target_2r": s.get("target_2r"),
+            }
+            for s in spikes
+        ],
         "sent": sent,
         "flash_crash_triggered": [h["symbol"] for h in flash_hits],
         "flash_crash_sent": flash_sent,

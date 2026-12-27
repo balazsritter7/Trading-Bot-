@@ -66,12 +66,32 @@ export type ScannerMover = {
   barReturnPct: number;
 };
 
+export type ScannerSpike = {
+  symbol: string;
+  assetClass: string;
+  direction: string | null;
+  volRatio: number | null;
+  barReturnPct: number | null;
+  price: number | null;
+  entry: number | null;
+  stop: number | null;
+  target: number | null;
+  barTimeUtc: string | null;
+  alertedAtUtc: string | null;
+};
+
 export type ScannerAlert = {
   symbol: string;
   alertedAtUtc: string | null;
   volRatio: number | null;
   barTimeUtc: string | null;
   direction: string | null;
+  price: number | null;
+  barReturnPct: number | null;
+  entry: number | null;
+  stop: number | null;
+  target: number | null;
+  assetClass: string | null;
 };
 
 export type PositionHealthItem = {
@@ -178,6 +198,7 @@ export type DeskPayload = {
     stocksEvaluated: number;
     stocksStatus: string;
     triggeredCount: number;
+    spikes: ScannerSpike[];
     top5: ScannerMover[];
     topMovers: ScannerMover[];
     universeLabel: string;

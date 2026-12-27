@@ -13,6 +13,7 @@ import type {
   PositionHealth,
   ScannerAlert,
   ScannerMover,
+  ScannerSpike,
   StrategyScorecard,
   VmasterOrder,
   VmasterPosition,
@@ -81,6 +82,12 @@ type ScannerJson = {
       vol_ratio?: number;
       bar_time_utc?: string;
       direction?: string;
+      price?: number | null;
+      bar_return_pct?: number | null;
+      pullback_entry?: number | null;
+      stop_loss?: number | null;
+      target_2r?: number | null;
+      asset_class?: string;
     }
   >;
   last_scan?: {
@@ -90,6 +97,18 @@ type ScannerJson = {
     stocks_evaluated?: number;
     stocks_status?: string;
     triggered?: unknown[];
+    spikes?: Array<{
+      symbol?: string;
+      asset_class?: string;
+      direction?: string;
+      price?: number | null;
+      bar_time_utc?: string;
+      bar_return_pct?: number | null;
+      vol_ratio?: number | null;
+      pullback_entry?: number | null;
+      stop_loss?: number | null;
+      target_2r?: number | null;
+    }>;
     top5?: ScannerMoverJson[];
     top10?: ScannerMoverJson[];
     universe_sizes?: {
@@ -561,7 +580,45 @@ async function buildPayload(): Promise<DeskPayload> {
     volRatio: alert.vol_ratio ?? null,
     barTimeUtc: alert.bar_time_utc ?? null,
     direction: alert.direction ?? null,
+    price: alert.price ?? null,
+    barReturnPct: alert.bar_return_pct ?? null,
+    entry: alert.pullback_entry ?? null,
+    stop: alert.stop_loss ?? null,
+    target: alert.target_2r ?? null,
+    assetClass: alert.asset_class ?? null,
   }));
+  const spikes: ScannerSpike[] = (lastScan.spikes ?? [])
+    .filter((spike) => spike.symbol)
+    .map((spike) => ({
+      symbol: String(spike.symbol),
+      assetClass: spike.asset_class ?? "crypto",
+      direction: spike.direction ?? null,
+      volRatio: spike.vol_ratio ?? null,
+      barReturnPct: spike.bar_return_pct ?? null,
+      price: spike.price ?? null,
+      entry: spike.pullback_entry ?? null,
+      stop: spike.stop_loss ?? null,
+      target: spike.target_2r ?? null,
+      barTimeUtc: spike.bar_time_utc ?? null,
+      alertedAtUtc: null,
+    }));
+  if (spikes.length === 0) {
+    for (const alert of alerts) {
+      spikes.push({
+        symbol: alert.symbol,
+        assetClass: alert.assetClass ?? "crypto",
+        direction: alert.direction,
+        volRatio: alert.volRatio,
+        barReturnPct: alert.barReturnPct,
+        price: alert.price,
+        entry: alert.entry,
+        stop: alert.stop,
+        target: alert.target,
+        barTimeUtc: alert.barTimeUtc,
+        alertedAtUtc: alert.alertedAtUtc,
+      });
+    }
+  }
   const topVolRatio = topMovers.length > 0 ? Math.max(...topMovers.map((mover) => mover.volRatio)) : null;
   const rawHealth = scanner.position_health;
   const positionHealth: PositionHealth | null = rawHealth
@@ -660,7 +717,8 @@ async function buildPayload(): Promise<DeskPayload> {
       cryptoEvaluated: lastScan.crypto_evaluated ?? 0,
       stocksEvaluated: lastScan.stocks_evaluated ?? 0,
       stocksStatus: lastScan.stocks_status ?? "",
-      triggeredCount: lastScan.triggered?.length ?? 0,
+      triggeredCount: lastScan.triggered?.length ?? spikes.length,
+      spikes,
       top5,
       topMovers,
       universeLabel,

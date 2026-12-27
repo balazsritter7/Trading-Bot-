@@ -6,7 +6,9 @@ import { EquityChart } from "@/components/EquityChart";
 import { GoLivePanel, GoLiveProgress } from "@/components/GoLivePanel";
 import { MacroCalendarPanel, NextMacroEventPill } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
+import { MobileNav } from "@/components/MobileNav";
 import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
+import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import {
   formatBudapest,
   formatBudapestDate,
@@ -50,6 +52,7 @@ export function DeskApp() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [tab, setTab] = useState<TabId>("overview");
+  const [moreOpen, setMoreOpen] = useState(false);
   const [macroRange, setMacroRange] = useState<MacroRange>("5É");
   const [tradeQuery, setTradeQuery] = useState("");
   const [tradeSide, setTradeSide] = useState("ALL");
@@ -120,7 +123,7 @@ export function DeskApp() {
             <p>Papírkereskedés · nem valódi pénz</p>
           </div>
         </div>
-        <nav className="tabs">
+        <nav className="tabs desktop-tabs">
           {TABS.map((item) => (
             <button
               key={item.id}
@@ -131,6 +134,24 @@ export function DeskApp() {
             </button>
           ))}
         </nav>
+        {data ? (
+          <div className="mobile-hero">
+            <div>
+              <span className="micro">Napi egyenleg</span>
+              <strong className="tabular">{formatUsd(data.hyperliquid.liveEquityUsd, 0)}</strong>
+            </div>
+            <div>
+              <span className="micro">Eredmény</span>
+              <strong className={`tabular ${pnlClass(data.hyperliquid.totalPnlUsd)}`}>
+                {formatUsd(data.hyperliquid.totalPnlUsd, 0)}
+              </strong>
+            </div>
+            <div className="mobile-hero-regime">
+              <span className="micro">Piaci helyzet</span>
+              <strong>{plainRegime(data.regime.label)}</strong>
+            </div>
+          </div>
+        ) : null}
         <div className="top-actions">
           <span className="live-status">
             <span className="live-dot" />
@@ -151,7 +172,7 @@ export function DeskApp() {
         </div>
       </header>
 
-      <div className="status-strip">
+      <div className="status-strip desktop-status">
         <span className="status-chip">2 stratégia + 1 figyelő</span>
         <span className="status-chip" title="A desk papírszámlákat követ, valódi pénz nem mozog.">Papírkereskedés</span>
         {data ? (
@@ -221,6 +242,15 @@ export function DeskApp() {
           </>
         ) : null}
       </main>
+      <MobileNav
+        tab={tab}
+        moreOpen={moreOpen}
+        onTab={(next) => {
+          setTab(next);
+          setMoreOpen(false);
+        }}
+        onMore={() => setMoreOpen((open) => !open)}
+      />
     </div>
   );
 }
@@ -254,9 +284,6 @@ function Overview({
 }) {
   return (
     <div className="grid-2">
-      <div style={{ gridColumn: "1 / -1" }}>
-        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
-      </div>
       <section className="answer-grid" style={{ gridColumn: "1 / -1" }}>
         <AnswerCard
           question="Mennyit kerestem összesen?"
@@ -288,6 +315,9 @@ function Overview({
           hint={`A nyitott ügyletek együttes értéke ${formatUsd(data.totals.grossExposureUsd)}.`}
         />
       </section>
+      <div style={{ gridColumn: "1 / -1" }}>
+        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
+      </div>
       <section className="panel" style={{ gridColumn: "1 / -1" }}>
         <div className="strategy-card-head">
           <h2>Stratégiák eredményei</h2>
@@ -344,7 +374,12 @@ function Overview({
         <p>
           A Bitcoin {formatPct(data.regime.btcVsSma20Pct)}-kal van a 20 napos átlagához képest.
         </p>
-        <MoversTable movers={data.scanner.top5} />
+        <div className="desktop-only">
+          <MoversTable movers={data.scanner.top5} />
+        </div>
+        <div className="mobile-only">
+          <MoverCards movers={data.scanner.top5} />
+        </div>
         <h3 style={{ marginTop: 14 }}>Vészfék</h3>
         <PositionHealthPanel health={data.scanner.positionHealth} />
       </section>
@@ -456,7 +491,36 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
       <GoLivePanel data={data} />
       <section className="panel">
         <h2>Stratégia-összehasonlítás</h2>
-        <div className="table-wrap">
+        <p className="hint">Egymás mellett látod, melyik papírstratégia hogyan áll. A számok csak a mentett előzményből jönnek.</p>
+        <div className="card-stack mobile-only">
+          {data.strategies.map((strategy) => (
+            <article className="data-card" key={strategy.id}>
+              <div className="signal-card-head">
+                <strong>{strategy.name}</strong>
+                <span className="micro">{strategy.status}</span>
+              </div>
+              <div className="level-grid">
+                <div>
+                  <span className="micro">Egyenleg</span>
+                  <strong className="tabular">{strategy.equityUsd !== null ? formatUsd(strategy.equityUsd) : "—"}</strong>
+                </div>
+                <div>
+                  <span className="micro">Eredmény</span>
+                  <strong className={`tabular ${pnlClass(strategy.netPnlUsd)}`}>
+                    {strategy.netPnlUsd !== null ? formatUsd(strategy.netPnlUsd) : "—"}
+                  </strong>
+                </div>
+                <div>
+                  <span className="micro">Visszaesés</span>
+                  <strong className={`tabular ${pnlClass(strategy.maxDrawdownPct)}`}>
+                    {strategy.maxDrawdownPct !== null ? formatPct(strategy.maxDrawdownPct) : "—"}
+                  </strong>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="table-wrap desktop-only">
           <table className="compare-table">
             <thead>
               <tr>
@@ -565,14 +629,33 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
           <Stat label="Utolsó scan" value={formatBudapest(scanner.lastScanUtc)} />
         </div>
         <h3>Top mozgók</h3>
-        <MoversTable movers={scanner.topMovers} />
+        <div className="desktop-only">
+          <MoversTable movers={scanner.topMovers} />
+        </div>
+        <div className="mobile-only">
+          <MoverCards movers={scanner.topMovers} />
+        </div>
         <h3 style={{ marginTop: 14 }}>Vészfék · Flash-Crash Circuit Breaker</h3>
         <PositionHealthPanel health={scanner.positionHealth} />
         <h3 style={{ marginTop: 14 }}>Riasztási napló</h3>
         {scanner.alerts.length === 0 ? (
           <div className="empty-panel">Most nincs aktív riasztás. A figyelő csak akkor jelez, ha egy eszköz volumene szokatlanul megugrik.</div>
         ) : (
-          <div className="table-wrap">
+          <>
+          <div className="card-stack mobile-only">
+            {scanner.alerts.map((alert) => (
+              <article className="data-card" key={alert.symbol}>
+                <div className="signal-card-head">
+                  <strong>{alert.symbol}</strong>
+                  <span className="micro">{dash(alert.direction)}</span>
+                </div>
+                <p className="hint">
+                  {alert.volRatio !== null ? `${formatRatio(alert.volRatio)} átlag forgalom` : "Forgalom —"} · {formatBudapest(alert.alertedAtUtc)}
+                </p>
+              </article>
+            ))}
+          </div>
+          <div className="table-wrap desktop-only">
             <table>
               <thead>
                 <tr>
@@ -596,6 +679,7 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
               </tbody>
             </table>
           </div>
+          </>
         )}
       </details>
     </>
@@ -670,7 +754,34 @@ function HyperliquidView({
             ))}
           </select>
         </div>
-        <div className="table-wrap">
+        <div className="card-stack mobile-only">
+          {trades.map((trade, index) => (
+            <article className="data-card" key={`${trade.timestampUtc}-${trade.coin}-${index}`}>
+              <div className="signal-card-head">
+                <strong>{trade.coin}</strong>
+                <span className={trade.side === "BUY" ? "side-long" : "side-short"}>
+                  {trade.side === "BUY" ? "VÉTEL" : trade.side === "SELL" ? "ELADÁS" : trade.side}
+                </span>
+              </div>
+              <div className="level-grid">
+                <div>
+                  <span className="micro">Kötési ár</span>
+                  <strong className="tabular">{formatUsdCompact(trade.fillPx)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Érték</span>
+                  <strong className="tabular">{formatUsd(trade.notionalUsd)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Eredmény</span>
+                  <strong className={`tabular ${pnlClass(trade.realizedPnlUsd)}`}>{formatUsd(trade.realizedPnlUsd)}</strong>
+                </div>
+              </div>
+              <p className="hint">{formatBudapest(trade.timestampUtc)} · {trade.reason}</p>
+            </article>
+          ))}
+        </div>
+        <div className="table-wrap desktop-only">
           <table>
             <thead>
               <tr>
@@ -763,7 +874,34 @@ function VmasterView({ data }: { data: DeskPayload }) {
       </section>
       <section className="panel">
         <h2>Megbízási napló</h2>
-        <div className="table-wrap">
+        <div className="card-stack mobile-only">
+          {vm.journal.map((order) => (
+            <article className="data-card" key={order.orderId}>
+              <div className="signal-card-head">
+                <strong>{order.symbol}</strong>
+                <span className={order.side === "buy" ? "side-long" : "side-short"}>
+                  {order.side === "buy" ? "VÉTEL" : order.side === "sell" ? "ELADÁS" : order.side}
+                </span>
+              </div>
+              <div className="level-grid">
+                <div>
+                  <span className="micro">Mennyiség</span>
+                  <strong className="tabular">{formatQty(order.qty)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Becsült ár</span>
+                  <strong className="tabular">{formatUsd(order.estPx)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Névérték</span>
+                  <strong className="tabular">{formatUsd(order.notional)}</strong>
+                </div>
+              </div>
+              <p className="hint">{formatBudapest(order.timestamp)} · {order.baaMode}</p>
+            </article>
+          ))}
+        </div>
+        <div className="table-wrap desktop-only">
           <table>
             <thead>
               <tr>
@@ -802,48 +940,63 @@ function VmasterView({ data }: { data: DeskPayload }) {
 
 function ScannerView({ data }: { data: DeskPayload }) {
   const scanner = data.scanner;
+  const marketClosed = scanner.stocksEvaluated === 0;
   return (
     <>
-      <section className="panel">
-        <h2>Volumen-szkenner</h2>
-        <div className="stats-bar">
-          <Stat label="Utolsó scan" value={formatBudapest(scanner.lastScanUtc)} />
-          <Stat
-            label="Kriptó küszöb"
-            value={`${formatRatio(scanner.thresholds.cryptoRatio)} / ±${formatNumber(scanner.thresholds.cryptoAbsRetPct, 1)}%`}
-          />
-          <Stat
-            label="Részvény küszöb"
-            value={`${formatRatio(scanner.thresholds.stockRatio)} / ±${formatNumber(scanner.thresholds.stockAbsRetPct, 1)}%`}
-          />
-          <Stat label="Kriptó értékelve" value={String(scanner.cryptoEvaluated)} />
-          <Stat label="Részvény értékelve" value={String(scanner.stocksEvaluated)} />
-          <Stat label="Riasztások" value={String(scanner.triggeredCount)} />
-          <Stat label="Bitcoin helyzete" hint="Kockázatvállaló, ha a Bitcoin a 20 napos átlaga fölött van." value={plainRegime(data.regime.label)} />
-        </div>
-        {scanner.stocksEvaluated === 0 ? (
-          <div className="notice">
-            Az amerikai részvénypiac most zárva van, vagy az utolsó órás adat már nem friss. Ezért a részvénylista üres, nem azért, mert nulla mozgás volt.
+      <section className="panel scanner-status">
+        <div className="strategy-card-head">
+          <div>
+            <h2>Volumen-szkenner</h2>
+            <p className="hint">A figyelő 15 percenként nézi, hol ugrott meg szokatlanul a forgalom. Ügyletet nem nyit.</p>
           </div>
-        ) : scanner.stocksStatus ? (
-          <p className="hint">Részvénylista: {localizeStocksStatus(scanner.stocksStatus)}</p>
+          <span className="scanner-badges">
+            <span className="badge badge-on">Aktív</span>
+            {marketClosed ? <span className="badge badge-neutral">Piac zárva</span> : null}
+          </span>
+        </div>
+        <div className="scanner-pills">
+          <span className="status-chip">Utolsó scan: {formatBudapest(scanner.lastScanUtc)}</span>
+          <span className={`badge ${data.regime.label === "RISK-ON" ? "badge-on" : data.regime.label === "RISK-OFF" ? "badge-off" : "badge-neutral"}`}>
+            Bitcoin: {data.regime.label}
+          </span>
+          <span className="status-chip">{scanner.cryptoEvaluated} kriptó átnézve</span>
+          <span className="status-chip">
+            {marketClosed ? "Részvények: piac zárva" : `${scanner.stocksEvaluated} részvény átnézve`}
+          </span>
+        </div>
+        {marketClosed ? (
+          <div className="notice">
+            Az amerikai részvénypiac most zárva van, vagy az utolsó órás adat már nem friss. A kriptófigyelés ettől még fut.
+          </div>
         ) : null}
       </section>
       <section className="panel">
-        <h2>Top 5 mozgó</h2>
-        <MoversTable movers={scanner.top5} />
+        <h2>Forgalom kiugrás</h2>
+        <p className="hint">Itt csak azok a jelek jelennek meg, amelyek átlépték a szkenner küszöbét.</p>
+        {scanner.spikes.length === 0 ? (
+          <div className="empty-panel">Jelenleg nincs új extrém volumen-kiugrás — a szkenner 15 percenként figyeli a piacot</div>
+        ) : (
+          <div className="card-stack">
+            {scanner.spikes.map((spike) => (
+              <SpikeCard key={`${spike.symbol}-${spike.barTimeUtc ?? spike.alertedAtUtc ?? "spike"}`} spike={spike} />
+            ))}
+          </div>
+        )}
+      </section>
+      <section className="panel">
+        <h2>Legnagyobb forgalom</h2>
+        <p className="hint">A mostani scan legerősebb forgalmú eszközei. Ez még nem automatikus belépési jel.</p>
+        <div className="desktop-only">
+          <MoversTable movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
+        </div>
+        <div className="mobile-only">
+          <MoverCards movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
+        </div>
       </section>
       <section className="panel">
         <h2>Vészfék · nyitott pozíciók védelme</h2>
+        <p className="hint">A nyitott Hyperliquid papírpozíciókat figyeli. Csak riaszt, megbízást nem küld.</p>
         <PositionHealthPanel health={scanner.positionHealth} />
-      </section>
-      <section className="panel">
-        <h2>GitHub Actions ütemezés</h2>
-        <div className="schedule">
-          <Stat label="Hyperliquid" value={scanner.schedule.hyperliquid} />
-          <Stat label="V-Master" value={scanner.schedule.vmaster} />
-          <Stat label="Scanner" value={scanner.schedule.scanner} />
-        </div>
       </section>
     </>
   );
@@ -874,7 +1027,34 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
             : "A vészfék figyeli a nyitott Hyperliquid papírpozíciókat. 10%-os ellenirányú órás mozgásnál, vagy −15%-os veszteségnél erős volumennel jelez."}
       </p>
       {health.positions.length > 0 ? (
-        <div className="table-wrap">
+        <>
+        <div className="card-stack mobile-only">
+          {health.positions.map((item) => (
+            <article className="data-card" key={item.symbol}>
+              <div className="signal-card-head">
+                <strong>{item.symbol}</strong>
+                <span className={item.side === "SHORT" ? "side-short" : "side-long"}>{item.side}</span>
+              </div>
+              <div className="level-grid">
+                <div>
+                  <span className="micro">Élő ár</span>
+                  <strong className="tabular">{item.markPx !== null ? formatNumber(item.markPx, item.markPx < 1 ? 5 : 3) : "—"}</strong>
+                </div>
+                <div>
+                  <span className="micro">Nyitott %</span>
+                  <strong className={`tabular ${item.unrealizedPnlPct !== null ? pnlClass(item.unrealizedPnlPct) : ""}`}>
+                    {item.unrealizedPnlPct !== null ? formatPct(item.unrealizedPnlPct) : "—"}
+                  </strong>
+                </div>
+                <div>
+                  <span className="micro">Állapot</span>
+                  <strong>{item.status}</strong>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="table-wrap desktop-only">
           <table>
             <thead>
               <tr>
@@ -904,6 +1084,7 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
             </tbody>
           </table>
         </div>
+        </>
       ) : null}
     </>
   );
@@ -912,7 +1093,33 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
 function PositionsTable({ positions }: { positions: HlPosition[] }) {
   const maxPnl = Math.max(...positions.map((pos) => Math.abs(pos.unrealizedPnlPct)), 1);
   return (
-    <div className="table-wrap">
+    <>
+    <div className="card-stack mobile-only">
+      {positions.map((pos) => (
+        <article className="data-card" key={pos.symbol}>
+          <div className="signal-card-head">
+            <strong>{pos.symbol}</strong>
+            <span className={pos.side === "Long" ? "side-long" : "side-short"}>{pos.side === "Long" ? "LONG" : "SHORT"}</span>
+          </div>
+          <div className="level-grid">
+            <div>
+              <span className="micro">Belépő</span>
+              <strong className="tabular">{formatUsdCompact(pos.avgEntryPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Élő ár</span>
+              <strong className="tabular">{formatUsdCompact(pos.livePx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Nyitott eredmény</span>
+              <strong className={`tabular ${pnlClass(pos.unrealizedPnlPct)}`}>{formatPct(pos.unrealizedPnlPct)}</strong>
+            </div>
+          </div>
+          <p className="hint">Érték {formatUsd(pos.valueUsd)} · mennyiség {formatQty(pos.qty)}</p>
+        </article>
+      ))}
+    </div>
+    <div className="table-wrap desktop-only">
       <table>
         <thead>
           <tr>
@@ -959,6 +1166,7 @@ function PositionsTable({ positions }: { positions: HlPosition[] }) {
         </tbody>
       </table>
     </div>
+    </>
   );
 }
 
@@ -967,7 +1175,32 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
     return <div className="empty-panel">Nincs nyitott V-Master pozíció.</div>;
   }
   return (
-    <div className="table-wrap">
+    <>
+    <div className="card-stack mobile-only">
+      {positions.map((pos) => (
+        <article className="data-card" key={pos.symbol}>
+          <div className="signal-card-head">
+            <strong>{pos.symbol}</strong>
+            <span className={pos.side === "Short" ? "side-short" : "side-long"}>{pos.side === "Short" ? "SHORT" : "LONG"}</span>
+          </div>
+          <div className="level-grid">
+            <div>
+              <span className="micro">Belépő</span>
+              <strong className="tabular">{formatUsd(pos.avgEntryPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Ár</span>
+              <strong className="tabular">{formatUsd(pos.livePx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Eredmény</span>
+              <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div className="table-wrap desktop-only">
       <table>
         <thead>
           <tr>
@@ -999,6 +1232,7 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
         </tbody>
       </table>
     </div>
+    </>
   );
 }
 
@@ -1035,17 +1269,6 @@ function MoversTable({ movers }: { movers: DeskPayload["scanner"]["top5"] }) {
       </table>
     </div>
   );
-}
-
-function localizeStocksStatus(status: string): string {
-  const lower = status.toLowerCase();
-  if (lower.includes("market closed") || lower.includes("stale")) {
-    return "kihagyva, mert a piac zárva van, vagy az utolsó órás adat túl régi";
-  }
-  if (lower.startsWith("skipped")) {
-    return "kihagyva";
-  }
-  return status;
 }
 
 function MacroSummary({
@@ -1155,7 +1378,31 @@ function MacroView({
       <MacroCalendarPanel />
       <section className="panel">
         <h2>Piaci proxyk</h2>
-        <div className="table-wrap">
+        <div className="card-stack mobile-only">
+          {macro.proxies.map((proxy) => (
+            <article className="data-card" key={proxy.name}>
+              <div className="signal-card-head">
+                <strong>{proxy.name}</strong>
+                <span className="micro">{proxy.axis === "growth" ? "Növekedés" : "Infláció"}</span>
+              </div>
+              <div className="level-grid">
+                <div>
+                  <span className="micro">Érték</span>
+                  <strong className="tabular">{formatNumber(proxy.last, 4)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Eltérés</span>
+                  <strong className={`tabular ${pnlClass(proxy.z)}`}>{formatNumber(proxy.z, 3)}</strong>
+                </div>
+                <div>
+                  <span className="micro">Szerep</span>
+                  <strong>{proxy.note}</strong>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="table-wrap desktop-only">
           <table>
             <thead>
               <tr>
