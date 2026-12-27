@@ -1800,3 +1800,131 @@ td,
     display: none;
   }
 }
+
+button.data-card.position-hit,
+.position-hit {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+tr.position-hit {
+  cursor: pointer;
+}
+
+tr.position-hit:hover,
+tr.position-hit:focus-visible {
+  background: #18181b;
+}
+
+.position-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(9, 9, 11, 0.72);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.position-drawer {
+  width: min(100%, 560px);
+  max-height: min(92vh, 920px);
+  overflow: auto;
+  background: #111113;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px 16px 0 0;
+  padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
+}
+
+.position-drawer-head,
+.position-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.position-drawer .icon-btn {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+}
+
+.position-hero > div,
+.position-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.position-hero strong,
+.position-summary strong {
+  overflow-wrap: anywhere;
+}
+
+.position-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px 16px;
+  margin: 16px 0;
+}
+
+.position-summary strong,
+.position-hero strong,
+.entry-chart text {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.entry-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #09090b;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+}
+
+.fill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.fill-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto auto auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 12px;
+}
+
+@media (min-width: 768px) {
+  .position-overlay {
+    align-items: stretch;
+    justify-content: flex-end;
+  }
+
+  .position-drawer {
+    width: min(440px, 100%);
+    max-height: none;
+    height: 100%;
+    border-radius: 0;
+    border-top: 0;
+    border-bottom: 0;
+    border-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .fill-list li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}

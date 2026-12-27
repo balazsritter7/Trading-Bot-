@@ -8,6 +8,7 @@ import { MacroCalendarPanel } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
 import { MobileNav } from "@/components/MobileNav";
 import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
+import { PositionDetail, type PositionDetailModel } from "@/components/PositionDetail";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import {
   formatBudapest,
@@ -23,9 +24,10 @@ import {
   pnlClass,
 } from "@/lib/format";
 import { buildGoLiveReport } from "@/lib/goLive";
+import { currentEntryFill } from "@/lib/positionEntry";
 import { countdownLabel, upcomingMacroEvents } from "@/lib/macroCalendar";
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
-import type { DeskPayload, HlPosition, PositionHealth, VmasterPosition } from "@/lib/types";
+import type { DeskPayload, HlPosition, PositionHealth, ScannerPaperPosition, VmasterPosition } from "@/lib/types";
 
 type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6 hó" | "1É" | "3É" | "5É";
@@ -61,6 +63,10 @@ export function DeskApp() {
   const [tradeQuery, setTradeQuery] = useState("");
   const [tradeSide, setTradeSide] = useState("ALL");
   const [tradeReason, setTradeReason] = useState("ALL");
+  const [selectedPosition, setSelectedPosition] = useState<{
+    strategy: "hyperliquid" | "vmaster" | "scanner";
+    symbol: string;
+  } | null>(null);
 
   const requestSeq = useMemo(() => ({ current: 0 }), []);
   const load = useCallback(async (force = false) => {
@@ -172,7 +178,11 @@ export function DeskApp() {
         {macroError && macroError !== error ? <div className="warning">{macroError}</div> : null}
         {[...(macro?.warnings ?? []), ...(data?.warnings ?? [])].length > 0 ? (
           <button className="warn-strip" aria-expanded={warningOpen} onClick={() => setWarningOpen((open) => !open)}>
-            <span>V-Master egyeztetés szükséges · részletek</span>
+            <span>
+              {data?.vmaster.reconciliationStatus === "Egyeztetve"
+                ? "Figyelmeztetés · részletek"
+                : "V-Master egyeztetés szükséges · részletek"}
+            </span>
             {warningOpen ? (
               <span className="warn-detail">
                 {[...(macro?.warnings ?? []), ...(data?.warnings ?? [])].join(" ")}
@@ -193,6 +203,7 @@ export function DeskApp() {
                   setStrategyPane("all");
                 }}
                 onOpenNews={() => setTab("news")}
+                onOpenPosition={setSelectedPosition}
               />
             ) : null}
             {tab === "strategies" || tab === "hyperliquid" || tab === "vmaster" ? (
@@ -218,7 +229,9 @@ export function DeskApp() {
                     </button>
                   ))}
                 </div>
-                {strategyPane === "all" && tab === "strategies" ? <StrategiesView data={data} macro={macro} /> : null}
+                {strategyPane === "all" && tab === "strategies" ? (
+                  <StrategiesView data={data} macro={macro} onOpenPosition={setSelectedPosition} />
+                ) : null}
                 {strategyPane === "hyperliquid" || tab === "hyperliquid" ? (
                   <HyperliquidView
                     data={data}
@@ -230,17 +243,20 @@ export function DeskApp() {
                     onQuery={setTradeQuery}
                     onSide={setTradeSide}
                     onReason={setTradeReason}
+                    onOpenPosition={setSelectedPosition}
                   />
                 ) : null}
-                {strategyPane === "vmaster" || tab === "vmaster" ? <VmasterView data={data} /> : null}
-                {strategyPane === "scanner" ? <ScannerPaperView data={data} /> : null}
+                {strategyPane === "vmaster" || tab === "vmaster" ? (
+                  <VmasterView data={data} onOpenPosition={setSelectedPosition} />
+                ) : null}
+                {strategyPane === "scanner" ? <ScannerPaperView data={data} onOpenPosition={setSelectedPosition} /> : null}
               </>
             ) : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
-            {tab === "scanner" ? <ScannerView data={data} /> : null}
+            {tab === "scanner" ? <ScannerView data={data} onOpenPosition={setSelectedPosition} /> : null}
           </>
         ) : null}
       </main>
@@ -251,8 +267,114 @@ export function DeskApp() {
           if (next === "strategies") setStrategyPane("all");
         }}
       />
+      {data && selectedPosition ? (
+        <PositionDetail
+          detail={buildPositionDetail(data, selectedPosition)}
+          onClose={() => setSelectedPosition(null)}
+        />
+      ) : null}
     </div>
   );
+}
+
+type PositionOpen = (selection: { strategy: "hyperliquid" | "vmaster" | "scanner"; symbol: string }) => void;
+
+function buildPositionDetail(
+  data: DeskPayload,
+  selection: { strategy: "hyperliquid" | "vmaster" | "scanner"; symbol: string },
+): PositionDetailModel {
+  if (selection.strategy === "hyperliquid") {
+    const pos = data.hyperliquid.positions.find((item) => item.symbol === selection.symbol);
+    const entry = currentEntryFill(data.hyperliquid.trades, selection.symbol);
+    const fills = data.hyperliquid.trades
+      .filter((trade) => trade.coin === selection.symbol)
+      .slice()
+      .sort((a, b) => a.timestampUtc.localeCompare(b.timestampUtc))
+      .map((trade) => ({
+        timestampUtc: trade.timestampUtc,
+        side: trade.side,
+        qty: trade.qty,
+        price: trade.fillPx,
+        reason: trade.reason,
+      }));
+    return {
+      strategy: "hyperliquid",
+      strategyName: "Hyperliquid RS",
+      symbol: selection.symbol,
+      side: pos?.side ?? "Long",
+      entryPx: pos?.avgEntryPx ?? entry?.fillPx ?? null,
+      currentPx: pos?.livePx ?? null,
+      entryAtUtc: entry?.timestampUtc ?? null,
+      qty: Math.abs(pos?.qty ?? 0),
+      valueUsd: pos ? Math.abs(pos.valueUsd) : null,
+      unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
+      unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
+      stopPx: null,
+      targetPx: null,
+      fills,
+      fillNote: null,
+    };
+  }
+  if (selection.strategy === "vmaster") {
+    const pos = data.vmaster.positions.find((item) => item.symbol === selection.symbol);
+    const fills = data.vmaster.journal
+      .filter((order) => order.symbol === selection.symbol)
+      .slice()
+      .sort((a, b) => a.timestamp.localeCompare(b.timestamp))
+      .map((order) => ({
+        timestampUtc: order.timestamp,
+        side: order.side,
+        qty: order.qty,
+        price: order.estPx,
+        reason: "beküldött megbízás",
+      }));
+    return {
+      strategy: "vmaster",
+      strategyName: "V-Master Turbo",
+      symbol: selection.symbol,
+      side: pos?.side === "Short" ? "Short" : "Long",
+      assetClass: "stock",
+      entryPx: pos?.avgEntryPx ?? null,
+      currentPx: pos?.livePx ?? null,
+      entryAtUtc: null,
+      qty: pos?.qty ?? 0,
+      valueUsd: pos?.marketValueUsd ?? null,
+      unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
+      unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
+      stopPx: null,
+      targetPx: null,
+      fills,
+      fillNote: "A napló beküldött megbízásokat mutat. A belépési ár az egyeztetett Alpaca pillanatképből származik, nem a napló becsült árából.",
+    };
+  }
+  const pos = data.scanner.paperPositions.find((item) => item.symbol === selection.symbol);
+  const fills = data.scanner.paperFills
+    .filter((fill) => fill.symbol === selection.symbol)
+    .map((fill) => ({
+      timestampUtc: fill.timestampUtc,
+      side: fill.side,
+      qty: fill.qty,
+      price: fill.price,
+      reason: fill.reason,
+    }));
+  return {
+    strategy: "scanner",
+    strategyName: "Szkenner stratégia #3",
+    symbol: selection.symbol,
+    side: pos?.side ?? "Long",
+    assetClass: pos?.assetClass,
+    entryPx: pos?.entryPx ?? null,
+    currentPx: pos?.currentPx ?? null,
+    entryAtUtc: pos?.openedAtUtc ?? null,
+    qty: pos?.qty ?? 0,
+    valueUsd: pos?.marketValueUsd ?? null,
+    unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
+    unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
+    stopPx: pos?.stopPx ?? null,
+    targetPx: pos?.targetPx ?? null,
+    fills,
+    fillNote: pos?.currentPx === null ? "Aktuális ár nincs mentve a papírkönyvben, ezért nem jelenik meg." : null,
+  };
 }
 
 function LoadingSkeleton() {
@@ -275,15 +397,24 @@ function Overview({
   onOpenMacro,
   onOpenStrategies,
   onOpenNews,
+  onOpenPosition,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
   onOpenMacro: () => void;
   onOpenStrategies: () => void;
   onOpenNews: () => void;
+  onOpenPosition: PositionOpen;
 }) {
   const pnl = knownTotalPnl(data);
-  const equity = data.hyperliquid.liveEquityUsd;
+  const vmasterKnown = data.vmaster.equityUsd !== null && data.vmaster.netPnlUsd !== null;
+  const equity = vmasterKnown
+    ? data.hyperliquid.liveEquityUsd + (data.vmaster.equityUsd ?? 0)
+    : data.hyperliquid.liveEquityUsd;
+  const startEquity = vmasterKnown
+    ? data.hyperliquid.startingCapitalUsd + (data.vmaster.startingEquityUsd ?? 0)
+    : data.hyperliquid.startingCapitalUsd;
+  const pnlPct = pnl !== null && startEquity !== 0 ? (pnl / startEquity) * 100 : data.hyperliquid.totalPnlPct;
   const report = buildGoLiveReport(data);
   const nextEvent = upcomingMacroEvents(new Date(), 1)[0];
   const macroLabel = macro?.ok ? plainMacro(macro.dominantLabel) : plainRegime(data.regime.label);
@@ -294,7 +425,7 @@ function Overview({
         <span className="micro">Összesített PnL</span>
         <strong className={`hero-amount tabular ${pnlClass(pnl)}`}>{formatUsd(pnl)}</strong>
         <div className="hero-meta">
-          <span className="tabular">{formatPct(data.hyperliquid.totalPnlPct)}</span>
+          <span className="tabular">{formatPct(pnlPct)}</span>
           <span className="tabular">Egyenleg {formatUsd(equity)}</span>
           <span>Nyitott pozíciók {data.totals.openPositions}</span>
         </div>
@@ -348,11 +479,11 @@ function Overview({
       </section>
       <section className="panel">
         <h2>Nyitott pozíciók</h2>
-        <PositionsTable positions={data.hyperliquid.positions} />
+        <PositionsTable positions={data.hyperliquid.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
       </section>
       <section className="panel">
         <h2>V-Master pozíciók</h2>
-        <VmasterPositions positions={data.vmaster.positions} />
+        <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
       </section>
       <section className="panel">
         <h2>Szkenner</h2>
@@ -390,7 +521,15 @@ function dash(value: string | number | null | undefined): string {
   return String(value);
 }
 
-function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayload | null }) {
+function StrategiesView({
+  data,
+  macro,
+  onOpenPosition,
+}: {
+  data: DeskPayload;
+  macro: MacroPayload | null;
+  onOpenPosition: PositionOpen;
+}) {
   const vm = data.vmaster;
   const hl = data.hyperliquid;
   const scanner = data.scanner;
@@ -500,7 +639,7 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
           {macro?.ok ? ` Piaci környezet: ${plainMacro(macro.dominantLabel)}.` : ""}
         </p>
         <h3>Nyitott pozíciók</h3>
-        <VmasterPositions positions={vm.positions} />
+        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
       </details>
 
       <details className="panel strategy-module" open>
@@ -519,7 +658,7 @@ function StrategiesView({ data, macro }: { data: DeskPayload; macro: MacroPayloa
           Elszámolási ár: mentett mark. Friss középár: {hl.freshPriceCount}/{hl.positions.length}. API: {formatBudapest(hl.apiFetchedAtUtc)}. Utolsó futás: {formatBudapest(hl.lastRunUtc)}
         </p>
         <h3>Nyitott pozíciók · 3 long / 3 short</h3>
-        <PositionsTable positions={hl.positions} />
+        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
       </details>
 
       <details className="panel strategy-module" open>
@@ -604,6 +743,7 @@ function HyperliquidView({
   onQuery,
   onSide,
   onReason,
+  onOpenPosition,
 }: {
   data: DeskPayload;
   trades: DeskPayload["hyperliquid"]["trades"];
@@ -614,6 +754,7 @@ function HyperliquidView({
   onQuery: (value: string) => void;
   onSide: (value: string) => void;
   onReason: (value: string) => void;
+  onOpenPosition: PositionOpen;
 }) {
   const hl = data.hyperliquid;
   const maxPnl = Math.max(...trades.map((trade) => Math.abs(trade.realizedPnlUsd)), 1);
@@ -640,7 +781,7 @@ function HyperliquidView({
       </section>
       <section className="panel">
         <h2>Nyitott pozíciók</h2>
-        <PositionsTable positions={hl.positions} />
+        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
       </section>
       <section className="panel">
         <h2>Kötéstörténet</h2>
@@ -745,13 +886,21 @@ function HyperliquidView({
   );
 }
 
-function VmasterView({ data }: { data: DeskPayload }) {
+function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
   const vm = data.vmaster;
   return (
     <>
       <section className="panel">
         <h2>V-Master számlaösszesítő</h2>
-        {vm.alpacaOptional ? (
+        {vm.reconciliationStatus === "Egyeztetve" && vm.alpacaOptional ? (
+          <div className="notice">
+            <span className="badge badge-on">Egyeztetve (Alpaca)</span>{" "}
+            Mentett Alpaca Paper pillanatkép, a desk kulcsok nélkül.{" "}
+            <a className="subtle-link" href={vm.dashboardUrl} target="_blank" rel="noreferrer">
+              Alpaca Paper irányítópult
+            </a>
+          </div>
+        ) : vm.alpacaOptional ? (
           <div className="notice">
             <span className="badge badge-neutral">Alpaca kulcsok opcionálisak</span>{" "}
             A desk kulcsok nélkül is fut a GitHub naplóból.{" "}
@@ -780,7 +929,7 @@ function VmasterView({ data }: { data: DeskPayload }) {
       </section>
       <section className="panel">
         <h2>Nyitott ETF pozíciók</h2>
-        <VmasterPositions positions={vm.positions} />
+        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
       </section>
       <section className="panel">
         <h2>Megbízási napló</h2>
@@ -848,7 +997,7 @@ function VmasterView({ data }: { data: DeskPayload }) {
   );
 }
 
-function ScannerPaperView({ data }: { data: DeskPayload }) {
+function ScannerPaperView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
   const paper = data.scanner.paper;
   if (!paper.available) {
     return <div className="empty-panel">A Szkenner papírkönyve még nem érhető el. Számot nem találok ki.</div>;
@@ -879,11 +1028,13 @@ function ScannerPaperView({ data }: { data: DeskPayload }) {
           </div>
         </div>
       </div>
+      <h3>Nyitott papírpozíciók</h3>
+      <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenPosition({ strategy: "scanner", symbol })} />
     </section>
   );
 }
 
-function ScannerView({ data }: { data: DeskPayload }) {
+function ScannerView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
   const scanner = data.scanner;
   const marketClosed = scanner.stocksEvaluated === 0;
   return (
@@ -938,6 +1089,7 @@ function ScannerView({ data }: { data: DeskPayload }) {
         <p className="hint">A nyitott Hyperliquid papírpozíciókat figyeli. Csak riaszt, megbízást nem küld.</p>
         <PositionHealthPanel health={scanner.positionHealth} />
       </section>
+      <ScannerPaperView data={data} onOpenPosition={onOpenPosition} />
     </>
   );
 }
@@ -1030,13 +1182,13 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
   );
 }
 
-function PositionsTable({ positions }: { positions: HlPosition[] }) {
+function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen: (symbol: string) => void }) {
   const maxPnl = Math.max(...positions.map((pos) => Math.abs(pos.unrealizedPnlPct)), 1);
   return (
     <>
     <div className="card-stack mobile-only">
       {positions.map((pos) => (
-        <article className="data-card" key={pos.symbol}>
+        <button className="data-card position-hit" type="button" key={pos.symbol} onClick={() => onOpen(pos.symbol)}>
           <div className="signal-card-head">
             <strong>{pos.symbol}</strong>
             <span className={pos.side === "Long" ? "side-long" : "side-short"}>{pos.side === "Long" ? "LONG" : "SHORT"}</span>
@@ -1056,7 +1208,7 @@ function PositionsTable({ positions }: { positions: HlPosition[] }) {
             </div>
           </div>
           <p className="hint">Érték {formatUsd(pos.valueUsd)} · mennyiség {formatQty(pos.qty)}</p>
-        </article>
+        </button>
       ))}
     </div>
     <div className="table-wrap desktop-only">
@@ -1075,7 +1227,18 @@ function PositionsTable({ positions }: { positions: HlPosition[] }) {
         </thead>
         <tbody>
           {positions.map((pos) => (
-            <tr key={pos.symbol}>
+            <tr
+              key={pos.symbol}
+              className="position-hit"
+              tabIndex={0}
+              onClick={() => onOpen(pos.symbol)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  onOpen(pos.symbol);
+                }
+              }}
+            >
               <td>{pos.symbol}</td>
               <td>
                 <span className={pos.side === "Long" ? "side-long" : "side-short"}>
@@ -1110,7 +1273,7 @@ function PositionsTable({ positions }: { positions: HlPosition[] }) {
   );
 }
 
-function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
+function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[]; onOpen: (symbol: string) => void }) {
   if (positions.length === 0) {
     return <div className="empty-panel">Nincs nyitott V-Master pozíció.</div>;
   }
@@ -1118,7 +1281,7 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
     <>
     <div className="card-stack mobile-only">
       {positions.map((pos) => (
-        <article className="data-card" key={pos.symbol}>
+        <button className="data-card position-hit" type="button" key={pos.symbol} onClick={() => onOpen(pos.symbol)}>
           <div className="signal-card-head">
             <strong>{pos.symbol}</strong>
             <span className={pos.side === "Short" ? "side-short" : "side-long"}>{pos.side === "Short" ? "SHORT" : "LONG"}</span>
@@ -1137,7 +1300,7 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
               <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
             </div>
           </div>
-        </article>
+        </button>
       ))}
     </div>
     <div className="table-wrap desktop-only">
@@ -1155,7 +1318,18 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
         </thead>
         <tbody>
           {positions.map((pos) => (
-            <tr key={pos.symbol}>
+            <tr
+              key={pos.symbol}
+              className="position-hit"
+              tabIndex={0}
+              onClick={() => onOpen(pos.symbol)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  onOpen(pos.symbol);
+                }
+              }}
+            >
               <td>{pos.symbol}</td>
               <td>
                 <span className={pos.side === "Short" ? "side-short" : "side-long"}>
@@ -1173,6 +1347,44 @@ function VmasterPositions({ positions }: { positions: VmasterPosition[] }) {
       </table>
     </div>
     </>
+  );
+}
+
+function ScannerPositions({
+  positions,
+  onOpen,
+}: {
+  positions: ScannerPaperPosition[];
+  onOpen: (symbol: string) => void;
+}) {
+  if (positions.length === 0) {
+    return <div className="empty-panel">Nincs nyitott szkenner papírpozíció.</div>;
+  }
+  return (
+    <div className="card-stack">
+      {positions.map((pos) => (
+        <button className="data-card position-hit" type="button" key={pos.symbol} onClick={() => onOpen(pos.symbol)}>
+          <div className="signal-card-head">
+            <strong>{pos.symbol}</strong>
+            <span className={pos.side === "Short" ? "side-short" : "side-long"}>{pos.side === "Short" ? "SHORT" : "LONG"}</span>
+          </div>
+          <div className="level-grid">
+            <div>
+              <span className="micro">Belépő</span>
+              <strong className="tabular">{formatUsdCompact(pos.entryPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Ár</span>
+              <strong className="tabular">{formatUsdCompact(pos.currentPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Eredmény</span>
+              <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
+            </div>
+          </div>
+        </button>
+      ))}
+    </div>
   );
 }
 
