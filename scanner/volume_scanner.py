@@ -7,10 +7,13 @@ GitHub Actions (ubuntu-latest).
 
 Modes
 -----
-  --dry-run   Scan, print the top movers by volume ratio and any triggered
-              spikes. Never POSTs and never writes state. (default)
-  --execute   Scan, apply the per-symbol cooldown, POST new spikes to
-              WEBHOOK_URL (top 3 strongest), then update scanner/state.json.
+  --dry-run   Scan, print the top movers by volume ratio, any triggered
+              spikes, and the Flash-Crash Circuit Breaker (Vészfék) health of
+              open Hyperliquid paper positions. Never POSTs and never writes
+              state. (default)
+  --execute   Scan, apply the per-symbol cooldown, POST new spikes and any
+              CRITICAL flash-crash alerts to WEBHOOK_URL (top 3 strongest
+              spikes), then update scanner/state.json.
 
 Universe
 --------
@@ -22,6 +25,7 @@ Universe
 Environment
 -----------
   WEBHOOK_URL               Destination for the JSON alert (execute mode).
+  VOLUME_WEBHOOK_URL        Fallback if WEBHOOK_URL is unset.
   WEBHOOK_SECRET            Optional; enables the HMAC-SHA256 signature header.
   WEBHOOK_SIGNATURE_HEADER  Optional; signature header name (default X-Signature-256).
 
@@ -36,6 +40,15 @@ Detection (recency-weighted: the closer past has the higher weight)
   if one is forming, the active bar. The triggered candidate with the highest
   vol_ratio is kept (otherwise the one with the highest vol_ratio). This way a
   spike is not missed just because a run lands a few minutes into a new hour.
+
+Flash-Crash Circuit Breaker (Vészfék)
+-------------------------------------
+  On every run, open Hyperliquid paper positions are checked against the live
+  mark and the latest 1h candle. A CRITICAL flash_crash_alert fires when
+  adverse_1h_pct >= 10% (drop for LONG, squeeze for SHORT), or when
+  unrealized_pnl_pct <= -15% AND vol_ratio >= 2.0. Per-symbol cooldown is 4h
+  in scanner/state.json under flash_crash_alerts. The breaker never places
+  orders; it only alerts.
 """
 from __future__ import annotations
 
@@ -55,7 +68,12 @@ from typing import Dict, List, Optional, Tuple
 import requests
 
 BASE_DIR = Path(__file__).resolve().parent
+REPO_ROOT = BASE_DIR.parent
 STATE_PATH = BASE_DIR / "state.json"
+HL_STATE_PATHS = (
+    REPO_ROOT / "hyperliquid_bot" / "state.json",
+    REPO_ROOT / "hyperliquid_bot" / "state" / "portfolio.json",
+)
 
 HL_INFO_URL = "https://api.hyperliquid.xyz/info"
 CRYPTO_UNIVERSE_SIZE = 100
@@ -125,6 +143,11 @@ STOCK_MIN_ABS_RET_PCT = 1.2
 DEFAULT_COOLDOWN_HOURS = 6.0
 COOLDOWN_OVERRIDE_MULT = 1.8
 MAX_SPIKES_PER_RUN = 3
+
+FLASH_CRASH_ADVERSE_1H_PCT = 10.0
+FLASH_CRASH_DRAWDOWN_PCT = -15.0
+FLASH_CRASH_MIN_VOL_RATIO = 2.0
+FLASH_CRASH_COOLDOWN_HOURS = 4.0
 
 # Mechanical ATR reference levels (relative to the spike bar close).
 PULLBACK_ATR = 0.5   # pullback entry offset from the close, against the move
@@ -440,6 +463,7 @@ def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, Li
 
     rows: List[dict] = []
     attempted = 0
+    bars_by_sym: Dict[str, List[dict]] = {}
     for sym in ranked:
         if len(rows) >= CRYPTO_UNIVERSE_SIZE:
             break
@@ -449,6 +473,7 @@ def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, Li
         attempted += 1
         try:
             bars = hl.candles(sym, "1h", now_ms - HL_1H_LOOKBACK_H * HOUR_MS, now_ms)
+            bars_by_sym[sym] = bars
             cands = analyze(sym, "crypto", bars, now_ms, ctxs.get(sym))
             if not cands:
                 errors.append(f"{sym}: not enough 1h candles ({len(bars)})")
@@ -463,6 +488,10 @@ def scan_crypto(min_cr: float, min_st: float, log) -> Tuple[List[dict], dict, Li
         "elapsed_s": round(elapsed, 2),
         "http_429": hl.http_429,
         "requests_ok": hl.requests_ok,
+        "ctxs": ctxs,
+        "bars": bars_by_sym,
+        "client": hl,
+        "now_ms": now_ms,
     }
     log(f"Hyperliquid: evaluated {len(rows)}/{CRYPTO_UNIVERSE_SIZE} perps "
         f"({source}, {elapsed:.1f}s, HTTP 429s={hl.http_429})")
@@ -555,16 +584,17 @@ def scan_stocks(min_cr: float, min_st: float, log) -> Tuple[List[dict], str, Lis
 # --------------------------------------------------------------------------- #
 def load_state() -> dict:
     if not STATE_PATH.exists():
-        return {"version": 1, "alerts": {}}
+        return {"version": 1, "alerts": {}, "flash_crash_alerts": {}}
     try:
         data = json.loads(STATE_PATH.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             raise ValueError("state root is not an object")
         data.setdefault("alerts", {})
+        data.setdefault("flash_crash_alerts", {})
         return data
     except Exception as exc:
         print(f"WARN: could not read state ({exc}); starting fresh", file=sys.stderr)
-        return {"version": 1, "alerts": {}}
+        return {"version": 1, "alerts": {}, "flash_crash_alerts": {}}
 
 
 def save_state(state: dict) -> None:
@@ -589,6 +619,261 @@ def passes_cooldown(sym: str, vol_ratio: float, state: dict, now: datetime,
     if prev_ratio > 0 and vol_ratio >= COOLDOWN_OVERRIDE_MULT * prev_ratio:
         return True, f"escalation ({vol_ratio:.2f} >= {COOLDOWN_OVERRIDE_MULT}x {prev_ratio:.2f})"
     return False, f"cooldown ({age_h:.1f}h < {cooldown_h:.1f}h)"
+
+
+# --------------------------------------------------------------------------- #
+# Flash-Crash Circuit Breaker (Vészfék)
+# --------------------------------------------------------------------------- #
+def _as_float(value) -> Optional[float]:
+    try:
+        if value is None:
+            return None
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def load_hl_paper_positions(paths: Optional[Tuple[Path, ...]] = None) -> Tuple[List[dict], str]:
+    """Read open Hyperliquid paper positions. Missing/empty files yield []."""
+    for path in paths or HL_STATE_PATHS:
+        if not path.exists():
+            continue
+        try:
+            raw = path.read_text(encoding="utf-8").strip()
+            if not raw:
+                return [], f"{path.name}: empty"
+            data = json.loads(raw)
+        except Exception as exc:
+            return [], f"{path.name}: unreadable ({exc})"
+        if not isinstance(data, dict):
+            return [], f"{path.name}: root is not an object"
+        positions = data.get("positions")
+        if positions is None:
+            return [], f"{path.name}: no positions field"
+        if not isinstance(positions, dict):
+            return [], f"{path.name}: positions is not an object"
+        out: List[dict] = []
+        for symbol, pos in positions.items():
+            parsed = normalize_position(str(symbol), pos)
+            if parsed:
+                out.append(parsed)
+        return out, str(path)
+    return [], "missing"
+
+
+def normalize_position(symbol: str, pos) -> Optional[dict]:
+    if not isinstance(pos, dict):
+        return None
+    qty = _as_float(pos.get("qty"))
+    if qty is None or abs(qty) < 1e-12:
+        return None
+    side_raw = str(pos.get("side") or "").strip().upper()
+    if side_raw in ("LONG", "SHORT"):
+        side = side_raw
+    else:
+        side = "LONG" if qty > 0 else "SHORT"
+    entry = _as_float(pos.get("entry_price"))
+    if entry is None:
+        entry = _as_float(pos.get("avg_entry_px"))
+    if entry is None or entry <= 0:
+        return None
+    notional = _as_float(pos.get("notional"))
+    if notional is None:
+        notional = _as_float(pos.get("notional_usd"))
+    if notional is None:
+        mark_hint = _as_float(pos.get("mark_px")) or entry
+        notional = qty * mark_hint
+    return {
+        "symbol": symbol,
+        "side": side,
+        "qty": qty,
+        "entry_price": entry,
+        "notional": notional,
+        "saved_mark_px": _as_float(pos.get("mark_px")),
+    }
+
+
+def latest_1h_bar(bars: List[dict], now_ms: int) -> Optional[dict]:
+    if not bars:
+        return None
+    active = [b for b in bars if b["T"] >= now_ms]
+    if active:
+        return active[-1]
+    completed = [b for b in bars if b["T"] < now_ms]
+    return completed[-1] if completed else bars[-1]
+
+
+def adverse_1h_pct(side: str, mark: float, bar: dict) -> float:
+    """Adverse 1h move: drop for LONG, squeeze/spike for SHORT, in percent."""
+    open_px = float(bar.get("o") or 0.0)
+    if open_px <= 0 or mark <= 0:
+        return 0.0
+    low = float(bar.get("l") or mark)
+    high = float(bar.get("h") or mark)
+    if side == "LONG":
+        trough = min(mark, low)
+        return max(0.0, (open_px - trough) / open_px * 100.0)
+    peak = max(mark, high)
+    return max(0.0, (peak - open_px) / open_px * 100.0)
+
+
+def unrealized_pnl_pct(side: str, entry: float, mark: float) -> Optional[float]:
+    if entry <= 0 or mark <= 0:
+        return None
+    if side == "LONG":
+        return (mark / entry - 1.0) * 100.0
+    return (entry - mark) / entry * 100.0
+
+
+def flash_crash_reasons(adverse_pct: float, pnl_pct: Optional[float],
+                        vol_ratio: Optional[float]) -> List[str]:
+    reasons: List[str] = []
+    if adverse_pct >= FLASH_CRASH_ADVERSE_1H_PCT:
+        reasons.append("adverse_1h")
+    if (pnl_pct is not None and pnl_pct <= FLASH_CRASH_DRAWDOWN_PCT
+            and vol_ratio is not None and vol_ratio >= FLASH_CRASH_MIN_VOL_RATIO):
+        reasons.append("drawdown_volume")
+    return reasons
+
+
+def passes_flash_cooldown(sym: str, state: dict, now: datetime,
+                          cooldown_h: float = FLASH_CRASH_COOLDOWN_HOURS) -> Tuple[bool, str]:
+    prev = (state.get("flash_crash_alerts") or {}).get(sym)
+    if not prev:
+        return True, "first alert"
+    try:
+        last = datetime.strptime(prev["alerted_at_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except Exception:
+        return True, "unreadable previous alert"
+    age_h = (now - last).total_seconds() / 3600.0
+    if age_h >= cooldown_h:
+        return True, f"cooldown elapsed ({age_h:.1f}h)"
+    return False, f"cooldown ({age_h:.1f}h < {cooldown_h:.1f}h)"
+
+
+def _vol_ratio_for(symbol: str, bars: List[dict], now_ms: int, ctx: Optional[dict],
+                   scanned: Dict[str, dict]) -> Optional[float]:
+    row = scanned.get(symbol)
+    if row and row.get("vol_ratio") is not None:
+        return float(row["vol_ratio"])
+    cands = analyze(symbol, "crypto", bars, now_ms, ctx)
+    if not cands:
+        return None
+    return float(max(cands, key=lambda c: c["vol_ratio"])["vol_ratio"])
+
+
+def evaluate_position_health(
+    positions: List[dict],
+    ctxs: Dict[str, dict],
+    bars_by_sym: Dict[str, List[dict]],
+    scanned_rows: List[dict],
+    now_ms: int,
+    now: datetime,
+    hl: Optional[HLClient] = None,
+    fetch_missing: bool = True,
+) -> Tuple[dict, List[dict], List[str]]:
+    """Score open paper positions. Extra HL candle calls only for coins not already fetched."""
+    errors: List[str] = []
+    scanned = {r["symbol"]: r for r in scanned_rows if r.get("asset_class") == "crypto"}
+    items: List[dict] = []
+    triggered: List[dict] = []
+
+    for pos in positions:
+        sym = pos["symbol"]
+        ctx = ctxs.get(sym) or {}
+        mark = _as_float(ctx.get("markPx")) or pos.get("saved_mark_px")
+        bars = bars_by_sym.get(sym)
+        if (not bars) and fetch_missing and hl is not None:
+            try:
+                bars = hl.candles(sym, "1h", now_ms - HL_1H_LOOKBACK_H * HOUR_MS, now_ms)
+                bars_by_sym[sym] = bars
+            except Exception as exc:
+                errors.append(f"{sym}: flash-crash candles: {exc}")
+                bars = []
+        bar = latest_1h_bar(bars or [], now_ms)
+        if mark is None and bar:
+            mark = float(bar["c"])
+        if mark is None or mark <= 0 or bar is None:
+            errors.append(f"{sym}: missing mark or 1h candle")
+            items.append({
+                "symbol": sym,
+                "side": pos["side"],
+                "entry_price": pos["entry_price"],
+                "qty": pos["qty"],
+                "notional": pos["notional"],
+                "mark_px": mark,
+                "status": "UNKNOWN",
+                "adverse_1h_pct": None,
+                "unrealized_pnl_pct": None,
+                "vol_ratio": None,
+                "reasons": [],
+            })
+            continue
+
+        adverse = adverse_1h_pct(pos["side"], mark, bar)
+        pnl_pct = unrealized_pnl_pct(pos["side"], pos["entry_price"], mark)
+        vol_ratio = _vol_ratio_for(sym, bars or [], now_ms, ctx or None, scanned)
+        reasons = flash_crash_reasons(adverse, pnl_pct, vol_ratio)
+        status = "CRITICAL" if reasons else "OK"
+        item = {
+            "symbol": sym,
+            "side": pos["side"],
+            "entry_price": round(pos["entry_price"], 8),
+            "qty": pos["qty"],
+            "notional": round(float(pos["notional"]), 4),
+            "mark_px": mark,
+            "bar_time_utc": ms_to_iso(bar["t"]),
+            "bar_open": bar["o"],
+            "bar_high": bar["h"],
+            "bar_low": bar["l"],
+            "adverse_1h_pct": round(adverse, 4),
+            "unrealized_pnl_pct": None if pnl_pct is None else round(pnl_pct, 4),
+            "vol_ratio": None if vol_ratio is None else round(vol_ratio, 4),
+            "status": status,
+            "reasons": reasons,
+        }
+        items.append(item)
+        if reasons:
+            triggered.append(item)
+
+    worst = "OK"
+    if any(i["status"] == "CRITICAL" for i in items):
+        worst = "CRITICAL"
+    elif any(i["status"] == "UNKNOWN" for i in items):
+        worst = "UNKNOWN"
+    snapshot = {
+        "checked_at_utc": iso(now),
+        "guard": "flash_crash_circuit_breaker",
+        "label": "Vészfék",
+        "open_positions": len(positions),
+        "status": worst if positions else "IDLE",
+        "thresholds": {
+            "adverse_1h_pct": FLASH_CRASH_ADVERSE_1H_PCT,
+            "unrealized_pnl_pct": FLASH_CRASH_DRAWDOWN_PCT,
+            "vol_ratio": FLASH_CRASH_MIN_VOL_RATIO,
+            "cooldown_hours": FLASH_CRASH_COOLDOWN_HOURS,
+        },
+        "positions": items,
+        "triggered": [t["symbol"] for t in triggered],
+    }
+    return snapshot, triggered, errors
+
+
+def flash_alert_payload_item(item: dict) -> dict:
+    return {
+        "symbol": item["symbol"],
+        "side": item["side"],
+        "entry_price": item["entry_price"],
+        "mark_px": item["mark_px"],
+        "qty": item["qty"],
+        "notional": item["notional"],
+        "adverse_1h_pct": item["adverse_1h_pct"],
+        "unrealized_pnl_pct": item["unrealized_pnl_pct"],
+        "vol_ratio": item["vol_ratio"],
+        "reasons": item["reasons"],
+        "bar_time_utc": item.get("bar_time_utc"),
+        "severity": "CRITICAL",
+    }
 
 
 # --------------------------------------------------------------------------- #
@@ -621,16 +906,32 @@ def spike_payload_item(r: dict) -> dict:
     }
 
 
+def _btc_regime_payload(regime: dict) -> dict:
+    return {
+        "regime": regime.get("regime"),
+        "btc_vs_sma20_pct": regime.get("btc_vs_sma20_pct"),
+        "btc_price": regime.get("btc_price"),
+        "btc_sma20": regime.get("btc_sma20"),
+    }
+
+
 def build_payload(spikes: List[dict], regime: dict, now: datetime) -> dict:
     return {
         "event": "volume_spike",
         "timestamp_utc": iso(now),
-        "btc_regime": {
-            "regime": regime.get("regime"),
-            "btc_vs_sma20_pct": regime.get("btc_vs_sma20_pct"),
-            "btc_price": regime.get("btc_price"),
-            "btc_sma20": regime.get("btc_sma20"),
-        },
+        "btc_regime": _btc_regime_payload(regime),
+        "spikes": [spike_payload_item(s) for s in spikes[:MAX_SPIKES_PER_RUN]],
+    }
+
+
+def build_flash_payload(flash_alerts: List[dict], spikes: List[dict], regime: dict,
+                        now: datetime) -> dict:
+    return {
+        "event": "flash_crash_alert",
+        "severity": "CRITICAL",
+        "timestamp_utc": iso(now),
+        "btc_regime": _btc_regime_payload(regime),
+        "flash_alerts": [flash_alert_payload_item(a) for a in flash_alerts],
         "spikes": [spike_payload_item(s) for s in spikes[:MAX_SPIKES_PER_RUN]],
     }
 
@@ -639,8 +940,12 @@ def sign_body(body: bytes, secret: str) -> str:
     return "sha256=" + hmac.new(secret.encode("utf-8"), body, hashlib.sha256).hexdigest()
 
 
+def webhook_url() -> str:
+    return (os.environ.get("WEBHOOK_URL") or os.environ.get("VOLUME_WEBHOOK_URL") or "").strip()
+
+
 def post_webhook(payload: dict) -> Tuple[bool, str]:
-    url = os.environ.get("WEBHOOK_URL", "").strip()
+    url = webhook_url()
     if not url:
         return False, "WEBHOOK_URL not set"
     body = json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8")
@@ -704,7 +1009,7 @@ def main() -> int:
         f"cooldown {args.cooldown_hours}h")
 
     errors: List[str] = []
-    crypto_meta = {"source": "unknown", "http_429": 0, "elapsed_s": None}
+    crypto_meta = {"source": "unknown", "http_429": 0, "elapsed_s": None, "ctxs": {}, "bars": {}, "client": None}
     try:
         crypto_rows, regime, cerr, crypto_meta = scan_crypto(args.min_crypto_ratio, args.min_stock_ratio, log)
         errors += cerr
@@ -724,7 +1029,6 @@ def main() -> int:
 
     if not crypto_rows:
         print("ERROR: no Hyperliquid data could be evaluated", file=sys.stderr)
-        return 2
 
     rows = crypto_rows + stock_rows
     log(f"BTC regime: {regime.get('regime')} | BTC {regime.get('btc_price')} vs SMA20 "
@@ -757,15 +1061,57 @@ def main() -> int:
     else:
         log("Triggered spikes: none")
 
+    positions, pos_src = load_hl_paper_positions()
+    ctxs = crypto_meta.get("ctxs") or {}
+    bars_by_sym = dict(crypto_meta.get("bars") or {})
+    hl_client = crypto_meta.get("client")
+    now_ms = int(crypto_meta.get("now_ms") or time.time() * 1000)
+    if positions and not ctxs:
+        try:
+            hl_client = hl_client or HLClient()
+            ctxs = hl_client.meta_and_ctxs()
+        except Exception as exc:
+            errors.append(f"flash-crash marks: {exc}")
+    health, flash_hits, ferr = evaluate_position_health(
+        positions, ctxs, bars_by_sym, crypto_rows, now_ms, now, hl=hl_client, fetch_missing=True,
+    )
+    errors += ferr
+    log("")
+    log(f"Vészfék / Flash-Crash Circuit Breaker | source={pos_src} | "
+        f"open={health['open_positions']} | status={health['status']}")
+    if not positions:
+        log("  no open Hyperliquid paper positions")
+    for item in health["positions"]:
+        adverse = "-" if item["adverse_1h_pct"] is None else f"{item['adverse_1h_pct']:.2f}%"
+        pnl = "-" if item["unrealized_pnl_pct"] is None else f"{item['unrealized_pnl_pct']:+.2f}%"
+        vr = "-" if item["vol_ratio"] is None else f"{item['vol_ratio']:.2f}"
+        mark = "-" if item["mark_px"] is None else f"{item['mark_px']:.6g}"
+        flag = "!" if item["status"] == "CRITICAL" else " "
+        log(f" {flag} {item['symbol']:<8} {item['side']:<5} mark={mark:<10} "
+            f"adverse_1h={adverse:<8} upnl={pnl:<8} vol_ratio={vr:<6} {item['status']}"
+            + (f" reasons={','.join(item['reasons'])}" if item["reasons"] else ""))
+    if flash_hits:
+        log(f"Flash-crash triggers: {', '.join(h['symbol'] for h in flash_hits)}")
+    else:
+        log("Flash-crash triggers: none")
+
     elapsed = time.monotonic() - t_run
     log("")
     log(f"Scan complete in {elapsed:.1f}s | crypto {len(crypto_rows)}/{CRYPTO_UNIVERSE_SIZE} | "
         f"stocks {len(stock_rows)}/{STOCK_UNIVERSE_SIZE} ({stock_status}) | "
         f"errors {len(errors)} | HL HTTP 429s {crypto_meta.get('http_429', 0)}")
 
+    preview_state = load_state()
+    flash_fresh, flash_held = [], []
+    for hit in flash_hits:
+        ok, why = passes_flash_cooldown(hit["symbol"], preview_state, now)
+        (flash_fresh if ok else flash_held).append((hit, why))
+    for hit, why in flash_held:
+        log(f"  flash-crash held back {hit['symbol']}: {why}")
+
     if not execute:
         log("Dry-run: no webhook POST, state not modified.")
-        return 0
+        return 2 if not crypto_rows else 0
 
     # ---- execute ----
     state = load_state()
@@ -777,9 +1123,45 @@ def main() -> int:
         log(f"  held back {s['symbol']}: {why}")
 
     to_send = [s for s, _ in fresh][:MAX_SPIKES_PER_RUN]
+    flash_to_send = []
+    for hit in flash_hits:
+        ok, why = passes_flash_cooldown(hit["symbol"], state, now)
+        if ok:
+            flash_to_send.append(hit)
+        else:
+            log(f"  flash-crash held back {hit['symbol']}: {why}")
+
     delivered = True
     sent: List[str] = []
-    if to_send:
+    flash_sent: List[str] = []
+    if flash_to_send:
+        payload = build_flash_payload(flash_to_send, to_send, regime, now)
+        ok, info = post_webhook(payload)
+        delivered = ok
+        log(f"Webhook: {'sent' if ok else 'NOT sent'} ({info}); "
+            f"event=flash_crash_alert flash={','.join(h['symbol'] for h in flash_to_send)} "
+            f"spikes={','.join(s['symbol'] for s in to_send) or '-'}")
+        if ok:
+            flash_sent = [h["symbol"] for h in flash_to_send]
+            sent = [s["symbol"] for s in to_send]
+            for h in flash_to_send:
+                state.setdefault("flash_crash_alerts", {})[h["symbol"]] = {
+                    "alerted_at_utc": iso(now),
+                    "side": h["side"],
+                    "adverse_1h_pct": h["adverse_1h_pct"],
+                    "unrealized_pnl_pct": h["unrealized_pnl_pct"],
+                    "vol_ratio": h["vol_ratio"],
+                    "reasons": h["reasons"],
+                    "mark_px": h["mark_px"],
+                }
+            for s in to_send:
+                state["alerts"][s["symbol"]] = {
+                    "alerted_at_utc": iso(now),
+                    "vol_ratio": round(s["vol_ratio"], 4),
+                    "bar_time_utc": s["bar_time_utc"],
+                    "direction": s["direction"],
+                }
+    elif to_send:
         payload = build_payload(to_send, regime, now)
         ok, info = post_webhook(payload)
         delivered = ok
@@ -798,6 +1180,7 @@ def main() -> int:
 
     state["version"] = 1
     state["last_scan_utc"] = iso(now)
+    state["position_health"] = health
     state["last_scan"] = {
         "btc_regime": regime.get("regime"),
         "btc_vs_sma20_pct": regime.get("btc_vs_sma20_pct"),
@@ -806,6 +1189,8 @@ def main() -> int:
         "stocks_evaluated": len(stock_rows),
         "triggered": [s["symbol"] for s in spikes],
         "sent": sent,
+        "flash_crash_triggered": [h["symbol"] for h in flash_hits],
+        "flash_crash_sent": flash_sent,
         "top5": [{"symbol": r["symbol"], "asset_class": r["asset_class"],
                   "vol_ratio": round(r["vol_ratio"], 3),
                   "bar_return_pct": round(r["bar_return_pct"], 3)} for r in ranked[:5]],
@@ -816,15 +1201,18 @@ def main() -> int:
         "errors": errors[:20],
     }
     cutoff = now.timestamp() - 7 * 86400
-    for sym in list(state["alerts"].keys()):
-        try:
-            t = datetime.strptime(state["alerts"][sym]["alerted_at_utc"], "%Y-%m-%dT%H:%M:%SZ")
-            if t.replace(tzinfo=timezone.utc).timestamp() < cutoff:
-                del state["alerts"][sym]
-        except Exception:
-            del state["alerts"][sym]
+    for bucket in ("alerts", "flash_crash_alerts"):
+        for sym in list((state.get(bucket) or {}).keys()):
+            try:
+                t = datetime.strptime(state[bucket][sym]["alerted_at_utc"], "%Y-%m-%dT%H:%M:%SZ")
+                if t.replace(tzinfo=timezone.utc).timestamp() < cutoff:
+                    del state[bucket][sym]
+            except Exception:
+                del state[bucket][sym]
     save_state(state)
     log(f"State updated: {STATE_PATH.name}")
+    if not crypto_rows:
+        return 2
     return 0 if delivered else 3
 
 

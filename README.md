@@ -54,12 +54,14 @@ If paper or scanner state files change, each workflow commits them back with `[s
 The scanner uses public Hyperliquid and Yahoo Finance data only. It needs no exchange API keys and spends no AI tokens. Every 15 minutes it:
 1. Scores 1h volume spikes on the top 100 Hyperliquid perps by 24h notional volume and 100 liquid US stocks/ETFs.
 2. Applies a 6-hour per-symbol cooldown stored in `scanner/state.json`.
-3. POSTs the top 3 new spikes to `VOLUME_WEBHOOK_URL`, signed with `VOLUME_WEBHOOK_SECRET`.
-4. Hands those alerts to the 4-role AI desk through the webhook.
+3. Runs the **Flash-Crash Circuit Breaker (Vészfék)** on open Hyperliquid paper positions from `hyperliquid_bot/state/portfolio.json`. A CRITICAL `flash_crash_alert` fires when the adverse 1h move is at least 10% (drop for LONG, squeeze for SHORT), or when unrealized PnL is at most −15% with `vol_ratio >= 2.0`. Per-symbol cooldown is 4 hours under `flash_crash_alerts`. The latest `position_health` snapshot is stored in `scanner/state.json`. The breaker never places orders.
+4. POSTs the top 3 new spikes to `VOLUME_WEBHOOK_URL`, signed with `VOLUME_WEBHOOK_SECRET`. Flash-crash alerts use the same webhook with `event: "flash_crash_alert"` and `severity: "CRITICAL"`.
+5. Hands those alerts to the 4-role AI desk through the webhook.
 
 Local dry-run (no POST, no state write):
 ```bash
 python3 scanner/volume_scanner.py --dry-run
+python3 scanner/test_flash_crash.py
 ```
 
 ## Local Quick Start
