@@ -1,0 +1,146 @@
+export type Side = "Long" | "Short";
+
+export type HlPosition = {
+  symbol: string;
+  qty: number;
+  side: Side;
+  avgEntryPx: number;
+  livePx: number;
+  priceSource: "live" | "saved";
+  valueUsd: number;
+  notionalUsd: number;
+  unrealizedPnlUsd: number;
+  unrealizedPnlPct: number;
+};
+
+export type HlTrade = {
+  timestampUtc: string;
+  rebalanceDateUtc: string;
+  coin: string;
+  side: string;
+  qty: number;
+  fillPx: number;
+  midPx: number;
+  spreadBps: number;
+  slippageBps: number;
+  notionalUsd: number;
+  feeUsd: number;
+  realizedPnlUsd: number;
+  reason: string;
+};
+
+export type EquityPoint = {
+  timestampUtc: string;
+  equityUsd: number;
+  returnPct: number;
+  drawdownPct: number;
+  regime: string;
+};
+
+export type VmasterOrder = {
+  timestamp: string;
+  baaMode: string;
+  side: string;
+  symbol: string;
+  qty: number;
+  estPx: number;
+  notional: number;
+  orderId: string;
+};
+
+export type VmasterPosition = {
+  symbol: string;
+  qty: number;
+  avgEntryPx: number | null;
+  livePx: number | null;
+  marketValueUsd: number | null;
+  unrealizedPnlUsd: number | null;
+  unrealizedPnlPct: number | null;
+  side: string;
+};
+
+export type ScannerMover = {
+  symbol: string;
+  assetClass: string;
+  volRatio: number;
+  barReturnPct: number;
+};
+
+export type DeskPayload = {
+  fetchedAtUtc: string;
+  cacheTtlSec: number;
+  warnings: string[];
+  regime: {
+    label: "RISK-ON" | "RISK-OFF" | "ISMERETLEN";
+    detail: string;
+    btcVsSma20Pct: number | null;
+    btcPx: number | null;
+  };
+  hyperliquid: {
+    strategy: string;
+    lastRunUtc: string | null;
+    lastRebalanceDateUtc: string | null;
+    startingCapitalUsd: number;
+    cashUsd: number;
+    liveEquityUsd: number;
+    savedEquityUsd: number;
+    peakEquityUsd: number;
+    maxDrawdownPct: number;
+    realizedPnlUsd: number;
+    unrealizedPnlUsd: number;
+    totalPnlUsd: number;
+    totalPnlPct: number;
+    feesUsd: number;
+    fundingUsd: number;
+    tradeCount: number;
+    volumeUsd: number;
+    pricesLive: boolean;
+    positions: HlPosition[];
+    equityCurve: EquityPoint[];
+    trades: HlTrade[];
+    grossExposureUsd: number;
+    netExposureUsd: number;
+  };
+  vmaster: {
+    liveAlpaca: boolean;
+    alpacaOptional: boolean;
+    status: string;
+    equityUsd: number;
+    cashUsd: number | null;
+    buyingPowerUsd: number | null;
+    lastEquityUsd: number | null;
+    mode: string;
+    positions: VmasterPosition[];
+    journal: VmasterOrder[];
+    dashboardUrl: string;
+    sourceNote: string;
+  };
+  scanner: {
+    lastScanUtc: string | null;
+    cryptoEvaluated: number;
+    stocksEvaluated: number;
+    stocksStatus: string;
+    triggeredCount: number;
+    top5: ScannerMover[];
+    thresholds: {
+      cryptoRatio: number;
+      cryptoAbsRetPct: number;
+      stockRatio: number;
+      stockAbsRetPct: number;
+    };
+    schedule: {
+      hyperliquid: string;
+      vmaster: string;
+      scanner: string;
+    };
+  };
+  totals: {
+    openPositions: number;
+    grossExposureUsd: number;
+  };
+  countdown: {
+    targetDate: string;
+    targetLabel: string;
+    daysRemaining: number;
+  };
+};
