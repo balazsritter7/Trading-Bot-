@@ -6,6 +6,7 @@ import { EquityChart } from "@/components/EquityChart";
 import { GoLivePanel, GoLiveProgress } from "@/components/GoLivePanel";
 import { MacroCalendarPanel, NextMacroEventPill } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
+import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
 import {
   formatBudapest,
   formatBudapestDate,
@@ -21,12 +22,13 @@ import {
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, VmasterPosition } from "@/lib/types";
 
-type TabId = "overview" | "strategies" | "macro" | "hyperliquid" | "vmaster" | "scanner";
+type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6H" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
   { id: "strategies", label: "Stratégiák" },
+  { id: "news", label: "Hírek & Hackek" },
   { id: "macro", label: "Makró Rezsim" },
   { id: "hyperliquid", label: "Hyperliquid" },
   { id: "vmaster", label: "V-Master" },
@@ -122,7 +124,7 @@ export function DeskApp() {
           {TABS.map((item) => (
             <button
               key={item.id}
-              className={`tab ${tab === item.id ? "active" : ""} ${item.id === "strategies" ? "tab-prominent" : ""}`}
+              className={`tab ${tab === item.id ? "active" : ""}`}
               onClick={() => setTab(item.id)}
             >
               {item.label}
@@ -193,9 +195,11 @@ export function DeskApp() {
                 macro={macro}
                 onOpenMacro={() => setTab("macro")}
                 onOpenStrategies={() => setTab("strategies")}
+                onOpenNews={() => setTab("news")}
               />
             ) : null}
             {tab === "strategies" ? <StrategiesView data={data} macro={macro} /> : null}
+            {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
@@ -240,14 +244,19 @@ function Overview({
   macro,
   onOpenMacro,
   onOpenStrategies,
+  onOpenNews,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
   onOpenMacro: () => void;
   onOpenStrategies: () => void;
+  onOpenNews: () => void;
 }) {
   return (
     <div className="grid-2">
+      <div style={{ gridColumn: "1 / -1" }}>
+        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
+      </div>
       <section className="answer-grid" style={{ gridColumn: "1 / -1" }}>
         <AnswerCard
           question="Mennyit kerestem összesen?"

@@ -1,10 +1,15 @@
 import { num, parseCsv } from "./csv";
 import { daysUntilBudapest } from "./format";
+import breakingNewsFallback from "./breakingNewsFallback.json";
 import type {
+  BreakingNewsFeed,
+  BreakingNewsItem,
   DeskPayload,
   EquityPoint,
   HlPosition,
   HlTrade,
+  NewsCategory,
+  NewsSeverity,
   ScannerAlert,
   ScannerMover,
   StrategyScorecard,
@@ -106,7 +111,64 @@ type VmasterStateJson = {
   };
 };
 
+type BreakingNewsJson = {
+  updated_at?: string;
+  source?: string;
+  items?: Array<{
+    id?: string;
+    timestamp_utc?: string;
+    source_handle?: string;
+    category?: string;
+    severity?: string;
+    title_hu?: string;
+    summary_hu?: string;
+    raw_text?: string;
+    tickers?: string[];
+    url?: string;
+    volume_reaction_note?: string;
+  }>;
+};
+
 type GithubFile = { name: string; type: string };
+
+function safeNewsUrl(url: string | undefined): string | null {
+  if (!url) return null;
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol !== "https:") return null;
+    if (parsed.hostname !== "x.com" && parsed.hostname !== "twitter.com") return null;
+    return parsed.toString();
+  } catch {
+    return null;
+  }
+}
+
+function normalizeNews(raw: BreakingNewsJson, live: boolean): BreakingNewsFeed {
+  const categories = new Set(["hack", "macro", "whale"]);
+  const severities = new Set(["critical", "high", "medium"]);
+  const items: BreakingNewsItem[] = (raw.items ?? [])
+    .filter((item) => item.id && item.title_hu && item.timestamp_utc)
+    .map((item) => ({
+      id: String(item.id),
+      timestampUtc: String(item.timestamp_utc),
+      sourceHandle: item.source_handle ?? "—",
+      category: (categories.has(item.category ?? "") ? item.category : "macro") as NewsCategory,
+      severity: (severities.has(item.severity ?? "") ? item.severity : "medium") as NewsSeverity,
+      titleHu: String(item.title_hu),
+      summaryHu: item.summary_hu ?? "",
+      rawText: item.raw_text ?? "",
+      tickers: Array.isArray(item.tickers) ? item.tickers.map(String) : [],
+      url: safeNewsUrl(item.url),
+      volumeReactionNote: item.volume_reaction_note ?? "",
+    }))
+    .sort((a, b) => b.timestampUtc.localeCompare(a.timestampUtc));
+  return {
+    updatedAtUtc: raw.updated_at ?? null,
+    source: raw.source ?? "X eseményfigyelő",
+    live,
+    items,
+  };
+}
 
 async function fetchText(url: string, init?: RequestInit): Promise<string> {
   const controller = new AbortController();
@@ -271,12 +333,16 @@ async function buildPayload(): Promise<DeskPayload> {
   const equityFile = pickFile(stateFiles, "equity_curve.csv", "equity");
   const tradesFile = pickFile(stateFiles, "trades.csv", "trade");
 
-  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, vmasterState, mids] = await Promise.all([
+  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, breakingNews, vmasterState, mids] = await Promise.all([
     fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
     fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
     fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
     fetchText(`${RAW}/vmaster/paper_journal.csv`),
     fetchJson<ScannerJson>(`${RAW}/scanner/state.json`),
+    fetchJson<BreakingNewsJson>(`${RAW}/scanner/breaking_news.json`).catch((error: unknown) => {
+      console.error("breaking news fetch failed", error instanceof Error ? error.message : "unknown");
+      return null;
+    }),
     fetchJson<VmasterStateJson>(`${RAW}/vmaster/state.json`).catch((error: unknown) => {
       warnings.push("A V-Master state.json most nem érhető el, az egyenlegtörténet hiányozhat.");
       console.error("vmaster state fetch failed", error instanceof Error ? error.message : "unknown");
@@ -611,6 +677,7 @@ async function buildPayload(): Promise<DeskPayload> {
       scannerTopRatio: topVolRatio,
       scannerRegime: lastScan.btc_regime ?? "—",
     }),
+    news: normalizeNews(breakingNews ?? (breakingNewsFallback as BreakingNewsJson), Boolean(breakingNews)),
   };
 }
 
