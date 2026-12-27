@@ -33,7 +33,7 @@ export const REGIME_META: Record<
   risk_on_disinflation: {
     label: "Risk-On Disinflation",
     labelHu: "Kockázatvállaló dezinfláció",
-    color: "#60a5fa",
+    color: "#A1A1AA",
     growth: 1,
     inflation: -1,
   },
@@ -47,7 +47,7 @@ export const REGIME_META: Record<
   risk_off_disinflation: {
     label: "Risk-Off Disinflation",
     labelHu: "Kockázatkerülő dezinfláció",
-    color: "#8b5cf6",
+    color: "#71717A",
     growth: -1,
     inflation: -1,
   },

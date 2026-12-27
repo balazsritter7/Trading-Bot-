@@ -104,17 +104,12 @@ export function LatestNewsStrip({
     );
   }
   return (
-    <section className="panel news-strip">
-      <div>
-        <span className="micro">Legutóbbi kiemelt hír / hack riasztás</span>
-        <strong>{item.titleHu}</strong>
-        <p className="hint">
-          {item.sourceHandle} · {formatBudapestShort(item.timestampUtc)}
-        </p>
-      </div>
-      <button className="refresh-btn" onClick={onOpenNews}>
-        Hírek és hackek
-      </button>
-    </section>
+    <button className="panel news-strip news-compact" onClick={onOpenNews}>
+      <span className="micro">Hírek</span>
+      <strong>{item.titleHu}</strong>
+      <span className="hint">
+        {item.sourceHandle} · {formatBudapestShort(item.timestampUtc)}
+      </span>
+    </button>
   );
 }

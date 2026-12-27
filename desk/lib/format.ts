@@ -27,6 +27,17 @@ export function formatBudapestDate(isoDate: string | null | undefined): string {
   }).format(date);
 }
 
+export function formatBudapestClock(iso: string | null | undefined): string {
+  if (!iso) return "—";
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return new Intl.DateTimeFormat("hu-HU", {
+    timeZone: TZ,
+    hour: "2-digit",
+    minute: "2-digit",
+  }).format(date);
+}
+
 export function formatBudapestShort(iso: string | null | undefined): string {
   if (!iso) return "—";
   const date = new Date(iso);

@@ -4,13 +4,14 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { BrandMark } from "@/components/BrandMark";
 import { EquityChart } from "@/components/EquityChart";
 import { GoLivePanel, GoLiveProgress } from "@/components/GoLivePanel";
-import { MacroCalendarPanel, NextMacroEventPill } from "@/components/MacroCalendarPanel";
+import { MacroCalendarPanel } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
 import { MobileNav } from "@/components/MobileNav";
 import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import {
   formatBudapest,
+  formatBudapestClock,
   formatBudapestDate,
   formatNumber,
   formatPct,
@@ -21,6 +22,8 @@ import {
   formatUsdCompact,
   pnlClass,
 } from "@/lib/format";
+import { buildGoLiveReport } from "@/lib/goLive";
+import { countdownLabel, upcomingMacroEvents } from "@/lib/macroCalendar";
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, PositionHealth, VmasterPosition } from "@/lib/types";
 
@@ -30,8 +33,8 @@ type MacroRange = "6H" | "1É" | "3É" | "5É";
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
   { id: "strategies", label: "Stratégiák" },
-  { id: "news", label: "Hírek & Hackek" },
-  { id: "macro", label: "Makró Rezsim" },
+  { id: "news", label: "Hírek" },
+  { id: "macro", label: "Makró" },
   { id: "hyperliquid", label: "Hyperliquid" },
   { id: "vmaster", label: "V-Master" },
   { id: "scanner", label: "Szkenner" },
@@ -52,7 +55,8 @@ export function DeskApp() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [tab, setTab] = useState<TabId>("overview");
-  const [moreOpen, setMoreOpen] = useState(false);
+  const [strategyPane, setStrategyPane] = useState<"all" | "hyperliquid" | "vmaster">("all");
+  const [warningOpen, setWarningOpen] = useState(false);
   const [macroRange, setMacroRange] = useState<MacroRange>("5É");
   const [tradeQuery, setTradeQuery] = useState("");
   const [tradeSide, setTradeSide] = useState("ALL");
@@ -118,44 +122,29 @@ export function DeskApp() {
       <header className="topbar">
         <div className="brand">
           <BrandMark />
-          <div>
-            <h1>Mio Trading Desk</h1>
-            <p>Papírkereskedés · nem valódi pénz</p>
-          </div>
+          <h1>Mio Desk</h1>
+          <span className="paper-chip">PAPÍR</span>
         </div>
         <nav className="tabs desktop-tabs">
           {TABS.map((item) => (
             <button
               key={item.id}
-              className={`tab ${tab === item.id ? "active" : ""}`}
-              onClick={() => setTab(item.id)}
+              className={`tab ${tab === item.id || (item.id === "strategies" && (tab === "hyperliquid" || tab === "vmaster")) ? "active" : ""}`}
+              onClick={() => {
+                setTab(item.id);
+                if (item.id === "strategies") setStrategyPane("all");
+                if (item.id === "hyperliquid") setStrategyPane("hyperliquid");
+                if (item.id === "vmaster") setStrategyPane("vmaster");
+              }}
             >
               {item.label}
             </button>
           ))}
         </nav>
-        {data ? (
-          <div className="mobile-hero">
-            <div>
-              <span className="micro">Napi egyenleg</span>
-              <strong className="tabular">{formatUsd(data.hyperliquid.liveEquityUsd, 0)}</strong>
-            </div>
-            <div>
-              <span className="micro">Eredmény</span>
-              <strong className={`tabular ${pnlClass(data.hyperliquid.totalPnlUsd)}`}>
-                {formatUsd(data.hyperliquid.totalPnlUsd, 0)}
-              </strong>
-            </div>
-            <div className="mobile-hero-regime">
-              <span className="micro">Piaci helyzet</span>
-              <strong>{plainRegime(data.regime.label)}</strong>
-            </div>
-          </div>
-        ) : null}
         <div className="top-actions">
           <span className="live-status">
             <span className="live-dot" />
-            {data ? formatBudapest(data.fetchedAtUtc) : "CET —"}
+            <span className="tabular">{data ? formatBudapestClock(data.fetchedAtUtc) : "—"}</span>
           </span>
           <button
             className="icon-btn"
@@ -172,41 +161,20 @@ export function DeskApp() {
         </div>
       </header>
 
-      <div className="status-strip desktop-status">
-        <span className="status-chip">2 stratégia + 1 figyelő</span>
-        <span className="status-chip" title="A desk papírszámlákat követ, valódi pénz nem mozog.">Papírkereskedés</span>
-        {data ? (
-          <span className={`badge ${data.regime.label === "RISK-ON" ? "badge-on" : data.regime.label === "RISK-OFF" ? "badge-off" : "badge-neutral"}`}>
-            Bitcoin: {plainRegime(data.regime.label)}
-          </span>
-        ) : null}
-        {macro?.ok ? (
-          <span className="badge" style={{ color: REGIME_META[macro.dominant].color }}>
-            {plainMacro(macro.dominantLabel)} · {formatPctPlain(macro.probabilities[macro.dominant])}
-          </span>
-        ) : null}
-        {data?.hyperliquid.pricesLive ? (
-          <span className="status-chip" title="A nyitott kriptopozíciók árai a Hyperliquid élő középáraiból jönnek.">
-            Élő kriptóárak
-          </span>
-        ) : null}
-        <NextMacroEventPill />
-      </div>
-
       <main className="shell">
         {loading && !data ? <LoadingSkeleton /> : null}
         {error ? <div className="warning">{error}</div> : null}
         {macroError && macroError !== error ? <div className="warning">{macroError}</div> : null}
-        {macro?.warnings.map((warning) => (
-          <div className="warning" key={warning}>
-            {warning}
-          </div>
-        ))}
-        {data?.warnings.map((warning) => (
-          <div className="warning" key={warning}>
-            {warning}
-          </div>
-        ))}
+        {[...(macro?.warnings ?? []), ...(data?.warnings ?? [])].length > 0 ? (
+          <button className="warn-strip" aria-expanded={warningOpen} onClick={() => setWarningOpen((open) => !open)}>
+            <span>V-Master egyenleg eltérés · részletek</span>
+            {warningOpen ? (
+              <span className="warn-detail">
+                {[...(macro?.warnings ?? []), ...(data?.warnings ?? [])].join(" ")}
+              </span>
+            ) : null}
+          </button>
+        ) : null}
 
         {data ? (
           <>
@@ -215,41 +183,66 @@ export function DeskApp() {
                 data={data}
                 macro={macro}
                 onOpenMacro={() => setTab("macro")}
-                onOpenStrategies={() => setTab("strategies")}
+                onOpenStrategies={() => {
+                  setTab("strategies");
+                  setStrategyPane("all");
+                }}
                 onOpenNews={() => setTab("news")}
               />
             ) : null}
-            {tab === "strategies" ? <StrategiesView data={data} macro={macro} /> : null}
+            {tab === "strategies" || tab === "hyperliquid" || tab === "vmaster" ? (
+              <>
+                <div className="seg" role="tablist" aria-label="Stratégia nézet">
+                  {(
+                    [
+                      ["all", "Összes"],
+                      ["hyperliquid", "Hyperliquid"],
+                      ["vmaster", "V-Master"],
+                    ] as const
+                  ).map(([id, label]) => (
+                    <button
+                      key={id}
+                      className={`seg-btn ${strategyPane === id ? "active" : ""}`}
+                      onClick={() => {
+                        setStrategyPane(id);
+                        setTab(id === "all" ? "strategies" : id);
+                      }}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                {strategyPane === "all" && tab === "strategies" ? <StrategiesView data={data} macro={macro} /> : null}
+                {strategyPane === "hyperliquid" || tab === "hyperliquid" ? (
+                  <HyperliquidView
+                    data={data}
+                    trades={filteredTrades}
+                    reasons={reasons}
+                    tradeQuery={tradeQuery}
+                    tradeSide={tradeSide}
+                    tradeReason={tradeReason}
+                    onQuery={setTradeQuery}
+                    onSide={setTradeSide}
+                    onReason={setTradeReason}
+                  />
+                ) : null}
+                {strategyPane === "vmaster" || tab === "vmaster" ? <VmasterView data={data} /> : null}
+              </>
+            ) : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
-            {tab === "hyperliquid" ? (
-              <HyperliquidView
-                data={data}
-                trades={filteredTrades}
-                reasons={reasons}
-                tradeQuery={tradeQuery}
-                tradeSide={tradeSide}
-                tradeReason={tradeReason}
-                onQuery={setTradeQuery}
-                onSide={setTradeSide}
-                onReason={setTradeReason}
-              />
-            ) : null}
-            {tab === "vmaster" ? <VmasterView data={data} /> : null}
             {tab === "scanner" ? <ScannerView data={data} /> : null}
           </>
         ) : null}
       </main>
       <MobileNav
         tab={tab}
-        moreOpen={moreOpen}
         onTab={(next) => {
           setTab(next);
-          setMoreOpen(false);
+          if (next === "strategies") setStrategyPane("all");
         }}
-        onMore={() => setMoreOpen((open) => !open)}
       />
     </div>
   );
@@ -282,147 +275,82 @@ function Overview({
   onOpenStrategies: () => void;
   onOpenNews: () => void;
 }) {
+  const pnl = knownTotalPnl(data);
+  const equity = data.hyperliquid.liveEquityUsd;
+  const report = buildGoLiveReport(data);
+  const nextEvent = upcomingMacroEvents(new Date(), 1)[0];
+  const macroLabel = macro?.ok ? plainMacro(macro.dominantLabel) : plainRegime(data.regime.label);
+  const macroPct = macro?.ok ? formatPctPlain(macro.probabilities[macro.dominant]) : null;
   return (
-    <div className="grid-2">
-      <section className="answer-grid" style={{ gridColumn: "1 / -1" }}>
-        <AnswerCard
-          question="Mennyit kerestem összesen?"
-          value={formatUsd(knownTotalPnl(data))}
-          tone={knownTotalPnl(data)}
-          hint={
-            data.vmaster.netPnlUsd === null
-              ? "Most csak a Hyperliquid papíreredménye számolható biztosan. A V-Master összesített eredménye addig nem jelenik meg, amíg az egyenlegadat nem megbízható."
-              : "A két papírstratégia indulás óta mért eredménye együtt."
-          }
-        />
-        <AnswerCard
-          question="Melyik stratégia teljesít most a legjobban?"
-          value={bestStrategyName(data)}
-          hint="A jelenleg összevethető papíreredmények közül a magasabb százalékos eredmény."
-        />
-        <AnswerCard
-          question="Milyen a piaci környezet?"
-          value={macro?.ok ? plainMacro(macro.dominantLabel) : plainRegime(data.regime.label)}
-          hint={
-            macro?.ok
-              ? `${macro.dominantLabelHu}. A modell a növekedést és az inflációt nézi, nem egyetlen Bitcoin-jelzést.`
-              : "A Bitcoin a 20 napos átlagához képest mutatja, hogy a kriptostratégia most kockázatot vállal-e."
-          }
-        />
-        <AnswerCard
-          question="Mi van épp nyitva?"
-          value={`${data.totals.openPositions} pozíció`}
-          hint={`A nyitott ügyletek együttes értéke ${formatUsd(data.totals.grossExposureUsd)}.`}
-        />
+    <div className="overview-stack">
+      <section className="hero-block">
+        <span className="micro">Összesített PnL</span>
+        <strong className={`hero-amount tabular ${pnlClass(pnl)}`}>{formatUsd(pnl)}</strong>
+        <div className="hero-meta">
+          <span className="tabular">{formatPct(data.hyperliquid.totalPnlPct)}</span>
+          <span className="tabular">Egyenleg {formatUsd(equity)}</span>
+          <span>Nyitott pozíciók {data.totals.openPositions}</span>
+        </div>
+        <p className="meta-strip">
+          Makró: {macroLabel}
+          {macroPct ? ` ${macroPct}` : ""}
+          {nextEvent ? ` · ${nextEvent.kind === "NFP" ? "US NFP" : nextEvent.kind}: ${countdownLabel(nextEvent.releaseAtUtc)}` : ""}
+          {` · Papírteszt: ${report.elapsedDays}/${report.targetDays} nap`}
+        </p>
       </section>
-      <div style={{ gridColumn: "1 / -1" }}>
-        <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
-      </div>
-      <section className="panel" style={{ gridColumn: "1 / -1" }}>
+      <section className="panel">
         <div className="strategy-card-head">
-          <h2>Stratégiák eredményei</h2>
-          <button className="refresh-btn" onClick={onOpenStrategies}>
-            Stratégiák megnyitása
+          <h2>Stratégiák</h2>
+          <button className="text-btn" onClick={onOpenStrategies}>
+            Összes
           </button>
         </div>
-        <div className="strategy-summary-grid">
+        <div className="watchlist">
           {data.strategies.map((strategy) => (
-            <article className="strategy-summary" key={strategy.id}>
-              <span className="micro">{strategy.name}</span>
-              <strong className="tabular">
-                {strategy.equityUsd !== null
-                  ? formatUsd(strategy.equityUsd)
-                  : strategy.id === "scanner"
-                    ? `${strategy.tradeCount ?? "—"} riasztás`
-                    : "Egyenleg most nem megbízható"}
-              </strong>
-              <span className={`tabular ${pnlClass(strategy.netPnlUsd)}`}>
-                {strategy.netPnlUsd !== null
-                  ? `${formatUsd(strategy.netPnlUsd)} · ${formatPct(strategy.netPnlPct)}`
-                  : strategy.status}
-              </span>
-            </article>
+            <div className="watch-row" key={strategy.id}>
+              <div>
+                <strong>{strategy.name}</strong>
+                <span className="micro">{strategy.status}</span>
+              </div>
+              <div className="watch-right">
+                {strategy.equityUsd !== null ? (
+                  <>
+                    <strong className="tabular">{formatUsd(strategy.equityUsd)}</strong>
+                    <span className={`tabular ${pnlClass(strategy.netPnlPct)}`}>
+                      {strategy.netPnlPct !== null ? formatPct(strategy.netPnlPct) : "—"}
+                    </span>
+                  </>
+                ) : strategy.id === "vmaster" ? (
+                  <span className="amber-chip">Egyenleg eltérés</span>
+                ) : (
+                  <span className="tabular">{strategy.tradeCount ?? "—"} riasztás</span>
+                )}
+              </div>
+            </div>
           ))}
         </div>
       </section>
-      <div style={{ gridColumn: "1 / -1" }}>
-        <GoLiveProgress data={data} />
-      </div>
-      <section className="panel" style={{ gridColumn: "1 / -1" }}>
+      <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
+      <GoLiveProgress data={data} />
+      <section className="panel">
         <MacroSummary macro={macro} onOpenMacro={onOpenMacro} />
       </section>
       <section className="panel">
-        <h2>Hyperliquid egyenleggörbe</h2>
+        <h2>Napi egyenleg</h2>
         <EquityChart points={data.hyperliquid.equityCurve} liveEquity={data.hyperliquid.liveEquityUsd} />
       </section>
       <section className="panel">
-        <h2>Hogyan oszlik meg a pénz?</h2>
-        <p className="hint">A nyitott pozíciók mérete egymáshoz képest. A zöld a long, a piros a short oldal.</p>
-        <AllocationBreakdown data={data} />
-      </section>
-      <section className="panel" style={{ gridColumn: "1 / -1" }}>
-        <h2>Hyperliquid nyitott pozíciók</h2>
+        <h2>Nyitott pozíciók</h2>
         <PositionsTable positions={data.hyperliquid.positions} />
       </section>
-      <section className="panel" style={{ gridColumn: "1 / -1" }}>
-        <h2>V-Master nyitott pozíciók</h2>
+      <section className="panel">
+        <h2>V-Master pozíciók</h2>
         <VmasterPositions positions={data.vmaster.positions} />
       </section>
-      <section className="panel" style={{ gridColumn: "1 / -1" }}>
-        <h2>Volumen-szkenner pulzus</h2>
-        <p className="muted">Utolsó scan: {formatBudapest(data.scanner.lastScanUtc)}</p>
-        <p>
-          A Bitcoin {formatPct(data.regime.btcVsSma20Pct)}-kal van a 20 napos átlagához képest.
-        </p>
-        <div className="desktop-only">
-          <MoversTable movers={data.scanner.top5} />
-        </div>
-        <div className="mobile-only">
-          <MoverCards movers={data.scanner.top5} />
-        </div>
-        <h3 style={{ marginTop: 14 }}>Vészfék</h3>
-        <PositionHealthPanel health={data.scanner.positionHealth} />
+      <section className="panel">
+        <h2>Szkenner</h2>
+        <MoverCards movers={data.scanner.top5} />
       </section>
-    </div>
-  );
-}
-
-function AllocationBreakdown({ data }: { data: DeskPayload }) {
-  const rows = [
-    ...data.hyperliquid.positions.map((pos) => ({
-      key: `hl-${pos.symbol}`,
-      label: pos.symbol,
-      value: Math.abs(pos.notionalUsd),
-      side: pos.side,
-    })),
-    ...data.vmaster.positions.map((pos) => ({
-      key: `vm-${pos.symbol}`,
-      label: pos.symbol,
-      value: Math.abs(pos.marketValueUsd ?? 0),
-      side: pos.side,
-    })),
-  ].sort((a, b) => b.value - a.value);
-  const max = Math.max(...rows.map((row) => row.value), 1);
-  if (rows.length === 0) {
-    return <div className="empty-panel">Nincs megjeleníthető allokáció.</div>;
-  }
-  return (
-    <div className="alloc-list">
-      {rows.map((row) => (
-        <div className="alloc-row" key={row.key}>
-          <span>{row.label}</span>
-          <div className="alloc-track">
-            <div
-              className="alloc-fill"
-              style={{
-                width: `${Math.min(100, (row.value / max) * 100)}%`,
-                background: row.side === "Short" ? "var(--red)" : "var(--green-bright)",
-              }}
-            />
-          </div>
-          <strong>{formatUsd(row.value)}</strong>
-        </div>
-      ))}
     </div>
   );
 }
@@ -430,13 +358,6 @@ function AllocationBreakdown({ data }: { data: DeskPayload }) {
 function knownTotalPnl(data: DeskPayload): number | null {
   if (data.vmaster.netPnlUsd === null) return data.hyperliquid.totalPnlUsd;
   return data.hyperliquid.totalPnlUsd + data.vmaster.netPnlUsd;
-}
-
-function bestStrategyName(data: DeskPayload): string {
-  const ranked = data.strategies
-    .filter((strategy) => strategy.netPnlPct !== null)
-    .sort((a, b) => (b.netPnlPct ?? 0) - (a.netPnlPct ?? 0));
-  return ranked[0]?.name ?? "Még nincs összevethető eredmény";
 }
 
 function plainRegime(label: string): string {
@@ -455,26 +376,6 @@ function plainMacro(label: string): string {
     "Risk-Off Disinflation": "Óvatos piac, enyhülő infláció",
   };
   return map[label] ?? label;
-}
-
-function AnswerCard({
-  question,
-  value,
-  hint,
-  tone,
-}: {
-  question: string;
-  value: string;
-  hint: string;
-  tone?: number | null;
-}) {
-  return (
-    <article className="answer-card">
-      <div className="label">{question}</div>
-      <div className={`value ${tone === undefined || tone === null ? "" : pnlClass(tone)}`}>{value}</div>
-      <p className="hint">{hint}</p>
-    </article>
-  );
 }
 
 function dash(value: string | number | null | undefined): string {
@@ -976,7 +877,7 @@ function ScannerView({ data }: { data: DeskPayload }) {
         {scanner.spikes.length === 0 ? (
           <div className="empty-panel">Jelenleg nincs új extrém volumen-kiugrás — a szkenner 15 percenként figyeli a piacot</div>
         ) : (
-          <div className="card-stack">
+          <div className="scan-list">
             {scanner.spikes.map((spike) => (
               <SpikeCard key={`${spike.symbol}-${spike.barTimeUtc ?? spike.alertedAtUtc ?? "spike"}`} spike={spike} />
             ))}
@@ -986,12 +887,7 @@ function ScannerView({ data }: { data: DeskPayload }) {
       <section className="panel">
         <h2>Legnagyobb forgalom</h2>
         <p className="hint">A mostani scan legerősebb forgalmú eszközei. Ez még nem automatikus belépési jel.</p>
-        <div className="desktop-only">
-          <MoversTable movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
-        </div>
-        <div className="mobile-only">
-          <MoverCards movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
-        </div>
+        <MoverCards movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
       </section>
       <section className="panel">
         <h2>Vészfék · nyitott pozíciók védelme</h2>
@@ -1285,7 +1181,7 @@ function MacroSummary({
     <div className="macro-pill">
       <div className="macro-pill-main">
         <span className="micro">Makró rezsim</span>
-        <strong style={{ color: REGIME_META[macro.dominant].color }}>
+        <strong>
           {plainMacro(macro.dominantLabel)} · {formatPctPlain(macro.probabilities[macro.dominant])}
         </strong>
         <span className="muted">
@@ -1296,7 +1192,10 @@ function MacroSummary({
         {REGIME_KEYS.map((key) => (
           <span
             key={key}
-            style={{ width: `${macro.probabilities[key]}%`, background: REGIME_META[key].color }}
+            style={{
+              width: `${macro.probabilities[key]}%`,
+              background: macro.dominant === key ? "#FAFAFA" : "#27272A",
+            }}
           />
         ))}
       </div>
@@ -1339,20 +1238,21 @@ function MacroView({
           </div>
           <div className="macro-badge">
             Aktuális rezsim:{" "}
-            <strong style={{ color: REGIME_META[macro.dominant].color }}>{plainMacro(macro.dominantLabel)}</strong>
+            <strong>{plainMacro(macro.dominantLabel)}</strong>
           </div>
         </div>
         <div className="quad-matrix" style={{ marginBottom: 14 }}>
           {REGIME_KEYS.map((key) => (
             <article key={key} className={`quad-card ${macro.dominant === key ? "dominant" : ""}`}>
-              <span className="micro" style={{ color: REGIME_META[key].color }}>
-                {REGIME_META[key].label}
-              </span>
-              <strong style={{ color: REGIME_META[key].color }}>{formatPctPlain(macro.probabilities[key])}</strong>
+              <span className="micro">{REGIME_META[key].label}</span>
+              <strong>{formatPctPlain(macro.probabilities[key])}</strong>
               <div className="quad-track">
                 <div
                   className="quad-fill"
-                  style={{ width: `${macro.probabilities[key]}%`, background: REGIME_META[key].color }}
+                  style={{
+                    width: `${macro.probabilities[key]}%`,
+                    background: macro.dominant === key ? "#FAFAFA" : "#3F3F46",
+                  }}
                 />
               </div>
             </article>
