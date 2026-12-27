@@ -29,6 +29,8 @@ html,
 body {
   margin: 0;
   min-height: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
@@ -60,6 +62,8 @@ select {
 
 .desk {
   min-height: 100vh;
+  min-height: 100dvh;
+  padding-bottom: env(safe-area-inset-bottom);
   background:
     radial-gradient(1200px 280px at 12% -10%, rgba(16, 185, 129, 0.05), transparent 55%),
     var(--bg);
@@ -73,7 +77,7 @@ select {
   grid-template-columns: auto minmax(0, 1fr) auto;
   gap: 16px;
   align-items: center;
-  padding: 10px 18px;
+  padding: calc(10px + env(safe-area-inset-top)) calc(18px + env(safe-area-inset-right)) 10px calc(18px + env(safe-area-inset-left));
   border-bottom: 1px solid var(--line);
   background: rgba(7, 9, 13, 0.92);
   backdrop-filter: blur(16px);
@@ -113,7 +117,14 @@ select {
   border: 1px solid var(--line);
   border-radius: 10px;
   background: var(--bg-elev);
-  overflow: auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .tab {
@@ -125,6 +136,7 @@ select {
   cursor: pointer;
   white-space: nowrap;
   font-size: 12px;
+  touch-action: manipulation;
 }
 
 .tab.active {
@@ -203,7 +215,7 @@ select {
   flex-wrap: wrap;
   gap: 8px 14px;
   align-items: center;
-  padding: 8px 18px;
+  padding: 8px calc(18px + env(safe-area-inset-right)) 8px calc(18px + env(safe-area-inset-left));
   border-bottom: 1px solid var(--line);
   background: var(--bg-canvas);
   color: var(--muted);
@@ -244,10 +256,11 @@ select {
 }
 
 .shell {
-  padding: 22px 22px 44px;
+  padding: 22px calc(22px + env(safe-area-inset-right)) calc(44px + env(safe-area-inset-bottom)) calc(22px + env(safe-area-inset-left));
   display: flex;
   flex-direction: column;
   gap: 18px;
+  max-width: 100%;
 }
 
 .answer-grid {
@@ -544,6 +557,7 @@ th.num {
   z-index: 4;
   pointer-events: none;
   min-width: 168px;
+  max-width: calc(100% - 16px);
   padding: 8px 10px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1085,8 +1099,79 @@ th.num {
   .topbar,
   .status-strip,
   .shell {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding-left: calc(12px + env(safe-area-inset-left));
+    padding-right: calc(12px + env(safe-area-inset-right));
+  }
+
+  .topbar {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-top: calc(10px + env(safe-area-inset-top));
+    gap: 10px;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .brand h1 {
+    white-space: nowrap;
+  }
+
+  .brand p {
+    display: none;
+  }
+
+  .top-actions {
+    grid-column: 2;
+    grid-row: 1;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+
+  .live-status {
+    font-size: 10px;
+  }
+
+  .tabs {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    flex-wrap: wrap;
+    justify-content: stretch;
+    overflow: visible;
+  }
+
+  .tab {
+    flex: 1 1 calc(33.333% - 4px);
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .macro-chart {
+    min-height: 240px;
+  }
+
+  .macro-chart-stage {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .macro-tooltip {
+    position: static;
+    order: 2;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    margin-top: 8px;
+  }
+
+  .icon-btn {
+    width: 44px;
+    height: 44px;
   }
 
   .kpi-grid,
