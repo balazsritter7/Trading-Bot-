@@ -37,6 +37,111 @@ class DeliveryTests(unittest.TestCase):
         self.assertEqual(state["last_delivery_error"]["error"], "MissingSchema")
         delivery.deliver_queue(state, fail, datetime(2026, 12, 27, 19, 0, tzinfo=timezone.utc), sleeper=lambda _s: None)
         self.assertEqual(state["last_delivery_error"]["error"], "MissingSchema")
+        self.assertEqual(state["last_delivery_result"]["failed"], 0)
+        self.assertEqual(state["last_delivery_result"]["parked"], 1)
+        self.assertTrue(vs.current_delivery_ok(state, []))
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=True), 0)
+
+    def test_current_send_failure_still_fails_the_run(self):
+        state = {}
+        payload = {"event": "volume_spike", "spikes": [{"symbol": "VVV"}]}
+        delivery.enqueue(state, payload, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc))
+
+        def fail(_payload):
+            return False, "HTTP 401"
+
+        delivery.deliver_queue(state, fail, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        self.assertEqual(state["last_delivery_result"]["failed"], 1)
+        self.assertFalse(vs.current_delivery_ok(state, [delivery.event_id(payload)]))
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=False), 3)
+
+    def test_later_success_is_not_blocked_by_parked_failure(self):
+        state = {}
+        first = {"event": "volume_spike", "timestamp_utc": "2026-12-28T08:45:39Z", "spikes": [{"symbol": "VVV"}]}
+        second = {"event": "volume_spike", "timestamp_utc": "2026-12-28T08:48:54Z", "spikes": [{"symbol": "VVV"}]}
+        delivery.enqueue(state, first, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc))
+
+        def fail(_payload):
+            return False, "HTTP 401"
+
+        delivery.deliver_queue(state, fail, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        delivery.enqueue(state, second, datetime(2026, 12, 28, 8, 48, tzinfo=timezone.utc))
+
+        def poster(payload):
+            if payload.get("timestamp_utc") == "2026-12-28T08:45:39Z":
+                return False, "HTTP 401"
+            return True, "HTTP 200"
+
+        delivery.deliver_queue(state, poster, datetime(2026, 12, 28, 8, 48, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        self.assertEqual(state["last_delivery_result"]["sent"], 1)
+        self.assertEqual(state["last_delivery_result"]["failed"], 0)
+        self.assertEqual(state["last_delivery_result"]["parked"], 1)
+        self.assertTrue(vs.current_delivery_ok(state, [delivery.event_id(second)]))
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=True), 0)
+
+    def test_parked_retry_can_recover_without_failing_empty_scan(self):
+        state = {}
+        payload = {"event": "volume_spike", "n": 1}
+        delivery.enqueue(state, payload, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc))
+
+        def fail(_payload):
+            return False, "HTTP 401"
+
+        delivery.deliver_queue(state, fail, datetime(2026, 12, 28, 8, 45, tzinfo=timezone.utc), sleeper=lambda _s: None)
+
+        def ok(_payload):
+            return True, "HTTP 200"
+
+        delivery.deliver_queue(state, ok, datetime(2026, 12, 28, 9, 0, tzinfo=timezone.utc), sleeper=lambda _s: None)
+        self.assertEqual(state["delivery_queue"][0]["status"], "sent")
+        self.assertEqual(state["last_delivery_result"]["sent"], 1)
+        self.assertIsNone(state["last_delivery_error"])
+        self.assertTrue(vs.current_delivery_ok(state, []))
+
+
+class ScanExitCodeTests(unittest.TestCase):
+    def test_closed_stock_market_is_success_when_crypto_scan_works(self):
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=True), 0)
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=True, dry_run=True), 0)
+
+    def test_missing_crypto_data_exits_two(self):
+        self.assertEqual(vs.scan_exit_code(crypto_ok=False, delivered=True), 2)
+        self.assertEqual(vs.scan_exit_code(crypto_ok=False, dry_run=True), 2)
+
+    def test_stale_stock_skip_is_not_an_error(self):
+        import pandas as pd
+
+        stale_index = pd.DatetimeIndex([pd.Timestamp("2026-12-24T16:30:00Z")])
+        frame = pd.DataFrame(
+            {"Open": [100.0], "High": [101.0], "Low": [99.0], "Close": [100.5], "Volume": [1_000_000]},
+            index=stale_index,
+        )
+
+        class FakeYF:
+            @staticmethod
+            def download(*_args, **_kwargs):
+                return frame
+
+        original_symbols = vs.STOCK_SYMBOLS
+        original_batch = vs.STOCK_BATCH_SIZE
+        original_pause = vs.STOCK_BATCH_PAUSE_S
+        try:
+            vs.STOCK_SYMBOLS = ["SPY"]
+            vs.STOCK_BATCH_SIZE = 1
+            vs.STOCK_BATCH_PAUSE_S = 0
+            import sys
+            sys.modules["yfinance"] = FakeYF
+            rows, status, errors = vs.scan_stocks(2.2, 2.0, lambda _msg: None)
+        finally:
+            vs.STOCK_SYMBOLS = original_symbols
+            vs.STOCK_BATCH_SIZE = original_batch
+            vs.STOCK_BATCH_PAUSE_S = original_pause
+            sys.modules.pop("yfinance", None)
+
+        self.assertEqual(rows, [])
+        self.assertIn("market closed / stale", status)
+        self.assertEqual(errors, [])
+        self.assertEqual(vs.scan_exit_code(crypto_ok=True, delivered=True), 0)
 
     def test_success_timeout_and_dedup(self):
         state = {}

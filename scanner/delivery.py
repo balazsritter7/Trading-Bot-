@@ -77,6 +77,7 @@ def deliver_queue(
         "held": 0,
         "sent": 0,
         "failed": 0,
+        "parked": 0,
         "expired": 0,
         "last_error": state.get("last_delivery_error"),
     }
@@ -96,20 +97,23 @@ def deliver_queue(
             delivered_ids.add(item["event_id"])
             queue.append(item)
             continue
-        if item.get("status") == "failed" and int(item.get("attempts") or 0) >= MAX_ATTEMPTS:
-            results["failed"] += 1
-            results["last_error"] = item.get("last_error") or results["last_error"]
-            queue.append(item)
-            continue
+        # Events that already exhausted MAX_ATTEMPTS stay queued until TTL.
+        # Retry them once per later run, but do not treat a leftover failure as
+        # a current-run delivery error: that previously failed every empty scan.
+        parked_before = item.get("status") == "failed" and int(item.get("attempts") or 0) >= MAX_ATTEMPTS
         ok = False
         info = item.get("last_error") or "not_attempted"
-        while item.get("attempts", 0) < MAX_ATTEMPTS:
+        if parked_before:
             item["attempts"] = int(item.get("attempts") or 0) + 1
             ok, info = poster(item["payload"])
-            if ok:
-                break
-            if item["attempts"] < MAX_ATTEMPTS:
-                sleeper(0)
+        else:
+            while item.get("attempts", 0) < MAX_ATTEMPTS:
+                item["attempts"] = int(item.get("attempts") or 0) + 1
+                ok, info = poster(item["payload"])
+                if ok:
+                    break
+                if item["attempts"] < MAX_ATTEMPTS:
+                    sleeper(0)
         if ok:
             item["status"] = "sent"
             item["last_error"] = None
@@ -118,12 +122,15 @@ def deliver_queue(
         else:
             item["status"] = "failed"
             item["last_error"] = info
-            results["failed"] += 1
             results["last_error"] = info
+            if parked_before:
+                results["parked"] += 1
+            else:
+                results["failed"] += 1
         queue.append(item)
     state["delivery_queue"] = queue[-100:]
     state["delivered_event_ids"] = sorted(delivered_ids)[-200:]
-    if results["failed"]:
+    if results["failed"] or results["parked"]:
         state["last_delivery_error"] = {
             "at_utc": iso(now),
             "error": results["last_error"],

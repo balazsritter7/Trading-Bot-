@@ -69,9 +69,9 @@ from typing import Dict, List, Optional, Tuple
 import requests
 
 try:
-    from delivery import deliver_queue, enqueue, validate_webhook_url
+    from delivery import deliver_queue, enqueue, event_id, validate_webhook_url
 except ImportError:  # imported as scanner.volume_scanner
-    from scanner.delivery import deliver_queue, enqueue, validate_webhook_url
+    from scanner.delivery import deliver_queue, enqueue, event_id, validate_webhook_url
 
 BASE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BASE_DIR.parent
@@ -994,6 +994,35 @@ def webhook_url() -> str:
     return (os.environ.get("WEBHOOK_URL") or os.environ.get("VOLUME_WEBHOOK_URL") or "").strip()
 
 
+def scan_exit_code(*, crypto_ok: bool, delivered: bool = True, dry_run: bool = False) -> int:
+    """Map scan outcome to a process exit code.
+
+    0: scan completed; US stocks may be skipped while the cash market is closed.
+    2: no Hyperliquid rows could be evaluated.
+    3: execute-mode webhook delivery failed for an event attempted this run.
+    """
+    if not crypto_ok:
+        return 2
+    if dry_run or delivered:
+        return 0
+    return 3
+
+
+def current_delivery_ok(state: dict, queued_ids: List[str]) -> bool:
+    """True when this run has no new delivery failure.
+
+    Leftover parked events from earlier runs stay visible in state, but they
+    must not fail a later scan that had nothing new to send.
+    """
+    result = state.get("last_delivery_result") or {}
+    if int(result.get("failed") or 0) > 0:
+        return False
+    if not queued_ids:
+        return True
+    delivered_ids = set(state.get("delivered_event_ids") or [])
+    return all(eid in delivered_ids for eid in queued_ids)
+
+
 def post_webhook(payload: dict) -> Tuple[bool, str]:
     url = webhook_url()
     ok_url, url_reason = validate_webhook_url(url)
@@ -1172,7 +1201,7 @@ def main() -> int:
 
     if not execute:
         log("Dry-run: no webhook POST, state not modified.")
-        return 2 if not crypto_rows else 0
+        return scan_exit_code(crypto_ok=bool(crypto_rows), dry_run=True)
 
     # ---- execute ----
     # Paper portfolio is saved before the webhook so a delivery error cannot drop fills.
@@ -1210,19 +1239,29 @@ def main() -> int:
     delivered = True
     sent: List[str] = []
     flash_sent: List[str] = []
+    queued_ids: List[str] = []
     held_symbols = [s["symbol"] for s, _ in held]
     if flash_to_send:
         payload = build_flash_payload(flash_to_send, to_send, regime, now)
         enqueue(state, payload, now)
+        queued_ids.append(event_id(payload))
     elif to_send:
         payload = build_payload(to_send, regime, now)
         enqueue(state, payload, now)
+        queued_ids.append(event_id(payload))
     else:
         log("Webhook: nothing new to send")
     deliver_queue(state, post_webhook, now)
     delivery_result = state.get("last_delivery_result") or {}
-    delivered = int(delivery_result.get("failed") or 0) == 0
-    if delivered and (flash_to_send or to_send) and int(delivery_result.get("sent") or 0) > 0:
+    delivered = current_delivery_ok(state, queued_ids)
+    parked = int(delivery_result.get("parked") or 0)
+    if parked:
+        log(
+            "Webhook: "
+            f"{parked} earlier failed event(s) still undelivered "
+            f"({(state.get('last_delivery_error') or {}).get('error')})"
+        )
+    if delivered and queued_ids:
         flash_sent = [h["symbol"] for h in flash_to_send]
         sent = [s["symbol"] for s in to_send]
         for h in flash_to_send:
@@ -1248,7 +1287,7 @@ def main() -> int:
                 "bar_status": s.get("bar_status"),
                 "asset_class": s.get("asset_class"),
             }
-    elif flash_to_send or to_send:
+    elif queued_ids:
         log(f"Webhook: NOT sent ({(state.get('last_delivery_error') or {}).get('error')})")
         delivered = False
 
@@ -1312,9 +1351,10 @@ def main() -> int:
                 del state[bucket][sym]
     save_state(state)
     log(f"State updated: {STATE_PATH.name}")
-    if not crypto_rows:
-        return 2
-    return 0 if delivered else 3
+    code = scan_exit_code(crypto_ok=bool(crypto_rows), delivered=delivered)
+    if code == 3:
+        print("ERROR: webhook delivery failed for an alert from this run", file=sys.stderr)
+    return code
 
 
 if __name__ == "__main__":
