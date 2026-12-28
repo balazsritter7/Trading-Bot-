@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-27T23:48:00Z",
+  "updated_at": "2026-12-28T05:58:00Z",
   "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
   "items": [
+    {
+      "id": "2137425887813685353",
+      "timestamp_utc": "2026-12-28T05:58:00Z",
+      "source_handle": "@FinMarketAlive",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Mt. Gox 34 358 BTC-t (~1,66 milliárd $) mozgatott jelöletlen címekre hat hónap inaktivitás után",
+      "summary_hu": "Bálnamozgás: a Mt. Gox csődgondnoki tárcái 34 358 BTC-t (~1,66 Mrd $) utaltak ismeretlen címekre. A korábbi Mt. Gox mozgások gyakran hitelezői kifizetéseket/tőzsdei befizetéseket előztek meg, ami potenciális eladási nyomást jelent a BTC-re. Figyelendő, hogy érkeznek-e tőzsdei címekre.",
+      "raw_text": "WHALE MOVE: Mt. Gox moved 34,358 BTC worth $1.66 billion to unmarked addresses after six months of inactivity, on-chain data shows.",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://x.com/i/status/2137425887813685353",
+      "volume_reaction_note": "Hyperliquid (~05:58 UTC): BTC $48,371 (24h -1.75%, 1h ~+0.07%), aktuális 1h forgalom ~1 730 BTC (~$84M) – alacsonyabb az előző órák 2 000–5 000 BTC-jénél, még nincs forgalmi kiugrás."
+    },
     {
       "id": "2137334413369422279",
       "timestamp_utc": "2026-12-27T23:48:00Z",
