@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28T08:20:00Z",
+  "updated_at": "2026-12-28T08:28:00Z",
   "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
   "items": [
+    {
+      "id": "2137463706447729056",
+      "timestamp_utc": "2026-12-28T08:28:00Z",
+      "source_handle": "@FinMarketAlive",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Mt. Gox 1,65 Mrd $ értékű BTC-t mozgatott 6 hónap inaktivitás után",
+      "summary_hu": "A Mt. Gox csődgondnoki tárcái kb. 1,65 Mrd $ BTC-t mozgattak hat hónapnyi szünet után; ez jellemzően a bíróság által felügyelt hitelezői kifizetésekhez kapcsolódik (potenciális eladási nyomás, ha tőzsdékre kerül). Már gyenge, kockázatkerülő piacon érkezik (kubai csapás, -80 Mrd $ kriptó 12 óra alatt).",
+      "raw_text": "Mt. Gox moved $1,650,000,000 in $BTC after six months of inactivity.\n\nUsually such payments are linked to court-supervised creditor repayments.",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://x.com/i/status/2137463706447729056",
+      "volume_reaction_note": "Hyperliquid BTC 08:28 UTC: 47 972 $ (-3,25% 24h). Az aktuális 08:00-s 1h gyertya ~28 perc alatt 1 044 BTC (24h átlag ~2 131/óra) – egyelőre nincs új volumen-kiugrás; a 07:00-s gyertya 6 151 BTC (~2,9x) még a kubai hírre volt."
+    },
     {
       "id": "2137461626290757921",
       "timestamp_utc": "2026-12-28T08:18:00Z",
