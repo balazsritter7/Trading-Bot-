@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-28T16:46:02Z",
+  "updated_at": "2026-12-28T17:01:14Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798477209530USPoHDCDWTFBfRTS",
+      "timestamp_utc": "2026-12-28T17:00:09Z",
+      "source_handle": "DOD",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
+      "summary_hu": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
+      "raw_text": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
+      "tickers": [],
+      "url": "https://war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798477074827WFSPDJTSKL",
+      "timestamp_utc": "2026-12-28T16:57:54Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
+      "summary_hu": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
+      "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
+      "tickers": [],
+      "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798477072414WFSPDJTStMRSTCoAVAiL",
+      "timestamp_utc": "2026-12-28T16:57:52Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
+      "summary_hu": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
+      "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
+      "tickers": [],
+      "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137580471118626851",
       "timestamp_utc": "2026-12-28T16:04:33Z",
@@ -369,54 +408,6 @@
       "tickers": [],
       "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "2137463706447729056",
-      "timestamp_utc": "2026-12-28T08:28:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Mt. Gox 1,65 Mrd $ értékű BTC-t mozgatott 6 hónap inaktivitás után",
-      "summary_hu": "A Mt. Gox csődgondnoki tárcái kb. 1,65 Mrd $ BTC-t mozgattak hat hónapnyi szünet után; ez jellemzően a bíróság által felügyelt hitelezői kifizetésekhez kapcsolódik (potenciális eladási nyomás, ha tőzsdékre kerül). Már gyenge, kockázatkerülő piacon érkezik (kubai csapás, -80 Mrd $ kriptó 12 óra alatt).",
-      "raw_text": "Mt. Gox moved $1,650,000,000 in $BTC after six months of inactivity.\n\nUsually such payments are linked to court-supervised creditor repayments.",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://x.com/i/status/2137463706447729056",
-      "volume_reaction_note": "Hyperliquid BTC 08:28 UTC: 47 972 $ (-3,25% 24h). Az aktuális 08:00-s 1h gyertya ~28 perc alatt 1 044 BTC (24h átlag ~2 131/óra) – egyelőre nincs új volumen-kiugrás; a 07:00-s gyertya 6 151 BTC (~2,9x) még a kubai hírre volt."
-    },
-    {
-      "id": "2137461626290757921",
-      "timestamp_utc": "2026-12-28T08:18:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Frissítés: F-35-ösök csapása Kubán – Trump „sokkal erősebb” támadással fenyeget megtorlás esetén; 80 Mrd $ tűnt el a kriptopiacról 12 óra alatt",
-      "summary_hu": "A 07:18-as kubai csapás folytatása: Trump szerint a havannai drónbázis megsemmisült, 4 „katonai létesítményként” azonosított raktárat találtak el, megtorlás esetén eszkalációval fenyeget. A kriptopiac kb. 80 Mrd $-t vesztett 12 óra alatt. Hyperliquid (08:18 UTC): BTC 47 987 (-3,3% 24h), ETH 1 530 (-3,9%), SOL 58,45 (-3,0%), HYPE 67,60 (-2,4%). A BTC volumen 07:00 UTC-kor ugrott meg (~295M $ /óra vs. ~100M $ átlag), a 08:00-s órában egyelőre nyugodt. Új eszkaláció nincs, a kubai megtorlás és a hétfői tradfi nyitás figyelendő.",
-      "raw_text": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates | $80,000,000,000 wiped out from the crypto market in last 12 hours.",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "HYPE"
-      ],
-      "url": "https://x.com/i/status/2137461626290757921",
-      "volume_reaction_note": "BTC 1h volumen: 07:00 UTC ~295M $ (kb. 3x az átlag), 08:00 UTC eddig ~26M $; az ár 47 980 körül stabilizálódott."
-    },
-    {
-      "id": "tg-solidintel-7240",
-      "timestamp_utc": "2026-12-28T07:58:00Z",
-      "source_handle": "@solidintel",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B)",
-      "summary_hu": "INTEL: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B) - The US operation against Cuba began at 2 am ET, eight minutes before President Trump announced it - Trump says the US is “locked and loaded” for a much more severe attack if Cuba retaliates. - Trump says Cuba is a “brutal dictatorship that should not be allowed to stand” and the U.S. is ready to free…",
-      "raw_text": "INTEL: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B) - The US operation against Cuba began at 2 am ET, eight minutes before President Trump announced it - Trump says the US is “locked and loaded” for a much more severe attack if Cuba retaliates. - Trump says Cuba is a “brutal dictatorship that should not be allowed to stand” and the U.S. is ready to free it. - Trump says Cuba was building attack drones that could directly threaten the US, its ships, and aircraft. - Trump says US forces launched precision strike destroying a military facility and naval shipyard to wipe out Cuba’s offensive drone and missile program. - Trump says the strike was completely successful and eliminated all targeted offensive weapons. - President Trump, Secretary of State Marco Rubio, and Secretary of War Pete Hegseth were at Mar-a-Lago in Florida during strikes, which is less than 300 miles from Cuba Twitter | News",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://x.com/solidintel_x/status/2137458031315083264",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
