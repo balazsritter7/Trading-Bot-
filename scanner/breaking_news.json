@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-28T19:31:00Z",
+  "updated_at": "2026-12-28T19:46:10Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798487109881UKWSAAFSStAAtBH",
+      "timestamp_utc": "2026-12-28T19:45:09Z",
+      "source_handle": "UNCHAINED",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
+      "summary_hu": "UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
+      "raw_text": "UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
+      "tickers": [
+        "SNX",
+        "ARB",
+        "BNB"
+      ],
+      "url": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137626715698696507",
       "timestamp_utc": "2026-12-28T19:08:19Z",
@@ -394,19 +411,6 @@
         "DJT"
       ],
       "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798460192014CewCbmheusp",
-      "timestamp_utc": "2026-12-28T12:16:32Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
-      "summary_hu": "COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
-      "raw_text": "COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
-      "tickers": [],
-      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
