@@ -24,6 +24,7 @@ import type {
   PositionHealth,
   ScannerAlert,
   ScannerMover,
+  ScannerPaperClosedTrade,
   ScannerPaperFill,
   ScannerPaperPosition,
   ScannerSpike,
@@ -179,6 +180,10 @@ type PaperPortfolioJson = {
     opened_at_utc?: string;
     closed_at_utc?: string;
     reason?: string;
+    stop?: number;
+    target?: number;
+    net_pnl_usd?: number;
+    asset_class?: string;
   }>;
   events?: Array<{
     type?: string;
@@ -898,6 +903,7 @@ async function buildPayload(): Promise<DeskPayload> {
       paper: paperSummary(paperBook),
       paperPositions: paperPositions(paperBook),
       paperFills: paperFills(paperBook),
+      paperClosedTrades: paperClosedTrades(paperBook),
     },
     totals: combinedTotals({
       hlEquity: liveEquityUsd,
@@ -985,6 +991,40 @@ function paperPositions(book: PaperPortfolioJson | null): ScannerPaperPosition[]
         unrealizedPnlUsd: unrealized,
         unrealizedPnlPct: unrealized !== null && cost && cost > 0 ? (unrealized / cost) * 100 : null,
         assetClass: pos.asset_class ?? null,
+      },
+    ];
+  });
+}
+
+function paperClosedTrades(book: PaperPortfolioJson | null): ScannerPaperClosedTrade[] {
+  if (!book || book.paper_trading_only === false) return [];
+  return (book.closed_trades ?? []).flatMap((trade) => {
+    const symbol = String(trade.symbol ?? "").trim();
+    if (!symbol) return [];
+    const side: "Long" | "Short" = String(trade.side ?? "").toUpperCase() === "SHORT" ? "Short" : "Long";
+    const entryPx = Number.isFinite(trade.entry) ? Number(trade.entry) : null;
+    const exitPx = Number.isFinite(trade.exit) ? Number(trade.exit) : null;
+    const qty = Number.isFinite(trade.qty) ? Math.abs(Number(trade.qty)) : 0;
+    const pnlUsd = Number.isFinite(trade.net_pnl_usd) ? Number(trade.net_pnl_usd) : null;
+    const pnlPct =
+      entryPx !== null && exitPx !== null && entryPx !== 0
+        ? ((side === "Short" ? entryPx - exitPx : exitPx - entryPx) / entryPx) * 100
+        : null;
+    return [
+      {
+        symbol,
+        side,
+        qty,
+        entryPx,
+        exitPx,
+        stopPx: Number.isFinite(trade.stop) ? Number(trade.stop) : null,
+        targetPx: Number.isFinite(trade.target) ? Number(trade.target) : null,
+        openedAtUtc: trade.opened_at_utc ?? null,
+        closedAtUtc: trade.closed_at_utc ?? null,
+        pnlUsd,
+        pnlPct,
+        reason: trade.reason ?? "CLOSE",
+        assetClass: trade.asset_class ?? null,
       },
     ];
   });
