@@ -19,18 +19,11 @@
   ],
   "last_rebal_week": 53,
   "crypto_positions": {},
+  "starting_equity_usd": 10000.0,
   "equity_history": [
     {
-      "date": "2026-12-22",
-      "equity": 100000.0
-    },
-    {
-      "date": "2026-12-23",
-      "equity": 100106.7
-    },
-    {
       "date": "2026-12-27",
-      "equity": 99998.0
+      "equity": 10000.0
     },
     {
       "date": "2026-12-28",

@@ -62,6 +62,7 @@ LOG_PATH = VM_DIR / "vmaster.log"
 
 PAPER_BASE_URL = "https://paper-api.alpaca.markets"
 DATA_BASE_URL = "https://data.alpaca.markets"
+STARTING_EQUITY_USD = 10_000.0
 
 CANARIES = ["SPY", "EFA", "EEM", "AGG"]
 OFF_BAA = ["QLD", "SSO", "UGL", "QQQ"]
@@ -324,11 +325,14 @@ def wilder_atr(df: pd.DataFrame, period: int = 14) -> float:
 
 def load_state() -> dict:
     if STATE_PATH.exists():
-        return json.loads(STATE_PATH.read_text())
+        state = json.loads(STATE_PATH.read_text())
+        state.setdefault("starting_equity_usd", STARTING_EQUITY_USD)
+        return state
     return {
         "tranches": [{"BIL": 1.0}, {"BIL": 1.0}, {"BIL": 1.0}, {"BIL": 1.0}],
         "last_rebal_week": -1,
         "crypto_positions": {},
+        "starting_equity_usd": STARTING_EQUITY_USD,
         "equity_history": [],
         "errors": 0,
     }

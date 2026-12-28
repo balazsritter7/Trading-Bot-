@@ -421,14 +421,9 @@ function Overview({
   onOpenSetups: () => void;
   onOpenPosition: PositionOpen;
 }) {
-  const pnl = knownTotalPnl(data);
-  const vmasterKnown = data.vmaster.equityUsd !== null && data.vmaster.netPnlUsd !== null;
-  const equity = vmasterKnown
-    ? data.hyperliquid.liveEquityUsd + (data.vmaster.equityUsd ?? 0)
-    : data.hyperliquid.liveEquityUsd;
-  const startEquity = vmasterKnown
-    ? data.hyperliquid.startingCapitalUsd + (data.vmaster.startingEquityUsd ?? 0)
-    : data.hyperliquid.startingCapitalUsd;
+  const pnl = data.totals.netPnlUsd;
+  const equity = data.totals.equityUsd;
+  const startEquity = data.totals.startingEquityUsd;
   const pnlPct = pnl !== null && startEquity !== 0 ? (pnl / startEquity) * 100 : data.hyperliquid.totalPnlPct;
   const report = buildGoLiveReport(data);
   const nextEvent = upcomingMacroEvents(new Date(), 1)[0];
@@ -442,6 +437,9 @@ function Overview({
         <div className="hero-meta">
           <span className="tabular">{formatPct(pnlPct)}</span>
           <span className="tabular">Egyenleg {formatUsd(equity)}</span>
+          <span className="tabular">
+            {data.totals.strategyCount} stratégia · induló {formatUsd(startEquity)}
+          </span>
           <span>Nyitott pozíciók {data.totals.openPositions}</span>
         </div>
         <p className="meta-strip">
@@ -455,7 +453,7 @@ function Overview({
         <div className="strategy-card-head">
           <h2>Stratégiák</h2>
           <button className="text-btn" onClick={onOpenStrategies}>
-            Összes
+            Mind a {data.totals.strategyCount}
           </button>
         </div>
         <div className="watchlist">
@@ -505,16 +503,15 @@ function Overview({
         <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
       </section>
       <section className="panel">
+        <h2>Szkenner papírpozíciók</h2>
+        <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenPosition({ strategy: "scanner", symbol })} />
+      </section>
+      <section className="panel">
         <h2>Szkenner</h2>
         <MoverCards movers={data.scanner.top5} />
       </section>
     </div>
   );
-}
-
-function knownTotalPnl(data: DeskPayload): number | null {
-  if (data.vmaster.netPnlUsd === null) return data.hyperliquid.totalPnlUsd;
-  return data.hyperliquid.totalPnlUsd + data.vmaster.netPnlUsd;
 }
 
 function plainRegime(label: string): string {
@@ -616,7 +613,7 @@ function StrategiesView({
                   </td>
                   <td className="num">
                     {strategy.id === "scanner"
-                      ? `${strategy.tradeCount ?? 0} riasztás`
+                      ? `${strategy.closedTrades ?? 0} lezárt · ${strategy.tradeCount ?? 0} riasztás`
                       : `${strategy.winRatePct !== null ? formatPctPlain(strategy.winRatePct) : "—"} / ${strategy.closedTrades ?? strategy.tradeCount ?? "—"}`}
                   </td>
                   <td>{plainRegime(strategy.regime)}</td>

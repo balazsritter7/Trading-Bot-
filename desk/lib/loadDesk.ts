@@ -152,6 +152,11 @@ type PaperPortfolioJson = {
   equity_usd?: number;
   cash_usd?: number;
   starting_equity_usd?: number;
+  peak_equity_usd?: number;
+  equity_history?: Array<{
+    timestamp_utc?: string;
+    equity_usd?: number;
+  }>;
   open_positions?: Array<{
     symbol?: string;
     side?: string;
@@ -190,6 +195,7 @@ type PaperPortfolioJson = {
 };
 
 type VmasterStateJson = {
+  starting_equity_usd?: number;
   equity_history?: Array<{
     date?: string;
     equity?: number;
@@ -556,7 +562,10 @@ async function buildPayload(): Promise<DeskPayload> {
       date: row.date as string,
       equity: Number(row.equity),
     }));
-  const vmasterStart = vmasterHistory[0]?.equity ?? null;
+  const vmasterStart =
+    Number.isFinite(vmasterState.starting_equity_usd) && Number(vmasterState.starting_equity_usd) > 0
+      ? Number(vmasterState.starting_equity_usd)
+      : (vmasterHistory[0]?.equity ?? null);
   const equityBreaks = detectEquityBreaks(vmasterHistory);
   const snapshotEval = evaluateBrokerSnapshot(vmasterState.broker_snapshot);
   let snapshotReconciled = false;
@@ -890,10 +899,24 @@ async function buildPayload(): Promise<DeskPayload> {
       paperPositions: paperPositions(paperBook),
       paperFills: paperFills(paperBook),
     },
-    totals: {
-      openPositions: positions.length + vmasterPositions.length,
-      grossExposureUsd: grossExposureUsd + vmasterGross,
-    },
+    totals: combinedTotals({
+      hlEquity: liveEquityUsd,
+      hlStart: starting,
+      hlPnl: liveEquityUsd - starting,
+      hlOpen: positions.length,
+      hlGross: grossExposureUsd,
+      vmasterKnown: vmasterEquityKnown,
+      vmasterEquity,
+      vmasterStart,
+      vmasterPnl: vmasterNetPnl,
+      vmasterOpen: vmasterPositions.length,
+      vmasterGross,
+      scannerEquity: paperSummary(paperBook).equityUsd,
+      scannerStart: paperSummary(paperBook).startingEquityUsd,
+      scannerPnl: paperSummary(paperBook).netPnlUsd,
+      scannerOpen: paperPositions(paperBook).length,
+      scannerGross: paperPositions(paperBook).reduce((sum, pos) => sum + Math.abs(pos.marketValueUsd ?? 0), 0),
+    }),
     countdown: {
       targetDate: TARGET_DATE,
       targetLabel: "2027. június 22.",
@@ -924,6 +947,8 @@ async function buildPayload(): Promise<DeskPayload> {
       scannerPaperEquity: paperSummary(paperBook).equityUsd,
       scannerPaperPnl: paperSummary(paperBook).netPnlUsd,
       scannerPaperPnlPct: paperSummary(paperBook).netPnlPct,
+      scannerPaperClosed: paperSummary(paperBook).closedTrades,
+      scannerPaperMaxDd: paperMaxDrawdownPct(paperBook),
       scannerLast: scanner.last_scan_utc ?? null,
       scannerTopRatio: topVolRatio,
       scannerRegime: lastScan.btc_regime ?? "—",
@@ -1005,6 +1030,67 @@ function paperFills(book: PaperPortfolioJson | null): ScannerPaperFill[] {
   return fills.sort((a, b) => String(a.timestampUtc ?? "").localeCompare(String(b.timestampUtc ?? "")));
 }
 
+function paperMaxDrawdownPct(book: PaperPortfolioJson | null): number | null {
+  if (!book || book.paper_trading_only === false || !Number.isFinite(book.equity_usd)) return null;
+  const equity = Number(book.equity_usd);
+  const history = (book.equity_history ?? [])
+    .map((row) => Number(row.equity_usd))
+    .filter((value) => Number.isFinite(value) && value > 0);
+  const peak = Math.max(Number(book.peak_equity_usd) || 0, equity, ...history, 0);
+  if (!(peak > 0)) return null;
+  return ((equity - peak) / peak) * 100;
+}
+
+function combinedTotals(input: {
+  hlEquity: number;
+  hlStart: number;
+  hlPnl: number;
+  hlOpen: number;
+  hlGross: number;
+  vmasterKnown: boolean;
+  vmasterEquity: number | null;
+  vmasterStart: number | null;
+  vmasterPnl: number | null;
+  vmasterOpen: number;
+  vmasterGross: number;
+  scannerEquity: number | null;
+  scannerStart: number | null;
+  scannerPnl: number | null;
+  scannerOpen: number;
+  scannerGross: number;
+}): DeskPayload["totals"] {
+  let startingEquityUsd = input.hlStart;
+  let equityUsd = input.hlEquity;
+  let netPnlUsd = input.hlPnl;
+  let openPositions = input.hlOpen;
+  let grossExposureUsd = input.hlGross;
+
+  if (input.vmasterKnown && input.vmasterEquity !== null && input.vmasterStart !== null && input.vmasterPnl !== null) {
+    startingEquityUsd += input.vmasterStart;
+    equityUsd += input.vmasterEquity;
+    netPnlUsd += input.vmasterPnl;
+    openPositions += input.vmasterOpen;
+    grossExposureUsd += input.vmasterGross;
+  }
+
+  if (input.scannerEquity !== null && input.scannerStart !== null && input.scannerPnl !== null) {
+    startingEquityUsd += input.scannerStart;
+    equityUsd += input.scannerEquity;
+    netPnlUsd += input.scannerPnl;
+    openPositions += input.scannerOpen;
+    grossExposureUsd += input.scannerGross;
+  }
+
+  return {
+    openPositions,
+    grossExposureUsd,
+    strategyCount: 3,
+    startingEquityUsd,
+    equityUsd,
+    netPnlUsd,
+  };
+}
+
 function paperSummary(book: PaperPortfolioJson | null): DeskPayload["scanner"]["paper"] {
   if (!book || book.paper_trading_only === false || !Number.isFinite(book.equity_usd)) {
     return {
@@ -1065,6 +1151,8 @@ function buildStrategyScorecards(input: {
   scannerPaperEquity: number | null;
   scannerPaperPnl: number | null;
   scannerPaperPnlPct: number | null;
+  scannerPaperClosed: number;
+  scannerPaperMaxDd: number | null;
 }): StrategyScorecard[] {
   return [
     {
@@ -1111,10 +1199,10 @@ function buildStrategyScorecards(input: {
       equityUsd: input.scannerPaperEquity,
       netPnlUsd: input.scannerPaperPnl,
       netPnlPct: input.scannerPaperPnlPct,
-      maxDrawdownPct: null,
+      maxDrawdownPct: input.scannerPaperMaxDd,
       winRatePct: null,
       tradeCount: input.scannerTriggered,
-      closedTrades: null,
+      closedTrades: input.scannerPaperClosed,
       feesUsd: null,
       fundingUsd: null,
       regime: input.scannerRegime,

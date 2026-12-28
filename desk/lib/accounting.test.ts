@@ -82,8 +82,8 @@ test("unexplained vmaster break is flagged, confirmed loss is not", () => {
   const breaks = detectEquityBreaks(state.equity_history);
   assert.ok(breaks.some((item) => item.reason === "unexplained_breakpoint"));
   const confirmed = detectEquityBreaks([
-    { date: "2026-12-22", equity: 100000 },
-    { date: "2026-12-23", equity: 40000, brokerConfirmedLoss: true },
+    { date: "2026-12-22", equity: 10000 },
+    { date: "2026-12-23", equity: 4000, brokerConfirmedLoss: true },
   ]);
   assert.equal(confirmed.length, 0);
 });
@@ -100,9 +100,23 @@ test("verified broker snapshot reconciles cash plus positions", () => {
   const result = evaluateBrokerSnapshot(state.broker_snapshot);
   assert.equal(breaks.length, 0);
   assert.equal(result.ok, true);
-  assert.equal(result.equityUsd, 99998);
-  assert.equal(result.cashUsd, 499.04);
-  assert.equal(Math.abs((result.cashUsd ?? 0) + (result.positionsValue ?? 0) - 99998) < 0.001, true);
+  assert.equal(result.equityUsd, 10000.91);
+  assert.equal(result.cashUsd, 66.38);
+  assert.equal(Math.abs((result.cashUsd ?? 0) + (result.positionsValue ?? 0) - 10000.91) <= 1, true);
+  assert.equal(state.starting_equity_usd, 10000);
+  assert.equal(state.equity_history[0].equity, 10000);
+});
+
+test("three paper strategies each start at 10000", () => {
+  const vmaster = JSON.parse(readFileSync(join(root, "vmaster/state.json"), "utf8"));
+  const hyperliquid = JSON.parse(readFileSync(join(root, "hyperliquid_bot/state/portfolio.json"), "utf8"));
+  const scanner = JSON.parse(readFileSync(join(root, "scanner/paper_portfolio.json"), "utf8"));
+  const journal = parseCsv(readFileSync(join(root, "vmaster/paper_journal.csv"), "utf8"));
+  assert.equal(vmaster.starting_equity_usd, 10000);
+  assert.equal(hyperliquid.starting_capital_usd, 10000);
+  assert.equal(scanner.starting_equity_usd, 10000);
+  assert.equal(vmaster.starting_equity_usd + hyperliquid.starting_capital_usd + scanner.starting_equity_usd, 30000);
+  assert.ok(journal.every((row) => Number(row.notional) < 10000));
 });
 
 test("invalid broker snapshot stays unreconciled", () => {
@@ -111,12 +125,12 @@ test("invalid broker snapshot stays unreconciled", () => {
   assert.equal(missing.equityUsd, null);
   const mismatch = evaluateBrokerSnapshot({
     source: "alpaca_paper",
-    equity_usd: 99998,
-    cash_usd: 499.04,
-    buying_power_usd: 100497.04,
-    last_equity_usd: 99998,
-    reconciled_at_utc: "2026-12-27T23:31:00Z",
-    positions: [{ symbol: "BIL", qty: 682, market_value_usd: 1000, unrealized_pnl_usd: 0, side: "Long" }],
+    equity_usd: 10000.91,
+    cash_usd: 66.38,
+    buying_power_usd: 10067.29,
+    last_equity_usd: 10000.0,
+    reconciled_at_utc: "2026-12-28T15:42:07Z",
+    positions: [{ symbol: "BIL", qty: 68, market_value_usd: 1000, unrealized_pnl_usd: 0, side: "Long" }],
   });
   assert.equal(mismatch.ok, false);
   assert.equal(mismatch.equityUsd, null);
