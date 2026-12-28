@@ -43,10 +43,22 @@ function Level({
   );
 }
 
-function SetupCard({ setup }: { setup: TradeSetup }) {
+function SetupCard({ setup, onOpen }: { setup: TradeSetup; onOpen?: (id: string) => void }) {
   const liveR = setup.status === "ACTIVE" ? setup.unrealizedR : setup.realizedR;
   return (
-    <article className={`setup-card ${setup.kind === "catalyst" ? "catalyst" : ""}`}>
+    <article
+      className={`setup-card position-hit ${setup.kind === "catalyst" ? "catalyst" : ""}`}
+      role={onOpen ? "button" : undefined}
+      tabIndex={onOpen ? 0 : undefined}
+      onClick={() => onOpen?.(setup.id)}
+      onKeyDown={(event) => {
+        if (!onOpen) return;
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          onOpen(setup.id);
+        }
+      }}
+    >
       <div className="setup-card-head">
         <div className="setup-title">
           <strong>{setup.symbol}</strong>
@@ -68,7 +80,13 @@ function SetupCard({ setup }: { setup: TradeSetup }) {
           <span className="micro">Katalizátor · {setup.catalyst.sourceHandle}</span>
           <strong>{setup.catalyst.titleHu}</strong>
           {setup.catalyst.url ? (
-            <a className="subtle-link" href={setup.catalyst.url} target="_blank" rel="noreferrer">
+            <a
+              className="subtle-link"
+              href={setup.catalyst.url}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(event) => event.stopPropagation()}
+            >
               {newsLinkLabel(setup.catalyst.url)}
             </a>
           ) : null}
@@ -93,11 +111,20 @@ function SetupCard({ setup }: { setup: TradeSetup }) {
         </span>
       </div>
       {setup.invalidationNoteHu ? <p className="hint">{setup.invalidationNoteHu}</p> : null}
+      {onOpen ? <p className="chart-hint">Grafikon · belépő, stop, TP1, TP2</p> : null}
     </article>
   );
 }
 
-export function TradeSetupsPanel({ feed, compact = false }: { feed: TradeSetupFeed; compact?: boolean }) {
+export function TradeSetupsPanel({
+  feed,
+  compact = false,
+  onOpenSetup,
+}: {
+  feed: TradeSetupFeed;
+  compact?: boolean;
+  onOpenSetup?: (id: string) => void;
+}) {
   const [filter, setFilter] = useState<TradeSetupFilter>(compact ? "active" : "all");
   const items = useMemo(() => filterTradeSetups(feed.setups, filter), [feed.setups, filter]);
   const winRate =
@@ -159,7 +186,7 @@ export function TradeSetupsPanel({ feed, compact = false }: { feed: TradeSetupFe
       ) : (
         <div className="setup-list">
           {(compact ? items.slice(0, 4) : items).map((setup) => (
-            <SetupCard key={setup.id} setup={setup} />
+            <SetupCard key={setup.id} setup={setup} onOpen={onOpenSetup} />
           ))}
         </div>
       )}

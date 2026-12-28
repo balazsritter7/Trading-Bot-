@@ -13,3 +13,5 @@ npm run dev
 Az adatok a nyilvános `balazsritter7/Trading-Bot-` GitHub állapotfájlokból és a Hyperliquid `allMids` végpontjáról jönnek. A Makró Rezsim fül a `/api/macro` útvonalon, kb. 15 perces gyorsítótárral, ingyenes Yahoo Finance / Stooq napi árfolyamokból számol 4 negyedes valószínűséget, API-kulcs nélkül. Az Alpaca Paper kulcsok opcionálisak: ha a szerveren be van állítva az `ALPACA_API_KEY` és az `ALPACA_SECRET_KEY`, a V-Master fül az élő paper számlát olvassa. Kulcsok nélkül a mentett, egyeztetett Alpaca pillanatképet mutatja, ha az egyenlegtörténet 10 000 USD-s alapról indul és nincs igazolatlan töréspont.
 
 A böngésző soha nem kap Alpaca titkot. Minden külső hívás szerveroldali API útvonalon megy, rövid gyorsítótárral.
+
+A pozíciók, kötések és trade setupok kattinthatók. A megnyíló panel TradingView `lightweight-charts` gyertyákat mutat belépő, kilépő, stop és cél szintekkel. A gyertyák a `/api/candles` útvonalon jönnek: kriptóra Hyperliquid `candleSnapshot` (Binance tartalék), részvényre és ETF-re Yahoo Finance (napi tartaléknak Stooq). API-kulcs nem kell.

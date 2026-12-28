@@ -83,6 +83,22 @@ export type ScannerPaperFill = {
   reason: string;
 };
 
+export type ScannerPaperClosedTrade = {
+  symbol: string;
+  side: Side;
+  qty: number;
+  entryPx: number | null;
+  exitPx: number | null;
+  stopPx: number | null;
+  targetPx: number | null;
+  openedAtUtc: string | null;
+  closedAtUtc: string | null;
+  pnlUsd: number | null;
+  pnlPct: number | null;
+  reason: string;
+  assetClass: string | null;
+};
+
 export type ScannerMover = {
   symbol: string;
   assetClass: string;
@@ -278,6 +294,7 @@ export type DeskPayload = {
     };
     paperPositions: ScannerPaperPosition[];
     paperFills: ScannerPaperFill[];
+    paperClosedTrades: ScannerPaperClosedTrade[];
   };
   totals: {
     openPositions: number;
@@ -323,6 +340,10 @@ export type TradeSetup = {
   createdAtUtc: string | null;
   updatedAtUtc: string | null;
   expiresAtUtc: string | null;
+  barTimeUtc: string | null;
+  filledAtUtc: string | null;
+  fillPrice: number | null;
+  closedAtUtc: string | null;
   spikeClose: number | null;
   atr: number | null;
   volRatio: number | null;

@@ -1,6 +1,16 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { TradeChart } from "@/components/TradeChart";
+import {
+  candleWindow,
+  defaultInterval,
+  INTERVAL_LABEL_HU,
+  supportedIntervals,
+  tradingViewUrl,
+  type CandleInterval,
+  type CandlePoint,
+} from "@/lib/candles";
 import {
   formatBudapest,
   formatPct,
@@ -9,190 +19,23 @@ import {
   formatUsdCompact,
   pnlClass,
 } from "@/lib/format";
-import { tradingViewUrl, type CandlePoint } from "@/lib/positionEntry";
-
-export type PositionFill = {
-  timestampUtc: string | null;
-  side: string;
-  qty: number;
-  price: number | null;
-  reason: string;
-};
-
-export type PositionDetailModel = {
-  strategy: "hyperliquid" | "vmaster" | "scanner";
-  strategyName: string;
-  symbol: string;
-  side: "Long" | "Short";
-  assetClass?: string | null;
-  entryPx: number | null;
-  currentPx: number | null;
-  entryAtUtc: string | null;
-  qty: number;
-  valueUsd: number | null;
-  unrealizedPnlUsd: number | null;
-  unrealizedPnlPct: number | null;
-  stopPx: number | null;
-  targetPx: number | null;
-  fills: PositionFill[];
-  fillNote: string | null;
-};
-
-function levelPath(
-  candles: CandlePoint[],
-  plotRight: number,
-  height: number,
-  pad: number,
-  padTop: number,
-  extraPrices: number[],
-): { points: string; xAt: (t: number) => number; yAt: (price: number) => number; min: number; max: number } | null {
-  if (candles.length === 0) return null;
-  const min = Math.min(...candles.map((candle) => candle.l), ...extraPrices);
-  const max = Math.max(...candles.map((candle) => candle.h), ...extraPrices);
-  const span = Math.max(max - min, Math.abs(max) * 0.002, 1e-9);
-  const t0 = candles[0].t;
-  const t1 = candles[candles.length - 1].t;
-  const xAt = (t: number) => pad + ((t - t0) / Math.max(t1 - t0, 1)) * (plotRight - pad);
-  const yAt = (price: number) => padTop + (1 - (price - min) / span) * (height - padTop - pad);
-  const points = candles.map((candle) => `${xAt(candle.t).toFixed(1)},${yAt(candle.c).toFixed(1)}`).join(" ");
-  return { points, xAt, yAt, min, max };
-}
-
-function EntryChart({
-  detail,
-  candles,
-  fallback,
-  candleFallback,
-}: {
-  detail: PositionDetailModel;
-  candles: CandlePoint[];
-  fallback: boolean;
-  candleFallback: boolean;
-}) {
-  const width = 640;
-  const height = 220;
-  const pad = 16;
-  const padTop = 28;
-  const padRight = 78;
-  const plotRight = width - padRight;
-  const plotted = useMemo(() => {
-    const prices = [detail.entryPx, detail.currentPx, detail.stopPx, detail.targetPx].filter(
-      (value): value is number => value !== null && Number.isFinite(value),
-    );
-    if (candles.length > 0) {
-      return levelPath(candles, plotRight, height, pad, padTop, prices);
-    }
-    if (prices.length === 0) return null;
-    const min = Math.min(...prices);
-    const max = Math.max(...prices);
-    const span = Math.max(max - min, Math.abs(max) * 0.01, 1e-9);
-    const yAt = (price: number) => padTop + (1 - (price - (min - span * 0.15)) / (span * 1.3)) * (height - padTop - pad);
-    return { points: "", xAt: () => pad, yAt, min, max };
-  }, [candles, detail.currentPx, detail.entryPx, detail.stopPx, detail.targetPx, plotRight]);
-
-  if (!plotted) {
-    return <div className="empty-panel">Nincs megjeleníthető árfolyam. Számot nem találok ki.</div>;
-  }
-
-  const entryY = detail.entryPx !== null ? plotted.yAt(detail.entryPx) : null;
-  const currentY = detail.currentPx !== null ? plotted.yAt(detail.currentPx) : null;
-  const entryMs = detail.entryAtUtc ? new Date(detail.entryAtUtc).getTime() : Number.NaN;
-  const marker =
-    candles.length > 0 && Number.isFinite(entryMs) && detail.entryPx !== null
-      ? { x: plotted.xAt(entryMs), y: plotted.yAt(detail.entryPx) }
-      : null;
-  const profit =
-    detail.entryPx !== null && detail.currentPx !== null
-      ? detail.side === "Long"
-        ? detail.currentPx >= detail.entryPx
-        : detail.currentPx <= detail.entryPx
-      : null;
-
-  return (
-    <div className="entry-chart">
-      <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`${detail.symbol} belépési árfolyam`}>
-        {entryY !== null && currentY !== null ? (
-          <rect
-            x={pad}
-            y={Math.min(entryY, currentY)}
-            width={plotRight - pad}
-            height={Math.max(Math.abs(currentY - entryY), 1)}
-            fill={profit ? "rgba(34, 197, 94, 0.12)" : "rgba(239, 68, 68, 0.12)"}
-          />
-        ) : null}
-        {plotted.points ? (
-          <polyline points={plotted.points} fill="none" stroke="#a1a1aa" strokeWidth="1.6" />
-        ) : null}
-        {entryY !== null ? (
-          <>
-            <line
-              x1={pad}
-              x2={plotRight}
-              y1={entryY}
-              y2={entryY}
-              stroke="#fafafa"
-              strokeDasharray="4 4"
-              strokeWidth="1"
-            />
-            <text x={pad + 4} y={14} fill="#fafafa" fontSize="11">
-              {`Belépés ${formatUsdCompact(detail.entryPx)}`}
-            </text>
-          </>
-        ) : null}
-        {detail.stopPx !== null ? (
-          <line
-            x1={pad}
-            x2={plotRight}
-            y1={plotted.yAt(detail.stopPx)}
-            y2={plotted.yAt(detail.stopPx)}
-            stroke="#ef4444"
-            strokeDasharray="3 5"
-            strokeWidth="1"
-          />
-        ) : null}
-        {detail.targetPx !== null ? (
-          <line
-            x1={pad}
-            x2={plotRight}
-            y1={plotted.yAt(detail.targetPx)}
-            y2={plotted.yAt(detail.targetPx)}
-            stroke="#22c55e"
-            strokeDasharray="3 5"
-            strokeWidth="1"
-          />
-        ) : null}
-        {marker ? <circle cx={marker.x} cy={marker.y} r="4.5" fill="#fafafa" /> : null}
-        {currentY !== null ? (
-          <g>
-            <circle cx={plotRight} cy={currentY} r="3.5" fill="#fafafa" />
-            <text x={width - 6} y={Math.min(height - 8, Math.max(14, currentY + 4))} textAnchor="end" fill="#a1a1aa" fontSize="11">
-              {formatUsdCompact(detail.currentPx)}
-            </text>
-          </g>
-        ) : null}
-      </svg>
-      {candleFallback ? <p className="hint">A gyertyák most nem érhetők el. A belépő és az aktuális ár a mentett adatokból látszik.</p> : null}
-      {fallback && !candleFallback ? <p className="hint">Ehhez az eszközhöz a mentett belépő és az aktuális ár látszik. Kitalált gyertyát nem rajzolok.</p> : null}
-      {detail.stopPx !== null || detail.targetPx !== null ? (
-        <p className="hint">
-          {detail.stopPx !== null ? `Stop ${formatUsdCompact(detail.stopPx)}` : ""}
-          {detail.stopPx !== null && detail.targetPx !== null ? " · " : ""}
-          {detail.targetPx !== null ? `Cél ${formatUsdCompact(detail.targetPx)}` : ""}
-        </p>
-      ) : null}
-    </div>
-  );
-}
+import type { TradeChartModel } from "@/lib/tradeChart";
 
 export function PositionDetail({
   detail,
   onClose,
 }: {
-  detail: PositionDetailModel;
+  detail: TradeChartModel;
   onClose: () => void;
 }) {
+  const intervals = supportedIntervals(detail.assetClass);
+  const initialInterval = defaultInterval(detail.entryAtUtc, detail.exitAtUtc, Date.now(), detail.assetClass);
+  const [interval, setInterval] = useState<CandleInterval>(
+    intervals.includes(initialInterval) ? initialInterval : "1h",
+  );
   const [candles, setCandles] = useState<CandlePoint[]>([]);
-  const [fallback, setFallback] = useState(detail.strategy !== "hyperliquid");
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -208,35 +51,51 @@ export function PositionDetail({
   }, [onClose]);
 
   useEffect(() => {
-    if (detail.strategy !== "hyperliquid") {
-      setCandles([]);
-      setFallback(true);
-      return;
-    }
-    const start = detail.entryAtUtc ? new Date(detail.entryAtUtc).getTime() - 6 * 60 * 60 * 1000 : Date.now() - 7 * 24 * 60 * 60 * 1000;
+    const windowRange = candleWindow(interval, detail.entryAtUtc, detail.exitAtUtc);
     const controller = new AbortController();
-    setFallback(false);
-    fetch(`/api/candles?coin=${encodeURIComponent(detail.symbol)}&interval=1h&start=${Math.max(0, start)}`, {
-      cache: "no-store",
-      signal: controller.signal,
-    })
+    setLoading(true);
+    setError(null);
+    const params = new URLSearchParams({
+      symbol: detail.symbol,
+      market: detail.assetClass,
+      interval,
+      start: String(Math.floor(windowRange.start)),
+      end: String(Math.floor(windowRange.end)),
+    });
+    fetch(`/api/candles?${params.toString()}`, { cache: "no-store", signal: controller.signal })
       .then(async (response) => {
-        const body = (await response.json()) as { ok?: boolean; candles?: CandlePoint[] };
+        const body = (await response.json()) as { ok?: boolean; candles?: CandlePoint[]; error?: string };
         if (!response.ok || !body.ok || !body.candles?.length) {
           setCandles([]);
-          setFallback(true);
+          setError(body.error ?? "A gyertyák most nem érhetők el.");
           return;
         }
         setCandles(body.candles);
-        setFallback(false);
+        setError(null);
       })
       .catch(() => {
         if (controller.signal.aborted) return;
         setCandles([]);
-        setFallback(true);
+        setError("A gyertyák most nem érhetők el.");
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false);
       });
     return () => controller.abort();
-  }, [detail.entryAtUtc, detail.strategy, detail.symbol]);
+  }, [detail.assetClass, detail.entryAtUtc, detail.exitAtUtc, detail.symbol, interval]);
+
+  const priceNow = detail.exitPx ?? detail.currentPx;
+  const levels = useMemo(
+    () =>
+      [
+        ["Belépő", detail.entryPx],
+        [detail.exitPx !== null ? "Kilépő" : "Aktuális ár", priceNow],
+        ["SL", detail.stopPx],
+        ["TP1", detail.tp1Px],
+        ["TP2", detail.tp2Px],
+      ] as const,
+    [detail.entryPx, detail.exitPx, detail.stopPx, detail.tp1Px, detail.tp2Px, priceNow],
+  );
 
   return (
     <div className="position-overlay" onClick={onClose}>
@@ -252,45 +111,79 @@ export function PositionDetail({
             <p className="micro">{detail.strategyName}</p>
             <h2 id="position-detail-title">
               {detail.symbol}{" "}
-              <span className={detail.side === "Short" ? "side-short" : "side-long"}>
-                {detail.side === "Short" ? "Short" : "Long"}
-              </span>
+              <span className={detail.side === "SHORT" ? "side-short" : "side-long"}>{detail.side}</span>
             </h2>
           </div>
           <button className="icon-btn" type="button" onClick={onClose} aria-label="Bezárás">
             ×
           </button>
         </div>
-        <div className="position-hero">
-          <div>
-            <span className="micro">Aktuális ár</span>
-            <strong className="tabular">{formatUsdCompact(detail.currentPx)}</strong>
-          </div>
-          <div>
-            <span className="micro">Nyitott eredmény</span>
-            <strong className={`tabular ${pnlClass(detail.unrealizedPnlUsd)}`}>
-              {formatUsd(detail.unrealizedPnlUsd)}
-              {detail.unrealizedPnlPct !== null ? ` · ${formatPct(detail.unrealizedPnlPct)}` : ""}
-            </strong>
-          </div>
+
+        <div className="chart-summary">
+          <span className="status-chip">{detail.strategyName}</span>
+          <span className={`dir-badge ${detail.side === "LONG" ? "up" : "down"}`}>{detail.side}</span>
+          <span className="status-chip">{detail.statusLabel}</span>
+          <span className="tabular">Belépő {formatUsdCompact(detail.entryPx)}</span>
+          <span className="tabular">{formatBudapest(detail.entryAtUtc)}</span>
+          <span className="tabular">
+            {detail.exitPx !== null ? "Kilépő" : "Most"} {formatUsdCompact(priceNow)}
+          </span>
+          {detail.exitAtUtc ? <span className="tabular">{formatBudapest(detail.exitAtUtc)}</span> : null}
+          {detail.stopPx !== null ? <span className="tabular">SL {formatUsdCompact(detail.stopPx)}</span> : null}
+          {detail.tp1Px !== null ? <span className="tabular">TP1 {formatUsdCompact(detail.tp1Px)}</span> : null}
+          {detail.tp2Px !== null ? <span className="tabular">TP2 {formatUsdCompact(detail.tp2Px)}</span> : null}
+          {detail.rrLabel ? <span className="tabular">RR {detail.rrLabel}</span> : null}
+          <span className={`tabular ${pnlClass(detail.pnlUsd ?? detail.pnlPct)}`}>
+            {detail.pnlUsd !== null ? formatUsd(detail.pnlUsd) : ""}
+            {detail.pnlUsd !== null && detail.pnlPct !== null ? " · " : ""}
+            {detail.pnlPct !== null ? formatPct(detail.pnlPct) : detail.pnlUsd === null ? "PnL —" : ""}
+          </span>
         </div>
-        <a className="subtle-link" href={tradingViewUrl(detail.symbol, detail.assetClass)} target="_blank" rel="noreferrer">
-          TradingView
-        </a>
-        <EntryChart
-          detail={detail}
-          candles={candles}
-          fallback={fallback}
-          candleFallback={detail.strategy === "hyperliquid" && fallback}
-        />
+
+        <div className="chart-toolbar">
+          <div className="tf-row">
+            {intervals.map((item) => (
+              <button
+                key={item}
+                className={`tf-btn ${interval === item ? "active" : ""}`}
+                type="button"
+                onClick={() => setInterval(item)}
+              >
+                {INTERVAL_LABEL_HU[item]}
+              </button>
+            ))}
+          </div>
+          <a className="subtle-link" href={tradingViewUrl(detail.symbol, detail.assetClass)} target="_blank" rel="noreferrer">
+            Megnyitás TradingView-n ↗
+          </a>
+        </div>
+
+        {loading ? <div className="chart-skeleton" aria-hidden="true" /> : null}
+        {!loading && candles.length > 0 ? <TradeChart detail={detail} candles={candles} /> : null}
+        {!loading && candles.length === 0 ? (
+          <div className="chart-fallback">
+            <p>{error ?? "A gyertyák most nem érhetők el."} A belépő, stop és cél szintek a mentett adatokból látszanak. Kitalált gyertyát nem rajzolok.</p>
+            <div className="level-fallback">
+              {levels.map(([label, price]) =>
+                price !== null ? (
+                  <div key={label}>
+                    <span className="micro">{label}</span>
+                    <strong className="tabular">{formatUsdCompact(price)}</strong>
+                  </div>
+                ) : null,
+              )}
+            </div>
+          </div>
+        ) : null}
+
         <div className="position-summary">
           <div>
             <span className="micro">Belépési ár</span>
             <strong className="tabular">{formatUsdCompact(detail.entryPx)}</strong>
           </div>
           <div>
-            <span className="micro">Aktuális ár</span>
-            <strong className="tabular">{formatUsdCompact(detail.currentPx)}</strong>
+            <span className="micro">{detail.exitPx !== null ? "Kilépési ár" : "Aktuális ár"}</span>
+            <strong className="tabular">{formatUsdCompact(priceNow)}</strong>
           </div>
           <div>
             <span className="micro">Belépés ideje</span>
@@ -298,21 +191,21 @@ export function PositionDetail({
           </div>
           <div>
             <span className="micro">Mennyiség</span>
-            <strong className="tabular">{formatQty(detail.qty)}</strong>
+            <strong className="tabular">{detail.qty ? formatQty(detail.qty) : "—"}</strong>
           </div>
           <div>
             <span className="micro">Pozícióérték</span>
             <strong className="tabular">{formatUsd(detail.valueUsd)}</strong>
           </div>
           <div>
-            <span className="micro">Nyitott eredmény</span>
-            <strong className={`tabular ${pnlClass(detail.unrealizedPnlUsd)}`}>{formatUsd(detail.unrealizedPnlUsd)}</strong>
+            <span className="micro">Eredmény</span>
+            <strong className={`tabular ${pnlClass(detail.pnlUsd)}`}>{formatUsd(detail.pnlUsd)}</strong>
           </div>
         </div>
         <h3>Végrehajtások</h3>
         {detail.fillNote ? <p className="hint">{detail.fillNote}</p> : null}
         {detail.fills.length === 0 ? (
-          <div className="empty-panel">Ehhez az eszközhöz nincs mentett végrehajtás.</div>
+          <div className="empty-panel">Ehhez a setuphoz vagy pozícióhoz nincs külön végrehajtási lista.</div>
         ) : (
           <ol className="fill-list">
             {detail.fills.map((fill, index) => (

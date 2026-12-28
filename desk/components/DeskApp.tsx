@@ -8,7 +8,7 @@ import { MacroCalendarPanel } from "@/components/MacroCalendarPanel";
 import { MacroChart } from "@/components/MacroChart";
 import { MobileNav } from "@/components/MobileNav";
 import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
-import { PositionDetail, type PositionDetailModel } from "@/components/PositionDetail";
+import { PositionDetail } from "@/components/PositionDetail";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import { TradeSetupsPanel } from "@/components/TradeSetupsPanel";
 import {
@@ -25,10 +25,10 @@ import {
   pnlClass,
 } from "@/lib/format";
 import { buildGoLiveReport } from "@/lib/goLive";
-import { currentEntryFill } from "@/lib/positionEntry";
 import { countdownLabel, upcomingMacroEvents } from "@/lib/macroCalendar";
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
-import type { DeskPayload, HlPosition, PositionHealth, ScannerPaperPosition, VmasterPosition } from "@/lib/types";
+import { buildTradeChartModel, type ChartSelection } from "@/lib/tradeChart";
+import type { DeskPayload, HlPosition, PositionHealth, ScannerPaperClosedTrade, ScannerPaperPosition, VmasterPosition } from "@/lib/types";
 
 type TabId = "overview" | "strategies" | "setups" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6 hó" | "1É" | "3É" | "5É";
@@ -65,10 +65,7 @@ export function DeskApp() {
   const [tradeQuery, setTradeQuery] = useState("");
   const [tradeSide, setTradeSide] = useState("ALL");
   const [tradeReason, setTradeReason] = useState("ALL");
-  const [selectedPosition, setSelectedPosition] = useState<{
-    strategy: "hyperliquid" | "vmaster" | "scanner";
-    symbol: string;
-  } | null>(null);
+  const [selectedChart, setSelectedChart] = useState<ChartSelection | null>(null);
 
   const requestSeq = useMemo(() => ({ current: 0 }), []);
   const load = useCallback(async (force = false) => {
@@ -210,7 +207,7 @@ export function DeskApp() {
                   setTab("setups");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
-                onOpenPosition={setSelectedPosition}
+                onOpenChart={setSelectedChart}
               />
             ) : null}
             {tab === "strategies" || tab === "hyperliquid" || tab === "vmaster" ? (
@@ -237,7 +234,7 @@ export function DeskApp() {
                   ))}
                 </div>
                 {strategyPane === "all" && tab === "strategies" ? (
-                  <StrategiesView data={data} macro={macro} onOpenPosition={setSelectedPosition} />
+                  <StrategiesView data={data} macro={macro} onOpenChart={setSelectedChart} />
                 ) : null}
                 {strategyPane === "hyperliquid" || tab === "hyperliquid" ? (
                   <HyperliquidView
@@ -250,24 +247,24 @@ export function DeskApp() {
                     onQuery={setTradeQuery}
                     onSide={setTradeSide}
                     onReason={setTradeReason}
-                    onOpenPosition={setSelectedPosition}
+                    onOpenChart={setSelectedChart}
                   />
                 ) : null}
                 {strategyPane === "vmaster" || tab === "vmaster" ? (
-                  <VmasterView data={data} onOpenPosition={setSelectedPosition} />
+                  <VmasterView data={data} onOpenChart={setSelectedChart} />
                 ) : null}
-                {strategyPane === "scanner" ? <ScannerPaperView data={data} onOpenPosition={setSelectedPosition} /> : null}
+                {strategyPane === "scanner" ? <ScannerPaperView data={data} onOpenChart={setSelectedChart} /> : null}
               </>
             ) : null}
-            {tab === "setups" ? <TradeSetupsPanel feed={data.tradeSetups} /> : null}
+            {tab === "setups" ? <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} /> : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
             {tab === "scanner" ? (
               <>
-                <TradeSetupsPanel feed={data.tradeSetups} />
-                <ScannerView data={data} onOpenPosition={setSelectedPosition} />
+                <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
+                <ScannerView data={data} onOpenChart={setSelectedChart} />
               </>
             ) : null}
           </>
@@ -280,114 +277,27 @@ export function DeskApp() {
           if (next === "strategies") setStrategyPane("all");
         }}
       />
-      {data && selectedPosition ? (
+      {data && selectedChart ? (
         <PositionDetail
-          detail={buildPositionDetail(data, selectedPosition)}
-          onClose={() => setSelectedPosition(null)}
+          detail={buildTradeChartModel(data, selectedChart)}
+          onClose={() => setSelectedChart(null)}
         />
       ) : null}
     </div>
   );
 }
 
-type PositionOpen = (selection: { strategy: "hyperliquid" | "vmaster" | "scanner"; symbol: string }) => void;
+type ChartOpen = (selection: ChartSelection) => void;
 
-function buildPositionDetail(
-  data: DeskPayload,
-  selection: { strategy: "hyperliquid" | "vmaster" | "scanner"; symbol: string },
-): PositionDetailModel {
-  if (selection.strategy === "hyperliquid") {
-    const pos = data.hyperliquid.positions.find((item) => item.symbol === selection.symbol);
-    const entry = currentEntryFill(data.hyperliquid.trades, selection.symbol);
-    const fills = data.hyperliquid.trades
-      .filter((trade) => trade.coin === selection.symbol)
-      .slice()
-      .sort((a, b) => a.timestampUtc.localeCompare(b.timestampUtc))
-      .map((trade) => ({
-        timestampUtc: trade.timestampUtc,
-        side: trade.side,
-        qty: trade.qty,
-        price: trade.fillPx,
-        reason: trade.reason,
-      }));
-    return {
-      strategy: "hyperliquid",
-      strategyName: "Hyperliquid RS",
-      symbol: selection.symbol,
-      side: pos?.side ?? "Long",
-      entryPx: pos?.avgEntryPx ?? entry?.fillPx ?? null,
-      currentPx: pos?.livePx ?? null,
-      entryAtUtc: entry?.timestampUtc ?? null,
-      qty: Math.abs(pos?.qty ?? 0),
-      valueUsd: pos ? Math.abs(pos.valueUsd) : null,
-      unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
-      unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
-      stopPx: null,
-      targetPx: null,
-      fills,
-      fillNote: null,
-    };
-  }
-  if (selection.strategy === "vmaster") {
-    const pos = data.vmaster.positions.find((item) => item.symbol === selection.symbol);
-    const fills = data.vmaster.journal
-      .filter((order) => order.symbol === selection.symbol)
-      .slice()
-      .sort((a, b) => a.timestamp.localeCompare(b.timestamp))
-      .map((order) => ({
-        timestampUtc: order.timestamp,
-        side: order.side,
-        qty: order.qty,
-        price: order.estPx,
-        reason: "beküldött megbízás",
-      }));
-    return {
-      strategy: "vmaster",
-      strategyName: "V-Master Turbo",
-      symbol: selection.symbol,
-      side: pos?.side === "Short" ? "Short" : "Long",
-      assetClass: "stock",
-      entryPx: pos?.avgEntryPx ?? null,
-      currentPx: pos?.livePx ?? null,
-      entryAtUtc: null,
-      qty: pos?.qty ?? 0,
-      valueUsd: pos?.marketValueUsd ?? null,
-      unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
-      unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
-      stopPx: null,
-      targetPx: null,
-      fills,
-      fillNote: "A napló beküldött megbízásokat mutat. A belépési ár az egyeztetett Alpaca pillanatképből származik, nem a napló becsült árából.",
-    };
-  }
-  const pos = data.scanner.paperPositions.find((item) => item.symbol === selection.symbol);
-  const fills = data.scanner.paperFills
-    .filter((fill) => fill.symbol === selection.symbol)
-    .map((fill) => ({
-      timestampUtc: fill.timestampUtc,
-      side: fill.side,
-      qty: fill.qty,
-      price: fill.price,
-      reason: fill.reason,
-    }));
-  return {
-    strategy: "scanner",
-    strategyName: "Szkenner stratégia #3",
-    symbol: selection.symbol,
-    side: pos?.side ?? "Long",
-    assetClass: pos?.assetClass,
-    entryPx: pos?.entryPx ?? null,
-    currentPx: pos?.currentPx ?? null,
-    entryAtUtc: pos?.openedAtUtc ?? null,
-    qty: pos?.qty ?? 0,
-    valueUsd: pos?.marketValueUsd ?? null,
-    unrealizedPnlUsd: pos?.unrealizedPnlUsd ?? null,
-    unrealizedPnlPct: pos?.unrealizedPnlPct ?? null,
-    stopPx: pos?.stopPx ?? null,
-    targetPx: pos?.targetPx ?? null,
-    fills,
-    fillNote: pos?.currentPx === null ? "Aktuális ár nincs mentve a papírkönyvben, ezért nem jelenik meg." : null,
-  };
+function ChartHint() {
+  return (
+    <span className="chart-hint" aria-hidden="true">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.4">
+        <path d="M2 12.5V8.5M6 12.5V4.5M10 12.5V7M14 12.5V3.5" />
+      </svg>
+      <span className="chart-hint-label">Grafikon</span>
+    </span>
+  );
 }
 
 function LoadingSkeleton() {
@@ -411,7 +321,7 @@ function Overview({
   onOpenStrategies,
   onOpenNews,
   onOpenSetups,
-  onOpenPosition,
+  onOpenChart,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
@@ -419,7 +329,7 @@ function Overview({
   onOpenStrategies: () => void;
   onOpenNews: () => void;
   onOpenSetups: () => void;
-  onOpenPosition: PositionOpen;
+  onOpenChart: ChartOpen;
 }) {
   const pnl = data.totals.netPnlUsd;
   const equity = data.totals.equityUsd;
@@ -481,7 +391,7 @@ function Overview({
           ))}
         </div>
       </section>
-      <TradeSetupsPanel feed={data.tradeSetups} compact />
+      <TradeSetupsPanel feed={data.tradeSetups} compact onOpenSetup={(id) => onOpenChart({ kind: "setup", id })} />
       <button className="text-btn" onClick={onOpenSetups}>
         Összes setup megnyitása
       </button>
@@ -496,15 +406,15 @@ function Overview({
       </section>
       <section className="panel">
         <h2>Nyitott pozíciók</h2>
-        <PositionsTable positions={data.hyperliquid.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
+        <PositionsTable positions={data.hyperliquid.positions} onOpen={(symbol) => onOpenChart({ kind: "hl-position", symbol })} />
       </section>
       <section className="panel">
         <h2>V-Master pozíciók</h2>
-        <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
+        <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenChart({ kind: "vmaster-position", symbol })} />
       </section>
       <section className="panel">
         <h2>Szkenner papírpozíciók</h2>
-        <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenPosition({ strategy: "scanner", symbol })} />
+        <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
       </section>
       <section className="panel">
         <h2>Szkenner</h2>
@@ -540,11 +450,11 @@ function dash(value: string | number | null | undefined): string {
 function StrategiesView({
   data,
   macro,
-  onOpenPosition,
+  onOpenChart,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
-  onOpenPosition: PositionOpen;
+  onOpenChart: ChartOpen;
 }) {
   const vm = data.vmaster;
   const hl = data.hyperliquid;
@@ -655,7 +565,7 @@ function StrategiesView({
           {macro?.ok ? ` Piaci környezet: ${plainMacro(macro.dominantLabel)}.` : ""}
         </p>
         <h3>Nyitott pozíciók</h3>
-        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
+        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenChart({ kind: "vmaster-position", symbol })} />
       </details>
 
       <details className="panel strategy-module" open>
@@ -674,7 +584,7 @@ function StrategiesView({
           Elszámolási ár: mentett mark. Friss középár: {hl.freshPriceCount}/{hl.positions.length}. API: {formatBudapest(hl.apiFetchedAtUtc)}. Utolsó futás: {formatBudapest(hl.lastRunUtc)}
         </p>
         <h3>Nyitott pozíciók · 3 long / 3 short</h3>
-        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
+        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenChart({ kind: "hl-position", symbol })} />
       </details>
 
       <details className="panel strategy-module" open>
@@ -759,7 +669,7 @@ function HyperliquidView({
   onQuery,
   onSide,
   onReason,
-  onOpenPosition,
+  onOpenChart,
 }: {
   data: DeskPayload;
   trades: DeskPayload["hyperliquid"]["trades"];
@@ -770,7 +680,7 @@ function HyperliquidView({
   onQuery: (value: string) => void;
   onSide: (value: string) => void;
   onReason: (value: string) => void;
-  onOpenPosition: PositionOpen;
+  onOpenChart: ChartOpen;
 }) {
   const hl = data.hyperliquid;
   const maxPnl = Math.max(...trades.map((trade) => Math.abs(trade.realizedPnlUsd)), 1);
@@ -797,7 +707,7 @@ function HyperliquidView({
       </section>
       <section className="panel">
         <h2>Nyitott pozíciók</h2>
-        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenPosition({ strategy: "hyperliquid", symbol })} />
+        <PositionsTable positions={hl.positions} onOpen={(symbol) => onOpenChart({ kind: "hl-position", symbol })} />
       </section>
       <section className="panel">
         <h2>Kötéstörténet</h2>
@@ -823,7 +733,12 @@ function HyperliquidView({
         </div>
         <div className="card-stack mobile-only">
           {trades.map((trade, index) => (
-            <article className="data-card" key={`${trade.timestampUtc}-${trade.coin}-${index}`}>
+            <button
+              className="data-card position-hit"
+              type="button"
+              key={`${trade.timestampUtc}-${trade.coin}-${index}`}
+              onClick={() => onOpenChart({ kind: "hl-fill", symbol: trade.coin, timestampUtc: trade.timestampUtc })}
+            >
               <div className="signal-card-head">
                 <strong>{trade.coin}</strong>
                 <span className={trade.side === "BUY" ? "side-long" : "side-short"}>
@@ -845,7 +760,8 @@ function HyperliquidView({
                 </div>
               </div>
               <p className="hint">{formatBudapest(trade.timestampUtc)} · {trade.reason}</p>
-            </article>
+              <ChartHint />
+            </button>
           ))}
         </div>
         <div className="table-wrap desktop-only">
@@ -865,7 +781,18 @@ function HyperliquidView({
             </thead>
             <tbody>
               {trades.map((trade, index) => (
-                <tr key={`${trade.timestampUtc}-${trade.coin}-${index}`}>
+                <tr
+                  key={`${trade.timestampUtc}-${trade.coin}-${index}`}
+                  className="position-hit"
+                  tabIndex={0}
+                  onClick={() => onOpenChart({ kind: "hl-fill", symbol: trade.coin, timestampUtc: trade.timestampUtc })}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      onOpenChart({ kind: "hl-fill", symbol: trade.coin, timestampUtc: trade.timestampUtc });
+                    }
+                  }}
+                >
                   <td className="tabular">{formatBudapest(trade.timestampUtc)}</td>
                   <td>{trade.coin}</td>
                   <td>
@@ -902,7 +829,7 @@ function HyperliquidView({
   );
 }
 
-function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
+function VmasterView({ data, onOpenChart }: { data: DeskPayload; onOpenChart: ChartOpen }) {
   const vm = data.vmaster;
   return (
     <>
@@ -945,13 +872,18 @@ function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPositi
       </section>
       <section className="panel">
         <h2>Nyitott ETF pozíciók</h2>
-        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenPosition({ strategy: "vmaster", symbol })} />
+        <VmasterPositions positions={vm.positions} onOpen={(symbol) => onOpenChart({ kind: "vmaster-position", symbol })} />
       </section>
       <section className="panel">
         <h2>Megbízási napló</h2>
         <div className="card-stack mobile-only">
           {vm.journal.map((order) => (
-            <article className="data-card" key={order.orderId}>
+            <button
+              className="data-card position-hit"
+              type="button"
+              key={order.orderId}
+              onClick={() => onOpenChart({ kind: "vmaster-order", orderId: order.orderId })}
+            >
               <div className="signal-card-head">
                 <strong>{order.symbol}</strong>
                 <span className={order.side === "buy" ? "side-long" : "side-short"}>
@@ -973,7 +905,8 @@ function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPositi
                 </div>
               </div>
               <p className="hint">{formatBudapest(order.timestamp)} · {order.baaMode}</p>
-            </article>
+              <ChartHint />
+            </button>
           ))}
         </div>
         <div className="table-wrap desktop-only">
@@ -991,7 +924,18 @@ function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPositi
             </thead>
             <tbody>
               {vm.journal.map((order) => (
-                <tr key={order.orderId}>
+                <tr
+                  key={order.orderId}
+                  className="position-hit"
+                  tabIndex={0}
+                  onClick={() => onOpenChart({ kind: "vmaster-order", orderId: order.orderId })}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      onOpenChart({ kind: "vmaster-order", orderId: order.orderId });
+                    }
+                  }}
+                >
                   <td className="tabular">{formatBudapest(order.timestamp)}</td>
                   <td>{order.baaMode}</td>
                   <td>
@@ -1013,7 +957,7 @@ function VmasterView({ data, onOpenPosition }: { data: DeskPayload; onOpenPositi
   );
 }
 
-function ScannerPaperView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
+function ScannerPaperView({ data, onOpenChart }: { data: DeskPayload; onOpenChart: ChartOpen }) {
   const paper = data.scanner.paper;
   if (!paper.available) {
     return <div className="empty-panel">A Szkenner papírkönyve még nem érhető el. Számot nem találok ki.</div>;
@@ -1045,12 +989,17 @@ function ScannerPaperView({ data, onOpenPosition }: { data: DeskPayload; onOpenP
         </div>
       </div>
       <h3>Nyitott papírpozíciók</h3>
-      <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenPosition({ strategy: "scanner", symbol })} />
+      <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
+      <h3>Lezárt papírkötések</h3>
+      <ScannerClosedTrades
+        trades={data.scanner.paperClosedTrades}
+        onOpen={(trade) => onOpenChart({ kind: "scanner-closed", symbol: trade.symbol, closedAtUtc: trade.closedAtUtc })}
+      />
     </section>
   );
 }
 
-function ScannerView({ data, onOpenPosition }: { data: DeskPayload; onOpenPosition: PositionOpen }) {
+function ScannerView({ data, onOpenChart }: { data: DeskPayload; onOpenChart: ChartOpen }) {
   const scanner = data.scanner;
   const marketClosed = scanner.stocksEvaluated === 0;
   return (
@@ -1105,7 +1054,7 @@ function ScannerView({ data, onOpenPosition }: { data: DeskPayload; onOpenPositi
         <p className="hint">A nyitott Hyperliquid papírpozíciókat figyeli. Csak riaszt, megbízást nem küld.</p>
         <PositionHealthPanel health={scanner.positionHealth} />
       </section>
-      <ScannerPaperView data={data} onOpenPosition={onOpenPosition} />
+      <ScannerPaperView data={data} onOpenChart={onOpenChart} />
     </>
   );
 }
@@ -1224,6 +1173,7 @@ function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen
             </div>
           </div>
           <p className="hint">Érték {formatUsd(pos.valueUsd)} · mennyiség {formatQty(pos.qty)}</p>
+          <ChartHint />
         </button>
       ))}
     </div>
@@ -1255,7 +1205,9 @@ function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen
                 }
               }}
             >
-              <td>{pos.symbol}</td>
+              <td>
+                {pos.symbol} <ChartHint />
+              </td>
               <td>
                 <span className={pos.side === "Long" ? "side-long" : "side-short"}>
                   {pos.side === "Long" ? "LONG" : "SHORT"}
@@ -1316,6 +1268,7 @@ function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[];
               <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
             </div>
           </div>
+          <ChartHint />
         </button>
       ))}
     </div>
@@ -1346,7 +1299,9 @@ function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[];
                 }
               }}
             >
-              <td>{pos.symbol}</td>
+              <td>
+                {pos.symbol} <ChartHint />
+              </td>
               <td>
                 <span className={pos.side === "Short" ? "side-short" : "side-long"}>
                   {pos.side === "Short" ? "SHORT" : "LONG"}
@@ -1398,6 +1353,52 @@ function ScannerPositions({
               <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
             </div>
           </div>
+          <ChartHint />
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function ScannerClosedTrades({
+  trades,
+  onOpen,
+}: {
+  trades: ScannerPaperClosedTrade[];
+  onOpen: (trade: ScannerPaperClosedTrade) => void;
+}) {
+  if (trades.length === 0) {
+    return <div className="empty-panel">Nincs lezárt szkenner papírkötés.</div>;
+  }
+  return (
+    <div className="card-stack">
+      {trades.map((trade) => (
+        <button
+          className="data-card position-hit"
+          type="button"
+          key={`${trade.symbol}-${trade.closedAtUtc ?? "closed"}`}
+          onClick={() => onOpen(trade)}
+        >
+          <div className="signal-card-head">
+            <strong>{trade.symbol}</strong>
+            <span className={trade.side === "Short" ? "side-short" : "side-long"}>{trade.side === "Short" ? "SHORT" : "LONG"}</span>
+          </div>
+          <div className="level-grid">
+            <div>
+              <span className="micro">Belépő</span>
+              <strong className="tabular">{formatUsdCompact(trade.entryPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Kilépő</span>
+              <strong className="tabular">{formatUsdCompact(trade.exitPx)}</strong>
+            </div>
+            <div>
+              <span className="micro">Eredmény</span>
+              <strong className={`tabular ${pnlClass(trade.pnlUsd)}`}>{formatUsd(trade.pnlUsd)}</strong>
+            </div>
+          </div>
+          <p className="hint">{formatBudapest(trade.closedAtUtc)} · {trade.reason}</p>
+          <ChartHint />
         </button>
       ))}
     </div>
