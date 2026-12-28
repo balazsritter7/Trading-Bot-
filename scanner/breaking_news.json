@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28T19:01:01Z",
+  "updated_at": "2026-12-28T19:16:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2137626715698696507",
+      "timestamp_utc": "2026-12-28T19:08:19Z",
+      "source_handle": "@CoinbaseMarkets",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: One more macro event before the year is out ↓",
+      "summary_hu": "One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
+      "raw_text": "One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "https://x.com/CoinbaseMarkets/status/2137626715698696507",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106740",
       "timestamp_utc": "2026-12-28T18:55:54Z",
@@ -393,21 +408,6 @@
       "tickers": [],
       "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11802",
-      "timestamp_utc": "2026-12-28T12:07:28Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538.",
-      "summary_hu": "Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538. https://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
-      "raw_text": "Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538. https://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
-      "tickers": [
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11802",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }
