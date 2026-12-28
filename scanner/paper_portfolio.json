@@ -255,6 +255,22 @@
       "symbol": "ORCL",
       "target": 112.41,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:crypto:VVV",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T17:45:34Z",
+      "planned_entry": 34.5451,
+      "planned_r": 2.0,
+      "queued_at_utc": "2026-12-28T17:45:34Z",
+      "side": "LONG",
+      "signal_px": 34.95,
+      "status": "pending",
+      "stop": 33.3304,
+      "symbol": "VVV",
+      "target": 36.9745,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -441,9 +457,24 @@
       "stop": 118.368,
       "symbol": "ORCL",
       "target": 112.41
+    },
+    {
+      "account_id": "paper:crypto:VVV",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T17:45:34Z",
+      "planned_entry": 34.5451,
+      "planned_r": 2.0,
+      "queued_at_utc": "2026-12-28T17:45:34Z",
+      "side": "LONG",
+      "signal_px": 34.95,
+      "status": "pending",
+      "stop": 33.3304,
+      "symbol": "VVV",
+      "target": 36.9745
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T17:30:30Z"
+  "updated_at_utc": "2026-12-28T17:45:34Z"
 }
