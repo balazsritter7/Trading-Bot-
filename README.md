@@ -49,7 +49,7 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | --- | --- | --- |
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
-| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` |
+| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` |
 | `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
@@ -74,6 +74,14 @@ python3 scanner/test_flash_crash.py
 ```bash
 python3 scanner/breaking_news_fetcher.py --dry-run
 python3 -m pytest tests/test_breaking_news.py
+```
+
+## News + Volume Trade Setup Engine
+`scanner/trade_setups.py` is a 0-token paper engine. Every 15 minutes, after the volume scanner and the breaking-news fetcher, it matches fresh volume spikes to headlines from the last 12 hours (direct ticker or oil / gold / silver / crypto themes), writes 1:2 and 1:3 RR entry–stop–target levels, and tracks each paper setup until TP, stop, or 48-hour expiry. Results land in `scanner/trade_setups.json` and appear on the Mio Trading Desk. The engine never places orders and cannot fail the scanner workflow.
+
+```bash
+python3 scanner/trade_setups.py --dry-run
+python3 -m pytest tests/test_trade_setups.py
 ```
 
 ## Local Quick Start

@@ -10,6 +10,7 @@ import { MobileNav } from "@/components/MobileNav";
 import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
 import { PositionDetail, type PositionDetailModel } from "@/components/PositionDetail";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
+import { TradeSetupsPanel } from "@/components/TradeSetupsPanel";
 import {
   formatBudapest,
   formatBudapestClock,
@@ -29,12 +30,13 @@ import { countdownLabel, upcomingMacroEvents } from "@/lib/macroCalendar";
 import { REGIME_KEYS, REGIME_META, type MacroPayload } from "@/lib/macroRegime";
 import type { DeskPayload, HlPosition, PositionHealth, ScannerPaperPosition, VmasterPosition } from "@/lib/types";
 
-type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
+type TabId = "overview" | "strategies" | "setups" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 type MacroRange = "6 hó" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
   { id: "strategies", label: "Stratégiák" },
+  { id: "setups", label: "Setupok" },
   { id: "news", label: "Hírek" },
   { id: "macro", label: "Makró" },
   { id: "hyperliquid", label: "Hyperliquid" },
@@ -146,6 +148,7 @@ export function DeskApp() {
                 if (item.id === "strategies") setStrategyPane("all");
                 if (item.id === "hyperliquid") setStrategyPane("hyperliquid");
                 if (item.id === "vmaster") setStrategyPane("vmaster");
+                window.scrollTo({ top: 0, behavior: "smooth" });
               }}
             >
               {item.label}
@@ -203,6 +206,10 @@ export function DeskApp() {
                   setStrategyPane("all");
                 }}
                 onOpenNews={() => setTab("news")}
+                onOpenSetups={() => {
+                  setTab("setups");
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }}
                 onOpenPosition={setSelectedPosition}
               />
             ) : null}
@@ -252,11 +259,17 @@ export function DeskApp() {
                 {strategyPane === "scanner" ? <ScannerPaperView data={data} onOpenPosition={setSelectedPosition} /> : null}
               </>
             ) : null}
+            {tab === "setups" ? <TradeSetupsPanel feed={data.tradeSetups} /> : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
-            {tab === "scanner" ? <ScannerView data={data} onOpenPosition={setSelectedPosition} /> : null}
+            {tab === "scanner" ? (
+              <>
+                <TradeSetupsPanel feed={data.tradeSetups} />
+                <ScannerView data={data} onOpenPosition={setSelectedPosition} />
+              </>
+            ) : null}
           </>
         ) : null}
       </main>
@@ -397,6 +410,7 @@ function Overview({
   onOpenMacro,
   onOpenStrategies,
   onOpenNews,
+  onOpenSetups,
   onOpenPosition,
 }: {
   data: DeskPayload;
@@ -404,6 +418,7 @@ function Overview({
   onOpenMacro: () => void;
   onOpenStrategies: () => void;
   onOpenNews: () => void;
+  onOpenSetups: () => void;
   onOpenPosition: PositionOpen;
 }) {
   const pnl = knownTotalPnl(data);
@@ -468,6 +483,10 @@ function Overview({
           ))}
         </div>
       </section>
+      <TradeSetupsPanel feed={data.tradeSetups} compact />
+      <button className="text-btn" onClick={onOpenSetups}>
+        Összes setup megnyitása
+      </button>
       <LatestNewsStrip feed={data.news} onOpenNews={onOpenNews} />
       <GoLiveProgress data={data} />
       <section className="panel">
