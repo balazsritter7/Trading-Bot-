@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:16:12Z",
+  "updated_at": "2026-12-28T17:31:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106736",
+      "timestamp_utc": "2026-12-28T17:26:02Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance Details",
+      "tickers": [
+        "USDT",
+        "BNB"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x45b6e88d5b92a4f434dd0d1b24f1eee8bd08533e77a8cd4453eb02397e6453aa",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798478358095WPTDfONHbStHTCoAVA",
+      "timestamp_utc": "2026-12-28T17:19:18Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "summary_hu": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "raw_text": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "tickers": [],
+      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798477209530USPoHDCDWTFBfRTS",
       "timestamp_utc": "2026-12-28T17:00:09Z",
@@ -252,22 +281,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106730",
-      "timestamp_utc": "2026-12-28T14:42:05Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase",
-      "summary_hu": "🚨 🚨 🚨 🚨 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase Details",
-      "raw_text": "🚨 🚨 🚨 🚨 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase Details",
-      "tickers": [
-        "BTC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/93bfc3a0983fb9bb4c45e978c62e2a4913059ee5afbd5837f43911f4ab602450",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tg-solidintel-7242",
       "timestamp_utc": "2026-12-28T14:15:26Z",
       "source_handle": "@solidintel",
@@ -395,19 +408,6 @@
       ],
       "url": "https://x.com/i/status/2137469609200714005",
       "volume_reaction_note": "Hyperliquid BTC 08:49 UTC: 48 252 $ (-2.16% ~24h). Aktuális 08:00-s 1h gyertya: 2 863 BTC (24h átlag ~2 384/óra); előző 07:00-s: 6 151 BTC – nincs új volumen-kiugrás a hírre."
-    },
-    {
-      "id": "tree-1798446692467CtAITRaTLoSGFJ12",
-      "timestamp_utc": "2026-12-28T08:31:32Z",
-      "source_handle": "CHINA",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
-      "summary_hu": "China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
-      "raw_text": "China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
-      "tickers": [],
-      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
