@@ -1,10 +1,10 @@
 "use client";
 
-type TabId = "overview" | "strategies" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
+type TabId = "overview" | "strategies" | "setups" | "news" | "macro" | "hyperliquid" | "vmaster" | "scanner";
 
 const PRIMARY: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
-  { id: "strategies", label: "Stratégiák" },
+  { id: "setups", label: "Setupok" },
   { id: "scanner", label: "Szkenner" },
   { id: "macro", label: "Makró" },
   { id: "news", label: "Hírek" },
@@ -22,7 +22,10 @@ export function MobileNav({ tab, onTab }: { tab: TabId; onTab: (tab: TabId) => v
         <button
           key={item.id}
           className={`bottom-nav-btn ${isActive(tab, item.id) ? "active" : ""}`}
-          onClick={() => onTab(item.id)}
+          onClick={() => {
+            onTab(item.id);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
         >
           {item.label}
         </button>

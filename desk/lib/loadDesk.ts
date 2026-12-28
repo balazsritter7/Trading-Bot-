@@ -11,6 +11,7 @@ import {
 } from "./vmasterReconcile";
 import breakingNewsFallback from "./breakingNewsFallback.json";
 import { isNewsFeedStale, safeNewsUrl } from "./news";
+import { emptyTradeSetupFeed, normalizeTradeSetups, type TradeSetupsJson } from "./tradeSetups";
 import type {
   BreakingNewsFeed,
   BreakingNewsItem,
@@ -396,9 +397,10 @@ async function buildPayload(): Promise<DeskPayload> {
   const localPaper = await readRepoJson<PaperPortfolioJson>("scanner/paper_portfolio.json");
   const localVmaster = await readRepoJson<VmasterStateJson>("vmaster/state.json");
   const localNews = await readRepoJson<BreakingNewsJson>("scanner/breaking_news.json");
+  const localSetups = await readRepoJson<TradeSetupsJson>("scanner/trade_setups.json");
   const apiFetchedAtUtc = new Date().toISOString();
 
-  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, vmasterState, mids] = await Promise.all([
+  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradeSetups, vmasterState, mids] = await Promise.all([
     localPortfolio ? Promise.resolve(localPortfolio) : fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
     localEquity ? Promise.resolve(localEquity) : fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
     localTrades ? Promise.resolve(localTrades) : fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
@@ -411,6 +413,12 @@ async function buildPayload(): Promise<DeskPayload> {
       ? Promise.resolve(localNews)
       : fetchJson<BreakingNewsJson>(`${RAW}/scanner/breaking_news.json`).catch((error: unknown) => {
           console.error("breaking news fetch failed", error instanceof Error ? error.message : "unknown");
+          return null;
+        }),
+    localSetups
+      ? Promise.resolve(localSetups)
+      : fetchJson<TradeSetupsJson>(`${RAW}/scanner/trade_setups.json`).catch((error: unknown) => {
+          console.error("trade setups fetch failed", error instanceof Error ? error.message : "unknown");
           return null;
         }),
     localVmaster
@@ -921,6 +929,7 @@ async function buildPayload(): Promise<DeskPayload> {
       scannerRegime: lastScan.btc_regime ?? "—",
     }),
     news: normalizeNews(breakingNews ?? (breakingNewsFallback as BreakingNewsJson), Boolean(breakingNews)),
+    tradeSetups: tradeSetups ? normalizeTradeSetups(tradeSetups, true) : emptyTradeSetupFeed(),
   };
 }
 

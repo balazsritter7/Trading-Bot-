@@ -175,6 +175,11 @@ NAME_TICKERS = {
     "hormuz": "OIL",
     "gold": "PAXG",
     "paxg": "PAXG",
+    "silver": "SLV",
+    "platinum": "PPLT",
+    "copper": "CPER",
+    "brent": "BNO",
+    "natgas": "UNG",
 }
 
 KNOWN_TICKERS = {
@@ -184,6 +189,7 @@ KNOWN_TICKERS = {
     "TAO", "VVV", "PAXG", "USDC", "USDT", "DAI", "COIN", "MSTR", "TSLA",
     "NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "AMD", "TSM", "SMH",
     "MU", "SPY", "QQQ", "IWM", "DIA", "GLD", "SLV", "USO", "OIL", "TLT",
+    "GDX", "PPLT", "BNO", "UNG", "CPER", "XLE", "XOM", "CVX",
     "FXI", "KWEB", "RCI", "HOOD", "CRCL", "ASST", "STRC",
 }
 

@@ -126,8 +126,8 @@ STOCK_SYMBOLS = [
     "MSTR", "HOOD", "IBIT",
     # Index, sector, commodity, and crypto ETFs
     "SPY", "QQQ", "IWM", "DIA", "SMH", "XLF", "XLE", "XLK", "XLV", "XLI",
-    "XLY", "XLP", "XLU", "GLD", "TLT", "SLV", "HYG", "ETHA", "ARKK", "XBI",
-    "KRE", "USO",
+    "XLY", "GLD", "TLT", "SLV", "HYG", "ETHA", "USO", "GDX", "PPLT", "BNO",
+    "UNG", "CPER",
 ]
 
 HL_1H_LOOKBACK_H = 72
@@ -1315,6 +1315,8 @@ def main() -> int:
                 "bar_return_pct": round(s["bar_return_pct"], 3),
                 "vol_ratio": round(s["vol_ratio"], 3),
                 "bar_usd_volume": round(s["bar_usd_volume"], 0),
+                "atr": None if s.get("atr") is None else round(float(s["atr"]), 6),
+                "atr_pct": None if s.get("atr_pct") is None else round(float(s["atr_pct"]), 3),
                 "pullback_entry": s["pullback_entry"],
                 "stop_loss": s["stop_loss"],
                 "target_2r": s["target_2r"],

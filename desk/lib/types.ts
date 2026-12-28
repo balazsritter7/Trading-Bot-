@@ -290,6 +290,72 @@ export type DeskPayload = {
   };
   strategies: StrategyScorecard[];
   news: BreakingNewsFeed;
+  tradeSetups: TradeSetupFeed;
+};
+
+export type TradeSetupKind = "catalyst" | "volume_only";
+export type TradeSetupStatus = "WAITING_ENTRY" | "ACTIVE" | "TP1_HIT" | "TP2_HIT" | "STOPPED" | "EXPIRED";
+export type TradeSetupDirection = "LONG" | "SHORT";
+export type TradeSetupBadge = "oil" | "gold" | "silver" | "platinum" | "copper" | "natgas" | "crypto" | "stock";
+export type TradeSetupFilter = "all" | "catalyst" | "commodity" | "crypto" | "stock" | "active";
+
+export type TradeSetupCatalyst = {
+  id: string | null;
+  titleHu: string;
+  sourceHandle: string;
+  url: string | null;
+  timestampUtc: string | null;
+  match: string | null;
+};
+
+export type TradeSetup = {
+  id: string;
+  symbol: string;
+  assetClass: string;
+  assetBadge: TradeSetupBadge;
+  direction: TradeSetupDirection;
+  kind: TradeSetupKind;
+  status: TradeSetupStatus;
+  createdAtUtc: string | null;
+  updatedAtUtc: string | null;
+  expiresAtUtc: string | null;
+  spikeClose: number | null;
+  atr: number | null;
+  volRatio: number | null;
+  barReturnPct: number | null;
+  entry: number | null;
+  stopLoss: number | null;
+  tp1: number | null;
+  tp2: number | null;
+  riskPct: number | null;
+  tp1Pct: number | null;
+  tp2Pct: number | null;
+  invalidationNoteHu: string;
+  currentPrice: number | null;
+  unrealizedR: number | null;
+  realizedR: number | null;
+  catalyst: TradeSetupCatalyst | null;
+};
+
+export type TradeSetupSummary = {
+  activeCount: number;
+  catalystCount: number;
+  wins2r: number;
+  wins3r: number;
+  losses: number;
+  expired: number;
+  closedCount: number;
+  netR: number;
+  winRatePct: number | null;
+};
+
+export type TradeSetupFeed = {
+  updatedAtUtc: string | null;
+  live: boolean;
+  paperTradingOnly: boolean;
+  source: string;
+  summary: TradeSetupSummary;
+  setups: TradeSetup[];
 };
 
 export type NewsCategory = "hack" | "macro" | "whale";
