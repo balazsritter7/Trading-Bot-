@@ -79,6 +79,38 @@
       "symbol": "ASML",
       "target": 1395.0,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:stock:MU",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T15:00:39Z",
+      "planned_entry": 735.005,
+      "planned_r": 1.9999999999999931,
+      "queued_at_utc": "2026-12-28T15:00:39Z",
+      "side": "LONG",
+      "signal_px": 740.5283813476562,
+      "status": "pending",
+      "stop": 718.435,
+      "symbol": "MU",
+      "target": 768.145,
+      "type": "signal"
+    },
+    {
+      "account_id": "paper:stock:TSLA",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T15:00:39Z",
+      "planned_entry": 382.281,
+      "planned_r": 1.9999999999999902,
+      "queued_at_utc": "2026-12-28T15:00:39Z",
+      "side": "SHORT",
+      "signal_px": 380.3349914550781,
+      "status": "pending",
+      "stop": 388.119,
+      "symbol": "TSLA",
+      "target": 370.605,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -100,9 +132,39 @@
       "stop": 1354.56,
       "symbol": "ASML",
       "target": 1395.0
+    },
+    {
+      "account_id": "paper:stock:MU",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T15:00:39Z",
+      "planned_entry": 735.005,
+      "planned_r": 1.9999999999999931,
+      "queued_at_utc": "2026-12-28T15:00:39Z",
+      "side": "LONG",
+      "signal_px": 740.5283813476562,
+      "status": "pending",
+      "stop": 718.435,
+      "symbol": "MU",
+      "target": 768.145
+    },
+    {
+      "account_id": "paper:stock:TSLA",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T15:00:39Z",
+      "planned_entry": 382.281,
+      "planned_r": 1.9999999999999902,
+      "queued_at_utc": "2026-12-28T15:00:39Z",
+      "side": "SHORT",
+      "signal_px": 380.3349914550781,
+      "status": "pending",
+      "stop": 388.119,
+      "symbol": "TSLA",
+      "target": 370.605
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T14:45:29Z"
+  "updated_at_utc": "2026-12-28T15:00:39Z"
 }
