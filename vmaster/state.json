@@ -27,30 +27,30 @@
     },
     {
       "date": "2026-12-28",
-      "equity": 10000.91
+      "equity": 9999.85
     }
   ],
   "broker_snapshot": {
     "source": "alpaca_paper",
     "status": "ACTIVE",
-    "reconciled_at_utc": "2026-12-28T15:42:07Z",
-    "equity_usd": 10000.91,
+    "reconciled_at_utc": "2026-12-28T23:57:56Z",
+    "equity_usd": 9999.85,
     "last_equity_usd": 10000.0,
     "cash_usd": 66.38,
-    "buying_power_usd": 10067.29,
+    "buying_power_usd": 10066.23,
     "positions": [
       {
         "symbol": "BIL",
         "qty": 68.0,
-        "market_value_usd": 6210.95,
-        "unrealized_pnl_usd": -0.17,
+        "market_value_usd": 6210.9704,
+        "unrealized_pnl_usd": -0.1496,
         "side": "Long"
       },
       {
         "symbol": "UUP",
         "qty": 125.0,
-        "market_value_usd": 3723.75,
-        "unrealized_pnl_usd": 1.25,
+        "market_value_usd": 3722.5,
+        "unrealized_pnl_usd": 0.0,
         "side": "Long"
       }
     ]
@@ -61,26 +61,26 @@
     "as_of": "2026-12-28",
     "dominant": "risk_off_disinflation",
     "dominant_label": "Risk-Off Disinflation",
-    "growth_z": -0.365,
-    "inflation_z": -1.288,
+    "growth_z": -0.348,
+    "inflation_z": -1.279,
     "probabilities": {
-      "risk_on_inflation": 3.3,
-      "risk_on_disinflation": 31.3,
+      "risk_on_inflation": 3.4,
+      "risk_on_disinflation": 31.9,
       "risk_off_inflation": 6.3,
-      "risk_off_disinflation": 59.1
+      "risk_off_disinflation": 58.4
     },
-    "risk_off_probability": 65.37006679967239,
-    "risk_off_probability_display": 65.4,
+    "risk_off_probability": 64.69919576261694,
+    "risk_off_probability_display": 64.7,
     "model_version": "macro-ewma-pandas-unbiased-v1",
     "warnings": [],
     "error": null
   },
   "macro_overlay": {
     "applied": true,
-    "risk_off_probability": 65.4,
+    "risk_off_probability": 64.7,
     "dominant": "risk_off_disinflation",
     "dominant_label": "Risk-Off Disinflation",
-    "reason": "Risk-Off \u00f6sszesen 65.4% (>= 60%): defenz\u00edv k\u00e9nyszer, kripto sleeve felezve, nem-BIL kitetts\u00e9g sapka 1,00x, parkol\u00f3 UUP.",
+    "reason": "Risk-Off \u00f6sszesen 64.7% (>= 60%): defenz\u00edv k\u00e9nyszer, kripto sleeve felezve, nem-BIL kitetts\u00e9g sapka 1,00x, parkol\u00f3 UUP.",
     "gross_cap": 1.0,
     "forced_defensive": true,
     "commodity_tilt": false
