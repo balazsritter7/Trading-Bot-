@@ -196,8 +196,8 @@ class VmasterContinuityTests(unittest.TestCase):
 
     def test_confirmed_large_loss_is_not_filtered(self):
         history = [
-            {"date": "2026-12-22", "equity": 100000.0},
-            {"date": "2026-12-23", "equity": 40000.0, "broker_confirmed_loss": True},
+            {"date": "2026-12-22", "equity": 10000.0},
+            {"date": "2026-12-23", "equity": 4000.0, "broker_confirmed_loss": True},
         ]
         self.assertEqual(detect_equity_breaks(history), [])
 
@@ -231,8 +231,8 @@ class VmasterContinuityTests(unittest.TestCase):
 
     def test_account_change_opens_new_period(self):
         history = [
-            {"date": "2026-12-22", "equity": 100000.0},
-            {"date": "2026-12-26", "equity": 10000.0},
+            {"date": "2026-12-22", "equity": 10000.0},
+            {"date": "2026-12-26", "equity": 1000.0},
         ]
         breaks = detect_equity_breaks(history, account_ids=["paper-a", "paper-b"])
         self.assertEqual(breaks[0]["reason"], "account_change")

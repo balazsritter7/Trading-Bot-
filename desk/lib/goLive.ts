@@ -18,7 +18,7 @@ export type GoLiveGate = {
 };
 
 export type GoLiveStrategy = {
-  id: "vmaster" | "hyperliquid";
+  id: "vmaster" | "hyperliquid" | "scanner";
   name: string;
   status: "Adatgyűjtés alatt" | "Óvatos / Felülvizsgálat" | "Felülvizsgálat szükséges" | "Kézi felülvizsgálatra kész";
   gates: GoLiveGate[];
@@ -162,6 +162,18 @@ export function buildGoLiveReport(data: DeskPayload, now = new Date()): GoLiveRe
     ratioGate("Sharpe", vmSharpe, SHARPE_MIN),
   ];
 
+  const scannerGates: GoLiveGate[] = [
+    {
+      label: "Tesztidőszak",
+      detail: `${elapsedDays} / ${PAPER_TARGET_DAYS} nap`,
+      status: periodComplete ? "pass" : "collecting",
+    },
+    drawdownGate(data.scanner.paper.available ? data.strategies.find((item) => item.id === "scanner")?.maxDrawdownPct ?? null : null),
+    tradeGate(data.scanner.paper.available ? data.scanner.paper.closedTrades : null),
+    ratioGate("Profit faktor", null, PROFIT_FACTOR_MIN),
+    ratioGate("Sharpe", null, SHARPE_MIN),
+  ];
+
   return {
     elapsedDays,
     targetDays: PAPER_TARGET_DAYS,
@@ -179,6 +191,12 @@ export function buildGoLiveReport(data: DeskPayload, now = new Date()): GoLiveRe
         name: "V-Master Turbo",
         status: overallStatus(vmGates, periodComplete),
         gates: vmGates,
+      },
+      {
+        id: "scanner",
+        name: "Volume Spike Scanner papírkönyv",
+        status: overallStatus(scannerGates, periodComplete),
+        gates: scannerGates,
       },
     ],
   };

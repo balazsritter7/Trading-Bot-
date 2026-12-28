@@ -282,6 +282,10 @@ export type DeskPayload = {
   totals: {
     openPositions: number;
     grossExposureUsd: number;
+    strategyCount: number;
+    startingEquityUsd: number;
+    equityUsd: number | null;
+    netPnlUsd: number | null;
   };
   countdown: {
     targetDate: string;
