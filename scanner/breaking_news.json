@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-28T17:46:07Z",
+  "updated_at": "2026-12-28T18:00:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798480299665NCstd4dtscdthd",
+      "timestamp_utc": "2026-12-28T17:51:39Z",
+      "source_handle": "NIKKEI",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: NIKKEI: Coinbase stock temporarily drops 4.8% due to security concerns due to hacking damage",
+      "summary_hu": "NIKKEI: Coinbase stock temporarily drops 4.8% due to security concerns due to hacking damage",
+      "raw_text": "NIKKEI: Coinbase stock temporarily drops 4.8% due to security concerns due to hacking damage",
+      "tickers": [
+        "COIN"
+      ],
+      "url": "https://nikkei.com/article/DGXZQOFL285QI0Y6A221C2000000",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798480209040CNYFSAIRHa2ITSt2RSEaBPO",
+      "timestamp_utc": "2026-12-28T17:50:09Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
+      "summary_hu": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
+      "raw_text": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://crowdfundinsider.com/2026/12/332283-new-york-fed-signals-additional-interest-rate-hikes-as-2-inflation-target-shifts-to-2029-reshaping-stocks-equities-and-bitcoin-price-outlook",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106736",
       "timestamp_utc": "2026-12-28T17:26:02Z",
@@ -379,35 +409,6 @@
       ],
       "url": "https://unchainedcrypto.com/walletconnect-joins-trezor-ledger-and-casa-in-reporting-a-customer-data-exposure",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7241",
-      "timestamp_utc": "2026-12-28T10:18:02Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP",
-      "summary_hu": "INTEL: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP - Cuban President Díaz-Canel tells the US: “We do not want war, but we do not fear it.” - Cuba’s ambassador says: “We reject US control over our country.” - Russia condemns US strikes on Cuba, calling them an “unprovoked act of aggression.” - China condemns the US attack on Cuba. - President Trump says the US is “not looking” to…",
-      "raw_text": "INTEL: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP - Cuban President Díaz-Canel tells the US: “We do not want war, but we do not fear it.” - Cuba’s ambassador says: “We reject US control over our country.” - Russia condemns US strikes on Cuba, calling them an “unprovoked act of aggression.” - China condemns the US attack on Cuba. - President Trump says the US is “not looking” to strike Cuba again Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2137493267570700340",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "2137469609200714005",
-      "timestamp_utc": "2026-12-28T08:48:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Iráni állami TV: tárgyalások indulnak és újranyitják a Hormuzi-szorost, ha teljesül Irán 7 feltétele",
-      "summary_hu": "Egy iráni biztonsági tisztviselő szerint (állami TV) Irán tárgyalásokat kezd és újranyitja a Hormuzi-szorost, ha hét feltételét elfogadják. Feltételes, de olaj- és kockázati étvágy szempontjából jelentős enyhülési jel a kubai amerikai csapások okozta kockázatkerülő hangulatban.",
-      "raw_text": "IRAN'S STATE TV CITING SECURITY OFFICIAL:  NEGOTIATIONS WILL BEGIN AND THE STRAIT OF HORMUZ WILL BE REOPENED IF IRAN'S SEVEN CONDITION ARE MET",
-      "tickers": [
-        "BTC",
-        "OIL"
-      ],
-      "url": "https://x.com/i/status/2137469609200714005",
-      "volume_reaction_note": "Hyperliquid BTC 08:49 UTC: 48 252 $ (-2.16% ~24h). Aktuális 08:00-s 1h gyertya: 2 863 BTC (24h átlag ~2 384/óra); előző 07:00-s: 6 151 BTC – nincs új volumen-kiugrás a hírre."
     }
   ]
 }
