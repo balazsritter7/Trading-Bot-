@@ -10,6 +10,7 @@ import {
   type BrokerSnapshot,
 } from "./vmasterReconcile";
 import breakingNewsFallback from "./breakingNewsFallback.json";
+import { isNewsFeedStale, safeNewsUrl } from "./news";
 import type {
   BreakingNewsFeed,
   BreakingNewsItem,
@@ -221,19 +222,7 @@ type BreakingNewsJson = {
 
 type GithubFile = { name: string; type: string };
 
-function safeNewsUrl(url: string | undefined): string | null {
-  if (!url) return null;
-  try {
-    const parsed = new URL(url);
-    if (parsed.protocol !== "https:") return null;
-    if (parsed.hostname !== "x.com" && parsed.hostname !== "twitter.com") return null;
-    return parsed.toString();
-  } catch {
-    return null;
-  }
-}
-
-function normalizeNews(raw: BreakingNewsJson, live: boolean): BreakingNewsFeed {
+function normalizeNews(raw: BreakingNewsJson, fetched: boolean): BreakingNewsFeed {
   const categories = new Set(["hack", "macro", "whale"]);
   const severities = new Set(["critical", "high", "medium"]);
   const items: BreakingNewsItem[] = (raw.items ?? [])
@@ -252,10 +241,12 @@ function normalizeNews(raw: BreakingNewsJson, live: boolean): BreakingNewsFeed {
       volumeReactionNote: item.volume_reaction_note ?? "",
     }))
     .sort((a, b) => b.timestampUtc.localeCompare(a.timestampUtc));
+  const stale = isNewsFeedStale(raw.updated_at ?? null);
   return {
     updatedAtUtc: raw.updated_at ?? null,
     source: raw.source ?? "X eseményfigyelő",
-    live,
+    live: fetched && !stale,
+    stale,
     items,
   };
 }
@@ -404,6 +395,7 @@ async function buildPayload(): Promise<DeskPayload> {
   const localScanner = await readRepoJson<ScannerJson>("scanner/state.json");
   const localPaper = await readRepoJson<PaperPortfolioJson>("scanner/paper_portfolio.json");
   const localVmaster = await readRepoJson<VmasterStateJson>("vmaster/state.json");
+  const localNews = await readRepoJson<BreakingNewsJson>("scanner/breaking_news.json");
   const apiFetchedAtUtc = new Date().toISOString();
 
   const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, vmasterState, mids] = await Promise.all([
@@ -415,10 +407,12 @@ async function buildPayload(): Promise<DeskPayload> {
     localPaper
       ? Promise.resolve(localPaper)
       : fetchJson<PaperPortfolioJson>(`${RAW}/scanner/paper_portfolio.json`).catch(() => null),
-    fetchJson<BreakingNewsJson>(`${RAW}/scanner/breaking_news.json`).catch((error: unknown) => {
-      console.error("breaking news fetch failed", error instanceof Error ? error.message : "unknown");
-      return null;
-    }),
+    localNews
+      ? Promise.resolve(localNews)
+      : fetchJson<BreakingNewsJson>(`${RAW}/scanner/breaking_news.json`).catch((error: unknown) => {
+          console.error("breaking news fetch failed", error instanceof Error ? error.message : "unknown");
+          return null;
+        }),
     localVmaster
       ? Promise.resolve(localVmaster)
       : fetchJson<VmasterStateJson>(`${RAW}/vmaster/state.json`).catch((error: unknown) => {

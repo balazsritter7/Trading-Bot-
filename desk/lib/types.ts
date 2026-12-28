@@ -313,5 +313,6 @@ export type BreakingNewsFeed = {
   updatedAtUtc: string | null;
   source: string;
   live: boolean;
+  stale: boolean;
   items: BreakingNewsItem[];
 };

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { formatBudapestShort } from "@/lib/format";
+import { newsLinkLabel } from "@/lib/news";
 import type { BreakingNewsFeed, BreakingNewsItem, NewsCategory } from "@/lib/types";
 
 const FILTERS: { id: "all" | NewsCategory; label: string }[] = [
@@ -38,8 +39,12 @@ export function NewsFeed({ feed }: { feed: BreakingNewsFeed }) {
           <p className="hint">Kiemelt piaci és biztonsági események. A desk ettől nem kereskedik, csak jelez.</p>
         </div>
         <div className="news-status">
-          <span className="status-chip">
-            {feed.live ? `Forrás: ${feed.source}` : "Tartalék hírlista · a figyelő működése nem igazolt"}
+          <span className={`status-chip ${feed.stale ? "news-stale" : ""}`}>
+            {feed.stale
+              ? "Elavult hírfolyam · a frissítés több mint 60 perce elmaradt"
+              : feed.live
+                ? `Forrás: ${feed.source}`
+                : "Tartalék hírlista · a figyelő működése nem igazolt"}
           </span>
           <span className="tabular muted">Frissítve: {formatBudapestShort(feed.updatedAtUtc)}</span>
         </div>
@@ -78,7 +83,7 @@ export function NewsFeed({ feed }: { feed: BreakingNewsFeed }) {
               {item.volumeReactionNote ? <p className="hint">{item.volumeReactionNote}</p> : null}
               {item.url ? (
                 <a className="subtle-link" href={item.url} target="_blank" rel="noreferrer">
-                  X poszt megnyitása ↗
+                  {newsLinkLabel(item.url)}
                 </a>
               ) : null}
             </article>
@@ -110,6 +115,7 @@ export function LatestNewsStrip({
       <span className="micro">Hírek</span>
       <strong>{item.titleHu}</strong>
       <span className="hint">
+        {feed.stale ? "Elavult · " : ""}
         {item.sourceHandle} · {formatBudapestShort(item.timestampUtc)}
       </span>
     </button>
