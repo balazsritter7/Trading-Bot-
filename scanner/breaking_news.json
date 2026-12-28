@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-28T15:46:01Z",
+  "updated_at": "2026-12-28T16:01:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798473394112TSDTbCBagbf",
+      "timestamp_utc": "2026-12-28T15:56:34Z",
+      "source_handle": "THE STREET",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
+      "summary_hu": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
+      "raw_text": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
+      "tickers": [
+        "BTC",
+        "THE",
+        "PAXG"
+      ],
+      "url": "https://thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106735",
+      "timestamp_utc": "2026-12-28T15:52:56Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,689 $BTC (179,353,902 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,689 $BTC (179,353,902 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,689 $BTC (179,353,902 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/e94edf380f0c8a649bf296918b83919f314623cde52a311f4b757ceb3c10b7d5",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798472950358BMAdbautrc",
+      "timestamp_utc": "2026-12-28T15:49:10Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
+      "summary_hu": "BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
+      "raw_text": "BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
+      "tickers": [
+        "AI"
+      ],
+      "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798472545890FAOD2APCDEUAANLAR",
       "timestamp_utc": "2026-12-28T15:42:25Z",
@@ -223,21 +270,6 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106728",
-      "timestamp_utc": "2026-12-28T13:14:40Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/cd409df64e9f5be62fdc3f70c1d01e42f510aba2feed6d4c459ca1f90923d296",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798460192014CewCbmheusp",
       "timestamp_utc": "2026-12-28T12:16:32Z",
       "source_handle": "COINTELEGRAPH",
@@ -383,38 +415,6 @@
         "BTC"
       ],
       "url": "https://t.me/WatcherGuru/16985",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "2137446220276580762",
-      "timestamp_utc": "2026-12-28T07:18:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "macro",
-      "severity": "critical",
-      "title_hu": "Az USA katonai csapást mért Kubára – Trump megerősítette, robbanások Havannában",
-      "summary_hu": "Geopolitikai sokk: Trump bejelentése szerint a US Southern Command „precíziós csapást” mért Kubára (havannai katonai létesítmény és haditengerészeti hajógyár, drón- és rakétaképességek ellen). Risk-off reakció a kriptón: BTC ~-1,3%, ETH ~-1,4% az aktuális órában, megugró volumennel. Eszkaláció és hétfői tradfi nyitás figyelendő.",
-      "raw_text": "UNITED STATES OFFICIALLY LAUNCHES MILITARY STRIKES AGAINST CUBA. Full statement from President Trump: “At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile…",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "HYPE",
-        "SOL",
-        "PAXG"
-      ],
-      "url": "https://x.com/i/status/2137446220276580762",
-      "volume_reaction_note": "Hyperliquid 07:00 UTC 1h gyertya (~19 perc után): BTC 48 384 → 47 767 (-1,3%), volumen már 3 243 BTC vs ~2 000 előző órák átlaga; ETH 1 548,8 → 1 527,7 (-1,4%), 33 444 ETH vs ~18 000 – volumen már kiugró. HYPE 67,47 (-2,4% 24h), SOL 58,15, PAXG 3 578,5."
-    },
-    {
-      "id": "tg-WatcherGuru-16984",
-      "timestamp_utc": "2026-12-28T07:16:55Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US military strikes Cuba, targeting drone and missile facility.",
-      "summary_hu": "BREAKING: 🇺🇸 🇨🇺 US military strikes Cuba, targeting drone and missile facility. @BRICSNews",
-      "raw_text": "BREAKING: 🇺🇸 🇨🇺 US military strikes Cuba, targeting drone and missile facility. @BRICSNews",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/16984",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
