@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-28T07:20:00Z",
+  "updated_at": "2026-12-28T08:20:00Z",
   "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
   "items": [
+    {
+      "id": "2137461626290757921",
+      "timestamp_utc": "2026-12-28T08:18:00Z",
+      "source_handle": "@FinMarketAlive",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Frissítés: F-35-ösök csapása Kubán – Trump „sokkal erősebb” támadással fenyeget megtorlás esetén; 80 Mrd $ tűnt el a kriptopiacról 12 óra alatt",
+      "summary_hu": "A 07:18-as kubai csapás folytatása: Trump szerint a havannai drónbázis megsemmisült, 4 „katonai létesítményként” azonosított raktárat találtak el, megtorlás esetén eszkalációval fenyeget. A kriptopiac kb. 80 Mrd $-t vesztett 12 óra alatt. Hyperliquid (08:18 UTC): BTC 47 987 (-3,3% 24h), ETH 1 530 (-3,9%), SOL 58,45 (-3,0%), HYPE 67,60 (-2,4%). A BTC volumen 07:00 UTC-kor ugrott meg (~295M $ /óra vs. ~100M $ átlag), a 08:00-s órában egyelőre nyugodt. Új eszkaláció nincs, a kubai megtorlás és a hétfői tradfi nyitás figyelendő.",
+      "raw_text": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates | $80,000,000,000 wiped out from the crypto market in last 12 hours.",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "HYPE"
+      ],
+      "url": "https://x.com/i/status/2137461626290757921",
+      "volume_reaction_note": "BTC 1h volumen: 07:00 UTC ~295M $ (kb. 3x az átlag), 08:00 UTC eddig ~26M $; az ár 47 980 körül stabilizálódott."
+    },
     {
       "id": "2137446220276580762",
       "timestamp_utc": "2026-12-28T07:18:00Z",
