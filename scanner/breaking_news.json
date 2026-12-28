@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-28T16:01:12Z",
+  "updated_at": "2026-12-28T16:16:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2137580471118626851",
+      "timestamp_utc": "2026-12-28T16:04:33Z",
+      "source_handle": "@ckba_build",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called…",
+      "summary_hu": "Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At the start of this year, Ethereum's state already took up over 400 GB on a node, and it was growing by more than 100 GB a year. Beyond about 700 GB, node performance starts to…",
+      "raw_text": "Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At the start of this year, Ethereum's state already took up over 400 GB on a node, and it was growing by more than 100 GB a year. Beyond about 700 GB, node performance starts to suffer. That's known as state bloat, one of the hardest long-term problems in blockchain design. The bigger the state, the more it costs to run a full node, the fewer people can afford to, and the less decentralized the network becomes. On Ethereum, you pay once to add data to the state, but it can stay there indefinitely. Every full-node operator has to bear the cost of storing it. Ethereum's developers are now proposing to raise the price of creating new state, but it would still be a one-off payment. CKB was designed differently. Storing one byte requires locking up one CKB, so the state can never outgrow the token supply. There's also an ongoing cost to keeping that space occupied. CKB has a fixed secondary issuance of 1.344 billion CKB a year. The NervosDAO works…",
+      "tickers": [
+        "CKB",
+        "ETH"
+      ],
+      "url": "https://x.com/ckba_build/status/2137580471118626851",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798473394112TSDTbCBagbf",
       "timestamp_utc": "2026-12-28T15:56:34Z",
@@ -401,21 +417,6 @@
       ],
       "url": "https://x.com/solidintel_x/status/2137458031315083264",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-16985",
-      "timestamp_utc": "2026-12-28T07:20:42Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba.",
-      "summary_hu": "JUST IN: 🇺🇸 🇨🇺 Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇨🇺 Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba. @WatcherGuru",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://t.me/WatcherGuru/16985",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }

@@ -223,6 +223,38 @@
       "symbol": "LRCX",
       "target": 188.031,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:stock:UNG",
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "expires_at_utc": "2026-12-30T16:15:30Z",
+      "planned_entry": 9.09934,
+      "planned_r": 1.9999999999999938,
+      "queued_at_utc": "2026-12-28T16:15:30Z",
+      "side": "SHORT",
+      "signal_px": 9.005000114440918,
+      "status": "pending",
+      "stop": 9.38236,
+      "symbol": "UNG",
+      "target": 8.5333,
+      "type": "signal"
+    },
+    {
+      "account_id": "paper:stock:ORCL",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T16:15:30Z",
+      "planned_entry": 116.382,
+      "planned_r": 2.000000000000014,
+      "queued_at_utc": "2026-12-28T16:15:30Z",
+      "side": "SHORT",
+      "signal_px": 115.72000122070312,
+      "status": "pending",
+      "stop": 118.368,
+      "symbol": "ORCL",
+      "target": 112.41,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -379,9 +411,39 @@
       "stop": 177.589,
       "symbol": "LRCX",
       "target": 188.031
+    },
+    {
+      "account_id": "paper:stock:UNG",
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "expires_at_utc": "2026-12-30T16:15:30Z",
+      "planned_entry": 9.09934,
+      "planned_r": 1.9999999999999938,
+      "queued_at_utc": "2026-12-28T16:15:30Z",
+      "side": "SHORT",
+      "signal_px": 9.005000114440918,
+      "status": "pending",
+      "stop": 9.38236,
+      "symbol": "UNG",
+      "target": 8.5333
+    },
+    {
+      "account_id": "paper:stock:ORCL",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T16:15:30Z",
+      "planned_entry": 116.382,
+      "planned_r": 2.000000000000014,
+      "queued_at_utc": "2026-12-28T16:15:30Z",
+      "side": "SHORT",
+      "signal_px": 115.72000122070312,
+      "status": "pending",
+      "stop": 118.368,
+      "symbol": "ORCL",
+      "target": 112.41
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T16:00:42Z"
+  "updated_at_utc": "2026-12-28T16:15:30Z"
 }
