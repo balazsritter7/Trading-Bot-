@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:01:16Z",
+  "updated_at": "2026-12-28T22:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798496117485AATBRFS5",
+      "timestamp_utc": "2026-12-28T22:15:17Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: APTIV APTV TO BE REMOVED FROM S&P 500",
+      "summary_hu": "APTIV APTV TO BE REMOVED FROM S&P 500",
+      "raw_text": "APTIV APTV TO BE REMOVED FROM S&P 500",
+      "tickers": [
+        "APTV"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798491395668CAaut6tsKedoE",
       "timestamp_utc": "2026-12-28T20:56:35Z",
@@ -398,22 +413,6 @@
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11806",
-      "timestamp_utc": "2026-12-28T13:39:01Z",
-      "source_handle": "@lookonchain",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 7D NetFlow: +1,039 $BTC(+$50.45M) #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 7D NetFlow…",
-      "summary_hu": "Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 🟢 7D NetFlow: +1,039 $BTC(+$50.45M) 🟢 #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 🟢 7D NetFlow: -5,974 $ETH(-$9.2M) 🔴",
-      "raw_text": "Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 🟢 7D NetFlow: +1,039 $BTC(+$50.45M) 🟢 #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 🟢 7D NetFlow: -5,974 $ETH(-$9.2M) 🔴",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11806",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }
