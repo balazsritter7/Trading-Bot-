@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 9925.343499308947,
+  "cash_usd": 9924.093499308947,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -303,10 +303,35 @@
       "symbol": "PUMP",
       "target": 0.00352636,
       "type": "signal"
+    },
+    {
+      "fill_px": 804.6451215,
+      "symbol": "ZEC",
+      "type": "simulated_fill"
     }
   ],
   "mode": "paper",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "account_id": "paper:crypto:ZEC",
+      "actual_r": 1.9295386087574617,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "entry": 804.6451215,
+      "expires_at_utc": "2026-12-30T20:45:28Z",
+      "opened_at_utc": "2026-12-28T22:00:44Z",
+      "planned_entry": 804.243,
+      "planned_r": 1.9999402378533315,
+      "qty": 3.1069597431219873,
+      "queued_at_utc": "2026-12-28T20:45:28Z",
+      "side": "LONG",
+      "signal_px": 809.82,
+      "status": "open",
+      "stop": 787.51,
+      "symbol": "ZEC",
+      "target": 837.708
+    }
+  ],
   "paper_trading_only": true,
   "peak_equity_usd": 10000.0,
   "pending_signals": [
@@ -506,21 +531,6 @@
       "target": 36.9745
     },
     {
-      "account_id": "paper:crypto:ZEC",
-      "asset_class": "crypto",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T20:45:28Z",
-      "planned_entry": 804.243,
-      "planned_r": 1.9999402378533315,
-      "queued_at_utc": "2026-12-28T20:45:28Z",
-      "side": "LONG",
-      "signal_px": 809.82,
-      "status": "pending",
-      "stop": 787.51,
-      "symbol": "ZEC",
-      "target": 837.708
-    },
-    {
       "account_id": "paper:crypto:PUMP",
       "asset_class": "crypto",
       "bar_status": "completed",
@@ -538,5 +548,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T21:45:28Z"
+  "updated_at_utc": "2026-12-28T22:00:44Z"
 }
