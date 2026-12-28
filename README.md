@@ -49,7 +49,8 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | --- | --- | --- |
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
-| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` |
+| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` |
+| `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
 
@@ -65,6 +66,14 @@ Local dry-run (no POST, no state write):
 ```bash
 python3 scanner/volume_scanner.py --dry-run
 python3 scanner/test_flash_crash.py
+```
+
+## Breaking News & Hack Feed
+`scanner/breaking_news.json` is refreshed by `scanner/breaking_news_fetcher.py` from free, keyless sources only: Tree of Alpha, public Telegram channel previews, and the DeFiLlama hacks API. The fetcher spends no AI tokens, needs no API keys, and never fails the volume scanner if an upstream feed times out. GitHub Actions runs it every 10 minutes, and the 15-minute volume-scanner workflow also refreshes the same file so the Mio Trading Desk stays current even when `schedule:` crons lag.
+
+```bash
+python3 scanner/breaking_news_fetcher.py --dry-run
+python3 -m pytest tests/test_breaking_news.py
 ```
 
 ## Local Quick Start
@@ -86,7 +95,7 @@ python3 hyperliquid_bot/hl_rs_bot.py --mode report --live-mark
 
 # Volume spike scanner
 python3 scanner/volume_scanner.py --dry-run
-python3 -m pytest tests scanner/test_flash_crash.py
+python3 -m pytest tests scanner/test_flash_crash.py scanner/test_paper_trader.py
 
 # Shared 4-quadrant macro regime
 python3 macro/macro_regime.py

@@ -1,7 +1,284 @@
 {
-  "updated_at": "2026-12-28T08:49:00Z",
-  "source": "X Event-Driven Breaking News & Hack Tracker (@FinMarketAlive timeline)",
+  "updated_at": "2026-12-28T15:30:21Z",
+  "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798471181794SB9BSO2MCAS",
+      "timestamp_utc": "2026-12-28T15:19:41Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
+      "summary_hu": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
+      "raw_text": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
+      "tickers": [
+        "BTC",
+        "ASST"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2137569111890669860",
+      "timestamp_utc": "2026-12-28T15:19:25Z",
+      "source_handle": "@WalletConnect",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email.",
+      "summary_hu": "Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email. The WalletConnect Network continues to remain fully operational, and users can safely continue to connect and sign. Please be alert to unexpected messages posing as WalletConnect or Reown, your wallet or application, even if they include correct de…",
+      "raw_text": "Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email. The WalletConnect Network continues to remain fully operational, and users can safely continue to connect and sign. Please be alert to unexpected messages posing as WalletConnect or Reown, your wallet or application, even if they include correct details about you. We will never ask for your recovery phrase or private keys, or contact you for your password. We will continue to post updates as necessary through official channels only. Thank you to our partners for their continued support and collaboration during this time.",
+      "tickers": [
+        "WCT"
+      ],
+      "url": "https://x.com/WalletConnect/status/2137569111890669860",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798471140185ECfMRRDiCAUMS",
+      "timestamp_utc": "2026-12-28T15:19:00Z",
+      "source_handle": "EU COMMISSION",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
+      "summary_hu": "EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
+      "raw_text": "EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
+      "tickers": [],
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT/26/2928?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106732",
+      "timestamp_utc": "2026-12-28T15:09:26Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 7,558 $BTC (366,688,874 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 7,558 $BTC (366,688,874 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 7,558 $BTC (366,688,874 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/9032d25393e639859b21f0c3d428ec1523c53356375dc54ba985b7493a4d9e5c",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7243",
+      "timestamp_utc": "2026-12-28T15:07:56Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA",
+      "summary_hu": "INTEL: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA Trump said the US will make sure America is never threatened in its own hemisphere, and that this covers \"not only Cuba, but other places.\" He did not name those places. He tied the pledge to what he called a renewed and stronger Monroe Doctrine, the long-standing US policy of keeping outside powers out of the Am…",
+      "raw_text": "INTEL: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA Trump said the US will make sure America is never threatened in its own hemisphere, and that this covers \"not only Cuba, but other places.\" He did not name those places. He tied the pledge to what he called a renewed and stronger Monroe Doctrine, the long-standing US policy of keeping outside powers out of the Americas. Trump said the danger from Cuba was nearby and not theoretical. He accused its communist leaders of spending decades sheltering America's enemies and funding anti-American activity. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2137566130210222304",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-16986",
+      "timestamp_utc": "2026-12-28T15:06:57Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US stock market falls at open after US strikes on Cuba.",
+      "summary_hu": "JUST IN: 🇺🇸 🇨🇺 US stock market falls at open after US strikes on Cuba. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇨🇺 US stock market falls at open after US strikes on Cuba. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/16986",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106731",
+      "timestamp_utc": "2026-12-28T15:00:11Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,060 $BTC (148,391,749 USD) transferred from #Coinbase to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 3,060 $BTC (148,391,749 USD) transferred from #Coinbase to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 3,060 $BTC (148,391,749 USD) transferred from #Coinbase to unknown wallet Details",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/a7ff4a3a40fc88f48725e2b1bc1b3a9d50a75162279543ff6f08b61bac7b5cf9",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106730",
+      "timestamp_utc": "2026-12-28T14:42:05Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase",
+      "summary_hu": "🚨 🚨 🚨 🚨 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase Details",
+      "raw_text": "🚨 🚨 🚨 🚨 1,988 $BTC (96,282,595 USD) transferred from unknown wallet to #Coinbase Details",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/93bfc3a0983fb9bb4c45e978c62e2a4913059ee5afbd5837f43911f4ab602450",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7242",
+      "timestamp_utc": "2026-12-28T14:15:26Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE",
+      "summary_hu": "INTEL: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE Foreign Minister Bruno Rodriguez announced the break on live TV in Havana. He warned that Cuba will respond with military force to any aggression and urged other countries to rein in the Trump administration. President Trump says the overnight US strikes were meant to wipe out Cuba's attack drone and missile p…",
+      "raw_text": "INTEL: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE Foreign Minister Bruno Rodriguez announced the break on live TV in Havana. He warned that Cuba will respond with military force to any aggression and urged other countries to rein in the Trump administration. President Trump says the overnight US strikes were meant to wipe out Cuba's attack drone and missile program. Cuban President Miguel Díaz-Canel says one person was wounded and denies that Cuba ever got or built weapons to attack US territory. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2137552988931555409",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798466422381CSDTWUR",
+      "timestamp_utc": "2026-12-28T14:00:22Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
+      "summary_hu": "CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
+      "raw_text": "CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11806",
+      "timestamp_utc": "2026-12-28T13:39:01Z",
+      "source_handle": "@lookonchain",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 7D NetFlow: +1,039 $BTC(+$50.45M) #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 7D NetFlow…",
+      "summary_hu": "Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 🟢 7D NetFlow: +1,039 $BTC(+$50.45M) 🟢 #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 🟢 7D NetFlow: -5,974 $ETH(-$9.2M) 🔴",
+      "raw_text": "Dec 28 Update: #Bitcoin ETFs: 1D NetFlow: +2,912 $BTC(+$141.34M) 🟢 7D NetFlow: +1,039 $BTC(+$50.45M) 🟢 #Ethereum ETFs: 1D NetFlow: +16 $ETH(+$24.44K) 🟢 7D NetFlow: -5,974 $ETH(-$9.2M) 🔴",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11806",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117864172960691863",
+      "timestamp_utc": "2026-12-28T13:29:13Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
+      "summary_hu": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
+      "raw_text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
+      "tickers": [
+        "DJT"
+      ],
+      "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106728",
+      "timestamp_utc": "2026-12-28T13:14:40Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 3,000 $BTC (144,923,860 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/cd409df64e9f5be62fdc3f70c1d01e42f510aba2feed6d4c459ca1f90923d296",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106727",
+      "timestamp_utc": "2026-12-28T12:58:37Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance Details",
+      "tickers": [
+        "ETH",
+        "BNB"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x1351149fb3a705fd0d035f72f72aa000eb199fd04f01fc22410a9392576b6039",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106726",
+      "timestamp_utc": "2026-12-28T12:58:17Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance Details",
+      "tickers": [
+        "ETH",
+        "BNB"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x641abe06a7396d1d4924368e13988be1eaa90f99c732ad97f546a4bccc3a5744",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798460192014CewCbmheusp",
+      "timestamp_utc": "2026-12-28T12:16:32Z",
+      "source_handle": "COINTELEGRAPH",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
+      "summary_hu": "COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
+      "raw_text": "COINTELEGRAPH: eCash warns Cashtab breach may have exposed users' seed phrases",
+      "tickers": [],
+      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11802",
+      "timestamp_utc": "2026-12-28T12:07:28Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538.",
+      "summary_hu": "Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538. https://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
+      "raw_text": "Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538. https://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
+      "tickers": [
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11802",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798453928511UWJTLaCiRaCDE",
+      "timestamp_utc": "2026-12-28T10:32:08Z",
+      "source_handle": "UNCHAINED",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: UNCHAINED: WalletConnect Joins Trezor, Ledger and Casa in Reporting a Customer Data Exposure",
+      "summary_hu": "UNCHAINED: WalletConnect Joins Trezor, Ledger and Casa in Reporting a Customer Data Exposure",
+      "raw_text": "UNCHAINED: WalletConnect Joins Trezor, Ledger and Casa in Reporting a Customer Data Exposure",
+      "tickers": [
+        "WCT"
+      ],
+      "url": "https://unchainedcrypto.com/walletconnect-joins-trezor-ledger-and-casa-in-reporting-a-customer-data-exposure",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7241",
+      "timestamp_utc": "2026-12-28T10:18:02Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP",
+      "summary_hu": "INTEL: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP - Cuban President Díaz-Canel tells the US: “We do not want war, but we do not fear it.” - Cuba’s ambassador says: “We reject US control over our country.” - Russia condemns US strikes on Cuba, calling them an “unprovoked act of aggression.” - China condemns the US attack on Cuba. - President Trump says the US is “not looking” to…",
+      "raw_text": "INTEL: PRESIDENT TRUMP SAYS US HAS IDENTIFIED POTENTIAL SUCCESSORS TO CUBA’S LEADERSHIP - Cuban President Díaz-Canel tells the US: “We do not want war, but we do not fear it.” - Cuba’s ambassador says: “We reject US control over our country.” - Russia condemns US strikes on Cuba, calling them an “unprovoked act of aggression.” - China condemns the US attack on Cuba. - President Trump says the US is “not looking” to strike Cuba again Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2137493267570700340",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "2137469609200714005",
       "timestamp_utc": "2026-12-28T08:48:00Z",
@@ -17,6 +294,19 @@
       ],
       "url": "https://x.com/i/status/2137469609200714005",
       "volume_reaction_note": "Hyperliquid BTC 08:49 UTC: 48 252 $ (-2.16% ~24h). Aktuális 08:00-s 1h gyertya: 2 863 BTC (24h átlag ~2 384/óra); előző 07:00-s: 6 151 BTC – nincs új volumen-kiugrás a hírre."
+    },
+    {
+      "id": "tree-1798446692467CtAITRaTLoSGFJ12",
+      "timestamp_utc": "2026-12-28T08:31:32Z",
+      "source_handle": "CHINA",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
+      "summary_hu": "China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
+      "raw_text": "China to Adjust Import Tariff Rates and Tariff Lines on Some Goods From Jan. 1, 2027",
+      "tickers": [],
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "2137463706447729056",
@@ -52,6 +342,36 @@
       "volume_reaction_note": "BTC 1h volumen: 07:00 UTC ~295M $ (kb. 3x az átlag), 08:00 UTC eddig ~26M $; az ár 47 980 körül stabilizálódott."
     },
     {
+      "id": "tg-solidintel-7240",
+      "timestamp_utc": "2026-12-28T07:58:00Z",
+      "source_handle": "@solidintel",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B)",
+      "summary_hu": "INTEL: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B) - The US operation against Cuba began at 2 am ET, eight minutes before President Trump announced it - Trump says the US is “locked and loaded” for a much more severe attack if Cuba retaliates. - Trump says Cuba is a “brutal dictatorship that should not be allowed to stand” and the U.S. is ready to free…",
+      "raw_text": "INTEL: Crypto liquidations hits ~$100M in one hour after Trump’s Cuba strike and Mt. Gox moved 34,358 $BTC ($1.66B) - The US operation against Cuba began at 2 am ET, eight minutes before President Trump announced it - Trump says the US is “locked and loaded” for a much more severe attack if Cuba retaliates. - Trump says Cuba is a “brutal dictatorship that should not be allowed to stand” and the U.S. is ready to free it. - Trump says Cuba was building attack drones that could directly threaten the US, its ships, and aircraft. - Trump says US forces launched precision strike destroying a military facility and naval shipyard to wipe out Cuba’s offensive drone and missile program. - Trump says the strike was completely successful and eliminated all targeted offensive weapons. - President Trump, Secretary of State Marco Rubio, and Secretary of War Pete Hegseth were at Mar-a-Lago in Florida during strikes, which is less than 300 miles from Cuba Twitter | News",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://x.com/solidintel_x/status/2137458031315083264",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-16985",
+      "timestamp_utc": "2026-12-28T07:20:42Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba.",
+      "summary_hu": "JUST IN: 🇺🇸 🇨🇺 Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇨🇺 Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba. @WatcherGuru",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://t.me/WatcherGuru/16985",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
       "id": "2137446220276580762",
       "timestamp_utc": "2026-12-28T07:18:00Z",
       "source_handle": "@FinMarketAlive",
@@ -71,154 +391,30 @@
       "volume_reaction_note": "Hyperliquid 07:00 UTC 1h gyertya (~19 perc után): BTC 48 384 → 47 767 (-1,3%), volumen már 3 243 BTC vs ~2 000 előző órák átlaga; ETH 1 548,8 → 1 527,7 (-1,4%), 33 444 ETH vs ~18 000 – volumen már kiugró. HYPE 67,47 (-2,4% 24h), SOL 58,15, PAXG 3 578,5."
     },
     {
-      "id": "2137425887813685353",
-      "timestamp_utc": "2026-12-28T05:58:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Mt. Gox 34 358 BTC-t (~1,66 milliárd $) mozgatott jelöletlen címekre hat hónap inaktivitás után",
-      "summary_hu": "Bálnamozgás: a Mt. Gox csődgondnoki tárcái 34 358 BTC-t (~1,66 Mrd $) utaltak ismeretlen címekre. A korábbi Mt. Gox mozgások gyakran hitelezői kifizetéseket/tőzsdei befizetéseket előztek meg, ami potenciális eladási nyomást jelent a BTC-re. Figyelendő, hogy érkeznek-e tőzsdei címekre.",
-      "raw_text": "WHALE MOVE: Mt. Gox moved 34,358 BTC worth $1.66 billion to unmarked addresses after six months of inactivity, on-chain data shows.",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://x.com/i/status/2137425887813685353",
-      "volume_reaction_note": "Hyperliquid (~05:58 UTC): BTC $48,371 (24h -1.75%, 1h ~+0.07%), aktuális 1h forgalom ~1 730 BTC (~$84M) – alacsonyabb az előző órák 2 000–5 000 BTC-jénél, még nincs forgalmi kiugrás."
-    },
-    {
-      "id": "2137334413369422279",
-      "timestamp_utc": "2026-12-27T23:48:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Izrael légicsapásokat mért Bejrút Dahiyeh negyedére, drónok köröznek a főváros felett",
-      "summary_hu": "Geopolitikai eszkaláció: egy nappal a Hezbollah katonai vezetőjének (Abu Issa) megölése után Izrael legalább 3 légicsapást hajtott végre Bejrút déli elővárosában, újabb támadáshullám indult; Irán korábban figyelmeztetett. Kockázatkerülő hangulat a kriptóban (BTC ~49,2k, emelkedő forgalom); hétfőn olaj és kockázati eszközök figyelendők.",
-      "raw_text": "ISRAELI DRONES ARE REPORTEDLY CIRCLING OVER BEIRUT AS ISRAEL STEPS UP ITS ATTACKS ON HEZBOLLAH. This is happening just a day after Israel killed Hezbollah's military chief, Abu Issa, in a strike south of the capital. Israeli jets have since launched another wave | ISRAEL HAS REPORTEDLY CARRIED OUT 3 AIRSTRIKES on Beirut's Dahiyeh suburb, possibly targeting an individual for assassination. (also https://x.com/i/status/2137333402772840453)",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "OIL"
-      ],
-      "url": "https://x.com/i/status/2137334413369422279",
-      "volume_reaction_note": "Hyperliquid (~23:48 UTC): BTC $49,226 (1h -0.67%), 1h forgalom ~$222.1M vs 24h órás átlag ~$87.6M; ETH $1,575 (1h -0.71%), ~$62.8M vs ~$21.5M; SOL 1h forgalom ~$16.5M vs ~$4.1M. Risk-off reakció: BTC 20:00 UTC óta ~50,2k-ról ~49,2k-ra esett, forgalom 2,5-4x az átlag felett."
-    },
-    {
-      "id": "2137256720963616807",
-      "timestamp_utc": "2026-12-27T18:38:00Z",
-      "source_handle": "@FinMarketAlive",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Axios: az USA szerint a chip-törvény elkerülhetetlenné teszi Kína támadását Tajvan ellen",
-      "summary_hu": "Geopolitikai sokk-headline: amerikai figyelmeztetés szerint a chip-törvény miatt egy kínai csapás Tajvanra elkerülhetetlenné válik. Félvezető szektor (TSM, NVDA, SMH) és kockázati eszközök számára negatív kockázat; hétfői nyitáskor figyelendő.",
-      "raw_text": "*US WARNS CHIP BILL MAKES CHINA HIT ON TAIWAN INEVITABLE: AXIOS",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "SMH",
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://x.com/i/status/2137256720963616807",
-      "volume_reaction_note": "Hyperliquid (~18:48 UTC): BTC $50,154 (1h -0,05%), 1h forgalom ~$81M vs 24h átlag ~$68M; ETH $1,605 (1h -0,22%), 1h forgalom ~$28M vs átlag ~$12,6M (már az előző órában is emelkedett). Nincs pánik-esés; részvénypiac zárva."
-    },
-    {
-      "id": "2137161877754949873",
-      "timestamp_utc": "2026-12-27T12:21:00Z",
-      "source_handle": "@DeItaone",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "SK Hynix felgyorsítja a HBM4E AI-memória tömeggyártását ($MU / Samsung verseny)",
-      "summary_hu": "Bloomberg headline: az SK Hynix előrehozza a HBM4E AI-memória gyártását, ami közvetlenül érinti a Micron ($MU) és a félvezető szektor kilátásait.",
-      "raw_text": "$MU - SK HYNIX EXPEDITES HBM4E MASS PRODUCTION TO GAIN EDGE OVER SAMSUNG",
-      "tickers": [
-        "MU",
-        "NVDA",
-        "SMH"
-      ],
-      "url": "https://x.com/DeItaone/status/2137161877754949873",
-      "volume_reaction_note": "Részvénypiac hétvégén zárva; hétfői nyitáskor figyelt ticker."
-    },
-    {
-      "id": "2137146446415826969",
-      "timestamp_utc": "2026-12-27T11:19:00Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna kivonás: 359,3 BTC ($17,68M) távozott az OKX tőzsdéről",
-      "summary_hu": "Egy nagy on-chain tárca újabb 359,3 BTC-t (~$17,68M) vont ki az OKX-ről — tőzsdei kínálatcsökkenés.",
-      "raw_text": "Whale withdrew 359.3 BTC ($17.68M) from OKX.",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://x.com/lookonchain/status/2137146446415826969",
-      "volume_reaction_note": "Normál hétvégi likviditás, nincs pánik-spike."
-    },
-    {
-      "id": "2137128213033730453",
-      "timestamp_utc": "2026-12-27T10:07:00Z",
-      "source_handle": "@DeItaone",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Kína lezárta az amerikai kereskedelmi korlátozások vizsgálatát",
-      "summary_hu": "US–Kína vám- és kereskedelmi feszültség headline a Bloomberg terminálról — kihat a technológiai és export-érzékeny részvényekre.",
-      "raw_text": "China concludes investigation into US trade barriers.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "FXI",
-        "NVDA"
-      ],
-      "url": "https://x.com/DeItaone/status/2137128213033730453",
-      "volume_reaction_note": "Hétvégi hír; hétfői futures nyitásnál releváns."
-    },
-    {
-      "id": "2136858691148361931",
-      "timestamp_utc": "2026-12-26T16:16:27Z",
+      "id": "tg-WatcherGuru-16984",
+      "timestamp_utc": "2026-12-28T07:16:55Z",
       "source_handle": "@WatcherGuru",
-      "category": "hack",
+      "category": "macro",
       "severity": "high",
-      "title_hu": "Kibertámadás érte Kanada 2. legnagyobb távközlési cégét (Rogers)",
-      "summary_hu": "Ügyféladatok (nevek, címek, emailek, telefonszámok, számlaszámok) kerülhettek veszélybe a Rogers elleni támadásban.",
-      "raw_text": "JUST IN: Canada's second-largest telecom company 'Rogers' hit by cyberattack potentially exposing customers' names, addresses, emails, phone numbers and account numbers.",
-      "tickers": [
-        "RCI"
-      ],
-      "url": "https://x.com/WatcherGuru/status/2136858691148361931",
-      "volume_reaction_note": "Telekom / kiberbiztonsági szektor hír."
+      "title_hu": "Makró: US military strikes Cuba, targeting drone and missile facility.",
+      "summary_hu": "BREAKING: 🇺🇸 🇨🇺 US military strikes Cuba, targeting drone and missile facility. @BRICSNews",
+      "raw_text": "BREAKING: 🇺🇸 🇨🇺 US military strikes Cuba, targeting drone and missile facility. @BRICSNews",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/16984",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "2136852555804348517",
-      "timestamp_utc": "2026-12-26T15:52:04Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
+      "id": "tree-1798441739320TOSOCWCSAAOWOWTWMHBEADR",
+      "timestamp_utc": "2026-12-28T07:08:59Z",
+      "source_handle": "Terminal",
+      "category": "macro",
       "severity": "high",
-      "title_hu": "50+ kínai fizetési céget ért AI kibertámadás",
-      "summary_hu": "Több mint 50 kínai fizetési szolgáltatót támadtak meg AI-alapú kibertámadással, milliókban mérhető jüan kárral.",
-      "raw_text": "JUST IN: Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan.",
-      "tickers": [
-        "FXI",
-        "KWEB"
-      ],
-      "url": "https://x.com/WatcherGuru/status/2136852555804348517",
-      "volume_reaction_note": "Pénzügyi / fintech szektor figyelendő."
-    },
-    {
-      "id": "2136455952996143234",
-      "timestamp_utc": "2026-12-25T13:36:07Z",
-      "source_handle": "@PeckShieldAlert",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Coinbase $80M hack / wallet drain megerősítve",
-      "summary_hu": "Egy tárca ~$80M-t (USDC + cbBTC) vont ki a Coinbase-ről egy azóta javított bugon keresztül, majd 38 191 ETH-ra ($61M) és 18,7M DAI-ra váltotta. A Coinbase megerősítette a $80M céges készpénz ellopását.",
-      "raw_text": "#PeckShieldAlert A wallet withdrew ~$80 million from @coinbase over the past few hours, mostly in USDC with a small amount of cbBTC, then swapped the funds for 38,191.9 $ETH ($61 million) and 18.7 million $DAI.",
-      "tickers": [
-        "COIN",
-        "ETH",
-        "BTC"
-      ],
-      "url": "https://x.com/PeckShieldAlert/status/2136455952996143234",
-      "volume_reaction_note": "Kiemelt kripto-biztonsági riasztás — COIN és ETH likviditás figyelendő."
+      "title_hu": "Makró: TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
+      "summary_hu": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
+      "raw_text": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
