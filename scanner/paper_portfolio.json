@@ -271,6 +271,22 @@
       "symbol": "VVV",
       "target": 36.9745,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:crypto:ZEC",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T20:45:28Z",
+      "planned_entry": 804.243,
+      "planned_r": 1.9999402378533315,
+      "queued_at_utc": "2026-12-28T20:45:28Z",
+      "side": "LONG",
+      "signal_px": 809.82,
+      "status": "pending",
+      "stop": 787.51,
+      "symbol": "ZEC",
+      "target": 837.708,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -472,9 +488,24 @@
       "stop": 33.3304,
       "symbol": "VVV",
       "target": 36.9745
+    },
+    {
+      "account_id": "paper:crypto:ZEC",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-30T20:45:28Z",
+      "planned_entry": 804.243,
+      "planned_r": 1.9999402378533315,
+      "queued_at_utc": "2026-12-28T20:45:28Z",
+      "side": "LONG",
+      "signal_px": 809.82,
+      "status": "pending",
+      "stop": 787.51,
+      "symbol": "ZEC",
+      "target": 837.708
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T20:30:37Z"
+  "updated_at_utc": "2026-12-28T20:45:28Z"
 }
