@@ -287,6 +287,22 @@
       "symbol": "ZEC",
       "target": 837.708,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:crypto:PUMP",
+      "asset_class": "crypto",
+      "bar_status": "completed",
+      "expires_at_utc": "2026-12-30T21:00:32Z",
+      "planned_entry": 0.00334593,
+      "planned_r": 1.9998891598315285,
+      "queued_at_utc": "2026-12-28T21:00:32Z",
+      "side": "LONG",
+      "signal_px": 0.003376,
+      "status": "pending",
+      "stop": 0.00325571,
+      "symbol": "PUMP",
+      "target": 0.00352636,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -503,9 +519,24 @@
       "stop": 787.51,
       "symbol": "ZEC",
       "target": 837.708
+    },
+    {
+      "account_id": "paper:crypto:PUMP",
+      "asset_class": "crypto",
+      "bar_status": "completed",
+      "expires_at_utc": "2026-12-30T21:00:32Z",
+      "planned_entry": 0.00334593,
+      "planned_r": 1.9998891598315285,
+      "queued_at_utc": "2026-12-28T21:00:32Z",
+      "side": "LONG",
+      "signal_px": 0.003376,
+      "status": "pending",
+      "stop": 0.00325571,
+      "symbol": "PUMP",
+      "target": 0.00352636
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T20:45:28Z"
+  "updated_at_utc": "2026-12-28T21:00:32Z"
 }

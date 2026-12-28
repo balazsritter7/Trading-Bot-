@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-28T20:46:03Z",
+  "updated_at": "2026-12-28T21:01:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798491395668CAaut6tsKedoE",
+      "timestamp_utc": "2026-12-28T20:56:35Z",
+      "source_handle": "COINTELEGRAPH",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "summary_hu": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "raw_text": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "tickers": [
+        "ETH",
+        "AAVE",
+        "KERNEL"
+      ],
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798487109881UKWSAAFSStAAtBH",
       "timestamp_utc": "2026-12-28T19:45:09Z",
@@ -397,21 +414,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11806",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117864172960691863",
-      "timestamp_utc": "2026-12-28T13:29:13Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "summary_hu": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "raw_text": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "tickers": [
-        "DJT"
-      ],
-      "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
