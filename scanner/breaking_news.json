@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-12-28T15:30:21Z",
+  "updated_at": "2026-12-28T15:46:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798472545890FAOD2APCDEUAANLAR",
+      "timestamp_utc": "2026-12-28T15:42:25Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
+      "summary_hu": "FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
+      "raw_text": "FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
+      "tickers": [
+        "MRNA",
+        "PFE"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106734",
+      "timestamp_utc": "2026-12-28T15:38:25Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,304 $BTC (112,239,982 USD) transferred from #Bitstamp to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,304 $BTC (112,239,982 USD) transferred from #Bitstamp to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,304 $BTC (112,239,982 USD) transferred from #Bitstamp to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/3b0dd3bcdce2fab9fee39592789a999fac5b157372482054f3c208eff5286721",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106733",
+      "timestamp_utc": "2026-12-28T15:30:26Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 5,624 $BTC (273,921,984 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 5,624 $BTC (273,921,984 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 5,624 $BTC (273,921,984 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/4f9d754df89c969342ebab986570f99958b9804fdded9a7584b15706d8174654",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798471181794SB9BSO2MCAS",
       "timestamp_utc": "2026-12-28T15:19:41Z",
@@ -192,38 +238,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106727",
-      "timestamp_utc": "2026-12-28T12:58:37Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 125,350 $ETH (192,413,842 USD) transferred from unknown wallet to #Binance Details",
-      "tickers": [
-        "ETH",
-        "BNB"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x1351149fb3a705fd0d035f72f72aa000eb199fd04f01fc22410a9392576b6039",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106726",
-      "timestamp_utc": "2026-12-28T12:58:17Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 100,000 $ETH (153,501,270 USD) transferred from unknown wallet to #Binance Details",
-      "tickers": [
-        "ETH",
-        "BNB"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x641abe06a7396d1d4924368e13988be1eaa90f99c732ad97f546a4bccc3a5744",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798460192014CewCbmheusp",
       "timestamp_utc": "2026-12-28T12:16:32Z",
       "source_handle": "COINTELEGRAPH",
@@ -402,19 +416,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/16984",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798441739320TOSOCWCSAAOWOWTWMHBEADR",
-      "timestamp_utc": "2026-12-28T07:08:59Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
-      "summary_hu": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
-      "raw_text": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
