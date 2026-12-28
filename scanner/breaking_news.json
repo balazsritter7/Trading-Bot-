@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:16:08Z",
+  "updated_at": "2026-12-28T22:31:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2137675730158813626",
+      "timestamp_utc": "2026-12-28T22:23:05Z",
+      "source_handle": "@WhiteHouse",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+      "summary_hu": "Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern Command conducted a precision strike again…",
+      "raw_text": "Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern Command conducted a precision strike against Cuba’s offensive drone and missile program, eliminating the military facility and naval shipyard in the Port of Havana where the regime was building, assembling, and testing attack drones. Cuba’s offensive drone capabilities posed a serious national security threat. Unmanned attack drones operating just 90 miles from American shores provide hostile regimes with new avenues to threaten U.S. personnel, military assets, infrastructure, and interests. The threat extends beyond direct attacks by the Cuban regime. Weaponized drones can also be deployed by other hostile actors, proxies, and criminal organizations to conduct non-attributable attacks against American personnel and interests. The Cuban regime’s drone and missile capabilities threatened critical infrastructure…",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://x.com/WhiteHouse/status/2137675730158813626",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798496117485AATBRFS5",
       "timestamp_utc": "2026-12-28T22:15:17Z",
@@ -400,19 +415,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2137552988931555409",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798466422381CSDTWUR",
-      "timestamp_utc": "2026-12-28T14:00:22Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
-      "summary_hu": "CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
-      "raw_text": "CUBA SEVERS DIPLOMATIC TIES WITH US: RODRIGUEZ",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
