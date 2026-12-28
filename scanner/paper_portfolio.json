@@ -1,7 +1,33 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 9998.75,
-  "closed_trades": [],
+  "cash_usd": 9925.343499308947,
+  "closed_trades": [
+    {
+      "account_id": "paper:crypto:VVV",
+      "actual_r": 1.9470336031355449,
+      "asset_class": "crypto",
+      "bar_status": "completed",
+      "closed_at_utc": "2026-12-28T13:45:31Z",
+      "entry": 32.539622050000006,
+      "exit": 33.478330799999995,
+      "expires_at_utc": "2026-12-30T08:45:39Z",
+      "gross_pnl_usd": -72.12044047081895,
+      "net_pnl_usd": -73.40650069105436,
+      "opened_at_utc": "2026-12-28T08:48:54Z",
+      "planned_entry": 32.5559,
+      "planned_r": 2.0000000000000115,
+      "qty": 76.8294111148104,
+      "queued_at_utc": "2026-12-28T08:45:39Z",
+      "reason": "stop",
+      "side": "SHORT",
+      "signal_px": 32.254,
+      "status": "open",
+      "stop": 33.4616,
+      "symbol": "VVV",
+      "target": 30.7445,
+      "uncertain": false
+    }
+  ],
   "created_at_utc": "2026-12-27T16:40:00Z",
   "equity_history": [
     {
@@ -32,34 +58,19 @@
       "fill_px": 32.539622050000006,
       "symbol": "VVV",
       "type": "simulated_fill"
+    },
+    {
+      "reason": "stop",
+      "symbol": "VVV",
+      "type": "simulated_exit"
     }
   ],
   "mode": "paper",
-  "open_positions": [
-    {
-      "account_id": "paper:crypto:VVV",
-      "actual_r": 1.9470336031355449,
-      "asset_class": "crypto",
-      "bar_status": "completed",
-      "entry": 32.539622050000006,
-      "expires_at_utc": "2026-12-30T08:45:39Z",
-      "opened_at_utc": "2026-12-28T08:48:54Z",
-      "planned_entry": 32.5559,
-      "planned_r": 2.0000000000000115,
-      "qty": 76.8294111148104,
-      "queued_at_utc": "2026-12-28T08:45:39Z",
-      "side": "SHORT",
-      "signal_px": 32.254,
-      "status": "open",
-      "stop": 33.4616,
-      "symbol": "VVV",
-      "target": 30.7445
-    }
-  ],
+  "open_positions": [],
   "paper_trading_only": true,
   "peak_equity_usd": 10000.0,
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-28T13:30:28Z"
+  "updated_at_utc": "2026-12-28T13:45:31Z"
 }
