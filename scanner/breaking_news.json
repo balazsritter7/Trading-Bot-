@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-12-29T13:46:07Z",
+  "updated_at": "2026-12-29T14:01:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798552807742UHPF0iOU1FYEFS",
+      "timestamp_utc": "2026-12-29T14:00:07Z",
+      "source_handle": "FHFA",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
+      "summary_hu": "US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
+      "raw_text": "US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "https://fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2137909552053882914",
+      "timestamp_utc": "2026-12-29T13:52:12Z",
+      "source_handle": "@evaaprotocol",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: EVAA Security Update",
+      "summary_hu": "EVAA Security Update @zeroshadow_io has completed its initial blockchain forensic investigation, and the findings have been shared with the relevant authorities for further action. Our technical team is working with external auditors on a comprehensive post-mortem of the incident, which will be made public as soon as possible. In parallel, work is underway to address the vulnerability exploited in the attack. The sm…",
+      "raw_text": "EVAA Security Update @zeroshadow_io has completed its initial blockchain forensic investigation, and the findings have been shared with the relevant authorities for further action. Our technical team is working with external auditors on a comprehensive post-mortem of the incident, which will be made public as soon as possible. In parallel, work is underway to address the vulnerability exploited in the attack. The smaller pools, which remained unaffected, will be the first to be reactivated, restoring functionality for their users. We will continue to keep the community updated as progress is made.",
+      "tickers": [
+        "EVAA"
+      ],
+      "url": "https://x.com/evaaprotocol/status/2137909552053882914",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11816",
+      "timestamp_utc": "2026-12-29T13:49:59Z",
+      "source_handle": "@lookonchain",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 7D NetFlow: +4,863 $BTC(+$234.46M) #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 7D NetFlow…",
+      "summary_hu": "Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 🟢 7D NetFlow: +4,863 $BTC(+$234.46M) 🟢 #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 🟢 7D NetFlow: -2,836 $ETH(-$4.39M) 🔴",
+      "raw_text": "Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 🟢 7D NetFlow: +4,863 $BTC(+$234.46M) 🟢 #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 🟢 7D NetFlow: -2,836 $ETH(-$4.39M) 🔴",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11816",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798550863837TSBtbCsftdBEi",
       "timestamp_utc": "2026-12-29T13:27:43Z",
@@ -379,50 +425,6 @@
       ],
       "url": "https://x.com/CoinbaseMarkets/status/2137626715698696507",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106740",
-      "timestamp_utc": "2026-12-28T18:55:54Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 957,446 $HYPE (65,069,257 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 957,446 $HYPE (65,069,257 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 957,446 $HYPE (65,069,257 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "HYPE"
-      ],
-      "url": "https://whale-alert.io/transaction/hyperliquid/0xa7bd0ea48f9f2acd535895124a7df83733ae3a4b192d9ca93c1d7fb3ad147951",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798484075746UMSHPDFaNSTWCAR",
-      "timestamp_utc": "2026-12-28T18:54:35Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
-      "summary_hu": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
-      "raw_text": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106739",
-      "timestamp_utc": "2026-12-28T18:54:23Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 198,182,435 $USDC (198,145,455 USD) transferred from Coinbase Institutional to #Coinbase",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 198,182,435 $USDC (198,145,455 USD) transferred from Coinbase Institutional to #Coinbase Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 198,182,435 $USDC (198,145,455 USD) transferred from Coinbase Institutional to #Coinbase Details",
-      "tickers": [
-        "USDC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x76c719b45425f74b831fb2ec34660b80e1924b36e31e1930d1dd2dd352137b2e",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
