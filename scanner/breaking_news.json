@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-29T13:16:08Z",
+  "updated_at": "2026-12-29T13:31:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798550863837TSBtbCsftdBEi",
+      "timestamp_utc": "2026-12-29T13:27:43Z",
+      "source_handle": "THE STREET",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+      "summary_hu": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+      "raw_text": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+      "tickers": [
+        "BTC",
+        "IBIT",
+        "THE"
+      ],
+      "url": "https://thestreet.com/crypto/markets/before-the-bell-cuba-strike-fails-to-derail-bitcoin-etf-inflows",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137882656188641346",
       "timestamp_utc": "2026-12-29T12:05:20Z",
@@ -405,22 +422,6 @@
         "COIN"
       ],
       "url": "https://whale-alert.io/transaction/ethereum/0x76c719b45425f74b831fb2ec34660b80e1924b36e31e1930d1dd2dd352137b2e",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106738",
-      "timestamp_utc": "2026-12-28T18:54:22Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 139,877,809 $USDC (139,851,709 USD) transferred from unknown wallet to #Coinbase",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 139,877,809 $USDC (139,851,709 USD) transferred from unknown wallet to #Coinbase Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 139,877,809 $USDC (139,851,709 USD) transferred from unknown wallet to #Coinbase Details",
-      "tickers": [
-        "USDC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x94e6785d95c1a0538877b0caf2ddb6b2457ec95b95e2fc5060bc395843c5cd22",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
