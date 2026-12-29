@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-29T15:51:22Z",
+  "updated_at": "2026-12-29T16:01:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798559973416MWACRiCVPC",
+      "timestamp_utc": "2026-12-29T15:59:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
+      "summary_hu": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
+      "raw_text": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
+      "tickers": [
+        "MRNA",
+        "PFE"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798558599535MA1LICVPCB",
+      "timestamp_utc": "2026-12-29T15:36:39Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
+      "summary_hu": "MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
+      "raw_text": "MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
+      "tickers": [
+        "MRNA",
+        "PFE"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-16989",
       "timestamp_utc": "2026-12-29T15:13:10Z",
@@ -388,35 +420,6 @@
       "raw_text": "CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
       "tickers": [],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11812",
-      "timestamp_utc": "2026-12-29T02:06:26Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: A mysterious whale is buying gold!",
-      "summary_hu": "A mysterious whale is buying gold! Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 $XAUT ($2.02M). https://arkm.com/explorer/entity/12a03c79-7d3b-4b15-8c3d-c3e835f40eba",
-      "raw_text": "A mysterious whale is buying gold! Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 $XAUT ($2.02M). https://arkm.com/explorer/entity/12a03c79-7d3b-4b15-8c3d-c3e835f40eba",
-      "tickers": [
-        "PAXG",
-        "XAUT"
-      ],
-      "url": "https://t.me/lookonchainchannel/11812",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798509662070NHMHMPIaSSELSa5",
-      "timestamp_utc": "2026-12-29T02:01:02Z",
-      "source_handle": "NASDAQ",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
-      "summary_hu": "Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
-      "raw_text": "Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
-      "tickers": [],
-      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-megan-holdings-limited?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
