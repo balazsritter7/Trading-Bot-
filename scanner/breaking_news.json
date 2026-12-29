@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T17:00:55Z",
+  "updated_at": "2026-12-29T17:16:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-16992",
+      "timestamp_utc": "2026-12-29T17:06:37Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th.",
+      "summary_hu": "JUST IN: 🇺🇸 Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/16992",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798563271633CBf4draUTyc",
       "timestamp_utc": "2026-12-29T16:54:31Z",
@@ -406,21 +419,6 @@
         "THE"
       ],
       "url": "https://independent.co.uk/bulletin/news/north-korea-hacking-binance-crypto-heist-b3109422.html",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798532099899BCdbuctrc",
-      "timestamp_utc": "2026-12-29T08:14:59Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
-      "summary_hu": "BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
-      "raw_text": "BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
-      "tickers": [
-        "CTXS"
-      ],
-      "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
