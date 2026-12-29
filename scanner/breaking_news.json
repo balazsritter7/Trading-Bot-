@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-29T14:15:56Z",
+  "updated_at": "2026-12-29T14:31:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-117870064469828702",
+      "timestamp_utc": "2026-12-29T14:27:31Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the…",
+      "summary_hu": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \"Hope Certificate\" that will make a Deal impossible to get until that \"hope\" is GONE from their very evil minds.…",
+      "raw_text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \"Hope Certificate\" that will make a Deal impossible to get until that \"hope\" is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn't gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7248",
+      "timestamp_utc": "2026-12-29T14:22:46Z",
+      "source_handle": "@solidintel",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA",
+      "summary_hu": "INTEL: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA The attacker copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Both models are already widely available, and Google says no customer, user or training data was accessed. The break-in happened on Dec 24 and 25. The attacker got in by exploiting a weakness involving an employee's login details. Goog…",
+      "raw_text": "INTEL: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA The attacker copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Both models are already widely available, and Google says no customer, user or training data was accessed. The break-in happened on Dec 24 and 25. The attacker got in by exploiting a weakness involving an employee's login details. Google says it has blocked the attacker's access. It has seen no sign that the models were tampered with, that an insider was involved or that the attacker reached its unreleased next-generation models. The company is working with law enforcement to find out who did it. It says there have been a number of attempts to access or copy AI models at Google and other AI companies. Twitter | News | Full Story",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2137917250694774847",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117870040941951467",
+      "timestamp_utc": "2026-12-29T14:21:32Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus…",
+      "summary_hu": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your Pres…",
+      "raw_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let's END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR'S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J.…",
+      "tickers": [],
+      "url": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798553618731GSASG4HaCMCiD2CB",
       "timestamp_utc": "2026-12-29T14:13:38Z",
@@ -376,51 +418,6 @@
         "AAVE"
       ],
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106741",
-      "timestamp_utc": "2026-12-28T22:52:40Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,357 $BTC (114,396,790 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,357 $BTC (114,396,790 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,357 $BTC (114,396,790 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/0720af2c215c0ecf82fd18de02dd776953066a7cc6462d8174a9a6524bd5092f",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137675730158813626",
-      "timestamp_utc": "2026-12-28T22:23:05Z",
-      "source_handle": "@WhiteHouse",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
-      "summary_hu": "Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern Command conducted a precision strike again…",
-      "raw_text": "Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern Command conducted a precision strike against Cuba’s offensive drone and missile program, eliminating the military facility and naval shipyard in the Port of Havana where the regime was building, assembling, and testing attack drones. Cuba’s offensive drone capabilities posed a serious national security threat. Unmanned attack drones operating just 90 miles from American shores provide hostile regimes with new avenues to threaten U.S. personnel, military assets, infrastructure, and interests. The threat extends beyond direct attacks by the Cuban regime. Weaponized drones can also be deployed by other hostile actors, proxies, and criminal organizations to conduct non-attributable attacks against American personnel and interests. The Cuban regime’s drone and missile capabilities threatened critical infrastructure…",
-      "tickers": [
-        "OIL"
-      ],
-      "url": "https://x.com/WhiteHouse/status/2137675730158813626",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798496117485AATBRFS5",
-      "timestamp_utc": "2026-12-28T22:15:17Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: APTIV APTV TO BE REMOVED FROM S&P 500",
-      "summary_hu": "APTIV APTV TO BE REMOVED FROM S&P 500",
-      "raw_text": "APTIV APTV TO BE REMOVED FROM S&P 500",
-      "tickers": [
-        "APTV"
-      ],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
