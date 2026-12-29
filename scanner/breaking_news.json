@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29T16:46:06Z",
+  "updated_at": "2026-12-29T17:00:55Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798563271633CBf4draUTyc",
+      "timestamp_utc": "2026-12-29T16:54:31Z",
+      "source_handle": "COINTELEGRAPH",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "summary_hu": "COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "raw_text": "COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://cointelegraph.com/news/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106751",
+      "timestamp_utc": "2026-12-29T16:53:28Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury Details",
+      "tickers": [
+        "USDT"
+      ],
+      "url": "https://whale-alert.io/transaction/tron/6aaa5f7fbb912bf9e6a61611cb33480668ff6e2eb40bc87e469fe7bc71cf8370",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106750",
       "timestamp_utc": "2026-12-29T16:02:25Z",
@@ -391,37 +421,6 @@
         "CTXS"
       ],
       "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798529485145SHtDXBtSTBiM2",
-      "timestamp_utc": "2026-12-29T07:31:25Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
-      "summary_hu": "SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
-      "raw_text": "SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
-      "tickers": [
-        "XRP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137732942818594857",
-      "timestamp_utc": "2026-12-29T02:10:25Z",
-      "source_handle": "@TheBlockCo",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
-      "summary_hu": "THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
-      "raw_text": "THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
-      "tickers": [
-        "BTC",
-        "OG"
-      ],
-      "url": "https://x.com/TheBlockCo/status/2137732942818594857",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
