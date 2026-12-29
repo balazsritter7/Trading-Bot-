@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:01:07Z",
+  "updated_at": "2026-12-29T16:16:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106750",
+      "timestamp_utc": "2026-12-29T16:02:25Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/39bfe4445f9a051e56a3d3159e84ae46a51109434ab1087c097fb02656f85326",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798559973416MWACRiCVPC",
       "timestamp_utc": "2026-12-29T15:59:33Z",
@@ -407,19 +422,6 @@
         "OG"
       ],
       "url": "https://x.com/TheBlockCo/status/2137732942818594857",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798510076395CRUDIECL",
-      "timestamp_utc": "2026-12-29T02:07:56Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
-      "summary_hu": "CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
-      "raw_text": "CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
-      "tickers": [],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
