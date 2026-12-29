@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T10:00:59Z",
+  "updated_at": "2026-12-29T10:15:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106744",
+      "timestamp_utc": "2026-12-29T10:06:20Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/5a1f7404c7dbd44ecabd270ccfdc24221d98802cf8a0ee0306c34bfed1336796",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137847480444207130",
       "timestamp_utc": "2026-12-29T09:45:33Z",
@@ -406,21 +421,6 @@
         "COIN"
       ],
       "url": "https://nikkei.com/article/DGXZQOFL285QI0Y6A221C2000000",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798480209040CNYFSAIRHa2ITSt2RSEaBPO",
-      "timestamp_utc": "2026-12-28T17:50:09Z",
-      "source_handle": "CROWDFUNDINSIDER",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
-      "summary_hu": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
-      "raw_text": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://crowdfundinsider.com/2026/12/332283-new-york-fed-signals-additional-interest-rate-hikes-as-2-inflation-target-shifts-to-2029-reshaping-stocks-equities-and-bitcoin-price-outlook",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
