@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-29T21:46:09Z",
+  "updated_at": "2026-12-29T21:57:50Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798581276508U3eCarfUaamsR",
+      "timestamp_utc": "2026-12-29T21:54:36Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "summary_hu": "UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "raw_text": "UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2138030088444641541",
+      "timestamp_utc": "2026-12-29T21:51:10Z",
+      "source_handle": "@CurveFinance",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: Post-mortem for the old CRV/ETH pool is out.",
+      "summary_hu": "Post-mortem for the old CRV/ETH pool is out. It was drained in 2023 because of the Vyper compiler bug, and we believed it was completely borked. Apparently not: the remaining 33 ETH were still extractable, so they were extracted to the DAO treasury. Thanks to the anon researcher and to who reported it and @BoundlessHQ! http://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up/",
+      "raw_text": "Post-mortem for the old CRV/ETH pool is out. It was drained in 2023 because of the Vyper compiler bug, and we believed it was completely borked. Apparently not: the remaining 33 ETH were still extractable, so they were extracted to the DAO treasury. Thanks to the anon researcher and to who reported it and @BoundlessHQ! http://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up/",
+      "tickers": [
+        "CRV",
+        "ETH"
+      ],
+      "url": "https://x.com/CurveFinance/status/2138030088444641541",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798580249884CIdCpc",
       "timestamp_utc": "2026-12-29T21:37:29Z",
@@ -371,37 +400,6 @@
         "GOOGL"
       ],
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798553395818IIFpsILamI1tEoEcD1el",
-      "timestamp_utc": "2026-12-29T14:09:55Z",
-      "source_handle": "Proposals",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-      "summary_hu": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-      "raw_text": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-      "tickers": [
-        "INIT",
-        "ETH"
-      ],
-      "url": "https://forum.initia.xyz/t/534",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798552807742UHPF0iOU1FYEFS",
-      "timestamp_utc": "2026-12-29T14:00:07Z",
-      "source_handle": "FHFA",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
-      "summary_hu": "US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
-      "raw_text": "US House Prices Fall 0.6% in October, Up 1.5% From Year Earlier, FHFA Says",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "https://fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
