@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T17:16:04Z",
+  "updated_at": "2026-12-29T17:31:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106752",
+      "timestamp_utc": "2026-12-29T17:28:47Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 160,000,000 $USDT (159,871,314 USD) transferred from Tether Treasury to #Bitfinex",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 160,000,000 $USDT (159,871,314 USD) transferred from Tether Treasury to #Bitfinex Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 160,000,000 $USDT (159,871,314 USD) transferred from Tether Treasury to #Bitfinex Details",
+      "tickers": [
+        "USDT"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x0247e73f6f42862b5ee6839d4c8e473e251dea9a98e901f7998d9211e8c7f4a0",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-16992",
       "timestamp_utc": "2026-12-29T17:06:37Z",
@@ -404,22 +419,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11815",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798533564380TINKhhrf4bBh",
-      "timestamp_utc": "2026-12-29T08:39:24Z",
-      "source_handle": "THE INDEPENDENT",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
-      "summary_hu": "THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
-      "raw_text": "THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
-      "tickers": [
-        "BNB",
-        "THE"
-      ],
-      "url": "https://independent.co.uk/bulletin/news/north-korea-hacking-binance-crypto-heist-b3109422.html",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
