@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T21:01:00Z",
+  "updated_at": "2026-12-29T21:16:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-16994",
+      "timestamp_utc": "2026-12-29T21:10:13Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month.",
+      "summary_hu": "JUST IN: 🇺🇸 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/16994",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798576953387NYTREFtCS",
       "timestamp_utc": "2026-12-29T20:42:33Z",
@@ -391,22 +404,6 @@
       ],
       "url": "https://x.com/evaaprotocol/status/2137909552053882914",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11816",
-      "timestamp_utc": "2026-12-29T13:49:59Z",
-      "source_handle": "@lookonchain",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 7D NetFlow: +4,863 $BTC(+$234.46M) #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 7D NetFlow…",
-      "summary_hu": "Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 🟢 7D NetFlow: +4,863 $BTC(+$234.46M) 🟢 #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 🟢 7D NetFlow: -2,836 $ETH(-$4.39M) 🔴",
-      "raw_text": "Dec 29 Update: #Bitcoin ETFs: 1D NetFlow: +1,587 $BTC(+$76.5M) 🟢 7D NetFlow: +4,863 $BTC(+$234.46M) 🟢 #Ethereum ETFs: 1D NetFlow: +23,444 $ETH(+$36.28M) 🟢 7D NetFlow: -2,836 $ETH(-$4.39M) 🔴",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11816",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T21:01:03Z",
+  "updated_at_utc": "2026-12-29T21:16:07Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,8 +23,8 @@
       "tp2": 2.00909,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.512,
-      "hypothetical_r": 0.512,
+      "r_multiple": 0.657,
+      "hypothetical_r": 0.657,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -77,8 +77,8 @@
       "tp2": 765.304,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.705,
-      "hypothetical_r": -0.705,
+      "r_multiple": -0.701,
+      "hypothetical_r": -0.701,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -132,7 +132,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": 0.168,
+      "hypothetical_r": 0.188,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -412,8 +412,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": 1.076649,
-    "daily_pnl_usd": 109.680859,
+    "daily_pnl_pct": 1.129485,
+    "daily_pnl_usd": 115.063332,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10187.242121794783,
