@@ -1,12 +1,15 @@
 import { requireIdentity } from "../../../cursor/identity";
+import { grokBuildIdentityRequired } from "../../../lib/deskIdentity";
 import { loadMacro } from "../../../lib/macroRegime";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
-  const identity = await requireIdentity(request);
-  if (identity instanceof Response) return identity;
+  if (grokBuildIdentityRequired()) {
+    const identity = await requireIdentity(request);
+    if (identity instanceof Response) return identity;
+  }
 
   try {
     const url = new URL(request.url);
