@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T08:00:56Z",
+  "updated_at": "2026-12-29T08:16:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798532099899BCdbuctrc",
+      "timestamp_utc": "2026-12-29T08:14:59Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
+      "summary_hu": "BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
+      "raw_text": "BLEEPINGCOMPUTER: Citrix discloses breach, urges customers to rotate credentials",
+      "tickers": [
+        "CTXS"
+      ],
+      "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11813",
       "timestamp_utc": "2026-12-29T02:47:44Z",
@@ -401,23 +416,6 @@
         "ETH"
       ],
       "url": "https://x.com/ckba_build/status/2137580471118626851",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798473394112TSDTbCBagbf",
-      "timestamp_utc": "2026-12-28T15:56:34Z",
-      "source_handle": "THE STREET",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
-      "summary_hu": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
-      "raw_text": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
-      "tickers": [
-        "BTC",
-        "THE",
-        "PAXG"
-      ],
-      "url": "https://thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
