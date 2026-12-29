@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T00:46:01Z",
+  "updated_at": "2026-12-29T01:01:23Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798505903364SFYA10W",
+      "timestamp_utc": "2026-12-29T00:58:23Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
+      "summary_hu": "SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
+      "raw_text": "SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798503657095CApsta4lEu",
       "timestamp_utc": "2026-12-29T00:20:57Z",
@@ -405,19 +418,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2137566130210222304",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-16986",
-      "timestamp_utc": "2026-12-28T15:06:57Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US stock market falls at open after US strikes on Cuba.",
-      "summary_hu": "JUST IN: 🇺🇸 🇨🇺 US stock market falls at open after US strikes on Cuba. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇨🇺 US stock market falls at open after US strikes on Cuba. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/16986",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }
