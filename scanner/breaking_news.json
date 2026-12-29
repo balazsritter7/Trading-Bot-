@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T19:31:09Z",
+  "updated_at": "2026-12-29T19:46:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798572739869UFBSIUROWFLDWDSR",
+      "timestamp_utc": "2026-12-29T19:32:19Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
+      "summary_hu": "FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
+      "raw_text": "FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
+      "tickers": [
+        "BSX"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798571238985CArocpfcaer",
       "timestamp_utc": "2026-12-29T19:07:18Z",
@@ -400,21 +415,6 @@
         "GPS"
       ],
       "url": "https://x.com/GoPlusSecurity/status/2137847480444207130",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798536750126UCCDTF3TaOEBS",
-      "timestamp_utc": "2026-12-29T09:32:30Z",
-      "source_handle": "UNCHAINED",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-      "summary_hu": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-      "raw_text": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-      "tickers": [
-        "COIN"
-      ],
-      "url": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
