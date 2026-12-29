@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T18:01:03Z",
+  "updated_at": "2026-12-29T18:16:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106753",
+      "timestamp_utc": "2026-12-29T18:09:36Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,245 $BTC (155,973,821 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,245 $BTC (155,973,821 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,245 $BTC (155,973,821 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/598cc178672b50c1f91843ceac964990bae17e182c6576c1336c5b385c39f936",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106752",
       "timestamp_utc": "2026-12-29T17:28:47Z",
@@ -403,22 +418,6 @@
       ],
       "url": "https://x.com/lookonchain/status/2137838057747517717",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11815",
-      "timestamp_utc": "2026-12-29T09:07:56Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB…",
-      "summary_hu": "VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA…",
-      "raw_text": "VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA…",
-      "tickers": [
-        "VVV",
-        "COIN"
-      ],
-      "url": "https://t.me/lookonchainchannel/11815",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }
