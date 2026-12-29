@@ -143,7 +143,7 @@ export function EquityChart({
               strokeDasharray="3 4"
             />
           ) : null}
-          {[0, chart.coords.length - 1].map((index) => (
+          {(points.length === 1 ? [0] : [0, chart.coords.length - 1]).map((index) => (
             <text
               key={`label-${index}`}
               x={chart.coords[index].x}

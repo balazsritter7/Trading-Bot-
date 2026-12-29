@@ -338,6 +338,16 @@ export function formatMarkerPrice(price: number): string {
   return `${price.toFixed(digits).replace(".", ",")} USD`;
 }
 
+export function candlePriceFormat(prices: Array<number | null | undefined>): { type: "price"; precision: number; minMove: number } {
+  const finite = prices.filter((value): value is number => value !== null && value !== undefined && Number.isFinite(value) && value !== 0);
+  const minAbs = finite.length > 0 ? Math.min(...finite.map((value) => Math.abs(value))) : 1;
+  if (minAbs < 0.0001) return { type: "price", precision: 8, minMove: 0.00000001 };
+  if (minAbs < 0.01) return { type: "price", precision: 6, minMove: 0.000001 };
+  if (minAbs < 1) return { type: "price", precision: 4, minMove: 0.0001 };
+  if (minAbs < 1000) return { type: "price", precision: 2, minMove: 0.01 };
+  return { type: "price", precision: 2, minMove: 0.01 };
+}
+
 export function buildTradeMarkers(input: {
   candles: CandlePoint[];
   side: "LONG" | "SHORT";

@@ -62,17 +62,24 @@ export function PositionDetail({
       start: String(Math.floor(windowRange.start)),
       end: String(Math.floor(windowRange.end)),
     });
-    fetch(`/api/candles?${params.toString()}`, { cache: "no-store", signal: controller.signal })
-      .then(async (response) => {
-        const body = (await response.json()) as { ok?: boolean; candles?: CandlePoint[]; error?: string };
-        if (!response.ok || !body.ok || !body.candles?.length) {
-          setCandles([]);
-          setError(body.error ?? "A gyertyák most nem érhetők el.");
-          return;
-        }
+    const load = async (attempt: number) => {
+      const response = await fetch(`/api/candles?${params.toString()}`, { cache: "no-store", signal: controller.signal });
+      const body = (await response.json()) as { ok?: boolean; candles?: CandlePoint[]; error?: string };
+      if (response.ok && body.ok && body.candles?.length) {
         setCandles(body.candles);
         setError(null);
-      })
+        return;
+      }
+      if (attempt < 1) {
+        await new Promise((resolve) => window.setTimeout(resolve, 450));
+        if (controller.signal.aborted) return;
+        await load(attempt + 1);
+        return;
+      }
+      setCandles([]);
+      setError(body.error ?? "A gyertyák most nem érhetők el.");
+    };
+    load(0)
       .catch(() => {
         if (controller.signal.aborted) return;
         setCandles([]);
