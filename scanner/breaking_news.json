@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-29T00:18:08Z",
+  "updated_at": "2026-12-29T00:31:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798503657095CApsta4lEu",
+      "timestamp_utc": "2026-12-29T00:20:57Z",
+      "source_handle": "COINTELEGRAPH",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "summary_hu": "COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "raw_text": "COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "tickers": [
+        "ETH",
+        "AAVE"
+      ],
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106741",
       "timestamp_utc": "2026-12-28T22:52:40Z",
@@ -402,19 +418,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/16986",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7242",
-      "timestamp_utc": "2026-12-28T14:15:26Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE",
-      "summary_hu": "INTEL: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE Foreign Minister Bruno Rodriguez announced the break on live TV in Havana. He warned that Cuba will respond with military force to any aggression and urged other countries to rein in the Trump administration. President Trump says the overnight US strikes were meant to wipe out Cuba's attack drone and missile p…",
-      "raw_text": "INTEL: CUBA CUTS DIPLOMATIC TIES WITH THE US AFTER AIR STRIKES, WILL SET DEADLINE FOR US DIPLOMATS TO LEAVE Foreign Minister Bruno Rodriguez announced the break on live TV in Havana. He warned that Cuba will respond with military force to any aggression and urged other countries to rein in the Trump administration. President Trump says the overnight US strikes were meant to wipe out Cuba's attack drone and missile program. Cuban President Miguel Díaz-Canel says one person was wounded and denies that Cuba ever got or built weapons to attack US territory. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2137552988931555409",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
