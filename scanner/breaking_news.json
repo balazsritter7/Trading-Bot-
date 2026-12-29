@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-29T20:16:06Z",
+  "updated_at": "2026-12-29T20:31:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106754",
+      "timestamp_utc": "2026-12-29T20:28:27Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet Details",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/689f56df2c3367622bc9261146dfae9f0e5ef805a08fcb4a318c72b445cb2733",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798574884382UjbKCspR",
       "timestamp_utc": "2026-12-29T20:08:04Z",
@@ -398,19 +414,6 @@
         "ULX"
       ],
       "url": "https://x.com/BinanceWallet/status/2137882656188641346",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798545670382DWALGaTINKHG",
-      "timestamp_utc": "2026-12-29T12:01:10Z",
-      "source_handle": "DECRYPT",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: DECRYPT: Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "summary_hu": "DECRYPT: Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "raw_text": "DECRYPT: Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "tickers": [],
-      "url": "https://decrypt.co/385641/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
