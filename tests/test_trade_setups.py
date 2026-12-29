@@ -58,31 +58,34 @@ def _spike(symbol, **kwargs):
 
 def test_long_rr_math():
     levels = ts.compute_levels(close=100.0, atr=2.0, direction="LONG")
-    assert levels["entry"] == 99.0  # 100 - 0.5*2
-    assert levels["stop_loss"] == 96.0  # 99 - 1.5*2
-    assert levels["tp1"] == 105.0  # 99 + 3.0*2  -> 1:2 RR
-    assert levels["tp2"] == 108.0  # 99 + 4.5*2  -> 1:3 RR
+    assert levels["entry"] == 100.0  # immediate close entry
+    assert levels["stop_loss"] == 97.0  # 100 - 1.5*2
+    assert levels["tp1"] == 106.0  # 100 + 3.0*2  -> 1:2 RR
+    assert levels["tp2"] == 109.0  # 100 + 4.5*2  -> 1:3 RR
     risk = levels["entry"] - levels["stop_loss"]
     assert pytest.approx((levels["tp1"] - levels["entry"]) / risk) == 2.0
     assert pytest.approx((levels["tp2"] - levels["entry"]) / risk) == 3.0
     assert levels["risk_pct"] > 0
     assert "stop" in levels["invalidation_note_hu"]
+    assert "azonnal aktív" in levels["invalidation_note_hu"]
 
 
 def test_short_rr_math():
     levels = ts.compute_levels(close=100.0, atr=2.0, direction="SHORT")
-    assert levels["entry"] == 101.0
-    assert levels["stop_loss"] == 104.0
-    assert levels["tp1"] == 95.0
-    assert levels["tp2"] == 92.0
+    assert levels["entry"] == 100.0
+    assert levels["stop_loss"] == 103.0
+    assert levels["tp1"] == 94.0
+    assert levels["tp2"] == 91.0
     risk = levels["stop_loss"] - levels["entry"]
     assert pytest.approx((levels["entry"] - levels["tp1"]) / risk) == 2.0
     assert pytest.approx((levels["entry"] - levels["tp2"]) / risk) == 3.0
 
 
 def test_infer_atr_from_scanner_levels():
-    atr = ts.infer_atr({"pullback_entry": 99.0, "stop_loss": 96.0, "price": 100.0})
+    atr = ts.infer_atr({"entry": 100.0, "stop_loss": 97.0, "price": 100.0})
     assert atr == pytest.approx(2.0)
+    legacy = ts.infer_atr({"pullback_entry": 99.0, "stop_loss": 96.0, "price": 100.0})
+    assert legacy == pytest.approx(2.0)
 
 
 def test_oil_theme_matches_uso():
@@ -188,55 +191,160 @@ def test_volume_only_when_no_headline():
     assert book["setups"][0]["catalyst"] is None
 
 
-def test_waiting_entry_to_active_on_pullback():
+def test_new_setup_enters_immediately_at_signal_close():
     setup = ts.build_setup(_spike("NVDA", price=100.0, atr=2.0, direction="UP"), [], NOW)
-    assert setup["status"] == "WAITING_ENTRY"
-    # LONG entry is 99. Price still at 100 has not pulled back.
+    assert setup["status"] == "ACTIVE"
+    assert setup["entry"] == 100.0
+    assert setup["fill_price"] == 100.0
+    assert setup["entered_at_utc"] == ts.iso(NOW)
+    assert setup["filled_at_utc"] == ts.iso(NOW)
+    assert setup["stop_loss"] == 97.0
+    assert setup["tp1"] == 106.0
+    assert setup["tp2"] == 109.0
+    still = ts.update_setup_lifecycle(setup, 100.0, NOW + timedelta(minutes=15))
+    assert still["status"] == "ACTIVE"
+
+
+def test_legacy_waiting_entry_still_fills_on_pullback():
+    setup = {
+        "symbol": "NVDA",
+        "direction": "LONG",
+        "status": "WAITING_ENTRY",
+        "created_at_utc": ts.iso(NOW),
+        "expires_at_utc": ts.iso(NOW + timedelta(hours=48)),
+        "entry": 99.0,
+        "stop_loss": 96.0,
+        "tp1": 105.0,
+        "tp2": 108.0,
+        "current_price": 100.0,
+    }
     still = ts.update_setup_lifecycle(setup, 100.0, NOW + timedelta(minutes=15))
     assert still["status"] == "WAITING_ENTRY"
     filled = ts.update_setup_lifecycle(still, 98.9, NOW + timedelta(minutes=30))
     assert filled["status"] == "ACTIVE"
-    assert filled["fill_price"] == setup["entry"]
+    assert filled["fill_price"] == 99.0
 
 
-def test_short_waiting_entry_to_active():
+def test_short_setup_enters_immediately():
     setup = ts.build_setup(_spike("TSLA", price=100.0, atr=2.0, direction="DOWN", bar_return_pct=-2.0), [], NOW)
     assert setup["direction"] == "SHORT"
-    filled = ts.update_setup_lifecycle(setup, 101.2, NOW + timedelta(minutes=15))
-    assert filled["status"] == "ACTIVE"
+    assert setup["status"] == "ACTIVE"
+    assert setup["entry"] == 100.0
+    assert setup["entered_at_utc"] == ts.iso(NOW)
 
 
 def test_active_hits_tp1_tp2_and_stop():
-    long_setup = ts.build_setup(_spike("AMD", price=100.0, atr=2.0), [], NOW)
-    active = ts.update_setup_lifecycle(long_setup, 99.0, NOW)
+    active = ts.build_setup(_spike("AMD", price=100.0, atr=2.0), [], NOW)
     assert active["status"] == "ACTIVE"
 
-    tp1 = ts.update_setup_lifecycle(dict(active), 105.0, NOW + timedelta(hours=1))
+    tp1 = ts.update_setup_lifecycle(dict(active), 106.0, NOW + timedelta(hours=1))
     assert tp1["status"] == "TP1_HIT"
     assert tp1["realized_r"] == 2.0
 
-    tp2 = ts.update_setup_lifecycle(dict(active), 108.0, NOW + timedelta(hours=1))
+    tp2 = ts.update_setup_lifecycle(dict(active), 109.0, NOW + timedelta(hours=1))
     assert tp2["status"] == "TP2_HIT"
     assert tp2["realized_r"] == 3.0
 
-    stopped = ts.update_setup_lifecycle(dict(active), 96.0, NOW + timedelta(hours=1))
+    stopped = ts.update_setup_lifecycle(dict(active), 97.0, NOW + timedelta(hours=1))
     assert stopped["status"] == "STOPPED"
     assert stopped["realized_r"] == -1.0
 
-    short_setup = ts.build_setup(_spike("USO", price=100.0, atr=2.0, direction="DOWN", bar_return_pct=-2), [], NOW)
-    short_active = ts.update_setup_lifecycle(short_setup, 101.0, NOW)
-    short_tp2 = ts.update_setup_lifecycle(short_active, 92.0, NOW + timedelta(hours=2))
+    short_active = ts.build_setup(_spike("USO", price=100.0, atr=2.0, direction="DOWN", bar_return_pct=-2), [], NOW)
+    short_tp2 = ts.update_setup_lifecycle(short_active, 91.0, NOW + timedelta(hours=2))
     assert short_tp2["status"] == "TP2_HIT"
-    short_stop = ts.update_setup_lifecycle(short_active, 104.0, NOW + timedelta(hours=2))
+    short_stop = ts.update_setup_lifecycle(short_active, 103.0, NOW + timedelta(hours=2))
     assert short_stop["status"] == "STOPPED"
 
 
-def test_expired_after_48h_without_entry():
-    setup = ts.build_setup(_spike("MSFT", price=100.0, atr=2.0), [], NOW)
+def test_legacy_waiting_entry_expires_after_48h():
+    setup = {
+        "symbol": "MSFT",
+        "direction": "LONG",
+        "status": "WAITING_ENTRY",
+        "created_at_utc": ts.iso(NOW),
+        "expires_at_utc": ts.iso(NOW + timedelta(hours=48)),
+        "entry": 99.0,
+        "stop_loss": 96.0,
+        "tp1": 105.0,
+        "tp2": 108.0,
+        "current_price": 100.5,
+    }
     later = NOW + timedelta(hours=48, minutes=1)
     expired = ts.update_setup_lifecycle(setup, 100.5, later)
     assert expired["status"] == "EXPIRED"
     assert expired["realized_r"] == 0.0
+
+
+def test_existing_open_setup_is_preserved_across_engine_runs():
+    previous = {
+        "setups": [
+            {
+                "id": "UNG-legacy",
+                "symbol": "UNG",
+                "asset_class": "stock",
+                "direction": "SHORT",
+                "kind": "volume_only",
+                "status": "WAITING_ENTRY",
+                "created_at_utc": ts.iso(NOW),
+                "expires_at_utc": ts.iso(NOW + timedelta(hours=48)),
+                "entry": 9.09934,
+                "stop_loss": 9.38236,
+                "tp1": 8.5333,
+                "tp2": 8.25028,
+                "current_price": 9.01,
+            }
+        ]
+    }
+    book = ts.run_engine(
+        state={"last_scan": {"spikes": [_spike("UNG", price=9.01, atr=0.19, direction="DOWN", bar_return_pct=-1.3)]}, "alerts": {}},
+        news=_news(),
+        previous=previous,
+        now=NOW + timedelta(minutes=15),
+        fetch_prices=False,
+        live_prices={"UNG": 9.01},
+    )
+    ung = [row for row in book["setups"] if row["symbol"] == "UNG"]
+    assert len(ung) == 1
+    assert ung[0]["id"] == "UNG-legacy"
+    assert ung[0]["status"] == "WAITING_ENTRY"
+    assert ung[0]["entry"] == 9.09934
+
+
+def test_active_setup_note_drops_legacy_wait_for_entry_copy():
+    previous = {
+        "setups": [
+            {
+                "id": "USO-legacy-active",
+                "symbol": "USO",
+                "asset_class": "stock",
+                "direction": "SHORT",
+                "kind": "catalyst",
+                "status": "ACTIVE",
+                "created_at_utc": ts.iso(NOW),
+                "expires_at_utc": ts.iso(NOW + timedelta(hours=48)),
+                "entry": 135.063,
+                "fill_price": 135.063,
+                "stop_loss": 137.036,
+                "tp1": 131.117,
+                "tp2": 129.144,
+                "current_price": 135.42,
+                "invalidation_note_hu": "A papírsetup érvénytelen, ha az ár a stop (137.036) fölé megy, vagy 48 órán belül nem éri el a belépőt (135.063).",
+            }
+        ]
+    }
+    book = ts.run_engine(
+        state={"last_scan": {"spikes": []}, "alerts": {}},
+        news=_news(),
+        previous=previous,
+        now=NOW + timedelta(minutes=15),
+        fetch_prices=False,
+        live_prices={"USO": 135.42},
+    )
+    note = book["setups"][0]["invalidation_note_hu"]
+    assert "nem éri el a belépőt" not in note
+    assert "aktív" in note
+    assert book["setups"][0]["entry"] == 135.063
+    assert book["setups"][0]["status"] == "ACTIVE"
 
 
 def test_dedup_while_setup_open():
@@ -268,13 +376,15 @@ def test_lifecycle_updates_from_live_prices_and_summary():
         now=NOW,
         fetch_prices=False,
     )
+    assert previous["setups"][0]["status"] == "ACTIVE"
+    assert previous["setups"][0]["entry"] == 100.0
     filled = ts.run_engine(
         state={"last_scan": {"spikes": []}, "alerts": {}},
         news=_news(),
         previous=previous,
         now=NOW + timedelta(minutes=15),
         fetch_prices=False,
-        live_prices={"AAPL": 99.0},
+        live_prices={"AAPL": 101.0},
     )
     assert filled["setups"][0]["status"] == "ACTIVE"
     won = ts.run_engine(
@@ -283,7 +393,7 @@ def test_lifecycle_updates_from_live_prices_and_summary():
         previous=filled,
         now=NOW + timedelta(hours=2),
         fetch_prices=False,
-        live_prices={"AAPL": 108.0},
+        live_prices={"AAPL": 109.0},
     )
     assert won["setups"][0]["status"] == "TP2_HIT"
     assert won["summary"]["wins_3r"] == 1
@@ -306,12 +416,25 @@ def test_main_writes_output_and_soft_fails(tmp_path, monkeypatch):
     state_path = tmp_path / "state.json"
     news_path = tmp_path / "news.json"
     out_path = tmp_path / "trade_setups.json"
+    now = ts.utc_now()
     state_path.write_text(
         json.dumps({"last_scan": {"spikes": [_spike("GLD", price=180.0, atr=1.5)]}, "alerts": {}}),
         encoding="utf-8",
     )
     news_path.write_text(
-        json.dumps(_news(_item(title_hu="Arany menedékkeresés", raw_text="gold safe-haven rally", tickers=["GOLD"]))),
+        json.dumps(
+            {
+                "updated_at": ts.iso(now),
+                "items": [
+                    _item(
+                        timestamp_utc=ts.iso(now),
+                        title_hu="Arany menedékkeresés",
+                        raw_text="gold safe-haven rally",
+                        tickers=["GOLD"],
+                    )
+                ],
+            }
+        ),
         encoding="utf-8",
     )
     code = ts.main(
