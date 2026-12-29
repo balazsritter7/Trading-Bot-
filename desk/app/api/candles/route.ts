@@ -1,12 +1,15 @@
 import { requireIdentity } from "../../../cursor/identity";
+import { grokBuildIdentityRequired } from "../../../lib/deskIdentity";
 import { loadCandles, parseCandleQuery } from "../../../lib/loadCandles";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
-  const identity = await requireIdentity(request);
-  if (identity instanceof Response) return identity;
+  if (grokBuildIdentityRequired()) {
+    const identity = await requireIdentity(request);
+    if (identity instanceof Response) return identity;
+  }
 
   const parsed = parseCandleQuery(new URL(request.url));
   if ("error" in parsed) {
