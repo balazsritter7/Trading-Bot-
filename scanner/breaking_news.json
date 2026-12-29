@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T22:46:02Z",
+  "updated_at": "2026-12-29T23:01:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138047410282877438",
+      "timestamp_utc": "2026-12-29T23:00:00Z",
+      "source_handle": "@circle",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: Blockchain transparency can help investigators follow stolen funds.",
+      "summary_hu": "Blockchain transparency can help investigators follow stolen funds. Dante Disparte on how blockchain transparency helps track and trace stolen funds, and how responses can move at machine speed.",
+      "raw_text": "Blockchain transparency can help investigators follow stolen funds. Dante Disparte on how blockchain transparency helps track and trace stolen funds, and how responses can move at machine speed.",
+      "tickers": [],
+      "url": "https://x.com/circle/status/2138047410282877438",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798581276508U3eCarfUaamsR",
       "timestamp_utc": "2026-12-29T21:54:36Z",
@@ -385,21 +398,6 @@
       "raw_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let's END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR'S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J.…",
       "tickers": [],
       "url": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798553618731GSASG4HaCMCiD2CB",
-      "timestamp_utc": "2026-12-29T14:13:38Z",
-      "source_handle": "GOOGLE",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
-      "summary_hu": "Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
-      "raw_text": "Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
-      "tickers": [
-        "GOOGL"
-      ],
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
