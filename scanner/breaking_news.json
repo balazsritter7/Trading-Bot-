@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T18:31:10Z",
+  "updated_at": "2026-12-29T18:46:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798569454785CVSXEX1RSSED22",
+      "timestamp_utc": "2026-12-29T18:37:34Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: CROWDFUNDINSIDER: Volatility Shares XRP ETF (XRPI) 1-for-10 Reverse Stock Split Effective Dec 29, 2026",
+      "summary_hu": "CROWDFUNDINSIDER: Volatility Shares XRP ETF (XRPI) 1-for-10 Reverse Stock Split Effective Dec 29, 2026",
+      "raw_text": "CROWDFUNDINSIDER: Volatility Shares XRP ETF (XRPI) 1-for-10 Reverse Stock Split Effective Dec 29, 2026",
+      "tickers": [
+        "XRP"
+      ],
+      "url": "https://crowdfundinsider.com/2026/12/332289-volatility-shares-xrp-etf-xrpi-1-for-10-reverse-stock-split-effective-dec-29-2026",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106753",
       "timestamp_utc": "2026-12-29T18:09:36Z",
@@ -402,21 +417,6 @@
       "raw_text": "BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
       "tickers": [],
       "url": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137838057747517717",
-      "timestamp_utc": "2026-12-29T09:08:07Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Another whale (0x8754) withdrew 144,218 $VVV ($5.1M) from Bitstamp (Robinhood) today.",
-      "summary_hu": "Another whale (0x8754) withdrew 144,218 $VVV ($5.1M) from Bitstamp (Robinhood) today. https://arkm.com/explorer/address/0x8754B67Ac4373e1aba8CB6475c813109FdBe351d https://x.com/lookonchain/status/2137742214428340396",
-      "raw_text": "Another whale (0x8754) withdrew 144,218 $VVV ($5.1M) from Bitstamp (Robinhood) today. https://arkm.com/explorer/address/0x8754B67Ac4373e1aba8CB6475c813109FdBe351d https://x.com/lookonchain/status/2137742214428340396",
-      "tickers": [
-        "VVV"
-      ],
-      "url": "https://x.com/lookonchain/status/2137838057747517717",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
