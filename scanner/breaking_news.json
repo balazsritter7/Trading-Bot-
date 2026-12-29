@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T09:16:17Z",
+  "updated_at": "2026-12-29T09:31:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798536001207BCcSabneia",
+      "timestamp_utc": "2026-12-29T09:20:01Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary_hu": "BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
+      "raw_text": "BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
+      "tickers": [],
+      "url": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137838057747517717",
       "timestamp_utc": "2026-12-29T09:08:07Z",
@@ -405,19 +418,6 @@
       "raw_text": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
       "tickers": [],
       "url": "https://war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798477074827WFSPDJTSKL",
-      "timestamp_utc": "2026-12-28T16:57:54Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
-      "summary_hu": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
-      "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
