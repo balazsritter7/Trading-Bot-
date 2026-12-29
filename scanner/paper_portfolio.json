@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10183.249152705592,
+  "cash_usd": 10270.55096618641,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -75,6 +75,31 @@
       "stop": 0.0538229,
       "symbol": "STRK",
       "target": 0.0593514,
+      "uncertain": false
+    },
+    {
+      "account_id": "paper:crypto:ZEC",
+      "actual_r": 1.9218836751979305,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "closed_at_utc": "2026-12-29T16:30:33Z",
+      "entry": 835.8517169999999,
+      "exit": 866.298634,
+      "expires_at_utc": "2026-12-31T14:45:32Z",
+      "gross_pnl_usd": 91.06554542137796,
+      "net_pnl_usd": 89.77001264866728,
+      "opened_at_utc": "2026-12-29T15:15:30Z",
+      "planned_entry": 835.434,
+      "planned_r": 1.9998722044728465,
+      "qty": 2.9909611347965925,
+      "queued_at_utc": "2026-12-29T14:45:32Z",
+      "reason": "target",
+      "side": "LONG",
+      "signal_px": 840.65,
+      "status": "open",
+      "stop": 819.784,
+      "symbol": "ZEC",
+      "target": 866.732,
       "uncertain": false
     }
   ],
@@ -442,28 +467,98 @@
       "fill_px": 835.8517169999999,
       "symbol": "ZEC",
       "type": "simulated_fill"
+    },
+    {
+      "reason": "target",
+      "symbol": "ZEC",
+      "type": "simulated_exit"
+    },
+    {
+      "account_id": "paper:crypto:ZEC",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-31T16:30:33Z",
+      "planned_entry": 870.14,
+      "planned_r": 2.0000462812977315,
+      "queued_at_utc": "2026-12-29T16:30:33Z",
+      "side": "LONG",
+      "signal_px": 870.14,
+      "status": "pending",
+      "stop": 848.533,
+      "symbol": "ZEC",
+      "target": 913.355,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 870.57507,
+      "symbol": "ZEC",
+      "type": "simulated_fill"
+    },
+    {
+      "account_id": "paper:stock:MSTR",
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "expires_at_utc": "2026-12-31T16:30:33Z",
+      "planned_entry": 62.02,
+      "planned_r": 2.0000418532624633,
+      "queued_at_utc": "2026-12-29T16:30:33Z",
+      "side": "SHORT",
+      "signal_px": 62.02000045776367,
+      "status": "pending",
+      "stop": 64.4093,
+      "symbol": "MSTR",
+      "target": 57.2413,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 61.98899000000001,
+      "symbol": "MSTR",
+      "type": "simulated_fill"
     }
   ],
   "mode": "paper",
   "open_positions": [
     {
       "account_id": "paper:crypto:ZEC",
-      "actual_r": 1.9218836751979305,
+      "actual_r": 1.940830874777192,
       "asset_class": "crypto",
       "bar_status": "active",
-      "entry": 835.8517169999999,
-      "expires_at_utc": "2026-12-31T14:45:32Z",
-      "opened_at_utc": "2026-12-29T15:15:30Z",
-      "planned_entry": 835.434,
-      "planned_r": 1.9998722044728465,
-      "qty": 2.9909611347965925,
-      "queued_at_utc": "2026-12-29T14:45:32Z",
+      "entry": 870.57507,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2026-12-31T16:30:33Z",
+      "opened_at_utc": "2026-12-29T16:30:33Z",
+      "planned_entry": 870.14,
+      "planned_r": 2.0000462812977315,
+      "qty": 2.8716650477942127,
+      "queued_at_utc": "2026-12-29T16:30:33Z",
       "side": "LONG",
-      "signal_px": 840.65,
+      "signal_px": 870.14,
       "status": "open",
-      "stop": 819.784,
+      "stop": 848.533,
       "symbol": "ZEC",
-      "target": 866.732
+      "target": 913.355
+    },
+    {
+      "account_id": "paper:stock:MSTR",
+      "actual_r": 1.9616040920378044,
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "entry": 61.98899000000001,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2026-12-31T16:30:33Z",
+      "opened_at_utc": "2026-12-29T16:30:33Z",
+      "planned_entry": 62.02,
+      "planned_r": 2.0000418532624633,
+      "qty": 39.303726931100094,
+      "queued_at_utc": "2026-12-29T16:30:33Z",
+      "side": "SHORT",
+      "signal_px": 62.02000045776367,
+      "status": "open",
+      "stop": 64.4093,
+      "symbol": "MSTR",
+      "target": 57.2413
     }
   ],
   "paper_trading_only": true,
@@ -712,5 +807,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-29T16:15:32Z"
+  "updated_at_utc": "2026-12-29T16:30:33Z"
 }

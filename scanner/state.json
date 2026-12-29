@@ -48,6 +48,19 @@
       "target_2r": 188.031,
       "vol_ratio": 2.0594
     },
+    "MSTR": {
+      "alerted_at_utc": "2026-12-29T16:30:33Z",
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "bar_time_utc": "2026-12-29T15:30:00Z",
+      "direction": "DOWN",
+      "entry": 62.02,
+      "price": 62.02000045776367,
+      "pullback_entry": 62.02,
+      "stop_loss": 64.4093,
+      "target_2r": 57.2413,
+      "vol_ratio": 2.7741
+    },
     "MU": {
       "alerted_at_utc": "2026-12-29T15:30:32Z",
       "asset_class": "stock",
@@ -210,6 +223,7 @@
     "1cab359569dc3241a368",
     "2a66be88f9a491eebe81",
     "44199a4f415e757a7612",
+    "47f5a8a302ea71620d29",
     "4a45e1119b842112f47f",
     "4bfdcaa608588a5e8069",
     "567162ef35b815012f3b",
@@ -1064,90 +1078,109 @@
         "timestamp_utc": "2026-12-29T16:00:33Z"
       },
       "status": "duplicate_filtered"
+    },
+    {
+      "attempts": 1,
+      "created_at_utc": "2026-12-29T16:30:33Z",
+      "event_id": "47f5a8a302ea71620d29",
+      "expires_at_utc": "2026-12-30T16:30:33Z",
+      "last_error": null,
+      "payload": {
+        "btc_regime": {
+          "btc_price": 48092.0,
+          "btc_sma20": 47213.2,
+          "btc_vs_sma20_pct": 1.861,
+          "regime": "RISK-ON"
+        },
+        "event": "volume_spike",
+        "spikes": [
+          {
+            "asset_class": "stock",
+            "atr_pct": 2.568,
+            "bar_return_pct": -1.381,
+            "bar_status": "completed",
+            "bar_time_utc": "2026-12-29T15:30:00Z",
+            "bar_usd_volume": 764181978.0,
+            "day_high": 66.32499694824219,
+            "day_low": 57.11000061035156,
+            "direction": "DOWN",
+            "entry": 62.02,
+            "funding_ann_pct": null,
+            "open_interest_usd": null,
+            "price": 62.02000045776367,
+            "pullback_entry": 62.02,
+            "range_pos_24h": 0.533,
+            "stop_loss": 64.4093,
+            "symbol": "MSTR",
+            "target_2r": 57.2413,
+            "vol_ratio": 2.774
+          }
+        ],
+        "timestamp_utc": "2026-12-29T16:30:33Z"
+      },
+      "status": "sent"
     }
   ],
   "flash_crash_alerts": {},
   "last_delivery_error": null,
-  "last_delivery_ok_utc": "2026-12-29T16:00:33Z",
+  "last_delivery_ok_utc": "2026-12-29T16:30:33Z",
   "last_delivery_result": {
-    "detected": 17,
+    "detected": 18,
     "expired": 0,
     "failed": 0,
     "held": 0,
     "last_error": null,
     "parked": 0,
-    "sent": 0
+    "sent": 1
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 1.737,
+    "btc_vs_sma20_pct": 1.861,
     "crypto_evaluated": 100,
     "delivery": {
-      "detected": 17,
+      "detected": 18,
       "expired": 0,
       "failed": 0,
       "held": 0,
       "last_error": null,
       "parked": 0,
-      "sent": 0
+      "sent": 1
     },
     "errors": [],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
     "held": [
-      "MU",
-      "PPLT",
-      "STRK",
-      "ORCL"
+      "ZEC",
+      "STRK"
     ],
     "measure_ok": true,
-    "sent": [],
-    "signal_count": 4,
+    "sent": [
+      "MSTR"
+    ],
+    "signal_count": 3,
     "spikes": [
       {
-        "asset_class": "stock",
-        "atr": 10.598001,
-        "atr_pct": 1.453,
-        "bar_return_pct": -1.296,
-        "bar_status": "completed",
-        "bar_time_utc": "2026-12-29T14:30:00Z",
-        "bar_usd_volume": 9004021535.0,
+        "asset_class": "crypto",
+        "atr": 14.405,
+        "atr_pct": 1.655,
+        "bar_return_pct": 2.42,
+        "bar_status": "active",
+        "bar_time_utc": "2026-12-29T16:00:00Z",
+        "bar_usd_volume": 46560043.0,
         "conditions": {
           "abs_return_ok": true,
           "usd_volume_ok": true,
           "vol_ratio_ok": true
         },
-        "direction": "DOWN",
-        "entry": 729.5,
-        "price": 729.5,
-        "pullback_entry": 729.5,
-        "stop_loss": 745.397,
-        "symbol": "MU",
-        "target_2r": 697.706,
-        "vol_ratio": 3.873
-      },
-      {
-        "asset_class": "stock",
-        "atr": 0.113693,
-        "atr_pct": 0.899,
-        "bar_return_pct": -1.404,
-        "bar_status": "completed",
-        "bar_time_utc": "2026-12-29T14:30:00Z",
-        "bar_usd_volume": 18940080.0,
-        "conditions": {
-          "abs_return_ok": true,
-          "usd_volume_ok": true,
-          "vol_ratio_ok": true
-        },
-        "direction": "DOWN",
-        "entry": 12.64,
-        "price": 12.640000343322754,
-        "pullback_entry": 12.64,
-        "stop_loss": 12.8105,
-        "symbol": "PPLT",
-        "target_2r": 12.2989,
-        "vol_ratio": 3.652
+        "direction": "UP",
+        "entry": 870.14,
+        "price": 870.14,
+        "pullback_entry": 870.14,
+        "stop_loss": 848.533,
+        "symbol": "ZEC",
+        "target_2r": 913.355,
+        "vol_ratio": 4.275
       },
       {
         "asset_class": "crypto",
@@ -1173,29 +1206,29 @@
       },
       {
         "asset_class": "stock",
-        "atr": 1.244992,
-        "atr_pct": 1.067,
-        "bar_return_pct": -1.361,
+        "atr": 1.5929,
+        "atr_pct": 2.568,
+        "bar_return_pct": -1.381,
         "bar_status": "completed",
-        "bar_time_utc": "2026-12-29T14:30:00Z",
-        "bar_usd_volume": 463195942.0,
+        "bar_time_utc": "2026-12-29T15:30:00Z",
+        "bar_usd_volume": 764181978.0,
         "conditions": {
           "abs_return_ok": true,
           "usd_volume_ok": true,
           "vol_ratio_ok": true
         },
         "direction": "DOWN",
-        "entry": 116.7,
-        "price": 116.69999694824219,
-        "pullback_entry": 116.7,
-        "stop_loss": 118.567,
-        "symbol": "ORCL",
-        "target_2r": 112.965,
-        "vol_ratio": 2.124
+        "entry": 62.02,
+        "price": 62.02000045776367,
+        "pullback_entry": 62.02,
+        "stop_loss": 64.4093,
+        "symbol": "MSTR",
+        "target_2r": 57.2413,
+        "vol_ratio": 2.774
       }
     ],
     "stocks_evaluated": 100,
-    "stocks_status": "evaluated 100/100 symbols, 7.7s",
+    "stocks_status": "evaluated 100/100 symbols, 6.5s",
     "top10": [
       {
         "asset_class": "crypto",
@@ -1216,6 +1249,12 @@
         "vol_ratio": 117.94
       },
       {
+        "asset_class": "stock",
+        "bar_return_pct": -0.186,
+        "symbol": "MSFT",
+        "vol_ratio": 7.204
+      },
+      {
         "asset_class": "crypto",
         "bar_return_pct": -0.101,
         "symbol": "SAGA",
@@ -1234,6 +1273,12 @@
         "vol_ratio": 5.913
       },
       {
+        "asset_class": "stock",
+        "bar_return_pct": -0.549,
+        "symbol": "GOOGL",
+        "vol_ratio": 5.209
+      },
+      {
         "asset_class": "crypto",
         "bar_return_pct": -1.028,
         "symbol": "PENGU",
@@ -1244,18 +1289,6 @@
         "bar_return_pct": -0.642,
         "symbol": "XRP",
         "vol_ratio": 4.338
-      },
-      {
-        "asset_class": "stock",
-        "bar_return_pct": -0.044,
-        "symbol": "AMZN",
-        "vol_ratio": 4.082
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.682,
-        "symbol": "CASHCAT",
-        "vol_ratio": 3.981
       }
     ],
     "top5": [
@@ -1278,136 +1311,135 @@
         "vol_ratio": 117.94
       },
       {
+        "asset_class": "stock",
+        "bar_return_pct": -0.186,
+        "symbol": "MSFT",
+        "vol_ratio": 7.204
+      },
+      {
         "asset_class": "crypto",
         "bar_return_pct": -0.101,
         "symbol": "SAGA",
         "vol_ratio": 6.719
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.428,
-        "symbol": "DASH",
-        "vol_ratio": 6.509
       }
     ],
     "triggered": [
-      "MU",
-      "PPLT",
+      "ZEC",
       "STRK",
-      "ORCL"
+      "MSTR"
     ],
     "universe_sizes": {
       "crypto": 100,
       "stocks": 100
     }
   },
-  "last_scan_utc": "2026-12-29T16:15:32Z",
+  "last_scan_utc": "2026-12-29T16:30:33Z",
   "position_health": {
-    "checked_at_utc": "2026-12-29T16:15:32Z",
+    "checked_at_utc": "2026-12-29T16:30:33Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 6,
     "positions": [
       {
         "adverse_1h_pct": 0.7706,
-        "bar_high": 175.19,
+        "bar_high": 175.8,
         "bar_low": 173.83,
         "bar_open": 175.18,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 165.564831,
-        "mark_px": 174.38,
+        "mark_px": 175.272,
         "notional": 1945.02,
         "qty": 10.929000000000002,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "TAO",
-        "unrealized_pnl_pct": 5.3243,
+        "unrealized_pnl_pct": 5.8631,
         "vol_ratio": 1.9902
       },
       {
-        "adverse_1h_pct": 1.3344,
+        "adverse_1h_pct": 2.2186,
         "bar_high": 37.096,
-        "bar_low": 36.601,
+        "bar_low": 36.273,
         "bar_open": 37.096,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 29.104365,
-        "mark_px": 36.659,
+        "mark_px": 36.377,
         "notional": 1945.22,
         "qty": 50.92999999999999,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "VVV",
-        "unrealized_pnl_pct": 25.9571,
+        "unrealized_pnl_pct": 24.9881,
         "vol_ratio": 1.2175
       },
       {
-        "adverse_1h_pct": 0.0239,
-        "bar_high": 0.046109,
+        "adverse_1h_pct": 0.0586,
+        "bar_high": 0.046125,
         "bar_low": 0.045773,
         "bar_open": 0.046098,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 0.04925961,
-        "mark_px": 0.045885,
+        "mark_px": 0.045985,
         "notional": -1296.72,
         "qty": -27346.0,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "DOGE",
-        "unrealized_pnl_pct": 6.8507,
+        "unrealized_pnl_pct": 6.6477,
         "vol_ratio": 0.3979
       },
       {
-        "adverse_1h_pct": 0.0326,
-        "bar_high": 0.55151,
+        "adverse_1h_pct": 0.4262,
+        "bar_high": 0.55368,
         "bar_low": 0.54954,
         "bar_open": 0.55133,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 0.56823475,
-        "mark_px": 0.55043,
+        "mark_px": 0.5513,
         "notional": -1296.72,
         "qty": -2310.7000000000003,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "SUI",
-        "unrealized_pnl_pct": 3.1333,
+        "unrealized_pnl_pct": 2.9802,
         "vol_ratio": 2.0321
       },
       {
-        "adverse_1h_pct": 0.0018,
-        "bar_high": 5.5581,
+        "adverse_1h_pct": 0.1511,
+        "bar_high": 5.5664,
         "bar_low": 5.5282,
         "bar_open": 5.558,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 5.72214155,
-        "mark_px": 5.5409,
+        "mark_px": 5.5447,
         "notional": -1296.74,
         "qty": -230.54000000000002,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "AVAX",
-        "unrealized_pnl_pct": 3.1674,
+        "unrealized_pnl_pct": 3.101,
         "vol_ratio": 1.2171
       },
       {
         "adverse_1h_pct": 0.7359,
-        "bar_high": 94.894,
+        "bar_high": 95.03,
         "bar_low": 94.15,
         "bar_open": 94.848,
         "bar_time_utc": "2026-12-29T16:00:00Z",
         "entry_price": 96.4164603,
-        "mark_px": 94.431,
+        "mark_px": 94.555,
         "notional": 1945.35,
         "qty": 20.18,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "AAVE",
-        "unrealized_pnl_pct": -2.0593,
+        "unrealized_pnl_pct": -1.9306,
         "vol_ratio": 0.3364
       }
     ],
