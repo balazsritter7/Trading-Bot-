@@ -184,6 +184,26 @@ def test_catalyst_setup_from_spike_and_news():
     assert book["paper_trading_only"] is True
 
 
+def test_setup_copies_regime_grade_fields():
+    spike = _spike("NVDA", price=100.0, atr=2.0, direction="UP")
+    spike.update(
+        {
+            "grade": "PASS",
+            "daily_trend": "UP",
+            "h4_trend": "UP",
+            "in_mid_range": False,
+            "grade_reasons": ["Daily: UP", "4H: UP"],
+            "regime": "ALIGNED",
+        }
+    )
+    setup = ts.build_setup(spike, [], NOW)
+    assert setup["grade"] == "PASS"
+    assert setup["daily_trend"] == "UP"
+    assert setup["h4_trend"] == "UP"
+    assert setup["in_mid_range"] is False
+    assert setup["regime"] == "ALIGNED"
+
+
 def test_volume_only_when_no_headline():
     state = {"last_scan": {"spikes": [_spike("AAPL", price=200.0, atr=2.0)]}, "alerts": {}}
     book = ts.run_engine(state=state, news=_news(), previous={}, now=NOW, fetch_prices=False)

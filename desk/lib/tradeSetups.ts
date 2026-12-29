@@ -7,6 +7,8 @@ import type {
   TradeSetupKind,
   TradeSetupStatus,
   TradeSetupSummary,
+  SetupGrade,
+  TrendLabel,
 } from "./types";
 
 const STATUSES = new Set<TradeSetupStatus>(["WAITING_ENTRY", "ACTIVE", "TP1_HIT", "TP2_HIT", "STOPPED", "EXPIRED"]);
@@ -58,6 +60,17 @@ function num(value: unknown): number | null {
 
 function str(value: unknown): string | null {
   return typeof value === "string" && value.trim() ? value : null;
+}
+
+function asTrend(value: unknown): TrendLabel | null {
+  return value === "UP" || value === "DOWN" || value === "RANGE" || value === "UNKNOWN" ? value : null;
+}
+
+export function gradeLabelHu(grade: SetupGrade | null): string {
+  if (grade === "PASS") return "PASS";
+  if (grade === "WAIT") return "WAIT";
+  if (grade === "FAIL") return "FAIL";
+  return "NINCS OSZTÁLY";
 }
 
 export function emptyTradeSetupFeed(): TradeSetupFeed {
@@ -139,6 +152,12 @@ function normalizeSetup(raw: Record<string, unknown>): TradeSetup | null {
     currentPrice: num(raw.current_price),
     unrealizedR: num(raw.unrealized_r),
     realizedR: num(raw.realized_r),
+    grade: raw.grade === "PASS" || raw.grade === "WAIT" || raw.grade === "FAIL" ? (raw.grade as SetupGrade) : null,
+    dailyTrend: asTrend(raw.daily_trend),
+    h4Trend: asTrend(raw.h4_trend),
+    inMidRange: typeof raw.in_mid_range === "boolean" ? raw.in_mid_range : null,
+    gradeReasons: Array.isArray(raw.grade_reasons) ? raw.grade_reasons.map(String) : [],
+    regime: str(raw.regime),
     catalyst: catalystRaw
       ? {
           id: str(catalystRaw.id),

@@ -601,6 +601,12 @@ def build_setup(spike: dict, news_items: List[dict], now: datetime) -> Optional[
         "catalyst": catalyst,
         "paper_trading_only": True,
         "entry_rule": "immediate_close",
+        "grade": spike.get("grade"),
+        "daily_trend": spike.get("daily_trend"),
+        "h4_trend": spike.get("h4_trend"),
+        "in_mid_range": spike.get("in_mid_range"),
+        "grade_reasons": spike.get("grade_reasons") or [],
+        "regime": spike.get("regime"),
     }
     return update_setup_lifecycle(setup, close, now)
 

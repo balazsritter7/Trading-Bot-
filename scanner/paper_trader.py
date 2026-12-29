@@ -12,24 +12,37 @@ from __future__ import annotations
 
 import json
 import math
+import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, Iterable, List, Optional, Set
 
 BASE_DIR = Path(__file__).resolve().parent
 PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
 
 STARTING_EQUITY_USD = 10_000.0
-RISK_PER_TRADE = 0.01
+# HyroTrader Two-Step defaults: 0.5% risk, 0.055% Bybit taker fee per side.
+DEFAULT_RISK_PER_TRADE_PCT = 0.5
+DEFAULT_FEE_PCT_PER_SIDE = 0.055
+DEFAULT_MAX_TOTAL_NOTIONAL_MULTIPLIER = 2.0
+RISK_PER_TRADE = DEFAULT_RISK_PER_TRADE_PCT / 100.0
 MAX_POSITION_FRACTION = 0.25
 MAX_OPEN_POSITIONS = 4
-FEE_BPS = 5.0
+FEE_BPS = DEFAULT_FEE_PCT_PER_SIDE * 100.0
 SLIPPAGE_BPS = 5.0
 TIME_STOP_HOURS = 48.0
-FEE_RATE = FEE_BPS / 10_000.0
+FEE_RATE = DEFAULT_FEE_PCT_PER_SIDE / 100.0
 SLIPPAGE_RATE = SLIPPAGE_BPS / 10_000.0
 STRATEGY_NAME = "volume_spike_scanner_strategy_3"
 MODE = "paper"
+DEFAULT_DAILY_STOP_PCT = -2.0
+DEFAULT_ALLOWED_GRADES = ("PASS",)
+HYRO_PHASE1_TARGET_PCT = 10.0
+HYRO_PHASE2_TARGET_PCT = 5.0
+HYRO_DAILY_DD_LIMIT_PCT = 5.0
+HYRO_CORE_DAILY_DD_LIMIT_PCT = 3.0
+HYRO_STATIC_DD_LIMIT_PCT = 10.0
+HYRO_MIN_TRADING_DAYS = 4
 
 
 class CorruptPortfolioError(RuntimeError):
@@ -71,6 +84,90 @@ def new_portfolio(now: Optional[datetime] = None) -> dict:
         "closed_trades": [],
         "events": [],
         "equity_history": [{"timestamp_utc": ts, "equity_usd": STARTING_EQUITY_USD, "event": "init"}],
+        "daily_risk": empty_daily_risk(now, STARTING_EQUITY_USD),
+        "last_cycle": {"taken": [], "skipped": []},
+        "hyrotrader_profile": hyrotrader_profile(),
+        "hyrotrader_readiness": empty_hyrotrader_readiness(STARTING_EQUITY_USD),
+    }
+
+
+def _env_float(name: str, default: float) -> float:
+    raw = os.environ.get(name)
+    if raw is None or str(raw).strip() == "":
+        return default
+    try:
+        return float(raw)
+    except (TypeError, ValueError):
+        return default
+
+
+def risk_per_trade_pct() -> float:
+    value = _env_float("SCANNER_RISK_PER_TRADE_PCT", DEFAULT_RISK_PER_TRADE_PCT)
+    return value if value > 0 else DEFAULT_RISK_PER_TRADE_PCT
+
+
+def fee_pct_per_side() -> float:
+    value = _env_float("SCANNER_FEE_PCT_PER_SIDE", DEFAULT_FEE_PCT_PER_SIDE)
+    return value if value >= 0 else DEFAULT_FEE_PCT_PER_SIDE
+
+
+def fee_rate() -> float:
+    return fee_pct_per_side() / 100.0
+
+
+def max_total_notional_multiplier() -> float:
+    value = _env_float("SCANNER_MAX_TOTAL_NOTIONAL_MULTIPLIER", DEFAULT_MAX_TOTAL_NOTIONAL_MULTIPLIER)
+    return value if value > 0 else DEFAULT_MAX_TOTAL_NOTIONAL_MULTIPLIER
+
+
+def hyrotrader_profile() -> dict:
+    return {
+        "name": "HyroTrader Two-Step",
+        "venue": "Bybit USDT Perpetual",
+        "risk_per_trade_pct": risk_per_trade_pct(),
+        "fee_pct_per_side": fee_pct_per_side(),
+        "daily_stop_pct": daily_stop_pct(),
+        "max_total_notional_multiplier": max_total_notional_multiplier(),
+        "phase1_target_pct": HYRO_PHASE1_TARGET_PCT,
+        "phase2_target_pct": HYRO_PHASE2_TARGET_PCT,
+        "daily_dd_limit_pct": HYRO_DAILY_DD_LIMIT_PCT,
+        "core_daily_dd_limit_pct": HYRO_CORE_DAILY_DD_LIMIT_PCT,
+        "static_dd_limit_pct": HYRO_STATIC_DD_LIMIT_PCT,
+        "min_trading_days": HYRO_MIN_TRADING_DAYS,
+    }
+
+
+def daily_stop_pct() -> float:
+    raw = os.environ.get("SCANNER_DAILY_STOP_PCT")
+    if raw is None or str(raw).strip() == "":
+        return DEFAULT_DAILY_STOP_PCT
+    try:
+        value = float(raw)
+    except (TypeError, ValueError):
+        return DEFAULT_DAILY_STOP_PCT
+    return value if value < 0 else DEFAULT_DAILY_STOP_PCT
+
+
+def allowed_grades() -> Set[str]:
+    raw = os.environ.get("SCANNER_ALLOWED_GRADES", ",".join(DEFAULT_ALLOWED_GRADES))
+    grades = {part.strip().upper() for part in str(raw).split(",") if part.strip()}
+    return grades or set(DEFAULT_ALLOWED_GRADES)
+
+
+def utc_day(now: datetime) -> str:
+    return now.astimezone(timezone.utc).strftime("%Y-%m-%d")
+
+
+def empty_daily_risk(now: datetime, equity: float, stop_pct: Optional[float] = None) -> dict:
+    stop = DEFAULT_DAILY_STOP_PCT if stop_pct is None else float(stop_pct)
+    return {
+        "day_utc": utc_day(now),
+        "day_start_equity": float(equity),
+        "daily_pnl_usd": 0.0,
+        "daily_pnl_pct": 0.0,
+        "daily_stop_pct": stop,
+        "daily_stop_triggered": False,
+        "blocked_today_count": 0,
     }
 
 
@@ -92,6 +189,8 @@ def load_portfolio(path: Optional[Path] = None, now: Optional[datetime] = None, 
     data.setdefault("pending_signals", [])
     data.setdefault("events", [])
     data.setdefault("closed_trades", [])
+    data.setdefault("last_cycle", {"taken": [], "skipped": []})
+    data.setdefault("hyrotrader_profile", hyrotrader_profile())
     data["paper_trading_only"] = True
     return data
 
@@ -109,7 +208,7 @@ def apply_slippage(px: float, side: str, is_entry: bool) -> float:
 
 
 def fee_usd(qty: float, fill_px: float) -> float:
-    return abs(qty) * abs(fill_px) * FEE_RATE
+    return abs(qty) * abs(fill_px) * fee_rate()
 
 
 def planned_r(entry: float, stop: float, target: float) -> Optional[float]:
@@ -120,13 +219,41 @@ def planned_r(entry: float, stop: float, target: float) -> Optional[float]:
 
 
 def size_qty(equity: float, entry: float, stop: float) -> float:
-    risk_budget = equity * RISK_PER_TRADE
-    per_unit = abs(entry - stop) + entry * (FEE_RATE + SLIPPAGE_RATE) * 2.0
+    risk_budget = equity * (risk_per_trade_pct() / 100.0)
+    per_unit = abs(entry - stop) + entry * (fee_rate() + SLIPPAGE_RATE) * 2.0
     if per_unit <= 0:
         return 0.0
     qty = risk_budget / per_unit
     max_qty = (equity * MAX_POSITION_FRACTION) / max(entry, 1e-12)
     return max(0.0, min(qty, max_qty))
+
+
+def position_notional(pos: dict) -> float:
+    qty = abs(float(pos.get("qty") or 0.0))
+    px = _finite_px(pos.get("mark_px") or pos.get("entry") or pos.get("planned_entry")) or 0.0
+    return qty * px
+
+
+def open_notional_usd(portfolio: dict) -> float:
+    return sum(position_notional(pos) for pos in portfolio.get("open_positions") or [])
+
+
+def notional_cap_usd(portfolio: dict) -> float:
+    start = float(portfolio.get("starting_equity_usd") or STARTING_EQUITY_USD)
+    return start * max_total_notional_multiplier()
+
+
+def apply_notional_cap(portfolio: dict, qty: float, fill_px: float) -> tuple:
+    """Return (qty, breached). Size down to remaining 2x room; 0 means skip."""
+    if qty <= 0 or fill_px <= 0:
+        return 0.0, False
+    remaining = notional_cap_usd(portfolio) - open_notional_usd(portfolio)
+    if remaining <= 1e-9:
+        return 0.0, True
+    max_qty = remaining / fill_px
+    if qty > max_qty:
+        return max(0.0, max_qty), True
+    return qty, False
 
 
 def _finite_px(value) -> Optional[float]:
@@ -166,6 +293,14 @@ def _signal_record(spike: dict, now: datetime, planned_entry: float, stop: float
         "expires_at_utc": iso(now + timedelta(hours=TIME_STOP_HOURS)),
         "status": "pending",
         "bar_status": spike.get("bar_status"),
+        "grade": spike.get("grade"),
+        "daily_trend": spike.get("daily_trend"),
+        "h4_trend": spike.get("h4_trend"),
+        "in_mid_range": spike.get("in_mid_range"),
+        "grade_reasons": spike.get("grade_reasons"),
+        "regime": spike.get("regime"),
+        "tp1": _finite_px(spike.get("tp1") or spike.get("target_2r")),
+        "tp2": _finite_px(spike.get("tp2") or spike.get("target_3r")),
     }
 
 
@@ -204,11 +339,14 @@ def enter_signal_now(
         return False
     fill_px = apply_slippage(planned_entry, signal["side"], True)
     qty = size_qty(float(portfolio["equity_usd"]), fill_px, stop)
+    qty, capped = apply_notional_cap(portfolio, qty, fill_px)
     if qty <= 0:
+        reason = "MAX_EXPOSURE_2X" if capped else "qty"
         portfolio.setdefault("events", []).append(
-            {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "qty"}
+            {"type": "signal_skipped", "symbol": signal["symbol"], "reason": reason}
         )
         signal["status"] = "skipped"
+        portfolio["last_skip_reason"] = reason
         return False
     fee = fee_usd(qty, fill_px)
     portfolio["cash_usd"] = float(portfolio["cash_usd"]) - fee
@@ -260,7 +398,13 @@ def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: date
             continue
         fill_px = apply_slippage(signal["planned_entry"], signal["side"], True)
         qty = size_qty(float(portfolio["equity_usd"]), fill_px, signal["stop"])
+        qty, capped = apply_notional_cap(portfolio, qty, fill_px)
         if qty <= 0:
+            if capped:
+                portfolio.setdefault("events", []).append(
+                    {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "MAX_EXPOSURE_2X"}
+                )
+                continue
             still.append(signal)
             continue
         fee = fee_usd(qty, fill_px)
@@ -333,6 +477,220 @@ def evaluate_open_positions(portfolio: dict, bars_by_symbol: Dict[str, dict], no
     return portfolio
 
 
+def mark_to_market(portfolio: dict, bars_by_symbol: Dict[str, dict]) -> float:
+    unrealized = 0.0
+    for pos in portfolio.get("open_positions") or []:
+        bar = bars_by_symbol.get(pos.get("symbol")) or {}
+        mark = _finite_px(bar.get("c") or bar.get("close") or pos.get("mark_px") or pos.get("entry"))
+        if mark is None:
+            continue
+        qty = float(pos.get("qty") or 0.0)
+        entry = float(pos.get("entry") or 0.0)
+        if pos.get("side") == "SHORT":
+            pnl = qty * (entry - mark)
+        else:
+            pnl = qty * (mark - entry)
+        pos["mark_px"] = mark
+        pos["unrealized_pnl_usd"] = pnl
+        unrealized += pnl
+    equity = float(portfolio.get("cash_usd") or 0.0) + unrealized
+    portfolio["equity_usd"] = equity
+    peak = float(portfolio.get("peak_equity_usd") or equity)
+    portfolio["peak_equity_usd"] = max(peak, equity)
+    return equity
+
+
+def update_daily_risk(portfolio: dict, now: datetime, equity: float, stop_pct: Optional[float] = None) -> dict:
+    stop = daily_stop_pct() if stop_pct is None else float(stop_pct)
+    day = utc_day(now)
+    risk = dict(portfolio.get("daily_risk") or {})
+    if risk.get("day_utc") != day or not risk.get("day_start_equity"):
+        risk = empty_daily_risk(now, equity, stop)
+    start = float(risk.get("day_start_equity") or equity or STARTING_EQUITY_USD)
+    pnl_usd = float(equity) - start
+    pnl_pct = (pnl_usd / start * 100.0) if start else 0.0
+    triggered = bool(risk.get("daily_stop_triggered")) or pnl_pct <= stop
+    risk.update(
+        {
+            "day_utc": day,
+            "day_start_equity": start,
+            "daily_pnl_usd": round(pnl_usd, 6),
+            "daily_pnl_pct": round(pnl_pct, 6),
+            "daily_stop_pct": stop,
+            "daily_stop_triggered": triggered,
+            "blocked_today_count": int(risk.get("blocked_today_count") or 0),
+        }
+    )
+    portfolio["daily_risk"] = risk
+    return risk
+
+
+def empty_hyrotrader_readiness(equity: float = STARTING_EQUITY_USD) -> dict:
+    start = float(equity or STARTING_EQUITY_USD)
+    return {
+        "status": "FIGYELEM",
+        "profile": "HyroTrader Two-Step",
+        "starting_equity_usd": start,
+        "equity_usd": start,
+        "cumulative_return_pct": 0.0,
+        "phase1_target_pct": HYRO_PHASE1_TARGET_PCT,
+        "phase2_target_pct": HYRO_PHASE2_TARGET_PCT,
+        "phase1_progress_pct": 0.0,
+        "phase2_progress_pct": 0.0,
+        "worst_daily_dd_pct": 0.0,
+        "daily_dd_limit_pct": HYRO_DAILY_DD_LIMIT_PCT,
+        "core_daily_dd_limit_pct": HYRO_CORE_DAILY_DD_LIMIT_PCT,
+        "worst_static_dd_pct": 0.0,
+        "static_dd_limit_pct": HYRO_STATIC_DD_LIMIT_PCT,
+        "trading_days": 0,
+        "min_trading_days": HYRO_MIN_TRADING_DAYS,
+        "open_notional_usd": 0.0,
+        "notional_cap_usd": start * DEFAULT_MAX_TOTAL_NOTIONAL_MULTIPLIER,
+        "notional_multiplier": 0.0,
+        "notes": ["Nincs még elég megfigyelt papírmetrika."],
+    }
+
+
+def _utc_day_from_stamp(value: Optional[str]) -> Optional[str]:
+    if not value:
+        return None
+    try:
+        return parse_iso(str(value)).strftime("%Y-%m-%d")
+    except Exception:
+        text = str(value)
+        return text[:10] if len(text) >= 10 else None
+
+
+def compute_hyrotrader_readiness(portfolio: dict) -> dict:
+    start = float(portfolio.get("starting_equity_usd") or STARTING_EQUITY_USD)
+    equity = float(portfolio.get("equity_usd") or start)
+    history = []
+    for row in portfolio.get("equity_history") or []:
+        px = row.get("equity_usd")
+        try:
+            value = float(px)
+        except (TypeError, ValueError):
+            continue
+        if math.isfinite(value) and value > 0:
+            history.append({"timestamp_utc": row.get("timestamp_utc"), "equity_usd": value})
+    if not history or abs(history[-1]["equity_usd"] - equity) > 1e-9:
+        history.append({"timestamp_utc": portfolio.get("updated_at_utc"), "equity_usd": equity})
+
+    start_by_day: Dict[str, float] = {}
+    worst_daily = 0.0
+    min_equity = start
+    for row in history:
+        value = float(row["equity_usd"])
+        min_equity = min(min_equity, value)
+        day = _utc_day_from_stamp(row.get("timestamp_utc")) or "unknown"
+        day_start = start_by_day.get(day)
+        if day_start is None:
+            start_by_day[day] = value
+            day_start = value
+        if day_start > 0:
+            dd = (value - day_start) / day_start * 100.0
+            worst_daily = min(worst_daily, dd)
+
+    static_dd = ((min_equity - start) / start * 100.0) if start else 0.0
+    ret = ((equity - start) / start * 100.0) if start else 0.0
+    days = set()
+    for pos in list(portfolio.get("open_positions") or []) + list(portfolio.get("closed_trades") or []):
+        day = _utc_day_from_stamp(pos.get("opened_at_utc") or pos.get("queued_at_utc"))
+        if day:
+            days.add(day)
+    notional = open_notional_usd(portfolio)
+    cap = notional_cap_usd(portfolio)
+    multiplier = (notional / start) if start else 0.0
+
+    notes: List[str] = []
+    status = "PASS"
+    if worst_daily <= -HYRO_DAILY_DD_LIMIT_PCT or static_dd <= -HYRO_STATIC_DD_LIMIT_PCT or multiplier > max_total_notional_multiplier() + 1e-9:
+        status = "BREACH"
+        if worst_daily <= -HYRO_DAILY_DD_LIMIT_PCT:
+            notes.append(f"Napi DD {worst_daily:.2f}% elérte a Two-Step {HYRO_DAILY_DD_LIMIT_PCT:.1f}% limitet.")
+        if static_dd <= -HYRO_STATIC_DD_LIMIT_PCT:
+            notes.append(f"Statikus DD {static_dd:.2f}% elérte a {HYRO_STATIC_DD_LIMIT_PCT:.1f}% max loss limitet.")
+        if multiplier > max_total_notional_multiplier() + 1e-9:
+            notes.append("A nyitott notional átlépte a 2,0× kitettségi plafont.")
+    else:
+        if worst_daily <= -HYRO_CORE_DAILY_DD_LIMIT_PCT:
+            status = "FIGYELEM"
+            notes.append(f"Napi DD {worst_daily:.2f}% a Core {HYRO_CORE_DAILY_DD_LIMIT_PCT:.1f}% szint közelében/alatt van.")
+        if len(days) < HYRO_MIN_TRADING_DAYS:
+            status = "FIGYELEM"
+            notes.append(f"Aktív kereskedési napok: {len(days)} / {HYRO_MIN_TRADING_DAYS}.")
+        if ret < HYRO_PHASE1_TARGET_PCT:
+            status = "FIGYELEM"
+            notes.append(f"Kumulált hozam {ret:.2f}% a Phase 1 +{HYRO_PHASE1_TARGET_PCT:.0f}% cél alatt.")
+        if multiplier >= 0.9 * max_total_notional_multiplier():
+            status = "FIGYELEM"
+            notes.append("A nyitott notional a 2,0× plafon 90%-a fölött van.")
+        daily_risk = portfolio.get("daily_risk") or {}
+        if daily_risk.get("daily_stop_triggered"):
+            status = "FIGYELEM"
+            notes.append("A belső -2% napi stop ma aktív.")
+    if status == "PASS" and not notes:
+        notes.append("A megfigyelt papírmetrikák a Two-Step limiteken belül vannak.")
+
+    return {
+        "status": status,
+        "profile": "HyroTrader Two-Step",
+        "starting_equity_usd": start,
+        "equity_usd": round(equity, 6),
+        "cumulative_return_pct": round(ret, 4),
+        "phase1_target_pct": HYRO_PHASE1_TARGET_PCT,
+        "phase2_target_pct": HYRO_PHASE2_TARGET_PCT,
+        "phase1_progress_pct": round(min(100.0, max(0.0, ret / HYRO_PHASE1_TARGET_PCT * 100.0)), 2),
+        "phase2_progress_pct": round(min(100.0, max(0.0, ret / HYRO_PHASE2_TARGET_PCT * 100.0)), 2),
+        "worst_daily_dd_pct": round(worst_daily, 4),
+        "daily_dd_limit_pct": HYRO_DAILY_DD_LIMIT_PCT,
+        "core_daily_dd_limit_pct": HYRO_CORE_DAILY_DD_LIMIT_PCT,
+        "worst_static_dd_pct": round(static_dd, 4),
+        "static_dd_limit_pct": HYRO_STATIC_DD_LIMIT_PCT,
+        "trading_days": len(days),
+        "min_trading_days": HYRO_MIN_TRADING_DAYS,
+        "open_notional_usd": round(notional, 4),
+        "notional_cap_usd": round(cap, 4),
+        "notional_multiplier": round(multiplier, 4),
+        "notes": notes[:8],
+    }
+
+
+def grade_allows_entry(spike: dict, grades: Optional[Iterable[str]] = None) -> bool:
+    grade = spike.get("grade")
+    if grade is None or str(grade).strip() == "":
+        return True
+    allowed = {str(item).upper() for item in (grades if grades is not None else allowed_grades())}
+    return str(grade).upper() in allowed
+
+
+def skip_record(spike: dict, reason: str, now: datetime) -> dict:
+    direction = str(spike.get("direction") or "")
+    side = "LONG" if direction in {"UP", "LONG"} else "SHORT"
+    entry = _finite_px(spike.get("entry") or spike.get("price") or spike.get("pullback_entry"))
+    stop = _finite_px(spike.get("stop_loss"))
+    tp1 = _finite_px(spike.get("tp1") or spike.get("target_2r"))
+    tp2 = _finite_px(spike.get("tp2") or spike.get("target_3r"))
+    return {
+        "timestamp_utc": iso(now),
+        "symbol": spike.get("symbol"),
+        "asset_class": spike.get("asset_class") or "crypto",
+        "direction": side,
+        "grade": spike.get("grade"),
+        "daily_trend": spike.get("daily_trend"),
+        "h4_trend": spike.get("h4_trend"),
+        "in_mid_range": spike.get("in_mid_range"),
+        "regime": spike.get("regime"),
+        "skip_reason": reason,
+        "entry": entry,
+        "stop": stop,
+        "tp1": tp1,
+        "tp2": tp2,
+        "bar_time_utc": spike.get("bar_time_utc"),
+        "status": "SKIPPED",
+    }
+
+
 def bars_from_rows(rows: List[dict], bars_by_sym: Optional[Dict[str, List[dict]]] = None) -> Dict[str, dict]:
     bars: Dict[str, dict] = {}
     for symbol, series in (bars_by_sym or {}).items():
@@ -358,15 +716,27 @@ def run_execute_cycle(
     bars_by_symbol: Dict[str, dict],
     now: Optional[datetime] = None,
     path: Optional[Path] = None,
+    skip_reasons: Optional[Dict[str, str]] = None,
+    allowed: Optional[Iterable[str]] = None,
+    stop_pct: Optional[float] = None,
 ) -> dict:
     """Update the independent $10k paper book. Never places a live order."""
     now = now or utc_now()
     portfolio = load_portfolio(path, now=now, allow_init=True)
+    skip_reasons = skip_reasons or {}
+    allowed_set = allowed_grades() if allowed is None else {str(item).upper() for item in allowed}
     # Score positions opened on earlier cycles only. New fills wait until the next bar.
     evaluate_open_positions(portfolio, bars_by_symbol, now)
-    try_fill_pending(portfolio, bars_by_symbol, now)
+    equity = mark_to_market(portfolio, bars_by_symbol)
+    risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
+    if not risk.get("daily_stop_triggered"):
+        try_fill_pending(portfolio, bars_by_symbol, now)
+        equity = mark_to_market(portfolio, bars_by_symbol)
+        risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
     open_symbols = {pos.get("symbol") for pos in portfolio.get("open_positions") or []}
     pending_symbols = {sig.get("symbol") for sig in portfolio.get("pending_signals") or []}
+    taken: List[dict] = []
+    skipped: List[dict] = []
     for spike in spikes:
         symbol = spike.get("symbol")
         if not symbol or symbol in open_symbols or symbol in pending_symbols:
@@ -375,7 +745,57 @@ def run_execute_cycle(
             continue
         if spike.get("stop_loss") is None or spike.get("target_2r") is None:
             continue
+        preset_skip = skip_reasons.get(str(symbol))
+        if preset_skip:
+            skipped.append(skip_record(spike, preset_skip, now))
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": preset_skip}
+            )
+            continue
+        if not grade_allows_entry(spike, allowed_set):
+            reason = str(spike.get("grade") or "WAIT").upper()
+            skipped.append(skip_record(spike, reason, now))
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": reason, "grade": spike.get("grade")}
+            )
+            continue
+        if risk.get("daily_stop_triggered"):
+            skipped.append(skip_record(spike, "DAILY_STOP", now))
+            risk["blocked_today_count"] = int(risk.get("blocked_today_count") or 0) + 1
+            portfolio["daily_risk"] = risk
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": "DAILY_STOP"}
+            )
+            continue
+        if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
+            skipped.append(skip_record(spike, "MAX_POSITIONS", now))
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": "MAX_POSITIONS"}
+            )
+            continue
         if enter_signal_now(portfolio, spike, now, bars_by_symbol.get(symbol)):
             open_symbols.add(symbol)
+            taken.append(
+                {
+                    "timestamp_utc": iso(now),
+                    "symbol": symbol,
+                    "direction": "LONG" if str(spike.get("direction") or "") in {"UP", "LONG"} else "SHORT",
+                    "grade": spike.get("grade"),
+                    "status": "TAKEN",
+                }
+            )
+        else:
+            reason = str(portfolio.pop("last_skip_reason", None) or "MAX_POSITIONS")
+            skipped.append(skip_record(spike, reason, now))
+    equity = mark_to_market(portfolio, bars_by_symbol)
+    update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
+    portfolio["hyrotrader_profile"] = hyrotrader_profile()
+    portfolio["hyrotrader_readiness"] = compute_hyrotrader_readiness(portfolio)
+    portfolio["last_cycle"] = {"taken": taken, "skipped": skipped, "at_utc": iso(now)}
+    portfolio.setdefault("equity_history", []).append(
+        {"timestamp_utc": iso(now), "equity_usd": float(portfolio["equity_usd"]), "event": "mark"}
+    )
+    if len(portfolio["equity_history"]) > 2000:
+        portfolio["equity_history"] = portfolio["equity_history"][-2000:]
     save_portfolio(portfolio, path)
     return portfolio

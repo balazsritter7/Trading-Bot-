@@ -106,6 +106,18 @@ export type ScannerMover = {
   barReturnPct: number;
 };
 
+export type SetupGrade = "PASS" | "WAIT" | "FAIL";
+export type TrendLabel = "UP" | "DOWN" | "RANGE" | "UNKNOWN";
+
+export type RegimeGrade = {
+  grade: SetupGrade | null;
+  dailyTrend: TrendLabel | null;
+  h4Trend: TrendLabel | null;
+  inMidRange: boolean | null;
+  gradeReasons: string[];
+  regime: string | null;
+};
+
 export type ScannerSpike = {
   symbol: string;
   assetClass: string;
@@ -118,6 +130,12 @@ export type ScannerSpike = {
   target: number | null;
   barTimeUtc: string | null;
   alertedAtUtc: string | null;
+  grade: SetupGrade | null;
+  dailyTrend: TrendLabel | null;
+  h4Trend: TrendLabel | null;
+  inMidRange: boolean | null;
+  gradeReasons: string[];
+  regime: string | null;
 };
 
 export type ScannerAlert = {
@@ -296,6 +314,9 @@ export type DeskPayload = {
     paperFills: ScannerPaperFill[];
     paperClosedTrades: ScannerPaperClosedTrade[];
     paperEquityCurve: EquityPoint[];
+    dailyRisk: DailyRiskStatus;
+    tradeJournal: TradeJournalFeed;
+    hyrotraderReadiness: HyrotraderReadiness;
   };
   totals: {
     openPositions: number;
@@ -361,6 +382,12 @@ export type TradeSetup = {
   unrealizedR: number | null;
   realizedR: number | null;
   catalyst: TradeSetupCatalyst | null;
+  grade: SetupGrade | null;
+  dailyTrend: TrendLabel | null;
+  h4Trend: TrendLabel | null;
+  inMidRange: boolean | null;
+  gradeReasons: string[];
+  regime: string | null;
 };
 
 export type TradeSetupSummary = {
@@ -407,4 +434,98 @@ export type BreakingNewsFeed = {
   live: boolean;
   stale: boolean;
   items: BreakingNewsItem[];
+};
+
+export type HyrotraderStatus = "PASS" | "FIGYELEM" | "BREACH";
+
+export type HyrotraderReadiness = {
+  available: boolean;
+  status: HyrotraderStatus | null;
+  profile: string;
+  startingEquityUsd: number | null;
+  equityUsd: number | null;
+  cumulativeReturnPct: number | null;
+  phase1TargetPct: number;
+  phase2TargetPct: number;
+  phase1ProgressPct: number | null;
+  phase2ProgressPct: number | null;
+  worstDailyDdPct: number | null;
+  dailyDdLimitPct: number;
+  coreDailyDdLimitPct: number;
+  worstStaticDdPct: number | null;
+  staticDdLimitPct: number;
+  tradingDays: number | null;
+  minTradingDays: number;
+  openNotionalUsd: number | null;
+  notionalCapUsd: number | null;
+  notionalMultiplier: number | null;
+  notes: string[];
+};
+
+export type DailyRiskStatus = {
+  available: boolean;
+  dayUtc: string | null;
+  dayStartEquity: number | null;
+  dailyPnlUsd: number | null;
+  dailyPnlPct: number | null;
+  dailyStopPct: number;
+  dailyStopTriggered: boolean;
+  blockedTodayCount: number;
+};
+
+export type TradeJournalBucket = {
+  count: number;
+  resolved: number;
+  wins: number;
+  winRatePct: number | null;
+  avgR: number | null;
+  totalR: number;
+};
+
+export type TradeJournalEntry = {
+  id: string;
+  timestampUtc: string | null;
+  symbol: string;
+  assetClass: string;
+  direction: string;
+  grade: SetupGrade | null;
+  dailyTrend: TrendLabel | null;
+  h4Trend: TrendLabel | null;
+  inMidRange: boolean | null;
+  skipReason: string | null;
+  status: "TAKEN" | "SKIPPED";
+  outcome: string | null;
+  rMultiple: number | null;
+  hypotheticalR: number | null;
+  entry: number | null;
+  stop: number | null;
+  tp1: number | null;
+  tp2: number | null;
+  barTimeUtc: string | null;
+};
+
+export type TradeJournalFeed = {
+  updatedAtUtc: string | null;
+  live: boolean;
+  paperTradingOnly: boolean;
+  source: string;
+  entries: TradeJournalEntry[];
+  stats: {
+    takenCount: number;
+    skippedCount: number;
+    resolvedCount: number;
+    filterSavedR: number;
+    missedOpportunityR: number;
+    byStatus: Record<string, TradeJournalBucket>;
+    byGrade: Record<string, TradeJournalBucket>;
+    bySkipReason: Record<string, TradeJournalBucket>;
+    byRegime: Record<string, TradeJournalBucket>;
+  };
+  learning: {
+    helpsHu: string;
+    hurtsHu: string;
+    nextHu: string;
+    sampleNoteHu: string;
+    resolvedCount: number;
+  };
 };

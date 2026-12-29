@@ -11,6 +11,7 @@ import { LatestNewsStrip, NewsFeed } from "@/components/NewsFeed";
 import { PositionDetail } from "@/components/PositionDetail";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import { TradeSetupsPanel } from "@/components/TradeSetupsPanel";
+import { DailyRiskBanner, HyrotraderReadinessCard, TradeJournalPanel } from "@/components/TradeJournalPanel";
 import {
   formatBudapest,
   formatBudapestClock,
@@ -256,15 +257,32 @@ export function DeskApp() {
                 {strategyPane === "scanner" ? <ScannerPaperView data={data} onOpenChart={setSelectedChart} /> : null}
               </>
             ) : null}
-            {tab === "setups" ? <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} /> : null}
+            {tab === "setups" ? (
+              <>
+                <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
+                <HyrotraderReadinessCard readiness={data.scanner.hyrotraderReadiness} />
+                <TradeJournalPanel
+                  journal={data.scanner.tradeJournal}
+                  dailyRisk={data.scanner.dailyRisk}
+                  onOpenSymbol={(symbol, barTimeUtc) => setSelectedChart({ kind: "scanner-spike", symbol, barTimeUtc })}
+                />
+              </>
+            ) : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
               <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
             ) : null}
             {tab === "scanner" ? (
               <>
+                <DailyRiskBanner risk={data.scanner.dailyRisk} />
+                <HyrotraderReadinessCard readiness={data.scanner.hyrotraderReadiness} />
                 <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
                 <ScannerView data={data} onOpenChart={setSelectedChart} />
+                <TradeJournalPanel
+                  journal={data.scanner.tradeJournal}
+                  dailyRisk={data.scanner.dailyRisk}
+                  onOpenSymbol={(symbol, barTimeUtc) => setSelectedChart({ kind: "scanner-spike", symbol, barTimeUtc })}
+                />
               </>
             ) : null}
           </>
@@ -974,7 +992,8 @@ function ScannerPaperView({ data, onOpenChart }: { data: DeskPayload; onOpenChar
   return (
     <section className="panel">
       <h2>Szkenner papírkönyv</h2>
-      <p className="hint">Független 10 000 USD papírszámla. Élő megbízást nem küld. Az új jelzés a detektáláskori végrehajtható záróáron azonnal belép.</p>
+      <p className="hint">Független 10 000 USD papírszámla. Élő megbízást nem küld. Az új jelzés a detektáláskori végrehajtható záróáron azonnal belép, a napi -2% stop mellett.</p>
+      <DailyRiskBanner risk={data.scanner.dailyRisk} />
       <div className="watchlist">
         <div className="watch-row">
           <div>

@@ -2222,3 +2222,98 @@ td .chart-hint-label {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.grade-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 8px 0 4px;
+}
+
+.grade-badge,
+.trend-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.grade-badge.pass {
+  color: #bbf7d0;
+  background: var(--green-dim);
+}
+
+.grade-badge.wait {
+  color: #fde68a;
+  background: var(--amber-dim);
+}
+
+.grade-badge.fail {
+  color: #fecdd3;
+  background: var(--red-dim);
+}
+
+.grade-badge.none,
+.trend-pill {
+  color: var(--silver);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.trend-pill.chop {
+  color: #fdba74;
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.grade-reasons {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.daily-risk-banner {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.daily-risk-banner.stopped {
+  border-color: rgba(239, 68, 68, 0.4);
+  background: var(--red-dim);
+}
+
+.learning-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.learning-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.learning-card p {
+  margin: 6px 0 0;
+  color: var(--silver);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media (max-width: 767px) {
+  .learning-cards,
+  .daily-risk-banner {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}

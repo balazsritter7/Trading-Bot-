@@ -42,8 +42,35 @@ test("normalizeTradeSetups maps engine JSON into desk cards", () => {
   assert.equal(feed.live, true);
   assert.equal(feed.setups[0]?.symbol, "USO");
   assert.equal(feed.setups[0]?.catalyst?.url, "https://x.com/i/status/1");
+  assert.equal(feed.setups[0]?.grade, null);
   assert.equal(statusLabelHu("WAITING_ENTRY"), "BELÉPŐRE VÁR");
   assert.equal(badgeLabelHu("oil"), "Olaj");
+});
+
+test("normalizeTradeSetups keeps PASS WAIT FAIL regime fields", () => {
+  const feed = normalizeTradeSetups(
+    {
+      setups: [
+        {
+          id: "BTC-1",
+          symbol: "BTC",
+          asset_class: "crypto",
+          direction: "LONG",
+          status: "ACTIVE",
+          grade: "PASS",
+          daily_trend: "UP",
+          h4_trend: "UP",
+          in_mid_range: false,
+          grade_reasons: ["Daily: UP", "4H: UP"],
+        },
+      ],
+    },
+    true,
+  );
+  assert.equal(feed.setups[0]?.grade, "PASS");
+  assert.equal(feed.setups[0]?.dailyTrend, "UP");
+  assert.equal(feed.setups[0]?.h4Trend, "UP");
+  assert.equal(feed.setups[0]?.inMidRange, false);
 });
 
 test("filterTradeSetups splits catalyst, commodity, crypto, stock, and active rows", () => {

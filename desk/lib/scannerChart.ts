@@ -59,6 +59,12 @@ export function findScannerSpike(data: DeskPayload, symbol: string, barTimeUtc: 
     target: alert.target,
     barTimeUtc: alert.barTimeUtc,
     alertedAtUtc: alert.alertedAtUtc,
+    grade: null,
+    dailyTrend: null,
+    h4Trend: null,
+    inMidRange: null,
+    gradeReasons: [],
+    regime: null,
   };
 }
 
