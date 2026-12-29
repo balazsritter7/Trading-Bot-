@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-29T02:46:07Z",
+  "updated_at": "2026-12-29T03:01:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11813",
+      "timestamp_utc": "2026-12-29T02:47:44Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9E…",
+      "summary_hu": "VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA 0x25C05005f940FF1EB07a8F3aE8800D9360765f8F 0xb38403E0447516BeB24b248233f78A5b4573bBc7 0x34D53233dA39Ff2455a544ABFEf0E66ec23ACb3f 0x464BB5a50F5628D6dDFa8794B72…",
+      "raw_text": "VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA 0x25C05005f940FF1EB07a8F3aE8800D9360765f8F 0xb38403E0447516BeB24b248233f78A5b4573bBc7 0x34D53233dA39Ff2455a544ABFEf0E66ec23ACb3f 0x464BB5a50F5628D6dDFa8794B72C31D3BBEc781A 0xb8A873f8AAB700614E504335D17e544de9bE9eD1",
+      "tickers": [
+        "VVV",
+        "COIN"
+      ],
+      "url": "https://t.me/lookonchainchannel/11813",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2137732942818594857",
       "timestamp_utc": "2026-12-29T02:10:25Z",
@@ -402,21 +418,6 @@
         "PAXG"
       ],
       "url": "https://thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798472950358BMAdbautrc",
-      "timestamp_utc": "2026-12-28T15:49:10Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
-      "summary_hu": "BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
-      "raw_text": "BLEEPINGCOMPUTER: Mistral AI discloses breach, asks users to rotate credentials",
-      "tickers": [
-        "AI"
-      ],
-      "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
