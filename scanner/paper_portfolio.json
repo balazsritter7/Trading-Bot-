@@ -421,6 +421,22 @@
       "symbol": "ZEC",
       "target": 866.732,
       "type": "signal"
+    },
+    {
+      "account_id": "paper:stock:PPLT",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-31T15:00:24Z",
+      "planned_entry": 12.7069,
+      "planned_r": 1.9988276670574365,
+      "queued_at_utc": "2026-12-29T15:00:24Z",
+      "side": "SHORT",
+      "signal_px": 12.650099754333496,
+      "status": "pending",
+      "stop": 12.8775,
+      "symbol": "PPLT",
+      "target": 12.3659,
+      "type": "signal"
     }
   ],
   "mode": "paper",
@@ -667,9 +683,24 @@
       "stop": 819.784,
       "symbol": "ZEC",
       "target": 866.732
+    },
+    {
+      "account_id": "paper:stock:PPLT",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-31T15:00:24Z",
+      "planned_entry": 12.7069,
+      "planned_r": 1.9988276670574365,
+      "queued_at_utc": "2026-12-29T15:00:24Z",
+      "side": "SHORT",
+      "signal_px": 12.650099754333496,
+      "status": "pending",
+      "stop": 12.8775,
+      "symbol": "PPLT",
+      "target": 12.3659
     }
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-29T14:45:32Z"
+  "updated_at_utc": "2026-12-29T15:00:24Z"
 }

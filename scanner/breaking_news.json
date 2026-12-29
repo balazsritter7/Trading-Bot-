@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T14:46:03Z",
+  "updated_at": "2026-12-29T15:01:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798556417651EGFAOE",
+      "timestamp_utc": "2026-12-29T15:00:17Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
+      "summary_hu": "EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
+      "raw_text": "EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
+      "tickers": [
+        "EOLS"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-117870064469828702",
       "timestamp_utc": "2026-12-29T14:27:31Z",
@@ -402,22 +417,6 @@
       "raw_text": "SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
       "tickers": [],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798503657095CApsta4lEu",
-      "timestamp_utc": "2026-12-29T00:20:57Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "summary_hu": "COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "raw_text": "COINTELEGRAPH: Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "tickers": [
-        "ETH",
-        "AAVE"
-      ],
-      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
