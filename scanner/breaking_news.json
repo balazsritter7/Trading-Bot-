@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T19:46:04Z",
+  "updated_at": "2026-12-29T20:00:53Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7250",
+      "timestamp_utc": "2026-12-29T19:56:32Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS",
+      "summary_hu": "INTEL: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS The CFTC plans to appeal the decision, which came from the federal court for the Southern District of New York. CFTC Chairman Selig has posted a statement on the ruling. Twitter | News",
+      "raw_text": "INTEL: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS The CFTC plans to appeal the decision, which came from the federal court for the Southern District of New York. CFTC Chairman Selig has posted a statement on the ruling. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138001242659921979",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798572739869UFBSIUROWFLDWDSR",
       "timestamp_utc": "2026-12-29T19:32:19Z",
@@ -401,21 +414,6 @@
       ],
       "url": "https://whale-alert.io/transaction/bitcoin/5a1f7404c7dbd44ecabd270ccfdc24221d98802cf8a0ee0306c34bfed1336796",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137847480444207130",
-      "timestamp_utc": "2026-12-29T09:45:33Z",
-      "source_handle": "@GoPlusSecurity",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: ️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto",
-      "summary_hu": "🕵️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto Security researchers have recently identified multiple attacks that use genuine Google Docs to deliver malicious instructions, targeting people working in Web3, crypto, and tech. Posing as potential business partners, recruiters, or interviewers—or asking victims to sign an NDA—the attackers trick users i…",
-      "raw_text": "🕵️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto Security researchers have recently identified multiple attacks that use genuine Google Docs to deliver malicious instructions, targeting people working in Web3, crypto, and tech. Posing as potential business partners, recruiters, or interviewers—or asking victims to sign an NDA—the attackers trick users into running commands in Terminal or installing a supposed “Google Workspace update.” This can give attackers control of the device and ultimately lead to account takeovers or crypto losses. How the attack works 1. Build trust. Attackers pose as clients, recruiters, investment firms, or journalists. They may spend days communicating normally, use a compromised account belonging to someone the victim knows, or impersonate a real company. 2. Send the document. Under the pretext of sharing contract details, partnership materials, or an NDA, they send a genuine http://docs.google.com link. 3. Fake a problem. The document displays messages such as “Couldn’t load this document,” “Update Workspace,” or “ERR_MODULE_OUTDATED.” It may even claim to be “Signed by Google LLC · Verif…",
-      "tickers": [
-        "GPS"
-      ],
-      "url": "https://x.com/GoPlusSecurity/status/2137847480444207130",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
