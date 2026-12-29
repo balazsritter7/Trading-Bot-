@@ -99,6 +99,7 @@ type ScannerJson = {
       direction?: string;
       price?: number | null;
       bar_return_pct?: number | null;
+      entry?: number | null;
       pullback_entry?: number | null;
       stop_loss?: number | null;
       target_2r?: number | null;
@@ -120,6 +121,7 @@ type ScannerJson = {
       bar_time_utc?: string;
       bar_return_pct?: number | null;
       vol_ratio?: number | null;
+      entry?: number | null;
       pullback_entry?: number | null;
       stop_loss?: number | null;
       target_2r?: number | null;
@@ -707,7 +709,7 @@ async function buildPayload(): Promise<DeskPayload> {
     direction: alert.direction ?? null,
     price: alert.price ?? null,
     barReturnPct: alert.bar_return_pct ?? null,
-    entry: alert.pullback_entry ?? null,
+    entry: alert.entry ?? alert.pullback_entry ?? alert.price ?? null,
     stop: alert.stop_loss ?? null,
     target: alert.target_2r ?? null,
     assetClass: alert.asset_class ?? null,
@@ -721,7 +723,7 @@ async function buildPayload(): Promise<DeskPayload> {
       volRatio: spike.vol_ratio ?? null,
       barReturnPct: spike.bar_return_pct ?? null,
       price: spike.price ?? null,
-      entry: spike.pullback_entry ?? null,
+      entry: spike.entry ?? spike.pullback_entry ?? spike.price ?? null,
       stop: spike.stop_loss ?? null,
       target: spike.target_2r ?? null,
       barTimeUtc: spike.bar_time_utc ?? null,

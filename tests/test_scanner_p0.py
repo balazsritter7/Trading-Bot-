@@ -1,4 +1,4 @@
-"""Scanner delivery, flash-crash lookback, and paper pullback tests."""
+"""Scanner delivery, flash-crash lookback, and paper immediate-entry tests."""
 from __future__ import annotations
 
 import json
@@ -216,7 +216,7 @@ class PaperTraderTests(unittest.TestCase):
                 pt.load_portfolio(path)
             self.assertEqual(path.read_text(encoding="utf-8"), "{not-json")
 
-    def test_pullback_does_not_fill_at_signal_mid(self):
+    def test_immediate_entry_fills_at_signal_close_with_slippage(self):
         now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
         portfolio = pt.new_portfolio(now)
         spike = {
@@ -224,12 +224,37 @@ class PaperTraderTests(unittest.TestCase):
             "asset_class": "crypto",
             "direction": "UP",
             "price": 100.0,
-            "pullback_entry": 99.0,
-            "stop_loss": 96.0,
-            "target_2r": 105.0,
+            "entry": 100.0,
+            "stop_loss": 97.0,
+            "target_2r": 106.0,
             "bar_status": "closed",
         }
-        pt.queue_signal(portfolio, spike, now)
+        self.assertTrue(pt.enter_signal_now(portfolio, spike, now))
+        self.assertEqual(portfolio["pending_signals"], [])
+        self.assertEqual(len(portfolio["open_positions"]), 1)
+        pos = portfolio["open_positions"][0]
+        self.assertAlmostEqual(pos["planned_entry"], 100.0)
+        self.assertAlmostEqual(pos["entry"], 100.0 * (1 + pt.SLIPPAGE_RATE))
+        self.assertAlmostEqual(pos["planned_r"], 2.0)
+        self.assertIsNotNone(pos["actual_r"])
+
+    def test_legacy_pending_pullback_still_fills_and_expires(self):
+        now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
+        portfolio = pt.new_portfolio(now)
+        pt.queue_signal(
+            portfolio,
+            {
+                "symbol": "AAA",
+                "asset_class": "crypto",
+                "direction": "UP",
+                "price": 100.0,
+                "pullback_entry": 99.0,
+                "stop_loss": 96.0,
+                "target_2r": 105.0,
+                "bar_status": "closed",
+            },
+            now,
+        )
         later = datetime(2026, 12, 27, 12, 15, tzinfo=timezone.utc)
         pt.try_fill_pending(portfolio, {"AAA": {"h": 100.2, "l": 99.8, "c": 100.0, "t": "2026-12-27T12:15:00Z"}}, later)
         self.assertEqual(portfolio["open_positions"], [])
@@ -238,13 +263,10 @@ class PaperTraderTests(unittest.TestCase):
         pos = portfolio["open_positions"][0]
         self.assertLess(pos["entry"], 100.0)
         self.assertAlmostEqual(pos["planned_r"], 2.0)
-        self.assertIsNotNone(pos["actual_r"])
 
-    def test_short_unfilled_limit_and_expiry(self):
-        now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
-        portfolio = pt.new_portfolio(now)
+        short_book = pt.new_portfolio(now)
         pt.queue_signal(
-            portfolio,
+            short_book,
             {
                 "symbol": "BBB",
                 "asset_class": "crypto",
@@ -256,11 +278,24 @@ class PaperTraderTests(unittest.TestCase):
             },
             now,
         )
-        pt.try_fill_pending(portfolio, {"BBB": {"h": 100.4, "l": 99.5, "c": 100.1}}, now)
-        self.assertEqual(portfolio["open_positions"], [])
+        pt.try_fill_pending(short_book, {"BBB": {"h": 100.4, "l": 99.5, "c": 100.1}}, now)
+        self.assertEqual(short_book["open_positions"], [])
         expired = datetime(2026, 12, 29, 12, 0, tzinfo=timezone.utc)
-        pt.try_fill_pending(portfolio, {"BBB": {"h": 102.0, "l": 100.0, "c": 101.0}}, expired)
-        self.assertEqual(portfolio["pending_signals"], [])
+        pt.try_fill_pending(short_book, {"BBB": {"h": 102.0, "l": 100.0, "c": 101.0}}, expired)
+        self.assertEqual(short_book["pending_signals"], [])
+
+    def test_scanner_levels_use_immediate_close_entry(self):
+        row = vs.add_levels({"price": 100.0, "atr": 2.0, "bar_return_pct": 1.8})
+        self.assertEqual(row["direction"], "UP")
+        self.assertEqual(row["entry"], 100.0)
+        self.assertEqual(row["pullback_entry"], 100.0)
+        self.assertEqual(row["stop_loss"], 97.0)
+        self.assertEqual(row["target_2r"], 106.0)
+        short = vs.add_levels({"price": 100.0, "atr": 2.0, "bar_return_pct": -1.8})
+        self.assertEqual(short["direction"], "DOWN")
+        self.assertEqual(short["entry"], 100.0)
+        self.assertEqual(short["stop_loss"], 103.0)
+        self.assertEqual(short["target_2r"], 94.0)
 
     def test_same_bar_stop_and_target_is_uncertain(self):
         now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)

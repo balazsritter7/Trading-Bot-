@@ -61,7 +61,8 @@ test("scanner spike chart plots Belépő, Stop and Célár 2R for crypto and sto
   assert.equal(crypto.tp1Px, 0.0601814);
   assert.equal(crypto.stopLabel, "Stop");
   assert.equal(crypto.tp1Label, "Célár 2R");
-  assert.equal(crypto.entryPending, true);
+  assert.equal(crypto.entryPending, false);
+  assert.match(crypto.fillNote ?? "", /végrehajtható záróáron/);
   const stock = buildScannerSpikeChartModel(data, "ASML", "2026-12-28T14:30:00Z");
   assert.equal(stock.assetClass, "stock");
   assert.equal(stock.entryPx, 1368.04);

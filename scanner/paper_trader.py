@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Strategy #3 paper book for the volume-spike scanner.
 
-PAPER ONLY. Pullback entries wait for a later executable price. Corrupt
-journals halt writes and keep the original file. Observation, signal, and
-simulated fill are separate events.
+PAPER ONLY. New spikes enter immediately at the signal bar close / executable
+price at detection time, with the existing slippage and fee model. Legacy
+pending pullback signals already in the journal still wait for their planned
+limit. Corrupt journals halt writes and keep the original file. Observation,
+signal, and simulated fill stay separate events. Newly opened positions are
+not scored against the same signal bar (no lookahead).
 """
 from __future__ import annotations
 
@@ -11,7 +14,7 @@ import json
 import math
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional
 
 BASE_DIR = Path(__file__).resolve().parent
 PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
@@ -126,27 +129,104 @@ def size_qty(equity: float, entry: float, stop: float) -> float:
     return max(0.0, min(qty, max_qty))
 
 
-def queue_signal(portfolio: dict, spike: dict, now: datetime) -> dict:
+def _finite_px(value) -> Optional[float]:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if math.isfinite(number) and number > 0 else None
+
+
+def executable_signal_px(spike: dict, bar: Optional[dict] = None) -> Optional[float]:
+    """Causal executable price: signal close first, then the detection bar close."""
+    for key in ("entry", "price"):
+        px = _finite_px(spike.get(key))
+        if px is not None:
+            return px
+    if bar:
+        return _finite_px(bar.get("c") or bar.get("close"))
+    return None
+
+
+def _signal_record(spike: dict, now: datetime, planned_entry: float, stop: float, target: float) -> dict:
     direction = str(spike.get("direction") or "")
     side = "LONG" if direction in {"UP", "LONG"} else "SHORT"
-    signal = {
+    signal_px = _finite_px(spike.get("price")) or planned_entry
+    return {
         "account_id": account_id("paper", spike.get("asset_class") or "crypto", spike["symbol"]),
         "symbol": spike["symbol"],
         "asset_class": spike.get("asset_class") or "crypto",
         "side": side,
-        "signal_px": float(spike["price"]),
-        "planned_entry": float(spike["pullback_entry"]),
-        "stop": float(spike["stop_loss"]),
-        "target": float(spike["target_2r"]),
-        "planned_r": planned_r(float(spike["pullback_entry"]), float(spike["stop_loss"]), float(spike["target_2r"])),
+        "signal_px": float(signal_px),
+        "planned_entry": float(planned_entry),
+        "stop": float(stop),
+        "target": float(target),
+        "planned_r": planned_r(float(planned_entry), float(stop), float(target)),
         "queued_at_utc": iso(now),
         "expires_at_utc": iso(now + timedelta(hours=TIME_STOP_HOURS)),
         "status": "pending",
         "bar_status": spike.get("bar_status"),
     }
+
+
+def queue_signal(portfolio: dict, spike: dict, now: datetime) -> dict:
+    """Queue a legacy pullback limit. New execute-cycle signals fill immediately instead."""
+    planned = _finite_px(spike.get("pullback_entry")) or executable_signal_px(spike)
+    stop = _finite_px(spike.get("stop_loss"))
+    target = _finite_px(spike.get("target_2r"))
+    if planned is None or stop is None or target is None:
+        return portfolio
+    signal = _signal_record(spike, now, planned, stop, target)
     portfolio.setdefault("events", []).append({"type": "signal", **signal})
     portfolio.setdefault("pending_signals", []).append(signal)
     return portfolio
+
+
+def enter_signal_now(
+    portfolio: dict,
+    spike: dict,
+    now: datetime,
+    bar: Optional[dict] = None,
+) -> bool:
+    """Fill a new spike immediately at the detection-time executable price."""
+    planned_entry = executable_signal_px(spike, bar)
+    stop = _finite_px(spike.get("stop_loss"))
+    target = _finite_px(spike.get("target_2r"))
+    if planned_entry is None or stop is None or target is None:
+        return False
+    signal = _signal_record(spike, now, planned_entry, stop, target)
+    portfolio.setdefault("events", []).append({"type": "signal", **signal})
+    if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
+        portfolio.setdefault("events", []).append(
+            {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "max_positions"}
+        )
+        signal["status"] = "skipped"
+        return False
+    fill_px = apply_slippage(planned_entry, signal["side"], True)
+    qty = size_qty(float(portfolio["equity_usd"]), fill_px, stop)
+    if qty <= 0:
+        portfolio.setdefault("events", []).append(
+            {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "qty"}
+        )
+        signal["status"] = "skipped"
+        return False
+    fee = fee_usd(qty, fill_px)
+    portfolio["cash_usd"] = float(portfolio["cash_usd"]) - fee
+    pos = {
+        **signal,
+        "qty": qty,
+        "entry": fill_px,
+        "actual_r": planned_r(fill_px, stop, target),
+        "opened_at_utc": iso(now),
+        "status": "open",
+        "entry_rule": "immediate_close",
+    }
+    portfolio.setdefault("open_positions", []).append(pos)
+    portfolio.setdefault("events", []).append(
+        {"type": "simulated_fill", "symbol": signal["symbol"], "fill_px": fill_px, "entry_rule": "immediate_close"}
+    )
+    signal["status"] = "filled"
+    return True
 
 
 def _executable_hit(side: str, planned: float, bar: dict) -> bool:
@@ -282,6 +362,7 @@ def run_execute_cycle(
     """Update the independent $10k paper book. Never places a live order."""
     now = now or utc_now()
     portfolio = load_portfolio(path, now=now, allow_init=True)
+    # Score positions opened on earlier cycles only. New fills wait until the next bar.
     evaluate_open_positions(portfolio, bars_by_symbol, now)
     try_fill_pending(portfolio, bars_by_symbol, now)
     open_symbols = {pos.get("symbol") for pos in portfolio.get("open_positions") or []}
@@ -290,9 +371,11 @@ def run_execute_cycle(
         symbol = spike.get("symbol")
         if not symbol or symbol in open_symbols or symbol in pending_symbols:
             continue
-        if spike.get("pullback_entry") is None or spike.get("stop_loss") is None or spike.get("target_2r") is None:
+        if executable_signal_px(spike, bars_by_symbol.get(symbol)) is None:
             continue
-        queue_signal(portfolio, spike, now)
-        pending_symbols.add(symbol)
+        if spike.get("stop_loss") is None or spike.get("target_2r") is None:
+            continue
+        if enter_signal_now(portfolio, spike, now, bars_by_symbol.get(symbol)):
+            open_symbols.add(symbol)
     save_portfolio(portfolio, path)
     return portfolio

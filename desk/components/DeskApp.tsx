@@ -974,7 +974,7 @@ function ScannerPaperView({ data, onOpenChart }: { data: DeskPayload; onOpenChar
   return (
     <section className="panel">
       <h2>Szkenner papírkönyv</h2>
-      <p className="hint">Független 10 000 USD papírszámla. Élő megbízást nem küld. A belépő csak későbbi végrehajtható áron töltődik.</p>
+      <p className="hint">Független 10 000 USD papírszámla. Élő megbízást nem küld. Az új jelzés a detektáláskori végrehajtható záróáron azonnal belép.</p>
       <div className="watchlist">
         <div className="watch-row">
           <div>

@@ -31,7 +31,6 @@ HTTP_TIMEOUT_S = 8.0
 NEWS_LOOKBACK_HOURS = 12.0
 SETUP_TTL_HOURS = 48.0
 MAX_SETUPS = 30
-PULLBACK_ATR = 0.5
 STOP_ATR = 1.5
 TP1_ATR = 3.0  # 1:2 RR because 1R = 1.5 ATR
 TP2_ATR = 4.5  # 1:3 RR
@@ -200,7 +199,7 @@ def infer_atr(row: dict) -> Optional[float]:
     atr_pct = finite(row.get("atr_pct"))
     if price and price > 0 and atr_pct and atr_pct > 0:
         return price * atr_pct / 100.0
-    entry = finite(row.get("pullback_entry") or row.get("entry"))
+    entry = finite(row.get("entry") or row.get("pullback_entry") or row.get("price"))
     stop = finite(row.get("stop_loss"))
     if entry and stop and abs(stop - entry) > 0:
         return abs(stop - entry) / STOP_ATR
@@ -220,30 +219,28 @@ def direction_from_row(row: dict) -> str:
 
 
 def compute_levels(close: float, atr: float, direction: str) -> dict:
+    """Immediate entry at the signal close. Stop/TP distances stay 1.5 / 3.0 / 4.5 ATR."""
+    entry = close
     if direction == "LONG":
-        entry = close - PULLBACK_ATR * atr
         stop = entry - STOP_ATR * atr
         tp1 = entry + TP1_ATR * atr
         tp2 = entry + TP2_ATR * atr
+        note = (
+            f"A papírsetup a jelzés záróárán ({round_px(entry)}) azonnal aktív. "
+            f"Érvénytelen, ha az ár a stop ({round_px(stop)}) alá esik."
+        )
     else:
-        entry = close + PULLBACK_ATR * atr
         stop = entry + STOP_ATR * atr
         tp1 = entry - TP1_ATR * atr
         tp2 = entry - TP2_ATR * atr
+        note = (
+            f"A papírsetup a jelzés záróárán ({round_px(entry)}) azonnal aktív. "
+            f"Érvénytelen, ha az ár a stop ({round_px(stop)}) fölé megy."
+        )
     risk = abs(entry - stop)
     risk_pct = (risk / entry * 100.0) if entry else 0.0
     tp1_pct = (abs(tp1 - entry) / entry * 100.0) if entry else 0.0
     tp2_pct = (abs(tp2 - entry) / entry * 100.0) if entry else 0.0
-    if direction == "LONG":
-        note = (
-            f"A papírsetup érvénytelen, ha az ár a stop ({round_px(stop)}) alá esik, "
-            f"vagy 48 órán belül nem éri el a belépőt ({round_px(entry)})."
-        )
-    else:
-        note = (
-            f"A papírsetup érvénytelen, ha az ár a stop ({round_px(stop)}) fölé megy, "
-            f"vagy 48 órán belül nem éri el a belépőt ({round_px(entry)})."
-        )
     return {
         "entry": round_px(entry),
         "stop_loss": round_px(max(stop, 0.0)),
@@ -471,6 +468,22 @@ def entry_touched(setup: dict, price: float) -> bool:
     return price >= entry
 
 
+def active_invalidation_note(setup: dict) -> str:
+    stop = finite(setup.get("stop_loss"))
+    entry = finite(setup.get("fill_price") or setup.get("entry"))
+    entry_txt = round_px(entry) if entry is not None else "—"
+    stop_txt = round_px(stop) if stop is not None else "—"
+    if setup.get("direction") == "SHORT":
+        return (
+            f"A papírsetup a belépőn ({entry_txt}) aktív. "
+            f"Érvénytelen, ha az ár a stop ({stop_txt}) fölé megy."
+        )
+    return (
+        f"A papírsetup a belépőn ({entry_txt}) aktív. "
+        f"Érvénytelen, ha az ár a stop ({stop_txt}) alá esik."
+    )
+
+
 def update_setup_lifecycle(setup: dict, price: Optional[float], now: datetime) -> dict:
     setup = dict(setup)
     setup["updated_at_utc"] = iso(now)
@@ -501,6 +514,9 @@ def update_setup_lifecycle(setup: dict, price: Optional[float], now: datetime) -
         else:
             setup["unrealized_r"] = 0.0
             return setup
+
+    if status == "ACTIVE":
+        setup["invalidation_note_hu"] = active_invalidation_note(setup)
 
     if status == "ACTIVE" and current is not None:
         setup["unrealized_r"] = None if r_multiple(setup, current) is None else round(r_multiple(setup, current), 3)
@@ -558,10 +574,13 @@ def build_setup(spike: dict, news_items: List[dict], now: datetime) -> Optional[
         "asset_badge": asset_badge(symbol, asset_class),
         "direction": direction,
         "kind": "catalyst" if catalyst else "volume_only",
-        "status": "WAITING_ENTRY",
+        "status": "ACTIVE",
         "created_at_utc": iso(created),
         "updated_at_utc": iso(created),
         "expires_at_utc": iso(created + timedelta(hours=SETUP_TTL_HOURS)),
+        "entered_at_utc": iso(created),
+        "filled_at_utc": iso(created),
+        "fill_price": levels["entry"],
         "bar_time_utc": spike.get("bar_time_utc"),
         "spike_close": round_px(close),
         "atr": round(atr, 6),
@@ -581,6 +600,7 @@ def build_setup(spike: dict, news_items: List[dict], now: datetime) -> Optional[
         "realized_r": None,
         "catalyst": catalyst,
         "paper_trading_only": True,
+        "entry_rule": "immediate_close",
     }
     return update_setup_lifecycle(setup, close, now)
 

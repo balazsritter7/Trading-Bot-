@@ -156,9 +156,9 @@ FLASH_CRASH_DRAWDOWN_PCT = -15.0
 FLASH_CRASH_MIN_VOL_RATIO = 2.0
 FLASH_CRASH_COOLDOWN_HOURS = 4.0
 
-# Mechanical ATR reference levels (relative to the spike bar close).
-PULLBACK_ATR = 0.5   # pullback entry offset from the close, against the move
-STOP_ATR = 1.5       # stop distance from the pullback entry -> 2R target = 3.0 ATR from entry
+# Mechanical ATR reference levels from the spike bar close (immediate entry).
+STOP_ATR = 1.5       # stop distance from the close -> 2R target = 3.0 ATR from entry
+TP1_ATR = 3.0        # 1:2 RR because 1R = 1.5 ATR
 
 
 def utc_now() -> datetime:
@@ -363,19 +363,21 @@ def pick_best(cands: List[dict], min_crypto_ratio: float, min_stock_ratio: float
 
 
 def add_levels(r: dict) -> dict:
+    """Immediate market/close entry at the signal bar close. Causal: uses only that close and ATR."""
     direction = "UP" if r["bar_return_pct"] >= 0 else "DOWN"
     px, a = r["price"], (r["atr"] or 0.0)
+    entry = px
     if direction == "UP":
-        entry = px - PULLBACK_ATR * a
         stop = entry - STOP_ATR * a
-        target = entry + 2.0 * (entry - stop)
+        target = entry + TP1_ATR * a
     else:
-        entry = px + PULLBACK_ATR * a
         stop = entry + STOP_ATR * a
-        target = entry - 2.0 * (stop - entry)
+        target = entry - TP1_ATR * a
     r["direction"] = direction
-    r["pullback_entry"] = round_px(entry)
-    r["stop_loss"] = round_px(stop)
+    r["entry"] = round_px(entry)
+    # Keep pullback_entry populated so older desk/state readers still resolve a level.
+    r["pullback_entry"] = r["entry"]
+    r["stop_loss"] = round_px(max(stop, 0.0))
     r["target_2r"] = round_px(max(target, 0.0))
     return r
 
@@ -950,6 +952,7 @@ def spike_payload_item(r: dict) -> dict:
         "range_pos_24h": _rnd(r["range_pos_24h"]),
         "funding_ann_pct": _rnd(r["funding_ann_pct"]),
         "open_interest_usd": _rnd(r["open_interest_usd"], 0),
+        "entry": r.get("entry", r["pullback_entry"]),
         "pullback_entry": r["pullback_entry"],
         "stop_loss": r["stop_loss"],
         "target_2r": r["target_2r"],
@@ -1137,7 +1140,7 @@ def main() -> int:
         for s in spikes:
             log(f"  {s['symbol']} ({s['asset_class']}, {s['bar_status']} bar) {s['direction']} "
                 f"{s['bar_return_pct']:+.2f}% vol_ratio={s['vol_ratio']:.2f} "
-                f"entry={s['pullback_entry']} stop={s['stop_loss']} target2R={s['target_2r']}")
+                f"entry={s.get('entry', s['pullback_entry'])} stop={s['stop_loss']} target2R={s['target_2r']}")
     else:
         log("Triggered spikes: none")
 
@@ -1281,6 +1284,7 @@ def main() -> int:
                 "bar_time_utc": s["bar_time_utc"],
                 "direction": s["direction"],
                 "price": s.get("price"),
+                "entry": s.get("entry", s.get("pullback_entry")),
                 "pullback_entry": s.get("pullback_entry"),
                 "stop_loss": s.get("stop_loss"),
                 "target_2r": s.get("target_2r"),
@@ -1317,6 +1321,7 @@ def main() -> int:
                 "bar_usd_volume": round(s["bar_usd_volume"], 0),
                 "atr": None if s.get("atr") is None else round(float(s["atr"]), 6),
                 "atr_pct": None if s.get("atr_pct") is None else round(float(s["atr_pct"]), 3),
+                "entry": s.get("entry", s["pullback_entry"]),
                 "pullback_entry": s["pullback_entry"],
                 "stop_loss": s["stop_loss"],
                 "target_2r": s["target_2r"],

@@ -110,7 +110,7 @@ function scannerSignalModel(input: {
     tp2Label: null,
     rrLabel: rrLabel(input.entryPx, input.stopPx, input.targetPx),
     outcomeLabel: null,
-    entryPending: input.entryPx !== null,
+    entryPending: false,
     fills: [],
     fillNote: input.fillNote,
   };
@@ -136,7 +136,7 @@ export function buildScannerSpikeChartModel(
     fillNote:
       spike?.entry == null && spike?.stop == null && spike?.target == null
         ? "Belépő, stop és célár csak akkor jelenik meg, ha a mentett scan eltárolta."
-        : "A kiugrás tervezett szintjei a mentett scanből jönnek. Papírkötés csak későbbi végrehajtható áron töltődik.",
+        : "A kiugrás szintjei a mentett scanből jönnek. Az új jelzés a detektáláskori végrehajtható záróáron lép be.",
   });
 }
 
