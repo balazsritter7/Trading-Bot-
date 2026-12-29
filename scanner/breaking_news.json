@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:31:06Z",
+  "updated_at": "2026-12-29T08:45:58Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798533564380TINKhhrf4bBh",
+      "timestamp_utc": "2026-12-29T08:39:24Z",
+      "source_handle": "THE INDEPENDENT",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
+      "summary_hu": "THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
+      "raw_text": "THE INDEPENDENT: North Korea hits hacking record following £4.6 billion Binance heist",
+      "tickers": [
+        "BNB",
+        "THE"
+      ],
+      "url": "https://independent.co.uk/bulletin/news/north-korea-hacking-binance-crypto-heist-b3109422.html",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798532099899BCdbuctrc",
       "timestamp_utc": "2026-12-29T08:14:59Z",
@@ -400,22 +416,6 @@
       "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
       "tickers": [],
       "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137580471118626851",
-      "timestamp_utc": "2026-12-28T16:04:33Z",
-      "source_handle": "@ckba_build",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called…",
-      "summary_hu": "Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At the start of this year, Ethereum's state already took up over 400 GB on a node, and it was growing by more than 100 GB a year. Beyond about 700 GB, node performance starts to…",
-      "raw_text": "Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At the start of this year, Ethereum's state already took up over 400 GB on a node, and it was growing by more than 100 GB a year. Beyond about 700 GB, node performance starts to suffer. That's known as state bloat, one of the hardest long-term problems in blockchain design. The bigger the state, the more it costs to run a full node, the fewer people can afford to, and the less decentralized the network becomes. On Ethereum, you pay once to add data to the state, but it can stay there indefinitely. Every full-node operator has to bear the cost of storing it. Ethereum's developers are now proposing to raise the price of creating new state, but it would still be a one-off payment. CKB was designed differently. Storing one byte requires locking up one CKB, so the state can never outgrow the token supply. There's also an ongoing cost to keeping that space occupied. CKB has a fixed secondary issuance of 1.344 billion CKB a year. The NervosDAO works…",
-      "tickers": [
-        "CKB",
-        "ETH"
-      ],
-      "url": "https://x.com/ckba_build/status/2137580471118626851",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
