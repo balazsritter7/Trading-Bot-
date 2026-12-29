@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-29T15:01:02Z",
+  "updated_at": "2026-12-29T15:16:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-16989",
+      "timestamp_utc": "2026-12-29T15:13:10Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Google says a hacker stole code from two of its Gemini AI models in a cyberattack.",
+      "summary_hu": "JUST IN: Google says a hacker stole code from two of its Gemini AI models in a cyberattack. @WatcherGuru",
+      "raw_text": "JUST IN: Google says a hacker stole code from two of its Gemini AI models in a cyberattack. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/16989",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106749",
+      "timestamp_utc": "2026-12-29T15:08:00Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
+      "summary_hu": "🚨 🚨 🚨 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "raw_text": "🚨 🚨 🚨 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/89430afd11008b2da550f0847c9e599999cf47feb01c1059e3e974a258b32f5e",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798556417651EGFAOE",
       "timestamp_utc": "2026-12-29T15:00:17Z",
@@ -389,34 +417,6 @@
       "raw_text": "Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
       "tickers": [],
       "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-megan-holdings-limited?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11811",
-      "timestamp_utc": "2026-12-29T01:37:00Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses!",
-      "summary_hu": "The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses! He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M). His total loss now stands at $24.8M. https://arkm.com/explorer/address/0x72e0E844Aa7FE204831815e1270954BECf49256a",
-      "raw_text": "The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses! He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M). His total loss now stands at $24.8M. https://arkm.com/explorer/address/0x72e0E844Aa7FE204831815e1270954BECf49256a",
-      "tickers": [
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11811",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798505903364SFYA10W",
-      "timestamp_utc": "2026-12-29T00:58:23Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
-      "summary_hu": "SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
-      "raw_text": "SMBC FIXES YEN AT 162.78/DOLLAR, 0.83 WEAKER",
-      "tickers": [],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
