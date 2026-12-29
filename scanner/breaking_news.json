@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T01:30:56Z",
+  "updated_at": "2026-12-29T02:01:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11811",
+      "timestamp_utc": "2026-12-29T01:37:00Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses!",
+      "summary_hu": "The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses! He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M). His total loss now stands at $24.8M. https://arkm.com/explorer/address/0x72e0E844Aa7FE204831815e1270954BECf49256a",
+      "raw_text": "The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses! He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M). His total loss now stands at $24.8M. https://arkm.com/explorer/address/0x72e0E844Aa7FE204831815e1270954BECf49256a",
+      "tickers": [
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11811",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798505903364SFYA10W",
       "timestamp_utc": "2026-12-29T00:58:23Z",
@@ -405,19 +420,6 @@
       "tickers": [],
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT/26/2928?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7243",
-      "timestamp_utc": "2026-12-28T15:07:56Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA",
-      "summary_hu": "INTEL: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA Trump said the US will make sure America is never threatened in its own hemisphere, and that this covers \"not only Cuba, but other places.\" He did not name those places. He tied the pledge to what he called a renewed and stronger Monroe Doctrine, the long-standing US policy of keeping outside powers out of the Am…",
-      "raw_text": "INTEL: PRESIDENT TRUMP SAYS CUBA WAS A DIRECT THREAT TO THE US HOMELAND, AND HIS PLEDGE GOES BEYOND CUBA Trump said the US will make sure America is never threatened in its own hemisphere, and that this covers \"not only Cuba, but other places.\" He did not name those places. He tied the pledge to what he called a renewed and stronger Monroe Doctrine, the long-standing US policy of keeping outside powers out of the Americas. Trump said the danger from Cuba was nearby and not theoretical. He accused its communist leaders of spending decades sheltering America's enemies and funding anti-American activity. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2137566130210222304",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
