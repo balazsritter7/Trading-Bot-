@@ -160,8 +160,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": 0.893321,
-    "daily_pnl_usd": 91.004762,
+    "daily_pnl_pct": 1.192319,
+    "daily_pnl_usd": 121.464447,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10187.242121794783,
@@ -187,9 +187,14 @@
       "equity_usd": 10278.246883362319,
       "event": "mark",
       "timestamp_utc": "2026-12-29T18:45:34Z"
+    },
+    {
+      "equity_usd": 10308.706569278884,
+      "event": "mark",
+      "timestamp_utc": "2026-12-29T19:00:29Z"
     }
   ],
-  "equity_usd": 10278.246883362319,
+  "equity_usd": 10308.706569278884,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -693,20 +698,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.7825,
+    "cumulative_return_pct": 3.0871,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10278.246883,
+    "equity_usd": 10308.706569,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 2 / 4.",
-      "Kumul\u00e1lt hozam 2.78% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.09% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.7294,
-    "open_notional_usd": 7293.6634,
-    "phase1_progress_pct": 27.82,
+    "notional_multiplier": 0.7263,
+    "open_notional_usd": 7263.2037,
+    "phase1_progress_pct": 30.87,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 55.65,
+    "phase2_progress_pct": 61.74,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -717,27 +722,8 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-29T18:45:34Z",
-    "skipped": [
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2026-12-29T18:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 841.0,
-        "grade": "WAIT",
-        "h4_trend": "UP",
-        "in_mid_range": false,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 866.232,
-        "symbol": "ZEC",
-        "timestamp_utc": "2026-12-29T18:45:34Z",
-        "tp1": 790.536,
-        "tp2": 765.304
-      }
-    ],
+    "at_utc": "2026-12-29T19:00:29Z",
+    "skipped": [],
     "taken": []
   },
   "mode": "paper",
@@ -772,7 +758,7 @@
       "entry": 2.3375306499999997,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 2.2579,
+      "mark_px": 2.2271,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 2.3387,
       "planned_r": 2.0001695202576646,
@@ -784,7 +770,7 @@
       "stop": 2.39769,
       "symbol": "LIT",
       "target": 2.22071,
-      "unrealized_pnl_usd": 85.16535387461114
+      "unrealized_pnl_usd": 118.10609841629204
     },
     {
       "account_id": "paper:crypto:HYPE",
@@ -794,7 +780,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 63.988,
+      "mark_px": 64.053,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -806,11 +792,11 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 57.56954916897468
+      "unrealized_pnl_usd": 55.0884905438573
     }
   ],
   "paper_trading_only": true,
-  "peak_equity_usd": 10278.246883362319,
+  "peak_equity_usd": 10308.706569278884,
   "pending_signals": [
     {
       "account_id": "paper:stock:ASML",
@@ -1055,5 +1041,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-29T18:45:34Z"
+  "updated_at_utc": "2026-12-29T19:00:29Z"
 }

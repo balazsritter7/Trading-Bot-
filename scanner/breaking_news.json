@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T18:46:11Z",
+  "updated_at": "2026-12-29T19:01:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798570817108FRAraatuCRAr",
+      "timestamp_utc": "2026-12-29T19:00:17Z",
+      "source_handle": "FEDERAL RESERVE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "summary_hu": "FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "raw_text": "FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "tickers": [],
+      "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798569454785CVSXEX1RSSED22",
       "timestamp_utc": "2026-12-29T18:37:34Z",
@@ -404,19 +417,6 @@
         "TSLA"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798536001207BCcSabneia",
-      "timestamp_utc": "2026-12-29T09:20:01Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
-      "summary_hu": "BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
-      "raw_text": "BLEEPINGCOMPUTER: CISA confirms SonicWall auth bypass now exploited in attacks",
-      "tickers": [],
-      "url": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
