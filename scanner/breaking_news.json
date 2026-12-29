@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-29T09:31:09Z",
+  "updated_at": "2026-12-29T09:46:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2137847480444207130",
+      "timestamp_utc": "2026-12-29T09:45:33Z",
+      "source_handle": "@GoPlusSecurity",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: ️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto",
+      "summary_hu": "🕵️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto Security researchers have recently identified multiple attacks that use genuine Google Docs to deliver malicious instructions, targeting people working in Web3, crypto, and tech. Posing as potential business partners, recruiters, or interviewers—or asking victims to sign an NDA—the attackers trick users i…",
+      "raw_text": "🕵️ GoPlus Wallet Theft Detective: ClickFix Attacks Abuse Real Google Docs to Take Over Accounts and Steal Crypto Security researchers have recently identified multiple attacks that use genuine Google Docs to deliver malicious instructions, targeting people working in Web3, crypto, and tech. Posing as potential business partners, recruiters, or interviewers—or asking victims to sign an NDA—the attackers trick users into running commands in Terminal or installing a supposed “Google Workspace update.” This can give attackers control of the device and ultimately lead to account takeovers or crypto losses. How the attack works 1. Build trust. Attackers pose as clients, recruiters, investment firms, or journalists. They may spend days communicating normally, use a compromised account belonging to someone the victim knows, or impersonate a real company. 2. Send the document. Under the pretext of sharing contract details, partnership materials, or an NDA, they send a genuine http://docs.google.com link. 3. Fake a problem. The document displays messages such as “Couldn’t load this document,” “Update Workspace,” or “ERR_MODULE_OUTDATED.” It may even claim to be “Signed by Google LLC · Verif…",
+      "tickers": [
+        "GPS"
+      ],
+      "url": "https://x.com/GoPlusSecurity/status/2137847480444207130",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798536750126UCCDTF3TaOEBS",
+      "timestamp_utc": "2026-12-29T09:32:30Z",
+      "source_handle": "UNCHAINED",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+      "summary_hu": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+      "raw_text": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+      "tickers": [
+        "COIN"
+      ],
+      "url": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798536747007NOEAIE3MTVOEDHBIR",
+      "timestamp_utc": "2026-12-29T09:32:27Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: NHTSA: OPENS ENGINEERING ANALYSIS INTO ESTIMATED 3.7 MLN TESLA VEHICLES OVER ELECTRONIC DOOR HANDLES BECOMING INOPERATIVE",
+      "summary_hu": "NHTSA: OPENS ENGINEERING ANALYSIS INTO ESTIMATED 3.7 MLN TESLA VEHICLES OVER ELECTRONIC DOOR HANDLES BECOMING INOPERATIVE",
+      "raw_text": "NHTSA: OPENS ENGINEERING ANALYSIS INTO ESTIMATED 3.7 MLN TESLA VEHICLES OVER ELECTRONIC DOOR HANDLES BECOMING INOPERATIVE",
+      "tickers": [
+        "TSLA"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798536001207BCcSabneia",
       "timestamp_utc": "2026-12-29T09:20:01Z",
@@ -376,48 +421,6 @@
         "BTC"
       ],
       "url": "https://crowdfundinsider.com/2026/12/332283-new-york-fed-signals-additional-interest-rate-hikes-as-2-inflation-target-shifts-to-2029-reshaping-stocks-equities-and-bitcoin-price-outlook",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106736",
-      "timestamp_utc": "2026-12-28T17:26:02Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 200,000,000 $USDT (199,962,100 USD) transferred from Tether Treasury to #Binance Details",
-      "tickers": [
-        "USDT",
-        "BNB"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x45b6e88d5b92a4f434dd0d1b24f1eee8bd08533e77a8cd4453eb02397e6453aa",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798478358095WPTDfONHbStHTCoAVA",
-      "timestamp_utc": "2026-12-28T17:19:18Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "summary_hu": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "raw_text": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798477209530USPoHDCDWTFBfRTS",
-      "timestamp_utc": "2026-12-28T17:00:09Z",
-      "source_handle": "DOD",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
-      "summary_hu": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
-      "raw_text": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
-      "tickers": [],
-      "url": "https://war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
