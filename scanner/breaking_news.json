@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-29T20:31:11Z",
+  "updated_at": "2026-12-29T20:46:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798576953387NYTREFtCS",
+      "timestamp_utc": "2026-12-29T20:42:33Z",
+      "source_handle": "NEW YORK TIMES",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
+      "summary_hu": "NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
+      "raw_text": "NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
+      "tickers": [],
+      "url": "https://nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798576607000BPpsfeiza",
+      "timestamp_utc": "2026-12-29T20:36:47Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary_hu": "BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
+      "raw_text": "BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
+      "tickers": [],
+      "url": "https://bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106754",
       "timestamp_utc": "2026-12-29T20:28:27Z",
@@ -381,40 +407,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11816",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798550863837TSBtbCsftdBEi",
-      "timestamp_utc": "2026-12-29T13:27:43Z",
-      "source_handle": "THE STREET",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
-      "summary_hu": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
-      "raw_text": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
-      "tickers": [
-        "BTC",
-        "IBIT",
-        "THE"
-      ],
-      "url": "https://thestreet.com/crypto/markets/before-the-bell-cuba-strike-fails-to-derail-bitcoin-etf-inflows",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137882656188641346",
-      "timestamp_utc": "2026-12-29T12:05:20Z",
-      "source_handle": "@BinanceWallet",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: [Security Alert] Ultron Bridge and Velo Finance Incident",
-      "summary_hu": "[Security Alert] Ultron Bridge and Velo Finance Incident Two third-party projects have reported unauthorized asset transfers in the past two days: 🔸 Ultron ($ULX): a cross-chain bridge. Assets held in the bridge were transferred without authorization across multiple networks. 🔸 Velo Finance: an on-chain farm contract, not a bridge. Attackers used token approvals previously granted to the contract by users to transfe…",
-      "raw_text": "[Security Alert] Ultron Bridge and Velo Finance Incident Two third-party projects have reported unauthorized asset transfers in the past two days: 🔸 Ultron ($ULX): a cross-chain bridge. Assets held in the bridge were transferred without authorization across multiple networks. 🔸 Velo Finance: an on-chain farm contract, not a bridge. Attackers used token approvals previously granted to the contract by users to transfer VELO. Binance Wallet's security team has blacklisted the affected contracts, so Binance Wallet users can no longer grant new approvals to them. After verification, we have found no asset losses among Binance Wallet keyless wallet users as a result of the Ultron incident so far. We will continue to monitor the situation. ⚠️ Please note: blacklisting only prevents new approvals. Approvals granted previously remain active. If you have approved either protocol, please check and revoke those approvals in Binance Wallet → Approval Management. In the event of a security incident involving a bridge whose partnership has been announced through Binance's official channels, the Cross-Chain Bridge Protection Program, with an initial budget of USD 1,000,000, provides an additional…",
-      "tickers": [
-        "VELO",
-        "BNB",
-        "ULX"
-      ],
-      "url": "https://x.com/BinanceWallet/status/2137882656188641346",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
