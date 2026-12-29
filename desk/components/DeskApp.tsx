@@ -418,7 +418,10 @@ function Overview({
       </section>
       <section className="panel">
         <h2>Szkenner</h2>
-        <MoverCards movers={data.scanner.top5} />
+        <MoverCards
+          movers={data.scanner.top5}
+          onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
+        />
       </section>
     </div>
   );
@@ -603,10 +606,16 @@ function StrategiesView({
         </div>
         <h3>Top mozgók</h3>
         <div className="desktop-only">
-          <MoversTable movers={scanner.topMovers} />
+          <MoversTable
+            movers={scanner.topMovers}
+            onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
+          />
         </div>
         <div className="mobile-only">
-          <MoverCards movers={scanner.topMovers} />
+          <MoverCards
+            movers={scanner.topMovers}
+            onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
+          />
         </div>
         <h3 style={{ marginTop: 14 }}>Vészfék · Flash-Crash Circuit Breaker</h3>
         <PositionHealthPanel health={scanner.positionHealth} />
@@ -988,6 +997,23 @@ function ScannerPaperView({ data, onOpenChart }: { data: DeskPayload; onOpenChar
           </div>
         </div>
       </div>
+      <h3>Tőkegörbe</h3>
+      {data.scanner.paperEquityCurve.length === 0 ? (
+        <div className="empty-panel">Nincs megjeleníthető szkenner tőkegörbe.</div>
+      ) : (
+        <>
+          {data.scanner.paperEquityCurve.length <= 2 ? (
+            <p className="hint">A tőkegörbe még rövid: eddig {data.scanner.paperEquityCurve.length} mentett pont van, az induló 10 000 USD alapvonallal.</p>
+          ) : null}
+          <EquityChart
+            points={data.scanner.paperEquityCurve}
+            liveEquity={paper.equityUsd}
+            liveLabel="Élő egyenleg"
+            baselineUsd={paper.startingEquityUsd ?? 10000}
+            ariaLabel="Szkenner papír tőkegörbe"
+          />
+        </>
+      )}
       <h3>Nyitott papírpozíciók</h3>
       <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
       <h3>Lezárt papírkötések</h3>
@@ -1039,7 +1065,11 @@ function ScannerView({ data, onOpenChart }: { data: DeskPayload; onOpenChart: Ch
         ) : (
           <div className="scan-list">
             {scanner.spikes.map((spike) => (
-              <SpikeCard key={`${spike.symbol}-${spike.barTimeUtc ?? spike.alertedAtUtc ?? "spike"}`} spike={spike} />
+              <SpikeCard
+                key={`${spike.symbol}-${spike.barTimeUtc ?? spike.alertedAtUtc ?? "spike"}`}
+                spike={spike}
+                onOpen={() => onOpenChart({ kind: "scanner-spike", symbol: spike.symbol, barTimeUtc: spike.barTimeUtc })}
+              />
             ))}
           </div>
         )}
@@ -1047,7 +1077,10 @@ function ScannerView({ data, onOpenChart }: { data: DeskPayload; onOpenChart: Ch
       <section className="panel">
         <h2>Legnagyobb forgalom</h2>
         <p className="hint">A mostani scan legerősebb forgalmú eszközei. Ez még nem automatikus belépési jel.</p>
-        <MoverCards movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5} />
+        <MoverCards
+          movers={scanner.topMovers.length > 0 ? scanner.topMovers : scanner.top5}
+          onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
+        />
       </section>
       <section className="panel">
         <h2>Riasztás – nincs automatikus zárás</h2>
@@ -1405,7 +1438,13 @@ function ScannerClosedTrades({
   );
 }
 
-function MoversTable({ movers }: { movers: DeskPayload["scanner"]["top5"] }) {
+function MoversTable({
+  movers,
+  onOpen,
+}: {
+  movers: DeskPayload["scanner"]["top5"];
+  onOpen: (mover: DeskPayload["scanner"]["top5"][number]) => void;
+}) {
   const maxRatio = Math.max(...movers.map((mover) => mover.volRatio), 1);
   return (
     <div className="table-wrap">
@@ -1420,8 +1459,21 @@ function MoversTable({ movers }: { movers: DeskPayload["scanner"]["top5"] }) {
         </thead>
         <tbody>
           {movers.map((mover) => (
-            <tr key={`${mover.assetClass}-${mover.symbol}`}>
-              <td>{mover.symbol}</td>
+            <tr
+              key={`${mover.assetClass}-${mover.symbol}`}
+              className="position-hit"
+              tabIndex={0}
+              onClick={() => onOpen(mover)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  onOpen(mover);
+                }
+              }}
+            >
+              <td>
+                {mover.symbol} <ChartHint />
+              </td>
               <td>{mover.assetClass === "stock" ? "Részvény" : "Kriptó"}</td>
               <td>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { formatBudapestShort, formatUsd } from "@/lib/format";
 import type { EquityPoint } from "@/lib/types";
 
@@ -8,10 +8,19 @@ type Props = {
   points: EquityPoint[];
   liveEquity: number | null;
   liveLabel?: string;
+  baselineUsd?: number | null;
+  ariaLabel?: string;
 };
 
-export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }: Props) {
+export function EquityChart({
+  points,
+  liveEquity,
+  liveLabel = "Élő egyenleg",
+  baselineUsd = null,
+  ariaLabel = "Papír egyenleggörbe",
+}: Props) {
   const [hover, setHover] = useState<number | null>(null);
+  const fillId = useId().replace(/:/g, "");
   const width = 920;
   const height = 280;
 
@@ -19,8 +28,15 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
     const pad = { top: 18, right: 16, bottom: 32, left: 64 };
     if (points.length === 0) return null;
     const values = points.map((p) => p.equityUsd);
-    const min = Math.min(...values);
-    const max = Math.max(...values);
+    if (baselineUsd !== null && Number.isFinite(baselineUsd)) values.push(baselineUsd);
+    let min = Math.min(...values);
+    let max = Math.max(...values);
+    if (max - min < 1) {
+      const mid = (min + max) / 2;
+      const padUsd = Math.max(Math.abs(mid) * 0.005, 25);
+      min = mid - padUsd;
+      max = mid + padUsd;
+    }
     const span = Math.max(max - min, 1);
     const innerW = width - pad.left - pad.right;
     const innerH = height - pad.top - pad.bottom;
@@ -32,8 +48,12 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
     const line = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
     const area = `${line} L${coords[coords.length - 1].x.toFixed(1)},${(height - pad.bottom).toFixed(1)} L${coords[0].x.toFixed(1)},${(height - pad.bottom).toFixed(1)} Z`;
     const ticks = [min, min + span / 2, max];
-    return { coords, line, area, ticks, min, span, innerH, pad, innerW };
-  }, [points]);
+    const baselineY =
+      baselineUsd !== null && Number.isFinite(baselineUsd)
+        ? pad.top + (1 - (baselineUsd - min) / span) * innerH
+        : null;
+    return { coords, line, area, ticks, min, span, innerH, pad, innerW, baselineY };
+  }, [baselineUsd, points]);
 
   if (!chart) {
     return <div className="empty-panel">Nincs megjeleníthető egyenleggörbe.</div>;
@@ -53,6 +73,12 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
           <span className="micro">{liveLabel}</span>
           <strong>{formatUsd(liveEquity)}</strong>
         </div>
+        {baselineUsd !== null && Number.isFinite(baselineUsd) ? (
+          <div>
+            <span className="micro">Induló tőke</span>
+            <strong>{formatUsd(baselineUsd)}</strong>
+          </div>
+        ) : null}
         <div>
           <span className="micro">Időpont</span>
           <strong>{formatBudapestShort(active.point.timestampUtc)}</strong>
@@ -63,18 +89,18 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
           viewBox={`0 0 ${width} ${height}`}
           className="equity-chart"
           role="img"
-          aria-label="Hyperliquid paper egyenleggörbe"
+          aria-label={ariaLabel}
           onMouseLeave={() => setHover(null)}
           onMouseMove={(event) => {
             const rect = event.currentTarget.getBoundingClientRect();
             const x = ((event.clientX - rect.left) / rect.width) * width;
             const ratio = (x - chart.pad.left) / chart.innerW;
-            const index = Math.round(Math.min(1, Math.max(0, ratio)) * (points.length - 1));
+            const index = Math.round(Math.min(1, Math.max(0, ratio)) * Math.max(points.length - 1, 0));
             setHover(index);
           }}
         >
           <defs>
-            <linearGradient id="equityFill" x1="0" x2="0" y1="0" y2="1">
+            <linearGradient id={fillId} x1="0" x2="0" y1="0" y2="1">
               <stop offset="0%" stopColor="rgba(52,211,153,0.28)" />
               <stop offset="100%" stopColor="rgba(52,211,153,0.02)" />
             </linearGradient>
@@ -90,8 +116,22 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
               </g>
             );
           })}
-          <path d={chart.area} className="chart-area" />
-          <path d={chart.line} className="chart-line" />
+          {chart.baselineY !== null ? (
+            <g>
+              <line
+                x1={chart.pad.left}
+                x2={width - chart.pad.right}
+                y1={chart.baselineY}
+                y2={chart.baselineY}
+                className="chart-baseline"
+              />
+              <text x={width - chart.pad.right} y={chart.baselineY - 6} textAnchor="end" className="chart-label">
+                Induló {formatUsd(baselineUsd)}
+              </text>
+            </g>
+          ) : null}
+          <path d={chart.area} className="chart-area" style={{ fill: `url(#${fillId})` }} />
+          {points.length > 1 ? <path d={chart.line} className="chart-line" /> : null}
           <circle cx={active.x} cy={active.y} r={4} className="chart-dot" />
           {hover !== null ? (
             <line
@@ -103,12 +143,12 @@ export function EquityChart({ points, liveEquity, liveLabel = "Élő egyenleg" }
               strokeDasharray="3 4"
             />
           ) : null}
-          {[0, chart.coords.length - 1].map((index) => (
+          {(points.length === 1 ? [0] : [0, chart.coords.length - 1]).map((index) => (
             <text
               key={`label-${index}`}
               x={chart.coords[index].x}
               y={height - 10}
-              textAnchor={index === 0 ? "start" : "end"}
+              textAnchor={points.length === 1 ? "middle" : index === 0 ? "start" : "end"}
               className="chart-label"
             >
               {formatBudapestShort(chart.coords[index].point.timestampUtc)}

@@ -338,6 +338,16 @@ export function formatMarkerPrice(price: number): string {
   return `${price.toFixed(digits).replace(".", ",")} USD`;
 }
 
+export function candlePriceFormat(prices: Array<number | null | undefined>): { type: "price"; precision: number; minMove: number } {
+  const finite = prices.filter((value): value is number => value !== null && value !== undefined && Number.isFinite(value) && value !== 0);
+  const minAbs = finite.length > 0 ? Math.min(...finite.map((value) => Math.abs(value))) : 1;
+  if (minAbs < 0.0001) return { type: "price", precision: 8, minMove: 0.00000001 };
+  if (minAbs < 0.01) return { type: "price", precision: 6, minMove: 0.000001 };
+  if (minAbs < 1) return { type: "price", precision: 4, minMove: 0.0001 };
+  if (minAbs < 1000) return { type: "price", precision: 2, minMove: 0.01 };
+  return { type: "price", precision: 2, minMove: 0.01 };
+}
+
 export function buildTradeMarkers(input: {
   candles: CandlePoint[];
   side: "LONG" | "SHORT";
@@ -384,6 +394,9 @@ export function buildPriceLevels(input: {
   stopPx: number | null;
   tp1Px: number | null;
   tp2Px: number | null;
+  stopTitle?: string | null;
+  tp1Title?: string | null;
+  tp2Title?: string | null;
 }): PriceLevelSpec[] {
   const levels: PriceLevelSpec[] = [];
   if (input.entryPx !== null && Number.isFinite(input.entryPx)) {
@@ -393,13 +406,13 @@ export function buildPriceLevels(input: {
     levels.push({ price: input.exitPx, title: "Kilépő", color: "#a1a1aa", dashed: false });
   }
   if (input.stopPx !== null && Number.isFinite(input.stopPx)) {
-    levels.push({ price: input.stopPx, title: "SL", color: "#ef4444", dashed: true });
+    levels.push({ price: input.stopPx, title: input.stopTitle || "SL", color: "#ef4444", dashed: true });
   }
   if (input.tp1Px !== null && Number.isFinite(input.tp1Px)) {
-    levels.push({ price: input.tp1Px, title: "TP1", color: "#22c55e", dashed: true });
+    levels.push({ price: input.tp1Px, title: input.tp1Title || "TP1", color: "#22c55e", dashed: true });
   }
   if (input.tp2Px !== null && Number.isFinite(input.tp2Px)) {
-    levels.push({ price: input.tp2Px, title: "TP2", color: "#4ade80", dashed: true });
+    levels.push({ price: input.tp2Px, title: input.tp2Title || "TP2", color: "#4ade80", dashed: true });
   }
   return levels;
 }

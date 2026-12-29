@@ -15,7 +15,7 @@ import {
   type Time,
   type UTCTimestamp,
 } from "lightweight-charts";
-import { buildPriceLevels, buildTradeMarkers, toChartTime, type CandlePoint } from "@/lib/candles";
+import { buildPriceLevels, buildTradeMarkers, candlePriceFormat, toChartTime, type CandlePoint } from "@/lib/candles";
 import type { TradeChartModel } from "@/lib/tradeChart";
 
 export function TradeChart({
@@ -86,6 +86,15 @@ export function TradeChart({
     if (!chart || !series || !markersApi) return;
 
     series.applyOptions({
+      priceFormat: candlePriceFormat([
+        ...candles.map((candle) => candle.c),
+        detail.entryPx,
+        detail.exitPx,
+        detail.stopPx,
+        detail.tp1Px,
+        detail.tp2Px,
+        detail.currentPx,
+      ]),
       autoscaleInfoProvider: (original: () => { priceRange: { minValue: number; maxValue: number } } | null) => {
         const base = original();
         const extras = [detail.entryPx, detail.exitPx, detail.stopPx, detail.tp1Px, detail.tp2Px, detail.currentPx].filter(
@@ -132,6 +141,9 @@ export function TradeChart({
       stopPx: detail.stopPx,
       tp1Px: detail.tp1Px,
       tp2Px: detail.tp2Px,
+      stopTitle: detail.stopLabel,
+      tp1Title: detail.tp1Label,
+      tp2Title: detail.tp2Label,
     }).map((level) =>
       series.createPriceLine({
         price: level.price,
