@@ -73,6 +73,11 @@ try:
 except ImportError:  # imported as scanner.volume_scanner
     from scanner.delivery import deliver_queue, enqueue, event_id, validate_webhook_url
 
+try:
+    from regime_filter import annotate_spikes
+except ImportError:
+    from scanner.regime_filter import annotate_spikes
+
 BASE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BASE_DIR.parent
 STATE_PATH = BASE_DIR / "state.json"
@@ -159,6 +164,7 @@ FLASH_CRASH_COOLDOWN_HOURS = 4.0
 # Mechanical ATR reference levels from the spike bar close (immediate entry).
 STOP_ATR = 1.5       # stop distance from the close -> 2R target = 3.0 ATR from entry
 TP1_ATR = 3.0        # 1:2 RR because 1R = 1.5 ATR
+TP2_ATR = 4.5        # 1:3 RR
 
 
 def utc_now() -> datetime:
@@ -370,15 +376,20 @@ def add_levels(r: dict) -> dict:
     if direction == "UP":
         stop = entry - STOP_ATR * a
         target = entry + TP1_ATR * a
+        target_3r = entry + TP2_ATR * a
     else:
         stop = entry + STOP_ATR * a
         target = entry - TP1_ATR * a
+        target_3r = entry - TP2_ATR * a
     r["direction"] = direction
     r["entry"] = round_px(entry)
     # Keep pullback_entry populated so older desk/state readers still resolve a level.
     r["pullback_entry"] = r["entry"]
     r["stop_loss"] = round_px(max(stop, 0.0))
     r["target_2r"] = round_px(max(target, 0.0))
+    r["tp1"] = r["target_2r"]
+    r["target_3r"] = round_px(max(target_3r, 0.0))
+    r["tp2"] = r["target_3r"]
     return r
 
 
@@ -956,6 +967,14 @@ def spike_payload_item(r: dict) -> dict:
         "pullback_entry": r["pullback_entry"],
         "stop_loss": r["stop_loss"],
         "target_2r": r["target_2r"],
+        "tp1": r.get("tp1", r["target_2r"]),
+        "tp2": r.get("tp2", r.get("target_3r")),
+        "grade": r.get("grade"),
+        "daily_trend": r.get("daily_trend"),
+        "h4_trend": r.get("h4_trend"),
+        "in_mid_range": r.get("in_mid_range"),
+        "grade_reasons": r.get("grade_reasons"),
+        "regime": r.get("regime"),
     }
 
 
@@ -1134,13 +1153,32 @@ def main() -> int:
 
     spikes = [add_levels(dict(r)) for r in ranked
               if is_trigger(r, args.min_crypto_ratio, args.min_stock_ratio)]
+    now_ms_grade = int(crypto_meta.get("now_ms") or time.time() * 1000)
+    try:
+        spikes = annotate_spikes(
+            spikes,
+            now_ms=now_ms_grade,
+            fetch=True,
+            hl_client=crypto_meta.get("client"),
+        )
+    except Exception as exc:
+        errors.append(f"regime filter: {exc}")
+        print(f"WARN: regime filter failed ({exc})", file=sys.stderr)
+        for spike in spikes:
+            spike.setdefault("grade", "WAIT")
+            spike.setdefault("daily_trend", "UNKNOWN")
+            spike.setdefault("h4_trend", "UNKNOWN")
+            spike.setdefault("in_mid_range", False)
+            spike.setdefault("grade_reasons", ["Regime filter fallback"])
+            spike.setdefault("regime", "MIXED")
     log("")
     if spikes:
         log(f"Triggered spikes: {len(spikes)}")
         for s in spikes:
             log(f"  {s['symbol']} ({s['asset_class']}, {s['bar_status']} bar) {s['direction']} "
                 f"{s['bar_return_pct']:+.2f}% vol_ratio={s['vol_ratio']:.2f} "
-                f"entry={s.get('entry', s['pullback_entry'])} stop={s['stop_loss']} target2R={s['target_2r']}")
+                f"entry={s.get('entry', s['pullback_entry'])} stop={s['stop_loss']} target2R={s['target_2r']} "
+                f"grade={s.get('grade')} Daily={s.get('daily_trend')} 4H={s.get('h4_trend')}")
     else:
         log("Triggered spikes: none")
 
@@ -1208,20 +1246,6 @@ def main() -> int:
 
     # ---- execute ----
     # Paper portfolio is saved before the webhook so a delivery error cannot drop fills.
-    try:
-        import paper_trader as pt
-        paper_bars = pt.bars_from_rows(crypto_rows + stock_rows, bars_by_sym)
-        paper_book = pt.run_execute_cycle(spikes, paper_bars, now=now)
-        log(
-            "Strategy #3 paper portfolio | PAPER ONLY | "
-            f"equity=${float(paper_book.get('equity_usd') or 0.0):,.2f} | "
-            f"open={len(paper_book.get('open_positions') or [])} | "
-            f"pending={len(paper_book.get('pending_signals') or [])}"
-        )
-    except Exception as exc:
-        errors.append(f"paper trader: {exc}")
-        print(f"WARN: paper trader failed ({exc})", file=sys.stderr)
-
     state = load_state()
     fresh, held = [], []
     for s in spikes:
@@ -1229,6 +1253,23 @@ def main() -> int:
         (fresh if ok else held).append((s, why))
     for s, why in held:
         log(f"  held back {s['symbol']}: {why}")
+    skip_reasons = {s["symbol"]: "COOLDOWN" for s, _ in held}
+
+    try:
+        import paper_trader as pt
+        paper_bars = pt.bars_from_rows(crypto_rows + stock_rows, bars_by_sym)
+        paper_book = pt.run_execute_cycle(spikes, paper_bars, now=now, skip_reasons=skip_reasons)
+        daily = paper_book.get("daily_risk") or {}
+        log(
+            "Strategy #3 paper portfolio | PAPER ONLY | "
+            f"equity=${float(paper_book.get('equity_usd') or 0.0):,.2f} | "
+            f"open={len(paper_book.get('open_positions') or [])} | "
+            f"pending={len(paper_book.get('pending_signals') or [])} | "
+            f"daily_pnl={daily.get('daily_pnl_pct')}% stop={daily.get('daily_stop_triggered')}"
+        )
+    except Exception as exc:
+        errors.append(f"paper trader: {exc}")
+        print(f"WARN: paper trader failed ({exc})", file=sys.stderr)
 
     to_send = [s for s, _ in fresh][:MAX_SPIKES_PER_RUN]
     flash_to_send = []
@@ -1288,8 +1329,16 @@ def main() -> int:
                 "pullback_entry": s.get("pullback_entry"),
                 "stop_loss": s.get("stop_loss"),
                 "target_2r": s.get("target_2r"),
+                "tp1": s.get("tp1", s.get("target_2r")),
+                "tp2": s.get("tp2", s.get("target_3r")),
                 "bar_status": s.get("bar_status"),
                 "asset_class": s.get("asset_class"),
+                "grade": s.get("grade"),
+                "daily_trend": s.get("daily_trend"),
+                "h4_trend": s.get("h4_trend"),
+                "in_mid_range": s.get("in_mid_range"),
+                "grade_reasons": s.get("grade_reasons"),
+                "regime": s.get("regime"),
             }
     elif queued_ids:
         log(f"Webhook: NOT sent ({(state.get('last_delivery_error') or {}).get('error')})")
@@ -1325,6 +1374,14 @@ def main() -> int:
                 "pullback_entry": s["pullback_entry"],
                 "stop_loss": s["stop_loss"],
                 "target_2r": s["target_2r"],
+                "tp1": s.get("tp1", s["target_2r"]),
+                "tp2": s.get("tp2", s.get("target_3r")),
+                "grade": s.get("grade"),
+                "daily_trend": s.get("daily_trend"),
+                "h4_trend": s.get("h4_trend"),
+                "in_mid_range": s.get("in_mid_range"),
+                "grade_reasons": s.get("grade_reasons") or [],
+                "regime": s.get("regime"),
                 "conditions": {
                     "vol_ratio_ok": s["vol_ratio"] >= (args.min_crypto_ratio if s["asset_class"] == "crypto" else args.min_stock_ratio),
                     "abs_return_ok": abs(s["bar_return_pct"]) >= (CRYPTO_MIN_ABS_RET_PCT if s["asset_class"] == "crypto" else STOCK_MIN_ABS_RET_PCT),
@@ -1358,6 +1415,25 @@ def main() -> int:
                 del state[bucket][sym]
     save_state(state)
     log(f"State updated: {STATE_PATH.name}")
+    try:
+        import trade_journal as tj
+        journal = tj.build_journal(
+            previous=tj.load_json(tj.JOURNAL_PATH, {}),
+            state=state,
+            portfolio=tj.load_json(tj.PORTFOLIO_PATH, {}),
+            setups=tj.load_json(tj.SETUPS_PATH, {}),
+            now=now,
+            fetch_bars=True,
+        )
+        tj.dump_json(tj.JOURNAL_PATH, journal)
+        log(
+            "Trade journal | "
+            f"taken={journal['stats']['taken_count']} skipped={journal['stats']['skipped_count']} "
+            f"resolved={journal['stats']['resolved_count']}"
+        )
+    except Exception as exc:
+        errors.append(f"trade journal: {exc}")
+        print(f"WARN: trade journal failed ({exc})", file=sys.stderr)
     code = scan_exit_code(crypto_ok=bool(crypto_rows), delivered=delivered)
     if code == 3:
         print("ERROR: webhook delivery failed for an alert from this run", file=sys.stderr)

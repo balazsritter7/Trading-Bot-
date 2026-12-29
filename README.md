@@ -51,7 +51,7 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | --- | --- | --- |
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
-| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` |
+| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` |
 | `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
@@ -84,6 +84,17 @@ python3 -m pytest tests/test_breaking_news.py
 ```bash
 python3 scanner/trade_setups.py --dry-run
 python3 -m pytest tests/test_trade_setups.py
+```
+
+## Daily + 4H regime filter, daily loss stop, and learning journal
+Each spike candidate is graded `PASS` / `WAIT` / `FAIL` from completed Daily and 4H structure (`scanner/regime_filter.py`). Paper entries default to `PASS` only. A hard UTC-day loss stop (`daily_stop_pct = -2.0`) blocks new paper entries after the scanner book is down 2% from the UTC-day start equity; open positions still follow SL/TP. `scanner/trade_journal.py` logs taken and skipped setups and scores skipped ideas with later candles only. All three layers are 0-token.
+
+## HyroTrader Two-Step paper profile
+The scanner paper book defaults to HyroTrader Two-Step (Bybit USDT Perpetual) sizing: `0.5%` risk per trade, `0.055%` taker fee per side, `-2.0%` internal UTC daily stop, and a `2.0×` starting-balance notional cap. `scanner/paper_portfolio.json` stores a deterministic `hyrotrader_readiness` block for the March 2027 challenge dry-run.
+
+```bash
+python3 scanner/trade_journal.py --dry-run
+python3 -m pytest tests/test_regime_filter.py tests/test_daily_stop.py tests/test_trade_journal.py
 ```
 
 ## Local Quick Start

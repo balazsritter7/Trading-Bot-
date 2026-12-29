@@ -5,6 +5,7 @@ import { formatBudapestShort, formatNumber, formatPct, formatPctPlain, formatRat
 import { newsLinkLabel } from "@/lib/news";
 import { badgeLabelHu, filterTradeSetups, statusLabelHu } from "@/lib/tradeSetups";
 import type { TradeSetup, TradeSetupFeed, TradeSetupFilter } from "@/lib/types";
+import { GradePills } from "@/components/GradePills";
 
 const FILTERS: { id: TradeSetupFilter; label: string }[] = [
   { id: "all", label: "Összes" },
@@ -75,6 +76,13 @@ function SetupCard({ setup, onOpen }: { setup: TradeSetup; onOpen?: (id: string)
         {setup.kind === "catalyst" ? "Hír-katalizátor + volumen-kiugrás" : "Csak volumen-kiugrás, egyező hír nélkül"}
         {setup.updatedAtUtc ? ` · ${formatBudapestShort(setup.updatedAtUtc)}` : ""}
       </p>
+      <GradePills
+        grade={setup.grade}
+        dailyTrend={setup.dailyTrend}
+        h4Trend={setup.h4Trend}
+        inMidRange={setup.inMidRange}
+        reasons={setup.gradeReasons}
+      />
       {setup.catalyst ? (
         <div className="setup-catalyst">
           <span className="micro">Katalizátor · {setup.catalyst.sourceHandle}</span>

@@ -13,6 +13,16 @@ import breakingNewsFallback from "./breakingNewsFallback.json";
 import { isNewsFeedStale, safeNewsUrl } from "./news";
 import { buildScannerEquityCurve } from "./scannerEquity";
 import { emptyTradeSetupFeed, normalizeTradeSetups, type TradeSetupsJson } from "./tradeSetups";
+import {
+  emptyDailyRisk,
+  emptyHyrotraderReadiness,
+  emptyTradeJournalFeed,
+  normalizeDailyRisk,
+  normalizeHyrotraderReadiness,
+  normalizeTradeJournal,
+  type DailyRiskJson,
+  type TradeJournalJson,
+} from "./tradeJournal";
 import type {
   BreakingNewsFeed,
   BreakingNewsItem,
@@ -125,6 +135,12 @@ type ScannerJson = {
       pullback_entry?: number | null;
       stop_loss?: number | null;
       target_2r?: number | null;
+      grade?: string | null;
+      daily_trend?: string | null;
+      h4_trend?: string | null;
+      in_mid_range?: boolean | null;
+      grade_reasons?: string[];
+      regime?: string | null;
     }>;
     top5?: ScannerMoverJson[];
     top10?: ScannerMoverJson[];
@@ -200,6 +216,8 @@ type PaperPortfolioJson = {
   }>;
   updated_at_utc?: string;
   paper_trading_only?: boolean;
+  daily_risk?: DailyRiskJson;
+  hyrotrader_readiness?: Record<string, unknown>;
 };
 
 type VmasterStateJson = {
@@ -412,9 +430,10 @@ async function buildPayload(): Promise<DeskPayload> {
   const localVmaster = await readRepoJson<VmasterStateJson>("vmaster/state.json");
   const localNews = await readRepoJson<BreakingNewsJson>("scanner/breaking_news.json");
   const localSetups = await readRepoJson<TradeSetupsJson>("scanner/trade_setups.json");
+  const localTradeJournal = await readRepoJson<TradeJournalJson>("scanner/trade_journal.json");
   const apiFetchedAtUtc = new Date().toISOString();
 
-  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradeSetups, vmasterState, mids] = await Promise.all([
+  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradeSetups, tradeJournal, vmasterState, mids] = await Promise.all([
     localPortfolio ? Promise.resolve(localPortfolio) : fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
     localEquity ? Promise.resolve(localEquity) : fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
     localTrades ? Promise.resolve(localTrades) : fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
@@ -433,6 +452,12 @@ async function buildPayload(): Promise<DeskPayload> {
       ? Promise.resolve(localSetups)
       : fetchJson<TradeSetupsJson>(`${RAW}/scanner/trade_setups.json`).catch((error: unknown) => {
           console.error("trade setups fetch failed", error instanceof Error ? error.message : "unknown");
+          return null;
+        }),
+    localTradeJournal
+      ? Promise.resolve(localTradeJournal)
+      : fetchJson<TradeJournalJson>(`${RAW}/scanner/trade_journal.json`).catch((error: unknown) => {
+          console.error("trade journal fetch failed", error instanceof Error ? error.message : "unknown");
           return null;
         }),
     localVmaster
@@ -728,6 +753,12 @@ async function buildPayload(): Promise<DeskPayload> {
       target: spike.target_2r ?? null,
       barTimeUtc: spike.bar_time_utc ?? null,
       alertedAtUtc: null,
+      grade: spike.grade === "PASS" || spike.grade === "WAIT" || spike.grade === "FAIL" ? spike.grade : null,
+      dailyTrend: spike.daily_trend === "UP" || spike.daily_trend === "DOWN" || spike.daily_trend === "RANGE" || spike.daily_trend === "UNKNOWN" ? spike.daily_trend : null,
+      h4Trend: spike.h4_trend === "UP" || spike.h4_trend === "DOWN" || spike.h4_trend === "RANGE" || spike.h4_trend === "UNKNOWN" ? spike.h4_trend : null,
+      inMidRange: typeof spike.in_mid_range === "boolean" ? spike.in_mid_range : null,
+      gradeReasons: Array.isArray(spike.grade_reasons) ? spike.grade_reasons.map(String) : [],
+      regime: spike.regime ?? null,
     }));
   if (spikes.length === 0) {
     for (const alert of alerts) {
@@ -743,6 +774,12 @@ async function buildPayload(): Promise<DeskPayload> {
         target: alert.target,
         barTimeUtc: alert.barTimeUtc,
         alertedAtUtc: alert.alertedAtUtc,
+        grade: null,
+        dailyTrend: null,
+        h4Trend: null,
+        inMidRange: null,
+        gradeReasons: [],
+        regime: null,
       });
     }
   }
@@ -908,6 +945,11 @@ async function buildPayload(): Promise<DeskPayload> {
       paperFills: paperFills(paperBook),
       paperClosedTrades: paperClosedTrades(paperBook),
       paperEquityCurve: buildScannerEquityCurve(paperBook),
+      dailyRisk: paperBook?.daily_risk ? normalizeDailyRisk(paperBook.daily_risk) : emptyDailyRisk(),
+      tradeJournal: tradeJournal ? normalizeTradeJournal(tradeJournal, true) : emptyTradeJournalFeed(),
+      hyrotraderReadiness: paperBook?.hyrotrader_readiness
+        ? normalizeHyrotraderReadiness(paperBook.hyrotrader_readiness)
+        : emptyHyrotraderReadiness(),
     },
     totals: combinedTotals({
       hlEquity: liveEquityUsd,

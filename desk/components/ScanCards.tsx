@@ -2,6 +2,7 @@
 
 import { formatBudapestShort, formatPct, formatRatio, formatUsdCompact, pnlClass } from "@/lib/format";
 import type { ScannerMover, ScannerSpike } from "@/lib/types";
+import { GradePills } from "@/components/GradePills";
 
 function directionLabel(direction: string | null, barReturnPct: number | null): { text: string; tone: "up" | "down" | "flat" } {
   const raw = (direction ?? "").toUpperCase();
@@ -62,6 +63,13 @@ export function SpikeCard({ spike, onOpen }: { spike: ScannerSpike; onOpen?: () 
         {spike.entry === null && spike.stop === null && spike.target === null ? (
           <p className="hint">Belépő, stop és célár csak akkor jelenik meg, ha a mentett scan eltárolta.</p>
         ) : null}
+        <GradePills
+          grade={spike.grade}
+          dailyTrend={spike.dailyTrend}
+          h4Trend={spike.h4Trend}
+          inMidRange={spike.inMidRange}
+          reasons={spike.gradeReasons}
+        />
         {spike.barTimeUtc || spike.alertedAtUtc ? (
           <p className="hint">{formatBudapestShort(spike.alertedAtUtc ?? spike.barTimeUtc)}</p>
         ) : null}
