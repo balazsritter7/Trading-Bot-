@@ -14,4 +14,4 @@ Az adatok a nyilvános `balazsritter7/Trading-Bot-` GitHub állapotfájlokból �
 
 A böngésző soha nem kap Alpaca titkot. Minden külső hívás szerveroldali API útvonalon megy, rövid gyorsítótárral.
 
-A pozíciók, kötések és trade setupok kattinthatók. A megnyíló panel TradingView `lightweight-charts` gyertyákat mutat belépő, kilépő, stop és cél szintekkel. A gyertyák a `/api/candles` útvonalon jönnek: kriptóra Hyperliquid `candleSnapshot` (Binance tartalék), részvényre és ETF-re Yahoo Finance (napi tartaléknak Stooq). API-kulcs nem kell.
+A pozíciók, kötések és trade setupok kattinthatók. A Szkenner fülön a papírkönyv tőkegörbéje az induló 10 000 USD alapvonallal jelenik meg, a volumen-kiugrások és a legnagyobb forgalmú sorok pedig megnyitják ugyanazt a TradingView gyertyapanelt. A megnyíló panel TradingView `lightweight-charts` gyertyákat mutat belépő, kilépő, stop és cél szintekkel. A gyertyák a `/api/candles` útvonalon jönnek: kriptóra Hyperliquid `candleSnapshot` (Binance tartalék), részvényre és ETF-re Yahoo Finance (napi tartaléknak Stooq). API-kulcs nem kell.

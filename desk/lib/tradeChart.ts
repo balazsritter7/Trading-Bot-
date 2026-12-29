@@ -1,5 +1,6 @@
 import { hlRoundTripAt, reconstructHlRoundTrips } from "./hlRoundTrip";
 import { currentEntryFill } from "./positionEntry";
+import { buildScannerMoverChartModel, buildScannerSpikeChartModel } from "./scannerChart";
 import { statusLabelHu } from "./tradeSetups";
 import type { DeskPayload, Side, TradeSetup } from "./types";
 
@@ -10,6 +11,8 @@ export type ChartSelection =
   | { kind: "vmaster-order"; orderId: string }
   | { kind: "scanner-position"; symbol: string }
   | { kind: "scanner-closed"; symbol: string; closedAtUtc: string | null }
+  | { kind: "scanner-spike"; symbol: string; barTimeUtc: string | null }
+  | { kind: "scanner-mover"; symbol: string; assetClass: string }
   | { kind: "setup"; id: string };
 
 export type ChartFill = {
@@ -40,6 +43,9 @@ export type TradeChartModel = {
   stopPx: number | null;
   tp1Px: number | null;
   tp2Px: number | null;
+  stopLabel: string | null;
+  tp1Label: string | null;
+  tp2Label: string | null;
   rrLabel: string | null;
   outcomeLabel: string | null;
   entryPending: boolean;
@@ -120,6 +126,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       stopPx: null,
       tp1Px: null,
       tp2Px: null,
+      stopLabel: null,
+      tp1Label: null,
+      tp2Label: null,
       rrLabel: null,
       outcomeLabel: closed ? (trip && trip.pnlUsd >= 0 ? "nyereség" : "veszteség") : null,
       entryPending: false,
@@ -172,6 +181,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       stopPx: null,
       tp1Px: null,
       tp2Px: null,
+      stopLabel: null,
+      tp1Label: null,
+      tp2Label: null,
       rrLabel: null,
       outcomeLabel: null,
       entryPending: false,
@@ -213,6 +225,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
         stopPx: trade?.stopPx ?? null,
         tp1Px: trade?.targetPx ?? null,
         tp2Px: null,
+        stopLabel: trade?.stopPx != null ? "Stop" : null,
+        tp1Label: trade?.targetPx != null ? "Célár 2R" : null,
+        tp2Label: null,
         rrLabel: rrLabel(trade?.entryPx ?? null, trade?.stopPx ?? null, trade?.targetPx ?? null, null),
         outcomeLabel: trade?.reason ?? "zárás",
         entryPending: false,
@@ -259,6 +274,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       stopPx: pos?.stopPx ?? null,
       tp1Px: pos?.targetPx ?? null,
       tp2Px: null,
+      stopLabel: pos?.stopPx != null ? "Stop" : null,
+      tp1Label: pos?.targetPx != null ? "Célár 2R" : null,
+      tp2Label: null,
       rrLabel: rrLabel(pos?.entryPx ?? null, pos?.stopPx ?? null, pos?.targetPx ?? null, null),
       outcomeLabel: null,
       entryPending: false,
@@ -267,7 +285,15 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
     };
   }
 
-  const setup = data.tradeSetups.setups.find((item) => item.id === selection.id);
+  if (selection.kind === "scanner-spike") {
+    return buildScannerSpikeChartModel(data, selection.symbol, selection.barTimeUtc);
+  }
+
+  if (selection.kind === "scanner-mover") {
+    return buildScannerMoverChartModel(data, selection.symbol, selection.assetClass);
+  }
+
+  const setup = selection.kind === "setup" ? data.tradeSetups.setups.find((item) => item.id === selection.id) : undefined;
   const side = setup?.direction === "SHORT" ? "SHORT" : "LONG";
   const closed = setup ? !["WAITING_ENTRY", "ACTIVE"].includes(setup.status) : false;
   const pending = setup?.status === "WAITING_ENTRY";
@@ -277,7 +303,7 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
   return {
     strategy: "setup",
     strategyName: "Hír + volumen setup",
-    symbol: setup?.symbol ?? selection.id,
+    symbol: setup?.symbol ?? (selection.kind === "setup" ? selection.id : ""),
     side,
     assetClass: setup?.assetClass === "crypto" ? "crypto" : "stock",
     status: setup?.status ?? "WAITING_ENTRY",
@@ -294,6 +320,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
     stopPx: setup?.stopLoss ?? null,
     tp1Px: setup?.tp1 ?? null,
     tp2Px: setup?.tp2 ?? null,
+    stopLabel: setup?.stopLoss != null ? "SL" : null,
+    tp1Label: setup?.tp1 != null ? "TP1" : null,
+    tp2Label: setup?.tp2 != null ? "TP2" : null,
     rrLabel: "1:2 / 1:3",
     outcomeLabel: closed && setup ? statusLabelHu(setup.status) : null,
     entryPending: pending,

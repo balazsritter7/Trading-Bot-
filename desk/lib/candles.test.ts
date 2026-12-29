@@ -88,6 +88,19 @@ test("markers pin entry and exit to the containing candle", () => {
     levels.map((level) => level.title),
     ["Belépő", "Kilépő", "SL", "TP1"],
   );
+  const scannerLevels = buildPriceLevels({
+    entryPx: 0.0565,
+    exitPx: null,
+    stopPx: 0.0547,
+    tp1Px: 0.0602,
+    tp2Px: null,
+    stopTitle: "Stop",
+    tp1Title: "Célár 2R",
+  });
+  assert.deepEqual(
+    scannerLevels.map((level) => level.title),
+    ["Belépő", "Stop", "Célár 2R"],
+  );
 });
 
 test("candle query validation rejects bad symbols and oversized windows", () => {

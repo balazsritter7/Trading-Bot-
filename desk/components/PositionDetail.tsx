@@ -90,11 +90,11 @@ export function PositionDetail({
       [
         ["Belépő", detail.entryPx],
         [detail.exitPx !== null ? "Kilépő" : "Aktuális ár", priceNow],
-        ["SL", detail.stopPx],
-        ["TP1", detail.tp1Px],
-        ["TP2", detail.tp2Px],
+        [detail.stopLabel ?? "SL", detail.stopPx],
+        [detail.tp1Label ?? "TP1", detail.tp1Px],
+        [detail.tp2Label ?? "TP2", detail.tp2Px],
       ] as const,
-    [detail.entryPx, detail.exitPx, detail.stopPx, detail.tp1Px, detail.tp2Px, priceNow],
+    [detail.entryPx, detail.exitPx, detail.stopPx, detail.tp1Px, detail.tp2Px, detail.stopLabel, detail.tp1Label, detail.tp2Label, priceNow],
   );
 
   return (
@@ -129,9 +129,9 @@ export function PositionDetail({
             {detail.exitPx !== null ? "Kilépő" : "Most"} {formatUsdCompact(priceNow)}
           </span>
           {detail.exitAtUtc ? <span className="tabular">{formatBudapest(detail.exitAtUtc)}</span> : null}
-          {detail.stopPx !== null ? <span className="tabular">SL {formatUsdCompact(detail.stopPx)}</span> : null}
-          {detail.tp1Px !== null ? <span className="tabular">TP1 {formatUsdCompact(detail.tp1Px)}</span> : null}
-          {detail.tp2Px !== null ? <span className="tabular">TP2 {formatUsdCompact(detail.tp2Px)}</span> : null}
+          {detail.stopPx !== null ? <span className="tabular">{detail.stopLabel ?? "SL"} {formatUsdCompact(detail.stopPx)}</span> : null}
+          {detail.tp1Px !== null ? <span className="tabular">{detail.tp1Label ?? "TP1"} {formatUsdCompact(detail.tp1Px)}</span> : null}
+          {detail.tp2Px !== null ? <span className="tabular">{detail.tp2Label ?? "TP2"} {formatUsdCompact(detail.tp2Px)}</span> : null}
           {detail.rrLabel ? <span className="tabular">RR {detail.rrLabel}</span> : null}
           <span className={`tabular ${pnlClass(detail.pnlUsd ?? detail.pnlPct)}`}>
             {detail.pnlUsd !== null ? formatUsd(detail.pnlUsd) : ""}

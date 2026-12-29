@@ -295,6 +295,7 @@ export type DeskPayload = {
     paperPositions: ScannerPaperPosition[];
     paperFills: ScannerPaperFill[];
     paperClosedTrades: ScannerPaperClosedTrade[];
+    paperEquityCurve: EquityPoint[];
   };
   totals: {
     openPositions: number;

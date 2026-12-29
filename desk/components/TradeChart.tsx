@@ -132,6 +132,9 @@ export function TradeChart({
       stopPx: detail.stopPx,
       tp1Px: detail.tp1Px,
       tp2Px: detail.tp2Px,
+      stopTitle: detail.stopLabel,
+      tp1Title: detail.tp1Label,
+      tp2Title: detail.tp2Label,
     }).map((level) =>
       series.createPriceLine({
         price: level.price,

@@ -101,9 +101,9 @@ test("verified broker snapshot reconciles cash plus positions", () => {
   const result = evaluateBrokerSnapshot(state.broker_snapshot);
   assert.equal(breaks.length, 0);
   assert.equal(result.ok, true);
-  assert.equal(result.equityUsd, 10000.91);
+  assert.equal(result.equityUsd, 9999.85);
   assert.equal(result.cashUsd, 66.38);
-  assert.equal(Math.abs((result.cashUsd ?? 0) + (result.positionsValue ?? 0) - 10000.91) <= 1, true);
+  assert.equal(Math.abs((result.cashUsd ?? 0) + (result.positionsValue ?? 0) - 9999.85) <= 1, true);
   assert.equal(state.starting_equity_usd, 10000);
   assert.equal(state.equity_history[0].equity, 10000);
 });

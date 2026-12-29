@@ -11,6 +11,7 @@ import {
 } from "./vmasterReconcile";
 import breakingNewsFallback from "./breakingNewsFallback.json";
 import { isNewsFeedStale, safeNewsUrl } from "./news";
+import { buildScannerEquityCurve } from "./scannerEquity";
 import { emptyTradeSetupFeed, normalizeTradeSetups, type TradeSetupsJson } from "./tradeSetups";
 import type {
   BreakingNewsFeed,
@@ -904,6 +905,7 @@ async function buildPayload(): Promise<DeskPayload> {
       paperPositions: paperPositions(paperBook),
       paperFills: paperFills(paperBook),
       paperClosedTrades: paperClosedTrades(paperBook),
+      paperEquityCurve: buildScannerEquityCurve(paperBook),
     },
     totals: combinedTotals({
       hlEquity: liveEquityUsd,
