@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-29T14:01:16Z",
+  "updated_at": "2026-12-29T14:15:56Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798553618731GSASG4HaCMCiD2CB",
+      "timestamp_utc": "2026-12-29T14:13:38Z",
+      "source_handle": "GOOGLE",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
+      "summary_hu": "Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
+      "raw_text": "Google Says Attacker Stole Gemini 4 Hydrogen and Carbon Model Code in Dec. 24-25 Cloud Breach",
+      "tickers": [
+        "GOOGL"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798553395818IIFpsILamI1tEoEcD1el",
+      "timestamp_utc": "2026-12-29T14:09:55Z",
+      "source_handle": "Proposals",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
+      "summary_hu": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
+      "raw_text": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
+      "tickers": [
+        "INIT",
+        "ETH"
+      ],
+      "url": "https://forum.initia.xyz/t/534",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798552807742UHPF0iOU1FYEFS",
       "timestamp_utc": "2026-12-29T14:00:07Z",
@@ -231,6 +262,21 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
+      "id": "tree-1798529485145SHtDXBtSTBiM2",
+      "timestamp_utc": "2026-12-29T07:31:25Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
+      "summary_hu": "SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
+      "raw_text": "SBI Holdings to Distribute XRP Benefits to Security Token Bondholders in May 2027",
+      "tickers": [
+        "XRP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
       "id": "tree-2137732942818594857",
       "timestamp_utc": "2026-12-29T02:10:25Z",
       "source_handle": "@TheBlockCo",
@@ -375,55 +421,6 @@
         "APTV"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798491395668CAaut6tsKedoE",
-      "timestamp_utc": "2026-12-28T20:56:35Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "summary_hu": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "raw_text": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "tickers": [
-        "ETH",
-        "AAVE",
-        "KERNEL"
-      ],
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798487109881UKWSAAFSStAAtBH",
-      "timestamp_utc": "2026-12-28T19:45:09Z",
-      "source_handle": "UNCHAINED",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
-      "summary_hu": "UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
-      "raw_text": "UNCHAINED: Kain Warwick Says Arbitrum's April Freeze Spurred Synthetix to Act After the Binance Hack",
-      "tickers": [
-        "SNX",
-        "ARB",
-        "BNB"
-      ],
-      "url": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137626715698696507",
-      "timestamp_utc": "2026-12-28T19:08:19Z",
-      "source_handle": "@CoinbaseMarkets",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: One more macro event before the year is out ↓",
-      "summary_hu": "One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
-      "raw_text": "One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "https://x.com/CoinbaseMarkets/status/2137626715698696507",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
