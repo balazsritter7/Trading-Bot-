@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-29T21:31:16Z",
+  "updated_at": "2026-12-29T21:46:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798580249884CIdCpc",
+      "timestamp_utc": "2026-12-29T21:37:29Z",
+      "source_handle": "CRV",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: CRV: Incident disclosure: CRV/ETH pool clean-up",
+      "summary_hu": "CRV: Incident disclosure: CRV/ETH pool clean-up",
+      "raw_text": "CRV: Incident disclosure: CRV/ETH pool clean-up",
+      "tickers": [
+        "CRV",
+        "ETH"
+      ],
+      "url": "https://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106756",
+      "timestamp_utc": "2026-12-29T21:34:21Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BitMart founder and liquidators blame each other over unauthorized December crypto transfers",
+      "summary_hu": "📉 📉 📉 BitMart founder and liquidators blame each other over unauthorized December crypto transfers Read Analysis",
+      "raw_text": "📉 📉 📉 BitMart founder and liquidators blame each other over unauthorized December crypto transfers Read Analysis",
+      "tickers": [],
+      "url": "https://whale-alert.io/stories/868f02eae9e6e0/BitMart-founder-and-liquidators-blame-each-other-over-unauthorized-December-crypto-transfers",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-16994",
       "timestamp_utc": "2026-12-29T21:10:13Z",
@@ -273,21 +302,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106749",
-      "timestamp_utc": "2026-12-29T15:08:00Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
-      "summary_hu": "🚨 🚨 🚨 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "raw_text": "🚨 🚨 🚨 1,088 $BTC (52,552,649 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/89430afd11008b2da550f0847c9e599999cf47feb01c1059e3e974a258b32f5e",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798556417651EGFAOE",
       "timestamp_utc": "2026-12-29T15:00:17Z",
       "source_handle": "Bloomberg",
@@ -388,21 +402,6 @@
         "SPY"
       ],
       "url": "https://fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year?type=content",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137909552053882914",
-      "timestamp_utc": "2026-12-29T13:52:12Z",
-      "source_handle": "@evaaprotocol",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: EVAA Security Update",
-      "summary_hu": "EVAA Security Update @zeroshadow_io has completed its initial blockchain forensic investigation, and the findings have been shared with the relevant authorities for further action. Our technical team is working with external auditors on a comprehensive post-mortem of the incident, which will be made public as soon as possible. In parallel, work is underway to address the vulnerability exploited in the attack. The sm…",
-      "raw_text": "EVAA Security Update @zeroshadow_io has completed its initial blockchain forensic investigation, and the findings have been shared with the relevant authorities for further action. Our technical team is working with external auditors on a comprehensive post-mortem of the incident, which will be made public as soon as possible. In parallel, work is underway to address the vulnerability exploited in the attack. The smaller pools, which remained unaffected, will be the first to be reactivated, restoring functionality for their users. We will continue to keep the community updated as progress is made.",
-      "tickers": [
-        "EVAA"
-      ],
-      "url": "https://x.com/evaaprotocol/status/2137909552053882914",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
