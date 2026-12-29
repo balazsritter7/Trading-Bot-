@@ -1,7 +1,65 @@
 {
-  "updated_at": "2026-12-29T02:01:11Z",
+  "updated_at": "2026-12-29T02:16:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2137732942818594857",
+      "timestamp_utc": "2026-12-29T02:10:25Z",
+      "source_handle": "@TheBlockCo",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
+      "summary_hu": "THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
+      "raw_text": "THE BLOCK: OG bitcoin addresses moved 119.5 BTC, worth $5.86 million, after more than 15 years of dormancy, according to Alex Thorn, Galaxy’s head of firmwide research. $BTC",
+      "tickers": [
+        "BTC",
+        "OG"
+      ],
+      "url": "https://x.com/TheBlockCo/status/2137732942818594857",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798510076395CRUDIECL",
+      "timestamp_utc": "2026-12-29T02:07:56Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
+      "summary_hu": "CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
+      "raw_text": "CHINA RELEASES UPDATED DUAL-USE ITEM EXPORT CONTROL LIST",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11812",
+      "timestamp_utc": "2026-12-29T02:06:26Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: A mysterious whale is buying gold!",
+      "summary_hu": "A mysterious whale is buying gold! Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 $XAUT ($2.02M). https://arkm.com/explorer/entity/12a03c79-7d3b-4b15-8c3d-c3e835f40eba",
+      "raw_text": "A mysterious whale is buying gold! Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 $XAUT ($2.02M). https://arkm.com/explorer/entity/12a03c79-7d3b-4b15-8c3d-c3e835f40eba",
+      "tickers": [
+        "PAXG",
+        "XAUT"
+      ],
+      "url": "https://t.me/lookonchainchannel/11812",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798509662070NHMHMPIaSSELSa5",
+      "timestamp_utc": "2026-12-29T02:01:02Z",
+      "source_handle": "NASDAQ",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
+      "summary_hu": "Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
+      "raw_text": "Nasdaq Halts Megan Holdings (MGN) Pending Information as SEC Suspension Ends, Last Sale at $5.23",
+      "tickers": [],
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-megan-holdings-limited?type=content",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11811",
       "timestamp_utc": "2026-12-29T01:37:00Z",
@@ -359,66 +417,6 @@
         "AI"
       ],
       "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798472545890FAOD2APCDEUAANLAR",
-      "timestamp_utc": "2026-12-28T15:42:25Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
-      "summary_hu": "FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
-      "raw_text": "FDA: AS OF DECEMBER 26, ALL PREVIOUS COVID-19 DEVICE EMERGENCY USE AUTHORIZATIONS ARE NO LONGER AUTHORIZED",
-      "tickers": [
-        "MRNA",
-        "PFE"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798471181794SB9BSO2MCAS",
-      "timestamp_utc": "2026-12-28T15:19:41Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
-      "summary_hu": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
-      "raw_text": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
-      "tickers": [
-        "BTC",
-        "ASST"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2137569111890669860",
-      "timestamp_utc": "2026-12-28T15:19:25Z",
-      "source_handle": "@WalletConnect",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email.",
-      "summary_hu": "Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email. The WalletConnect Network continues to remain fully operational, and users can safely continue to connect and sign. Please be alert to unexpected messages posing as WalletConnect or Reown, your wallet or application, even if they include correct de…",
-      "raw_text": "Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email. The WalletConnect Network continues to remain fully operational, and users can safely continue to connect and sign. Please be alert to unexpected messages posing as WalletConnect or Reown, your wallet or application, even if they include correct details about you. We will never ask for your recovery phrase or private keys, or contact you for your password. We will continue to post updates as necessary through official channels only. Thank you to our partners for their continued support and collaboration during this time.",
-      "tickers": [
-        "WCT"
-      ],
-      "url": "https://x.com/WalletConnect/status/2137569111890669860",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798471140185ECfMRRDiCAUMS",
-      "timestamp_utc": "2026-12-28T15:19:00Z",
-      "source_handle": "EU COMMISSION",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
-      "summary_hu": "EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
-      "raw_text": "EU Calls for Maximum Restraint, Rapid De-Escalation in Cuba After US Military Strikes",
-      "tickers": [],
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT/26/2928?type=content",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
