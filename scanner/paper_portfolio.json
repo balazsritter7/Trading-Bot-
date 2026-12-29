@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10203.567430804016,
+  "cash_usd": 10201.067430804016,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -569,6 +569,50 @@
       "fill_px": 874.807185,
       "symbol": "ZEC",
       "type": "simulated_fill"
+    },
+    {
+      "account_id": "paper:crypto:LIT",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-31T17:45:49Z",
+      "planned_entry": 2.3387,
+      "planned_r": 2.0001695202576646,
+      "queued_at_utc": "2026-12-29T17:45:49Z",
+      "side": "SHORT",
+      "signal_px": 2.3387,
+      "status": "pending",
+      "stop": 2.39769,
+      "symbol": "LIT",
+      "target": 2.22071,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 2.3375306499999997,
+      "symbol": "LIT",
+      "type": "simulated_fill"
+    },
+    {
+      "account_id": "paper:crypto:HYPE",
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "expires_at_utc": "2026-12-31T17:45:49Z",
+      "planned_entry": 65.529,
+      "planned_r": 2.0,
+      "queued_at_utc": "2026-12-29T17:45:49Z",
+      "side": "SHORT",
+      "signal_px": 65.529,
+      "status": "pending",
+      "stop": 66.6167,
+      "symbol": "HYPE",
+      "target": 63.3536,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 65.4962355,
+      "symbol": "HYPE",
+      "type": "simulated_fill"
     }
   ],
   "mode": "paper",
@@ -612,6 +656,46 @@
       "stop": 852.763,
       "symbol": "ZEC",
       "target": 917.585
+    },
+    {
+      "account_id": "paper:crypto:LIT",
+      "actual_r": 1.9418535938303758,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "entry": 2.3375306499999997,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2026-12-31T17:45:49Z",
+      "opened_at_utc": "2026-12-29T17:45:49Z",
+      "planned_entry": 2.3387,
+      "planned_r": 2.0001695202576646,
+      "qty": 1069.5046929117273,
+      "queued_at_utc": "2026-12-29T17:45:49Z",
+      "side": "SHORT",
+      "signal_px": 2.3387,
+      "status": "open",
+      "stop": 2.39769,
+      "symbol": "LIT",
+      "target": 2.22071
+    },
+    {
+      "account_id": "paper:crypto:HYPE",
+      "actual_r": 1.9122743290840565,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "entry": 65.4962355,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2026-12-31T17:45:49Z",
+      "opened_at_utc": "2026-12-29T17:45:49Z",
+      "planned_entry": 65.529,
+      "planned_r": 2.0,
+      "qty": 38.17013269411492,
+      "queued_at_utc": "2026-12-29T17:45:49Z",
+      "side": "SHORT",
+      "signal_px": 65.529,
+      "status": "open",
+      "stop": 66.6167,
+      "symbol": "HYPE",
+      "target": 63.3536
     }
   ],
   "paper_trading_only": true,
@@ -860,5 +944,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-29T17:30:37Z"
+  "updated_at_utc": "2026-12-29T17:45:49Z"
 }
