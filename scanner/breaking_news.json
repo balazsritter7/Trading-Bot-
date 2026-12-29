@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T20:00:53Z",
+  "updated_at": "2026-12-29T20:16:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798574884382UjbKCspR",
+      "timestamp_utc": "2026-12-29T20:08:04Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US judge blocks Kalshi, Coinnbase stock perpetuals",
+      "summary_hu": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+      "raw_text": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7250",
       "timestamp_utc": "2026-12-29T19:56:32Z",
@@ -399,21 +412,6 @@
       "tickers": [],
       "url": "https://decrypt.co/385641/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106744",
-      "timestamp_utc": "2026-12-29T10:06:20Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,892 $BTC (140,611,286 USD) transferred from unknown wallet to Boerse Stuttgart Digital Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/5a1f7404c7dbd44ecabd270ccfdc24221d98802cf8a0ee0306c34bfed1336796",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
