@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T01:31:01Z",
+  "updated_at": "2026-12-30T01:46:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11817",
+      "timestamp_utc": "2026-12-30T01:45:12Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave .",
+      "summary_hu": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave . The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave . https://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F",
+      "raw_text": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave . The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave . https://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F",
+      "tickers": [
+        "ETH",
+        "AAVE",
+        "BNB"
+      ],
+      "url": "https://t.me/lookonchainchannel/11817",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138084383991218600",
       "timestamp_utc": "2026-12-30T01:26:56Z",
@@ -392,19 +409,6 @@
       ],
       "url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7248",
-      "timestamp_utc": "2026-12-29T14:22:46Z",
-      "source_handle": "@solidintel",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA",
-      "summary_hu": "INTEL: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA The attacker copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Both models are already widely available, and Google says no customer, user or training data was accessed. The break-in happened on Dec 24 and 25. The attacker got in by exploiting a weakness involving an employee's login details. Goog…",
-      "raw_text": "INTEL: GOOGLE SAYS HACKERS BROKE INTO A TEST SYSTEM HOSTING ITS GEMINI AI AND TOOK DATA The attacker copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Both models are already widely available, and Google says no customer, user or training data was accessed. The break-in happened on Dec 24 and 25. The attacker got in by exploiting a weakness involving an employee's login details. Google says it has blocked the attacker's access. It has seen no sign that the models were tampered with, that an insider was involved or that the attacker reached its unreleased next-generation models. The company is working with law enforcement to find out who did it. It says there have been a number of attempts to access or copy AI models at Google and other AI companies. Twitter | News | Full Story",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2137917250694774847",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
