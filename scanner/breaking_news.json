@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T05:31:01Z",
+  "updated_at": "2026-12-30T05:46:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11826",
+      "timestamp_utc": "2026-12-30T05:32:42Z",
+      "source_handle": "@lookonchain",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: It looks like a hacker is dumping $TAO!",
+      "summary_hu": "It looks like a hacker is dumping $TAO! 🚨 Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M). Selling is ongoing — be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
+      "raw_text": "It looks like a hacker is dumping $TAO! 🚨 Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M). Selling is ongoing — be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
+      "tickers": [
+        "TAO",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11826",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798606242613CBagsaCflyZj7",
       "timestamp_utc": "2026-12-30T04:50:42Z",
@@ -398,21 +414,6 @@
       ],
       "url": "https://cointelegraph.com/news/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106751",
-      "timestamp_utc": "2026-12-29T16:53:28Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 110,000,000 $USDT (109,957,099 USD) transferred from #Bitfinex to Tether Treasury Details",
-      "tickers": [
-        "USDT"
-      ],
-      "url": "https://whale-alert.io/transaction/tron/6aaa5f7fbb912bf9e6a61611cb33480668ff6e2eb40bc87e469fe7bc71cf8370",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
