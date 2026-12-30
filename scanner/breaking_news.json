@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-30T19:31:14Z",
+  "updated_at": "2026-12-30T19:46:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798659919466AAsePgmpadadEaC",
+      "timestamp_utc": "2026-12-30T19:45:19Z",
+      "source_handle": "AP",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
+      "summary_hu": "AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
+      "raw_text": "AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
+      "tickers": [],
+      "url": "https://apnews.com/article/cuba-polymarket-apuestas-trump-ataque-1df5233c3a5ac5ab0237380c7824d3ce",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17003",
+      "timestamp_utc": "2026-12-30T19:36:07Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Fed officials warn cyberattacks could threaten the US economy.",
+      "summary_hu": "JUST IN: 🇺🇸 Fed officials warn cyberattacks could threaten the US economy. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 Fed officials warn cyberattacks could threaten the US economy. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17003",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138356414989193416",
       "timestamp_utc": "2026-12-30T19:27:52Z",
@@ -383,34 +409,6 @@
         "SNAP"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639241158SF8EIDAS",
-      "timestamp_utc": "2026-12-30T14:00:41Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Snap Files 8K - Entry Into Definitive Agreement >SNAP",
-      "summary_hu": "Snap Files 8K - Entry Into Definitive Agreement >SNAP",
-      "raw_text": "Snap Files 8K - Entry Into Definitive Agreement >SNAP",
-      "tickers": [
-        "SNAP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639193716BASFdbrc",
-      "timestamp_utc": "2026-12-30T13:59:53Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
-      "summary_hu": "BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
-      "raw_text": "BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
-      "tickers": [],
-      "url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
