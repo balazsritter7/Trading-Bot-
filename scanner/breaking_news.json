@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T23:01:06Z",
+  "updated_at": "2026-12-30T23:16:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798671806786SAIAOPDIRCCDR",
+      "timestamp_utc": "2026-12-30T23:03:26Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
+      "summary_hu": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
+      "raw_text": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798668000163AwosNivaR",
       "timestamp_utc": "2026-12-30T22:00:00Z",
@@ -387,21 +402,6 @@
       "title_hu": "Makró: FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
       "summary_hu": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
       "raw_text": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201245AAPAFD8MJFRHWLBAUTBOR",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
-      "summary_hu": "ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
-      "raw_text": "ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
       "tickers": [
         "SPY"
       ],
