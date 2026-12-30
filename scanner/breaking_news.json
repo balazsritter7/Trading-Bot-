@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T02:23:08Z",
+  "updated_at": "2026-12-30T02:30:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11820",
+      "timestamp_utc": "2026-12-30T02:25:30Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago.",
+      "summary_hu": "Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago. Over the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI. https://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
+      "raw_text": "Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago. Over the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI. https://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
+      "tickers": [
+        "ETH",
+        "UNI"
+      ],
+      "url": "https://t.me/lookonchainchannel/11820",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11819",
       "timestamp_utc": "2026-12-30T02:21:07Z",
@@ -393,21 +409,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/16989",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798556417651EGFAOE",
-      "timestamp_utc": "2026-12-29T15:00:17Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
-      "summary_hu": "EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
-      "raw_text": "EVOLUS GETS FDA APPROVAL OF EVOLYSSE",
-      "tickers": [
-        "EOLS"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
