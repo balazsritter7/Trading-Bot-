@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:30:57Z",
+  "updated_at": "2026-12-30T02:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798598405733OBU1TBOCI",
+      "timestamp_utc": "2026-12-30T02:40:05Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
+      "summary_hu": "ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
+      "raw_text": "ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
+      "tickers": [
+        "ORCL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11820",
       "timestamp_utc": "2026-12-30T02:25:30Z",
@@ -396,19 +411,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-16989",
-      "timestamp_utc": "2026-12-29T15:13:10Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Google says a hacker stole code from two of its Gemini AI models in a cyberattack.",
-      "summary_hu": "JUST IN: Google says a hacker stole code from two of its Gemini AI models in a cyberattack. @WatcherGuru",
-      "raw_text": "JUST IN: Google says a hacker stole code from two of its Gemini AI models in a cyberattack. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/16989",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }
