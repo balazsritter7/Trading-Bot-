@@ -256,8 +256,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.167241,
-    "daily_pnl_usd": -17.262715,
+    "daily_pnl_pct": -0.13248,
+    "daily_pnl_usd": -13.674722,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -758,9 +758,14 @@
       "equity_usd": 10304.803462182477,
       "event": "mark",
       "timestamp_utc": "2026-12-30T17:30:41Z"
+    },
+    {
+      "equity_usd": 10308.391454655724,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T17:45:33Z"
     }
   ],
-  "equity_usd": 10304.803462182477,
+  "equity_usd": 10308.391454655724,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1806,20 +1811,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 3.048,
+    "cumulative_return_pct": 3.0839,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10304.803462,
+    "equity_usd": 10308.391455,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 3.05% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.08% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.985,
-    "open_notional_usd": 9850.4094,
-    "phase1_progress_pct": 30.48,
+    "notional_multiplier": 0.9847,
+    "open_notional_usd": 9846.8214,
+    "phase1_progress_pct": 30.84,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 60.96,
+    "phase2_progress_pct": 61.68,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -1830,7 +1835,7 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T17:30:41Z",
+    "at_utc": "2026-12-30T17:45:33Z",
     "skipped": [],
     "taken": []
   },
@@ -1866,7 +1871,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 65.224,
+      "mark_px": 65.13,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1878,7 +1883,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 10.39126515904848
+      "unrealized_pnl_usd": 13.979257632295598
     },
     {
       "account_id": "paper:stock:CRWD",
@@ -2002,5 +2007,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T17:30:41Z"
+  "updated_at_utc": "2026-12-30T17:45:33Z"
 }
