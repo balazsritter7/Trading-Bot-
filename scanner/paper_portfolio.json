@@ -256,8 +256,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.305913,
-    "daily_pnl_usd": -31.576514,
+    "daily_pnl_pct": -0.176855,
+    "daily_pnl_usd": -18.255138,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -848,9 +848,14 @@
       "equity_usd": 10290.489662422184,
       "event": "mark",
       "timestamp_utc": "2026-12-30T21:45:28Z"
+    },
+    {
+      "equity_usd": 10303.81103873243,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T22:00:25Z"
     }
   ],
-  "equity_usd": 10290.489662422184,
+  "equity_usd": 10303.81103873243,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1882,6 +1887,12 @@
     {
       "symbol": "VVV",
       "type": "signal_expired"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "LIT",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -1900,20 +1911,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.9049,
+    "cumulative_return_pct": 3.0381,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10290.489662,
+    "equity_usd": 10303.811039,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 2.90% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.04% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9865,
-    "open_notional_usd": 9864.7232,
-    "phase1_progress_pct": 29.05,
+    "notional_multiplier": 0.9851,
+    "open_notional_usd": 9851.4018,
+    "phase1_progress_pct": 30.38,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 58.1,
+    "phase2_progress_pct": 60.76,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -1925,8 +1936,27 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-30T21:45:28Z",
-    "skipped": [],
+    "at_utc": "2026-12-30T22:00:25Z",
+    "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-30T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "LONG",
+        "entry": 2.4344,
+        "grade": "FAIL",
+        "h4_trend": "DOWN",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 2.34724,
+        "symbol": "LIT",
+        "timestamp_utc": "2026-12-30T22:00:25Z",
+        "tp1": 2.60872,
+        "tp2": 2.69588
+      }
+    ],
     "taken": []
   },
   "mode": "paper",
@@ -1961,7 +1991,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 65.599,
+      "mark_px": 65.25,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1973,7 +2003,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": -3.9225346012446156
+      "unrealized_pnl_usd": 9.398841709001635
     },
     {
       "account_id": "paper:stock:CRWD",
@@ -2082,5 +2112,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T21:45:28Z"
+  "updated_at_utc": "2026-12-30T22:00:25Z"
 }
