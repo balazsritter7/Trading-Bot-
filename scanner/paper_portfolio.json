@@ -188,8 +188,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.124621,
-    "daily_pnl_usd": -12.863415,
+    "daily_pnl_pct": -0.042527,
+    "daily_pnl_usd": -4.389646,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -370,9 +370,14 @@
       "equity_usd": 10309.202761393155,
       "event": "mark",
       "timestamp_utc": "2026-12-30T02:00:28Z"
+    },
+    {
+      "equity_usd": 10317.676530851248,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T02:15:33Z"
     }
   ],
-  "equity_usd": 10309.202761393155,
+  "equity_usd": 10317.676530851248,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -943,20 +948,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 3.092,
+    "cumulative_return_pct": 3.1768,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10309.202761,
+    "equity_usd": 10317.676531,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 2 / 4.",
-      "Kumul\u00e1lt hozam 3.09% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.18% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.6697,
-    "open_notional_usd": 6696.7349,
-    "phase1_progress_pct": 30.92,
+    "notional_multiplier": 0.6688,
+    "open_notional_usd": 6688.2611,
+    "phase1_progress_pct": 31.77,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 61.84,
+    "phase2_progress_pct": 63.54,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -967,7 +972,7 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T02:00:28Z",
+    "at_utc": "2026-12-30T02:15:33Z",
     "skipped": [],
     "taken": []
   },
@@ -1003,7 +1008,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 64.995,
+      "mark_px": 64.773,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1015,7 +1020,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 19.132225546000765
+      "unrealized_pnl_usd": 27.6059950040946
     },
     {
       "account_id": "paper:crypto:PUMP",
@@ -1270,5 +1275,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T02:00:28Z"
+  "updated_at_utc": "2026-12-30T02:15:33Z"
 }
