@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T10:16:06Z",
+  "updated_at": "2026-12-30T10:31:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106761",
+      "timestamp_utc": "2026-12-30T10:28:20Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital",
+      "summary_hu": "🚨 🚨 🚨 🚨 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital Details",
+      "raw_text": "🚨 🚨 🚨 🚨 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/9e534cd000893eca3dc6c9794610950a810ada8f68a8c94885e34c4c5cd7e9c2",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11832",
       "timestamp_utc": "2026-12-30T10:03:02Z",
@@ -405,19 +420,6 @@
       ],
       "url": "https://whale-alert.io/transaction/bitcoin/689f56df2c3367622bc9261146dfae9f0e5ef805a08fcb4a318c72b445cb2733",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798574884382UjbKCspR",
-      "timestamp_utc": "2026-12-29T20:08:04Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US judge blocks Kalshi, Coinnbase stock perpetuals",
-      "summary_hu": "US judge blocks Kalshi, Coinnbase stock perpetuals",
-      "raw_text": "US judge blocks Kalshi, Coinnbase stock perpetuals",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
