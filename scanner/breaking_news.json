@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T17:01:17Z",
+  "updated_at": "2026-12-30T17:16:18Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7256",
+      "timestamp_utc": "2026-12-30T17:01:39Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES",
+      "summary_hu": "INTEL: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES The change comes from a new decision by Iran's cabinet Twitter | News | Full Story",
+      "raw_text": "INTEL: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES The change comes from a new decision by Iran's cabinet Twitter | News | Full Story",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138319619236479176",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17000",
       "timestamp_utc": "2026-12-30T16:10:35Z",
@@ -413,23 +426,6 @@
       "raw_text": "TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
       "tickers": [],
       "url": "https://timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798606242613CBagsaCflyZj7",
-      "timestamp_utc": "2026-12-30T04:50:42Z",
-      "source_handle": "COINDESK",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "summary_hu": "COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "raw_text": "COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "tickers": [
-        "ZEC",
-        "BTC",
-        "PAXG"
-      ],
-      "url": "https://coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
