@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-30T01:15:59Z",
+  "updated_at": "2026-12-30T01:31:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138084383991218600",
+      "timestamp_utc": "2026-12-30T01:26:56Z",
+      "source_handle": "@yzilabs",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: YZi Labs Buys 482,694 More BNB Standard Shares, Reaffirming Its Long-Term Commitment to BNB",
+      "summary_hu": "YZi Labs Buys 482,694 More BNB Standard Shares, Reaffirming Its Long-Term Commitment to BNB YZi Labs, the largest stockholder of BNB Standard Corporation (Nasdaq: BNC), purchased 482,694 additional shares on the open market, bringing its ownership to approximately 20.98% YZi Labs committed additional capital to its position, with no new shares issued and at no cost to the Company The Board of Directors consented to…",
+      "raw_text": "YZi Labs Buys 482,694 More BNB Standard Shares, Reaffirming Its Long-Term Commitment to BNB YZi Labs, the largest stockholder of BNB Standard Corporation (Nasdaq: BNC), purchased 482,694 additional shares on the open market, bringing its ownership to approximately 20.98% YZi Labs committed additional capital to its position, with no new shares issued and at no cost to the Company The Board of Directors consented to the purchases under the June 23, 2026 Cooperation Agreement, which remains in effect YZi Labs, the largest stockholder of BNB Standard Corporation (Nasdaq: BNC) (\"BNB Standard\" or the \"Company\"), increased its stake in the Company to 10,232,439 shares, representing approximately 20.98% of its outstanding common stock. The purchases build on YZi Labs' investment of approximately $100 million in the Company's August 2025 private placement and reflect its long-term conviction in BNB. On December 22 and 23, 2026, YZi Labs bought 482,694 shares (0.99% of outstanding common stock) on the open market for approximately $1.41 million, including fees. It previously held 9,749,745 shares (19.99%). \"We see BNB's utility firsthand on BNB Chain, where people use it to pay transaction…",
+      "tickers": [
+        "BNB",
+        "BNC",
+        "XAI",
+        "INJ",
+        "ENA"
+      ],
+      "url": "https://x.com/yzilabs/status/2138084383991218600",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138047410282877438",
       "timestamp_utc": "2026-12-29T23:00:00Z",
@@ -386,19 +405,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2137917250694774847",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117870040941951467",
-      "timestamp_utc": "2026-12-29T14:21:32Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus…",
-      "summary_hu": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your Pres…",
-      "raw_text": "The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year. This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen. Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let's END THE WAR! The Christmas Ceasefire was another very positive step. The NEW YEAR'S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments. We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J.…",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117870040941951467",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
