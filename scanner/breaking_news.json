@@ -1,7 +1,50 @@
 {
-  "updated_at": "2026-12-30T21:31:10Z",
+  "updated_at": "2026-12-30T21:41:50Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106769",
+      "timestamp_utc": "2026-12-30T21:41:35Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/c83acb30d78c5b42b7948c5279dba4dcc4487d83b2511f17282ceb985eb730c4",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798666557588U4stafSsatsaArR",
+      "timestamp_utc": "2026-12-30T21:35:57Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+      "summary_hu": "UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+      "raw_text": "UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7259",
+      "timestamp_utc": "2026-12-30T21:34:46Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS",
+      "summary_hu": "INTEL: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS Trump has not made a decision yet. One U.S. official said he is considering new strikes to try to push Iran back to the negotiating table. The same official said this discussion has come up several times over the last few months. The meeting was set for Wednesday evening at Mar-a-Lago. Vice President JD Vance, Secretary of State…",
+      "raw_text": "INTEL: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS Trump has not made a decision yet. One U.S. official said he is considering new strikes to try to push Iran back to the negotiating table. The same official said this discussion has come up several times over the last few months. The meeting was set for Wednesday evening at Mar-a-Lago. Vice President JD Vance, Secretary of State Marco Rubio and Defense Secretary Pete Hegseth were expected to attend. So were CIA Director John Ratcliffe and the top U.S. general, Dan Caine. Military leaders at U.S. Central Command also discussed options on Iran earlier in the day. Vance met an Israeli team on Tuesday about next steps. Only last week, Trump told Axios that strikes on Iran were \"not urgent.\" Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138388352667701758",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798665997270ZScirhCr3E",
       "timestamp_utc": "2026-12-30T21:26:37Z",
@@ -364,50 +407,6 @@
       "tickers": [],
       "url": "https://whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106763",
-      "timestamp_utc": "2026-12-30T17:30:27Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused",
-      "summary_hu": "📉 📉 📉 Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused Read Analysis",
-      "raw_text": "📉 📉 📉 Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused Read Analysis",
-      "tickers": [
-        "ETH"
-      ],
-      "url": "https://whale-alert.io/stories/af8f027b66043c/Attacker-drains-730000-BONE-from-Shiba-Inu-staking-contract-and-sells-most-for-2-ETH-staking-and-bridges-remain-paused",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7256",
-      "timestamp_utc": "2026-12-30T17:01:39Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES",
-      "summary_hu": "INTEL: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES The change comes from a new decision by Iran's cabinet Twitter | News | Full Story",
-      "raw_text": "INTEL: IRAN HANDS ITS CENTRAL BANK SOLE CONTROL OVER CRYPTO TRADING AND WHO CAN RUN EXCHANGES The change comes from a new decision by Iran's cabinet Twitter | News | Full Story",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2138319619236479176",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17000",
-      "timestamp_utc": "2026-12-30T16:10:35Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.",
-      "summary_hu": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system. @WatcherGuru",
-      "raw_text": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system. @WatcherGuru",
-      "tickers": [
-        "SOL",
-        "COIN"
-      ],
-      "url": "https://t.me/WatcherGuru/17000",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }
