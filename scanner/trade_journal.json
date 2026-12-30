@@ -1,8 +1,60 @@
 {
-  "updated_at_utc": "2026-12-30T15:31:29Z",
+  "updated_at_utc": "2026-12-30T15:36:53Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
+    {
+      "id": "NEAR-2026-12-30T15:00:00Z-SKIPPED",
+      "timestamp_utc": "2026-12-30T15:36:12Z",
+      "signal_time_utc": "2026-12-30T15:00:00Z",
+      "bar_time_utc": "2026-12-30T15:00:00Z",
+      "symbol": "NEAR",
+      "asset_class": "crypto",
+      "direction": "SHORT",
+      "grade": "FAIL",
+      "daily_trend": "DOWN",
+      "h4_trend": "UP",
+      "in_mid_range": true,
+      "regime": "MIXED",
+      "skip_reason": "FAIL",
+      "entry": 2.4312,
+      "stop": 2.51572,
+      "tp1": 2.26215,
+      "tp2": 2.17763,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": null,
+      "hypothetical_r": null,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 0
+    },
+    {
+      "id": "NOW-2026-12-30T14:30:00Z-SKIPPED",
+      "timestamp_utc": "2026-12-30T15:36:12Z",
+      "signal_time_utc": "2026-12-30T14:30:00Z",
+      "bar_time_utc": "2026-12-30T14:30:00Z",
+      "symbol": "NOW",
+      "asset_class": "stock",
+      "direction": "LONG",
+      "grade": "FAIL",
+      "daily_trend": "DOWN",
+      "h4_trend": "RANGE",
+      "in_mid_range": true,
+      "regime": "MIXED",
+      "skip_reason": "FAIL",
+      "entry": 81.8,
+      "stop": 80.8132,
+      "tp1": 83.7735,
+      "tp2": 84.7603,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": -0.233,
+      "hypothetical_r": -0.233,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 2
+    },
     {
       "id": "TSM-2026-12-30T14:30:00Z-SKIPPED",
       "timestamp_utc": "2026-12-30T15:30:53Z",
@@ -16,15 +68,15 @@
       "h4_trend": "DOWN",
       "in_mid_range": true,
       "regime": "ALIGNED",
-      "skip_reason": "FAIL",
+      "skip_reason": "COOLDOWN",
       "entry": 344.44,
       "stop": 347.651,
       "tp1": 338.018,
       "tp2": 334.807,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.117,
-      "hypothetical_r": 0.117,
+      "r_multiple": 0.448,
+      "hypothetical_r": 0.448,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -49,8 +101,8 @@
       "tp2": 647.393,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.022,
-      "hypothetical_r": -0.022,
+      "r_multiple": -0.064,
+      "hypothetical_r": -0.064,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -76,7 +128,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.073,
+      "hypothetical_r": 0.161,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -101,8 +153,8 @@
       "tp2": 328.329,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.403,
-      "hypothetical_r": 0.403,
+      "r_multiple": 0.175,
+      "hypothetical_r": 0.175,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -127,8 +179,8 @@
       "tp2": 133.392,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.464,
-      "hypothetical_r": 0.464,
+      "r_multiple": 0.817,
+      "hypothetical_r": 0.817,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -154,7 +206,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": 0.274,
+      "hypothetical_r": 0.168,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -180,7 +232,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.283,
+      "hypothetical_r": -0.291,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -205,8 +257,8 @@
       "tp2": 0.0844111,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.103,
-      "hypothetical_r": -0.103,
+      "r_multiple": -0.224,
+      "hypothetical_r": -0.224,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -283,8 +335,8 @@
       "tp2": 2.58367,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.029,
-      "hypothetical_r": 1.029,
+      "r_multiple": 0.87,
+      "hypothetical_r": 0.87,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 9
@@ -387,8 +439,8 @@
       "tp2": 1626.77,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.54,
-      "hypothetical_r": 0.54,
+      "r_multiple": 0.017,
+      "hypothetical_r": 0.017,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 10
@@ -413,8 +465,8 @@
       "tp2": 62.5664,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.211,
-      "hypothetical_r": -0.211,
+      "r_multiple": -0.704,
+      "hypothetical_r": -0.704,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 10
@@ -465,8 +517,8 @@
       "tp2": 1015.42,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.191,
-      "hypothetical_r": 1.191,
+      "r_multiple": 0.786,
+      "hypothetical_r": 0.786,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 10
@@ -680,7 +732,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.312,
+      "hypothetical_r": 0.106,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 22
@@ -905,7 +957,7 @@
         "total_r": 7.578
       },
       "SKIPPED": {
-        "count": 17,
+        "count": 19,
         "resolved": 8,
         "wins": 4,
         "win_rate_pct": 50.0,
@@ -915,7 +967,7 @@
     },
     "by_grade": {
       "FAIL": {
-        "count": 13,
+        "count": 15,
         "resolved": 7,
         "wins": 5,
         "win_rate_pct": 71.4,
@@ -949,12 +1001,20 @@
     },
     "by_skip_reason": {
       "FAIL": {
-        "count": 1,
+        "count": 2,
         "resolved": 0,
         "wins": 0,
         "win_rate_pct": null,
         "avg_r": null,
         "total_r": 0
+      },
+      "COOLDOWN": {
+        "count": 16,
+        "resolved": 8,
+        "wins": 4,
+        "win_rate_pct": 50.0,
+        "avg_r": 0.5,
+        "total_r": 4.0
       },
       "MAX_POSITIONS": {
         "count": 1,
@@ -963,17 +1023,17 @@
         "win_rate_pct": null,
         "avg_r": null,
         "total_r": 0
-      },
-      "COOLDOWN": {
-        "count": 15,
-        "resolved": 8,
-        "wins": 4,
-        "win_rate_pct": 50.0,
-        "avg_r": 0.5,
-        "total_r": 4.0
       }
     },
     "by_regime": {
+      "MIXED": {
+        "count": 29,
+        "resolved": 19,
+        "wins": 9,
+        "win_rate_pct": 47.4,
+        "avg_r": 0.399,
+        "total_r": 7.578
+      },
       "ALIGNED": {
         "count": 7,
         "resolved": 2,
@@ -981,19 +1041,11 @@
         "win_rate_pct": 100.0,
         "avg_r": 2.0,
         "total_r": 4.0
-      },
-      "MIXED": {
-        "count": 27,
-        "resolved": 19,
-        "wins": 9,
-        "win_rate_pct": 47.4,
-        "avg_r": 0.399,
-        "total_r": 7.578
       }
     },
     "by_mid_range": {
       "mid_range": {
-        "count": 13,
+        "count": 15,
         "resolved": 7,
         "wins": 5,
         "win_rate_pct": 71.4,
@@ -1012,7 +1064,7 @@
     "filter_saved_r": 4.0,
     "missed_opportunity_r": 8.0,
     "taken_count": 17,
-    "skipped_count": 17,
+    "skipped_count": 19,
     "resolved_count": 21
   },
   "learning": {
@@ -1026,8 +1078,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.140616,
-    "daily_pnl_usd": -14.514465,
+    "daily_pnl_pct": -0.000465,
+    "daily_pnl_usd": -0.047985,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
