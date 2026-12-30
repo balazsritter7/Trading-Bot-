@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T09:00:55Z",
+  "updated_at": "2026-12-30T09:16:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138198683476738553",
+      "timestamp_utc": "2026-12-30T09:01:06Z",
+      "source_handle": "@TheBlockCo",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454…",
+      "summary_hu": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
+      "raw_text": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
+      "tickers": [],
+      "url": "https://x.com/TheBlockCo/status/2138198683476738553",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798621225882TBChlhar9bi2mtt2lD",
       "timestamp_utc": "2026-12-30T09:00:25Z",
@@ -404,21 +417,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2138001242659921979",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798572739869UFBSIUROWFLDWDSR",
-      "timestamp_utc": "2026-12-29T19:32:19Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
-      "summary_hu": "FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
-      "raw_text": "FDA: Boston Scientific Issues Urgent Removal of Watchman FLX LAAC Device with Delivery System",
-      "tickers": [
-        "BSX"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
