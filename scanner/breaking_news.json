@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-30T08:46:05Z",
+  "updated_at": "2026-12-30T09:00:55Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798621225882TBChlhar9bi2mtt2lD",
+      "timestamp_utc": "2026-12-30T09:00:25Z",
+      "source_handle": "THE BLOCK",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "summary_hu": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "raw_text": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "tickers": [
+        "THE"
+      ],
+      "url": "https://theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106759",
+      "timestamp_utc": "2026-12-30T08:59:21Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds",
+      "summary_hu": "📉 📉 📉 Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds Read Analysis",
+      "raw_text": "📉 📉 📉 Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds Read Analysis",
+      "tickers": [],
+      "url": "https://whale-alert.io/stories/968f027dd77669/Kaspersky-says-fake-Android-VPN-app-uses-patched-flaw-to-steal-crypto-wallet-keys-and-drain-funds",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11831",
       "timestamp_utc": "2026-12-30T07:01:36Z",
@@ -390,32 +418,6 @@
         "BSX"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798571238985CArocpfcaer",
-      "timestamp_utc": "2026-12-29T19:07:18Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: COINTELEGRAPH: Argentina rules out crypto payments for citizenship amid economic recession",
-      "summary_hu": "COINTELEGRAPH: Argentina rules out crypto payments for citizenship amid economic recession",
-      "raw_text": "COINTELEGRAPH: Argentina rules out crypto payments for citizenship amid economic recession",
-      "tickers": [],
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798570817108FRAraatuCRAr",
-      "timestamp_utc": "2026-12-29T19:00:17Z",
-      "source_handle": "FEDERAL RESERVE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "summary_hu": "FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "raw_text": "FEDERAL RESERVE: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "tickers": [],
-      "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
