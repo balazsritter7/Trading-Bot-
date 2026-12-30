@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:16:11Z",
+  "updated_at_utc": "2026-12-30T06:31:18Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -49,8 +49,8 @@
       "tp2": 149.965,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.405,
-      "hypothetical_r": -0.405,
+      "r_multiple": 0.015,
+      "hypothetical_r": 0.015,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -102,7 +102,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.368,
+      "hypothetical_r": -0.848,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -127,8 +127,8 @@
       "tp2": 1626.77,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.334,
-      "hypothetical_r": 0.334,
+      "r_multiple": 0.345,
+      "hypothetical_r": 0.345,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -153,8 +153,8 @@
       "tp2": 62.5664,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.057,
-      "hypothetical_r": 0.057,
+      "r_multiple": 0.001,
+      "hypothetical_r": 0.001,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -179,8 +179,8 @@
       "tp2": 0.0730904,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.095,
-      "hypothetical_r": -0.095,
+      "r_multiple": -0.137,
+      "hypothetical_r": -0.137,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -205,8 +205,8 @@
       "tp2": 1015.42,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.679,
-      "hypothetical_r": 0.679,
+      "r_multiple": 0.596,
+      "hypothetical_r": 0.596,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -311,8 +311,8 @@
       "tp2": 2.00909,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.393,
-      "hypothetical_r": 0.393,
+      "r_multiple": 0.612,
+      "hypothetical_r": 0.612,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 12
@@ -420,7 +420,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.874,
+      "hypothetical_r": -0.84,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 13
@@ -724,8 +724,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.586487,
-    "daily_pnl_usd": -60.537626,
+    "daily_pnl_pct": -0.766954,
+    "daily_pnl_usd": -79.165457,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,

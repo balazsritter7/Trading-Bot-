@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-30T06:16:08Z",
+  "updated_at": "2026-12-30T06:31:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106758",
+      "timestamp_utc": "2026-12-30T06:29:10Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower",
+      "summary_hu": "📉 📉 📉 Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower Read Analysis",
+      "raw_text": "📉 📉 📉 Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower Read Analysis",
+      "tickers": [
+        "ETH"
+      ],
+      "url": "https://whale-alert.io/stories/908f02dc60dd33/Suspected-hacker-swaps-79M-of-Bittensor-TAO-for-Ethereum-pressuring-TAO-lower",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798611977732TOIIsik3Hoiowh5hawioO7",
+      "timestamp_utc": "2026-12-30T06:26:17Z",
+      "source_handle": "TIMES OF ISRAEL",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
+      "summary_hu": "TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
+      "raw_text": "TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
+      "tickers": [],
+      "url": "https://timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11826",
       "timestamp_utc": "2026-12-30T05:32:42Z",
@@ -386,34 +414,6 @@
       ],
       "url": "https://whale-alert.io/transaction/ethereum/0x0247e73f6f42862b5ee6839d4c8e473e251dea9a98e901f7998d9211e8c7f4a0",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-16992",
-      "timestamp_utc": "2026-12-29T17:06:37Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th.",
-      "summary_hu": "JUST IN: 🇺🇸 Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 Federal Reserve prepares to enable its FedNow digital instant payment system to support cross-border transactions starting January 4th. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/16992",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798563271633CBf4draUTyc",
-      "timestamp_utc": "2026-12-29T16:54:31Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "summary_hu": "COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "raw_text": "COINTELEGRAPH: Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://cointelegraph.com/news/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
