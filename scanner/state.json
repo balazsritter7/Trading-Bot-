@@ -1423,7 +1423,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 1.61,
+    "btc_vs_sma20_pct": 1.729,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 22,
@@ -1454,21 +1454,21 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 24.012,
+        "symbol": "BANANA",
+        "vol_ratio": 3.239
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -0.956,
         "symbol": "CASHCAT",
         "vol_ratio": 2.653
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 3.202,
-        "symbol": "BANANA",
-        "vol_ratio": 2.512
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.085,
+        "bar_return_pct": 0.239,
         "symbol": "RENDER",
-        "vol_ratio": 2.428
+        "vol_ratio": 2.614
       },
       {
         "asset_class": "crypto",
@@ -1478,9 +1478,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.491,
+        "bar_return_pct": -0.195,
         "symbol": "MET",
-        "vol_ratio": 1.73
+        "vol_ratio": 1.83
       },
       {
         "asset_class": "crypto",
@@ -1516,21 +1516,21 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 24.012,
+        "symbol": "BANANA",
+        "vol_ratio": 3.239
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -0.956,
         "symbol": "CASHCAT",
         "vol_ratio": 2.653
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 3.202,
-        "symbol": "BANANA",
-        "vol_ratio": 2.512
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.085,
+        "bar_return_pct": 0.239,
         "symbol": "RENDER",
-        "vol_ratio": 2.428
+        "vol_ratio": 2.614
       },
       {
         "asset_class": "crypto",
@@ -1545,114 +1545,114 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2026-12-30T04:15:30Z",
+  "last_scan_utc": "2026-12-30T04:30:38Z",
   "position_health": {
-    "checked_at_utc": "2026-12-30T04:15:30Z",
+    "checked_at_utc": "2026-12-30T04:30:38Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 6,
     "positions": [
       {
-        "adverse_1h_pct": 1.4966,
+        "adverse_1h_pct": 1.7814,
         "bar_high": 179.14,
-        "bar_low": 176.39,
+        "bar_low": 175.88,
         "bar_open": 179.07,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 165.564831,
-        "mark_px": 177.304,
+        "mark_px": 175.89,
         "notional": 1945.02,
         "qty": 10.929000000000002,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "TAO",
-        "unrealized_pnl_pct": 7.0904,
-        "vol_ratio": 1.2154
+        "unrealized_pnl_pct": 6.2363,
+        "vol_ratio": 1.3046
       },
       {
-        "adverse_1h_pct": 0.3116,
+        "adverse_1h_pct": 0.4401,
         "bar_high": 36.655,
-        "bar_low": 36.467,
+        "bar_low": 36.42,
         "bar_open": 36.581,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 29.104365,
-        "mark_px": 36.5129,
+        "mark_px": 36.532,
         "notional": 1945.22,
         "qty": 50.92999999999999,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "VVV",
-        "unrealized_pnl_pct": 25.4551,
+        "unrealized_pnl_pct": 25.5207,
         "vol_ratio": 0.644
       },
       {
-        "adverse_1h_pct": 0.0721,
-        "bar_high": 0.045809,
+        "adverse_1h_pct": 0.5112,
+        "bar_high": 0.04601,
         "bar_low": 0.045634,
         "bar_open": 0.045776,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 0.04925961,
-        "mark_px": 0.045803,
+        "mark_px": 0.0459,
         "notional": -1296.72,
         "qty": -27346.0,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "DOGE",
-        "unrealized_pnl_pct": 7.0171,
-        "vol_ratio": 0.1072
+        "unrealized_pnl_pct": 6.8202,
+        "vol_ratio": 0.1399
       },
       {
-        "adverse_1h_pct": 0.1484,
-        "bar_high": 0.54661,
+        "adverse_1h_pct": 0.4177,
+        "bar_high": 0.54808,
         "bar_low": 0.5443,
         "bar_open": 0.5458,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 0.56823475,
-        "mark_px": 0.54619,
+        "mark_px": 0.54698,
         "notional": -1296.72,
         "qty": -2310.7000000000003,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "SUI",
-        "unrealized_pnl_pct": 3.8795,
+        "unrealized_pnl_pct": 3.7405,
         "vol_ratio": 0.1206
       },
       {
-        "adverse_1h_pct": 0.0,
-        "bar_high": 5.4842,
+        "adverse_1h_pct": 0.2626,
+        "bar_high": 5.4986,
         "bar_low": 5.4597,
         "bar_open": 5.4842,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 5.72214155,
-        "mark_px": 5.481,
+        "mark_px": 5.4882,
         "notional": -1296.74,
         "qty": -230.54000000000002,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "AVAX",
-        "unrealized_pnl_pct": 4.2142,
-        "vol_ratio": 0.432
+        "unrealized_pnl_pct": 4.0884,
+        "vol_ratio": 0.5107
       },
       {
         "adverse_1h_pct": 0.2477,
-        "bar_high": 89.758,
+        "bar_high": 90.061,
         "bar_low": 89.411,
         "bar_open": 89.633,
         "bar_time_utc": "2026-12-30T04:00:00Z",
         "entry_price": 96.4164603,
-        "mark_px": 89.654,
+        "mark_px": 89.66,
         "notional": 1945.35,
         "qty": 20.18,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "AAVE",
-        "unrealized_pnl_pct": -7.0138,
-        "vol_ratio": 0.5544
+        "unrealized_pnl_pct": -7.0076,
+        "vol_ratio": 0.6528
       }
     ],
     "status": "OK",
