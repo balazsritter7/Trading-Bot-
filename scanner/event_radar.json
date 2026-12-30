@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T19:12:09Z",
+  "updated_at_utc": "2026-12-30T19:31:19Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
-  "calendar_source": "public_fetch_with_builtin_fallback",
+  "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 210.3,
+  "hours_to_next": 209.98,
   "exposure": "LOW",
   "plan": "HOLD",
   "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
@@ -21,7 +21,7 @@
       "release_at_utc": "2027-01-08T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public NFP calendar + built-in fallback",
+      "source": "bls.gov Employment Situation schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -29,7 +29,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 210.3,
+      "hours_until": 209.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -41,7 +41,7 @@
       "release_at_utc": "2027-01-13T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public CPI calendar + built-in fallback",
+      "source": "bls.gov CPI release schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -49,7 +49,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 330.3,
+      "hours_until": 329.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -69,7 +69,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 671.8,
+      "hours_until": 671.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -81,7 +81,7 @@
       "release_at_utc": "2027-02-05T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public NFP calendar + built-in fallback",
+      "source": "bls.gov Employment Situation schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -89,7 +89,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 882.3,
+      "hours_until": 881.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -101,7 +101,7 @@
       "release_at_utc": "2027-02-11T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public CPI calendar + built-in fallback",
+      "source": "bls.gov CPI release schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -109,7 +109,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1026.3,
+      "hours_until": 1025.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -121,7 +121,7 @@
       "release_at_utc": "2027-03-05T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public NFP calendar + built-in fallback",
+      "source": "bls.gov Employment Situation schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -129,7 +129,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1554.3,
+      "hours_until": 1553.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -141,7 +141,7 @@
       "release_at_utc": "2027-03-10T13:30:00Z",
       "timezone": "America/New_York",
       "unconfirmed": false,
-      "source": "public CPI calendar + built-in fallback",
+      "source": "bls.gov CPI release schedule",
       "impact": "HIGH",
       "relevant_books": [
         "crypto",
@@ -149,7 +149,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1674.3,
+      "hours_until": 1673.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -169,7 +169,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1846.8,
+      "hours_until": 1846.48,
       "within_24h": false,
       "within_7d": false
     }
@@ -191,7 +191,7 @@
       "asset_class": "crypto",
       "bucket": "crypto",
       "qty": 38.17013269411492,
-      "mark_px": 64.589
+      "mark_px": 64.45
     },
     {
       "book": "scanner",
@@ -284,7 +284,11 @@
       "mark_px": null
     }
   ],
-  "errors": [],
+  "errors": [
+    "CPI public calendar fetch failed: 403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/cpi.htm",
+    "NFP public calendar fetch failed: 403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/empsit.htm",
+    "public calendar unavailable; using built-in verified schedule"
+  ],
   "read_only": true,
   "auto_close": false
 }

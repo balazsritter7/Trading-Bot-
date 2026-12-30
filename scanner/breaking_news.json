@@ -1,7 +1,48 @@
 {
-  "updated_at": "2026-12-30T19:16:04Z",
+  "updated_at": "2026-12-30T19:31:14Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138356414989193416",
+      "timestamp_utc": "2026-12-30T19:27:52Z",
+      "source_handle": "@LTCFoundation",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin",
+      "summary_hu": "In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/ltcc-424b3_123026.htm",
+      "raw_text": "In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/ltcc-424b3_123026.htm",
+      "tickers": [
+        "LTC"
+      ],
+      "url": "https://x.com/LTCFoundation/status/2138356414989193416",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798658715036WHSFNOCTCA",
+      "timestamp_utc": "2026-12-30T19:25:15Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
+      "summary_hu": "WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
+      "raw_text": "WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7257",
+      "timestamp_utc": "2026-12-30T19:22:21Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Cuba is weighing a direct military attack on the United States",
+      "summary_hu": "INTEL: Cuba is weighing a direct military attack on the United States Twitter | News",
+      "raw_text": "INTEL: Cuba is weighing a direct military attack on the United States Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138355031426392566",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17002",
       "timestamp_utc": "2026-12-30T19:09:59Z",
@@ -370,60 +411,6 @@
       "raw_text": "BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
       "tickers": [],
       "url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11836",
-      "timestamp_utc": "2026-12-30T13:59:26Z",
-      "source_handle": "@lookonchain",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 7D NetFlow: +9,523 $BTC(+$462.99M) #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 7D NetFlo…",
-      "summary_hu": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 🟢 7D NetFlow: +9,523 $BTC(+$462.99M) 🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 🔴 7D NetFlow: -9,202 $ETH(-$14.49M) 🔴",
-      "raw_text": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 🟢 7D NetFlow: +9,523 $BTC(+$462.99M) 🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 🔴 7D NetFlow: -9,202 $ETH(-$14.49M) 🔴",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11836",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11835",
-      "timestamp_utc": "2026-12-30T13:54:05Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.",
-      "summary_hu": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "raw_text": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "tickers": [
-        "BTC",
-        "BNB"
-      ],
-      "url": "https://t.me/lookonchainchannel/11835",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138271828103553075",
-      "timestamp_utc": "2026-12-30T13:51:46Z",
-      "source_handle": "@StaniKulechov",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: Fully Closing the WETH Deficit on Aave V3 Ethereum Core",
-      "summary_hu": "Fully Closing the WETH Deficit on Aave V3 Ethereum Core Following the approval of a governance proposal, the Aave DAO has used its own treasury to cover the remaining WETH deficit on Aave V3 Ethereum Core resulting from the Kelp DAO rsETH incident. The contingency credit facilities established during DeFi United are also being terminated. As a result, the deficit stemming from April’s rsETH incident has been fully r…",
-      "raw_text": "Fully Closing the WETH Deficit on Aave V3 Ethereum Core Following the approval of a governance proposal, the Aave DAO has used its own treasury to cover the remaining WETH deficit on Aave V3 Ethereum Core resulting from the Kelp DAO rsETH incident. The contingency credit facilities established during DeFi United are also being terminated. As a result, the deficit stemming from April’s rsETH incident has been fully resolved in Aave’s largest market. April Recap In April, an attacker exploited Kelp DAO’s rsETH bridge (infrastructure outside of the Aave Protocol) to release rsETH that had no backing, then supplied that rsETH as collateral on Aave V3 Ethereum Core and borrowed WETH against it. At no point were Aave's smart contracts exploited. Aave Labs and Aave DAO service providers led “DeFi United” in response, which was a coordinated effort across protocols, DAOs, companies, and individuals to restore rsETH's backing in full to protect users. As part of that effort, the Aave DAO liquidated the attacker's positions and sent the recovered rsETH toward restoring rsETH's bridge backing. The liquidation took the collateral but left the WETH the attacker borrowed unpaid, so that borrowe…",
-      "tickers": [
-        "AAVE",
-        "LINK",
-        "ZRO",
-        "LINEA",
-        "ETH",
-        "ETHFI",
-        "ENA",
-        "GLM"
-      ],
-      "url": "https://x.com/StaniKulechov/status/2138271828103553075",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
