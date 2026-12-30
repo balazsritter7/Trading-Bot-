@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T12:16:08Z",
+  "updated_at": "2026-12-30T12:31:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7252",
+      "timestamp_utc": "2026-12-30T12:25:11Z",
+      "source_handle": "@solidintel",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wall…",
+      "summary_hu": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling.…",
+      "raw_text": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling.…",
+      "tickers": [
+        "TAO",
+        "WTAO",
+        "ETH"
+      ],
+      "url": "https://t.me/solidintel/7252",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106761",
       "timestamp_utc": "2026-12-30T10:28:20Z",
@@ -103,24 +120,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11831",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7251",
-      "timestamp_utc": "2026-12-30T06:58:05Z",
-      "source_handle": "@solidintel",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77%",
-      "summary_hu": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling. Onchain records show two wallets created in 2022 and 2024 pulled their TAO out of staking, where coins are locked to earn rewards. They then sent a total of 64,4…",
-      "raw_text": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling. Onchain records show two wallets created in 2022 and 2024 pulled their TAO out of staking, where coins are locked to earn rewards. They then sent a total of 64,409 TAO to the same account. The sales are in wrapped TAO, a version of the coin that trades on Ethereum. At one point it fell to about $91 on decentralized exchanges. That was roughly 48% below the price of regular TAO on Binance. Bitget has also paused TAO deposits. Twitter | News",
-      "tickers": [
-        "TAO",
-        "WTAO",
-        "ETH",
-        "BNB"
-      ],
-      "url": "https://x.com/solidintel_x/status/2138167727508291803",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tg-lookonchainchannel-11827",
