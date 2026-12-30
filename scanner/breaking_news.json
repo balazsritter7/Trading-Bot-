@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-30T13:31:01Z",
+  "updated_at": "2026-12-30T13:46:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798637558816C2FULHFCMSIIRIaB",
+      "timestamp_utc": "2026-12-30T13:32:38Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
+      "summary_hu": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
+      "raw_text": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://crowdfundinsider.com/2026/12/332406-2027-fomc-update-losing-hawkish-fed-chiefs-may-significantly-impact-interest-rates-inflation-and-bitcoin",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7254",
+      "timestamp_utc": "2026-12-30T13:31:02Z",
+      "source_handle": "@solidintel",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m",
+      "summary_hu": "INTEL: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m The $27m includes today's Bittensor attack. It counts about $12.36m that one wallet got from selling TAO, as tracked by Lookonchain. That is not the full loss. TraceFast estimates about 229,000 TAO left five accounts. Onchain analyst Naeven bases the link on money moving between wallets.…",
+      "raw_text": "INTEL: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m The $27m includes today's Bittensor attack. It counts about $12.36m that one wallet got from selling TAO, as tracked by Lookonchain. That is not the full loss. TraceFast estimates about 229,000 TAO left five accounts. Onchain analyst Naeven bases the link on money moving between wallets. The strongest clue is a transfer of about 9,900 wrapped TAO, a version of the token on Ethereum. It went straight from a wallet tied to an attack on SynFutures to the wallet selling TAO. The wider list includes Hylo and Kai Finance. The link is still a suspicion and does not show who is behind the attacks. Bittensor stopped its blockchain while it investigates. Twitter | News",
+      "tickers": [
+        "TAO",
+        "ETH"
+      ],
+      "url": "https://x.com/solidintel_x/status/2138266615456080034",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7252",
       "timestamp_utc": "2026-12-30T12:25:11Z",
@@ -390,35 +421,6 @@
       "tickers": [],
       "url": "https://nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798576607000BPpsfeiza",
-      "timestamp_utc": "2026-12-29T20:36:47Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
-      "summary_hu": "BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
-      "raw_text": "BLEEPINGCOMPUTER: PaperCut patches seven flaws exploited in zero-day attacks",
-      "tickers": [],
-      "url": "https://bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106754",
-      "timestamp_utc": "2026-12-29T20:28:27Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,830 $BTC (135,639,518 USD) transferred from Coinbase Institutional to unknown wallet Details",
-      "tickers": [
-        "BTC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/689f56df2c3367622bc9261146dfae9f0e5ef805a08fcb4a318c72b445cb2733",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
