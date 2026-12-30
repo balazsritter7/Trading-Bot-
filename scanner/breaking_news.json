@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:16:07Z",
+  "updated_at": "2026-12-30T02:23:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11819",
+      "timestamp_utc": "2026-12-30T02:21:07Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.",
+      "summary_hu": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool. https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "raw_text": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool. https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "tickers": [
+        "ZEC"
+      ],
+      "url": "https://t.me/lookonchainchannel/11819",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11817",
       "timestamp_utc": "2026-12-30T01:45:12Z",
@@ -392,22 +407,6 @@
         "EOLS"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117870064469828702",
-      "timestamp_utc": "2026-12-29T14:27:31Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the…",
-      "summary_hu": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \"Hope Certificate\" that will make a Deal impossible to get until that \"hope\" is GONE from their very evil minds.…",
-      "raw_text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they're holding out based on the Democrats' constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a \"Hope Certificate\" that will make a Deal impossible to get until that \"hope\" is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn't gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
