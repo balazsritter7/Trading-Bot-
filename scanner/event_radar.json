@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-30T19:46:12Z",
+  "updated_at_utc": "2026-12-30T20:01:06Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 209.73,
+  "hours_to_next": 209.48,
   "exposure": "LOW",
   "plan": "HOLD",
   "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
@@ -29,7 +29,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 209.73,
+      "hours_until": 209.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -49,7 +49,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 329.73,
+      "hours_until": 329.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -69,7 +69,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 671.23,
+      "hours_until": 670.98,
       "within_24h": false,
       "within_7d": false
     },
@@ -89,7 +89,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 881.73,
+      "hours_until": 881.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -109,7 +109,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1025.73,
+      "hours_until": 1025.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -129,7 +129,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1553.73,
+      "hours_until": 1553.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -149,7 +149,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1673.73,
+      "hours_until": 1673.48,
       "within_24h": false,
       "within_7d": false
     },
@@ -169,7 +169,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1846.23,
+      "hours_until": 1845.98,
       "within_24h": false,
       "within_7d": false
     }
@@ -191,7 +191,7 @@
       "asset_class": "crypto",
       "bucket": "crypto",
       "qty": 38.17013269411492,
-      "mark_px": 64.697
+      "mark_px": 64.817
     },
     {
       "book": "scanner",
