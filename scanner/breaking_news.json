@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-30T21:01:02Z",
+  "updated_at": "2026-12-30T21:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106768",
+      "timestamp_utc": "2026-12-30T21:12:20Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken",
+      "summary_hu": "🚨 🚨 🚨 🚨 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken Details",
+      "raw_text": "🚨 🚨 🚨 🚨 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/56eba107ff2a03238a8199be8bae05c35ec394c6c6929bd4fb64e446258128f2",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798664584280AUNYcbRaUb",
+      "timestamp_utc": "2026-12-30T21:03:04Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
+      "summary_hu": "ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
+      "raw_text": "ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106767",
+      "timestamp_utc": "2026-12-30T21:01:20Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/238e8a558bdb1202701a8fa38f4cda8270a519d148197a80489809dda8fc4a19",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798662514563TSBEFIAWH",
       "timestamp_utc": "2026-12-30T20:28:34Z",
@@ -360,51 +405,6 @@
         "EH",
         "ACHR",
         "JOBY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639913830SSPRCtCSFPfUA1S",
-      "timestamp_utc": "2026-12-30T14:11:53Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
-      "summary_hu": "Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
-      "raw_text": "Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
-      "tickers": [
-        "SNAP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639529194SAtPUt5MiSRtUCTUoSS",
-      "timestamp_utc": "2026-12-30T14:05:29Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
-      "summary_hu": "Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
-      "raw_text": "Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
-      "tickers": [
-        "SNAP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639274073SESWGO3SA",
-      "timestamp_utc": "2026-12-30T14:01:14Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
-      "summary_hu": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
-      "raw_text": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
-      "tickers": [
-        "SNAP"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
