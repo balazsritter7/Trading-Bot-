@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T14:46:15Z",
+  "updated_at": "2026-12-30T15:01:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798642701211EOFeAOCOCiSLACOoIG",
+      "timestamp_utc": "2026-12-30T14:58:21Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka, Advancing Commercial Operations of Its Global",
+      "summary_hu": "EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka, Advancing Commercial Operations of Its Global",
+      "raw_text": "EHang Obtains First eVTOL Air Operator Certificate Outside China in Sri Lanka, Advancing Commercial Operations of Its Global",
+      "tickers": [
+        "EH",
+        "ACHR",
+        "JOBY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798639913830SSPRCtCSFPfUA1S",
       "timestamp_utc": "2026-12-30T14:11:53Z",
@@ -417,19 +434,6 @@
         "ENA"
       ],
       "url": "https://x.com/yzilabs/status/2138084383991218600",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138047410282877438",
-      "timestamp_utc": "2026-12-29T23:00:00Z",
-      "source_handle": "@circle",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: Blockchain transparency can help investigators follow stolen funds.",
-      "summary_hu": "Blockchain transparency can help investigators follow stolen funds. Dante Disparte on how blockchain transparency helps track and trace stolen funds, and how responses can move at machine speed.",
-      "raw_text": "Blockchain transparency can help investigators follow stolen funds. Dante Disparte on how blockchain transparency helps track and trace stolen funds, and how responses can move at machine speed.",
-      "tickers": [],
-      "url": "https://x.com/circle/status/2138047410282877438",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
