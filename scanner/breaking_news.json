@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T02:46:00Z",
+  "updated_at": "2026-12-30T03:01:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11821",
+      "timestamp_utc": "2026-12-30T02:48:44Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.",
+      "summary_hu": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours. Since Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now). Of these, 201,531 $ETH ($316M) have already been staked. https://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
+      "raw_text": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours. Since Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now). Of these, 201,531 $ETH ($316M) have already been staked. https://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11821",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798598405733OBU1TBOCI",
       "timestamp_utc": "2026-12-30T02:40:05Z",
@@ -389,22 +405,6 @@
       "title_hu": "Makró: Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
       "summary_hu": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
       "raw_text": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
-      "tickers": [
-        "MRNA",
-        "PFE"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798558599535MA1LICVPCB",
-      "timestamp_utc": "2026-12-29T15:36:39Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
-      "summary_hu": "MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
-      "raw_text": "MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW",
       "tickers": [
         "MRNA",
         "PFE"
