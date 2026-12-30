@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T05:46:09Z",
+  "updated_at_utc": "2026-12-30T06:01:08Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -16,18 +16,18 @@
       "h4_trend": "RANGE",
       "in_mid_range": true,
       "regime": "MIXED",
-      "skip_reason": "FAIL",
+      "skip_reason": "COOLDOWN",
       "entry": 166.11,
       "stop": 171.492,
       "tp1": 155.346,
       "tp2": 149.965,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": null,
-      "hypothetical_r": null,
+      "r_multiple": -0.702,
+      "hypothetical_r": -0.702,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "BANANA-2026-12-30T04:00:00Z-SKIPPED",
@@ -76,10 +76,10 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": null,
+      "hypothetical_r": -0.491,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "ETH-2026-12-30T05:00:00Z-SKIPPED",
@@ -94,18 +94,18 @@
       "h4_trend": "RANGE",
       "in_mid_range": false,
       "regime": "MIXED",
-      "skip_reason": "WAIT",
+      "skip_reason": "COOLDOWN",
       "entry": 1572.9,
       "stop": 1554.94,
       "tp1": 1608.81,
       "tp2": 1626.77,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": null,
-      "hypothetical_r": null,
+      "r_multiple": 0.167,
+      "hypothetical_r": 0.167,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "SOL-2026-12-30T05:00:00Z-SKIPPED",
@@ -127,11 +127,11 @@
       "tp2": 62.5664,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": null,
-      "hypothetical_r": null,
+      "r_multiple": -0.033,
+      "hypothetical_r": -0.033,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "STRK-2026-12-30T05:00:00Z-SKIPPED",
@@ -153,11 +153,11 @@
       "tp2": 0.0730904,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": null,
-      "hypothetical_r": null,
+      "r_multiple": 0.026,
+      "hypothetical_r": 0.026,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "ZEC-2026-12-30T05:00:00Z-SKIPPED",
@@ -179,11 +179,11 @@
       "tp2": 1015.42,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": null,
-      "hypothetical_r": null,
+      "r_multiple": 0.55,
+      "hypothetical_r": 0.55,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 0
+      "bars_used": 1
     },
     {
       "id": "BANANA-2026-12-30T04:00:00Z-TAKEN",
@@ -285,11 +285,11 @@
       "tp2": 2.00909,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.687,
-      "hypothetical_r": 0.687,
+      "r_multiple": 0.778,
+      "hypothetical_r": 0.778,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 11
+      "bars_used": 12
     },
     {
       "id": "LIT-2026-12-29T18:00:00Z-TAKEN",
@@ -394,10 +394,10 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.918,
+      "hypothetical_r": -0.863,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 12
+      "bars_used": 13
     },
     {
       "id": "LIT-2026-12-29T17:45:49Z-TAKEN",
@@ -636,29 +636,13 @@
       }
     },
     "by_skip_reason": {
-      "FAIL": {
-        "count": 1,
-        "resolved": 0,
-        "wins": 0,
-        "win_rate_pct": null,
-        "avg_r": null,
-        "total_r": 0
-      },
       "COOLDOWN": {
-        "count": 7,
+        "count": 9,
         "resolved": 3,
         "wins": 0,
         "win_rate_pct": 0.0,
         "avg_r": -1.0,
         "total_r": -3.0
-      },
-      "WAIT": {
-        "count": 1,
-        "resolved": 0,
-        "wins": 0,
-        "win_rate_pct": null,
-        "avg_r": null,
-        "total_r": 0
       }
     },
     "by_regime": {
@@ -714,8 +698,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.401951,
-    "daily_pnl_usd": -41.4896,
+    "daily_pnl_pct": -0.597088,
+    "daily_pnl_usd": -61.631783,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
