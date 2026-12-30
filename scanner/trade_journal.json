@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T20:16:08Z",
+  "updated_at_utc": "2026-12-30T20:31:20Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,11 +23,11 @@
       "tp2": 35.4008,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.304,
-      "hypothetical_r": 0.304,
+      "r_multiple": 0.014,
+      "hypothetical_r": 0.014,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "AMD-2026-12-30T15:30:00Z-SKIPPED",
@@ -49,11 +49,11 @@
       "tp2": 453.596,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.608,
-      "hypothetical_r": 0.608,
+      "r_multiple": 0.374,
+      "hypothetical_r": 0.374,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "NEAR-2026-12-30T15:00:00Z-SKIPPED",
@@ -127,11 +127,11 @@
       "tp2": 334.807,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.216,
-      "hypothetical_r": 1.216,
+      "r_multiple": 0.832,
+      "hypothetical_r": 0.832,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 6
+      "bars_used": 7
     },
     {
       "id": "LMT-2026-12-30T14:30:00Z-SKIPPED",
@@ -153,11 +153,11 @@
       "tp2": 647.393,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.368,
-      "hypothetical_r": -0.368,
+      "r_multiple": -0.124,
+      "hypothetical_r": -0.124,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 6
+      "bars_used": 7
     },
     {
       "id": "MSTR-2026-12-30T14:30:00Z-TAKEN",
@@ -180,10 +180,10 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": 0.455,
+      "hypothetical_r": 0.467,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 6
+      "bars_used": 7
     },
     {
       "id": "SNOW-2026-12-30T14:30:00Z-SKIPPED",
@@ -231,11 +231,11 @@
       "tp2": 133.392,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.549,
-      "hypothetical_r": 1.549,
+      "r_multiple": 1.345,
+      "hypothetical_r": 1.345,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 6
+      "bars_used": 7
     },
     {
       "id": "CRWD-2026-12-30T14:30:00Z-TAKEN",
@@ -309,8 +309,8 @@
       "tp2": 0.0844111,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.133,
-      "hypothetical_r": 0.133,
+      "r_multiple": 0.469,
+      "hypothetical_r": 0.469,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 7
@@ -569,8 +569,8 @@
       "tp2": 1015.42,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.915,
-      "hypothetical_r": 0.915,
+      "r_multiple": 1.144,
+      "hypothetical_r": 1.144,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 15
@@ -784,7 +784,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": -0.052,
+      "hypothetical_r": -0.078,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 27
@@ -1114,8 +1114,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.019324,
-    "daily_pnl_usd": -1.994662,
+    "daily_pnl_pct": -0.033746,
+    "daily_pnl_usd": -3.483297,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,

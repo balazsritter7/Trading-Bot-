@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-30T20:16:03Z",
+  "updated_at": "2026-12-30T20:31:18Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798662514563TSBEFIAWH",
+      "timestamp_utc": "2026-12-30T20:28:34Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
+      "summary_hu": "TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
+      "raw_text": "TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
+      "tickers": [
+        "INTC"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798662380564WPTS1CBiLaI3V",
+      "timestamp_utc": "2026-12-30T20:26:20Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
+      "summary_hu": "WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
+      "raw_text": "WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
+      "tickers": [],
+      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798659919466AAsePgmpadadEaC",
       "timestamp_utc": "2026-12-30T19:45:19Z",
@@ -375,36 +403,6 @@
       "title_hu": "Makró: SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
       "summary_hu": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
       "raw_text": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
-      "tickers": [
-        "SNAP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639256672STICTSFFTUUSSFR",
-      "timestamp_utc": "2026-12-30T14:00:56Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
-      "summary_hu": "SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
-      "raw_text": "SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
-      "tickers": [
-        "SNAP"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798639246970SESAW3AGADOCATUSFR",
-      "timestamp_utc": "2026-12-30T14:00:46Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
-      "summary_hu": "SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
-      "raw_text": "SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
       "tickers": [
         "SNAP"
       ],
