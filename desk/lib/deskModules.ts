@@ -200,6 +200,10 @@ export function nightWatchLabelHu(status: NightWatchStatus | null, kill: boolean
   return "NINCS ADAT";
 }
 
+export function nightWatchNeedsAttention(status: NightWatchStatus | null, kill: boolean): boolean {
+  return kill || status === "WARNING" || status === "CRITICAL";
+}
+
 export function countdownHu(hoursUntil: number | null): string {
   if (hoursUntil === null || !Number.isFinite(hoursUntil)) return "—";
   if (hoursUntil <= 0) return "Most";

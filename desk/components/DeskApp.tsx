@@ -15,6 +15,8 @@ import { DailyRiskBanner, HyrotraderReadinessCard, TradeJournalPanel } from "@/c
 import { NightWatchBanner } from "@/components/NightWatchBanner";
 import { EventRadarCard } from "@/components/EventRadarCard";
 import { BacktestLedgerPanel } from "@/components/BacktestLedgerPanel";
+import { StrategyCards } from "@/components/StrategyCards";
+import { nightWatchNeedsAttention } from "@/lib/deskModules";
 import {
   formatBudapest,
   formatBudapestClock,
@@ -39,13 +41,13 @@ type MacroRange = "6 hó" | "1É" | "3É" | "5É";
 
 const TABS: { id: TabId; label: string }[] = [
   { id: "overview", label: "Áttekintés" },
-  { id: "strategies", label: "Stratégiák" },
-  { id: "setups", label: "Setupok" },
-  { id: "news", label: "Hírek" },
-  { id: "macro", label: "Makró" },
   { id: "hyperliquid", label: "Hyperliquid" },
   { id: "vmaster", label: "V-Master" },
   { id: "scanner", label: "Szkenner" },
+  { id: "setups", label: "Setupok" },
+  { id: "strategies", label: "Stratégiák" },
+  { id: "news", label: "Hírek" },
+  { id: "macro", label: "Makró" },
 ];
 
 const MACRO_RANGES: { id: MacroRange; days: number }[] = [
@@ -143,7 +145,7 @@ export function DeskApp() {
           {TABS.map((item) => (
             <button
               key={item.id}
-              className={`tab ${tab === item.id || (item.id === "strategies" && (tab === "hyperliquid" || tab === "vmaster")) ? "active" : ""}`}
+              className={`tab ${tab === item.id ? "active" : ""}`}
               onClick={() => {
                 setTab(item.id);
                 if (item.id === "strategies") setStrategyPane("all");
@@ -212,6 +214,11 @@ export function DeskApp() {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
                 onOpenChart={setSelectedChart}
+                onOpenStrategy={(next) => {
+                  setTab(next);
+                  if (next === "hyperliquid" || next === "vmaster") setStrategyPane(next);
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }}
               />
             ) : null}
             {tab === "strategies" || tab === "hyperliquid" || tab === "vmaster" ? (
@@ -238,7 +245,10 @@ export function DeskApp() {
                   ))}
                 </div>
                 {strategyPane === "all" && tab === "strategies" ? (
-                  <StrategiesView data={data} macro={macro} onOpenChart={setSelectedChart} />
+                  <>
+                    <StrategiesView data={data} macro={macro} onOpenChart={setSelectedChart} />
+                    <BacktestLedgerPanel ledger={data.backtestLedger} />
+                  </>
                 ) : null}
                 {strategyPane === "hyperliquid" || tab === "hyperliquid" ? (
                   <HyperliquidView
@@ -273,22 +283,30 @@ export function DeskApp() {
             ) : null}
             {tab === "news" ? <NewsFeed feed={data.news} /> : null}
             {tab === "macro" ? (
-              <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
+              <>
+                <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />
+                <EventRadarCard radar={data.eventRadar} />
+              </>
             ) : null}
             {tab === "scanner" ? (
               <>
-                <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
-                <EventRadarCard radar={data.eventRadar} />
+                {nightWatchNeedsAttention(data.nightWatch.status, data.killSwitchActive || data.nightWatch.killSwitchActive) ? (
+                  <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
+                ) : null}
                 <DailyRiskBanner risk={data.scanner.dailyRisk} />
-                <HyrotraderReadinessCard readiness={data.scanner.hyrotraderReadiness} />
-                <BacktestLedgerPanel ledger={data.backtestLedger} />
-                <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
                 <ScannerView data={data} onOpenChart={setSelectedChart} />
+                {!nightWatchNeedsAttention(data.nightWatch.status, data.killSwitchActive || data.nightWatch.killSwitchActive) ? (
+                  <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
+                ) : null}
+                <HyrotraderReadinessCard readiness={data.scanner.hyrotraderReadiness} />
+                <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
                 <TradeJournalPanel
                   journal={data.scanner.tradeJournal}
                   dailyRisk={data.scanner.dailyRisk}
                   onOpenSymbol={(symbol, barTimeUtc) => setSelectedChart({ kind: "scanner-spike", symbol, barTimeUtc })}
                 />
+                <EventRadarCard radar={data.eventRadar} defaultLimit={3} onOpenMacro={() => setTab("macro")} />
+                <BacktestLedgerPanel ledger={data.backtestLedger} />
               </>
             ) : null}
           </>
@@ -299,6 +317,8 @@ export function DeskApp() {
         onTab={(next) => {
           setTab(next);
           if (next === "strategies") setStrategyPane("all");
+          if (next === "hyperliquid") setStrategyPane("hyperliquid");
+          if (next === "vmaster") setStrategyPane("vmaster");
         }}
       />
       {data && selectedChart ? (
@@ -346,6 +366,7 @@ function Overview({
   onOpenNews,
   onOpenSetups,
   onOpenChart,
+  onOpenStrategy,
 }: {
   data: DeskPayload;
   macro: MacroPayload | null;
@@ -354,6 +375,7 @@ function Overview({
   onOpenNews: () => void;
   onOpenSetups: () => void;
   onOpenChart: ChartOpen;
+  onOpenStrategy: (tab: "hyperliquid" | "vmaster" | "scanner") => void;
 }) {
   const pnl = data.totals.netPnlUsd;
   const equity = data.totals.equityUsd;
@@ -363,10 +385,15 @@ function Overview({
   const nextEvent = upcomingMacroEvents(new Date(), 1)[0];
   const macroLabel = macro?.ok ? plainMacro(macro.dominantLabel) : plainRegime(data.regime.label);
   const macroPct = macro?.ok ? formatPctPlain(macro.probabilities[macro.dominant]) : null;
+  const watchAttention = nightWatchNeedsAttention(
+    data.nightWatch.status,
+    data.killSwitchActive || data.nightWatch.killSwitchActive,
+  );
   return (
     <div className="overview-stack">
-      <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
-      <EventRadarCard radar={data.eventRadar} />
+      {watchAttention ? <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} /> : null}
+      <StrategyCards data={data} onOpen={onOpenStrategy} />
+      {!watchAttention ? <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} /> : null}
       <section className="hero-block">
         <span className="micro">Összesített PnL</span>
         <strong className={`hero-amount tabular ${pnlClass(pnl)}`}>{formatUsd(pnl)}</strong>
@@ -386,37 +413,29 @@ function Overview({
         </p>
       </section>
       <section className="panel">
-        <div className="strategy-card-head">
-          <h2>Stratégiák</h2>
-          <button className="text-btn" onClick={onOpenStrategies}>
-            Mind a {data.totals.strategyCount}
-          </button>
-        </div>
-        <div className="watchlist">
-          {data.strategies.map((strategy) => (
-            <div className="watch-row" key={strategy.id}>
-              <div>
-                <strong>{strategy.name}</strong>
-                <span className="micro">{strategy.status}</span>
-              </div>
-              <div className="watch-right">
-                {strategy.equityUsd !== null ? (
-                  <>
-                    <strong className="tabular">{formatUsd(strategy.equityUsd)}</strong>
-                    <span className={`tabular ${pnlClass(strategy.netPnlPct)}`}>
-                      {strategy.netPnlPct !== null ? formatPct(strategy.netPnlPct) : "—"}
-                    </span>
-                  </>
-                ) : strategy.id === "vmaster" ? (
-                  <span className="amber-chip">Egyeztetés szükséges</span>
-                ) : (
-                  <span className="tabular">{strategy.tradeCount ?? "—"} riasztás</span>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
+        <h2>Nyitott pozíciók</h2>
+        <PositionsTable positions={data.hyperliquid.positions} onOpen={(symbol) => onOpenChart({ kind: "hl-position", symbol })} />
       </section>
+      <section className="panel">
+        <h2>V-Master pozíciók</h2>
+        <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenChart({ kind: "vmaster-position", symbol })} />
+      </section>
+      <section className="panel">
+        <h2>Szkenner papírpozíciók</h2>
+        <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
+      </section>
+      <section className="panel">
+        <h2>Szkenner</h2>
+        <MoverCards
+          movers={data.scanner.top5}
+          onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
+        />
+      </section>
+      <div className="strategy-card-head overview-strategy-link">
+        <button className="text-btn" onClick={onOpenStrategies}>
+          Mind a {data.totals.strategyCount} stratégia
+        </button>
+      </div>
       <TradeSetupsPanel feed={data.tradeSetups} compact onOpenSetup={(id) => onOpenChart({ kind: "setup", id })} />
       <button className="text-btn" onClick={onOpenSetups}>
         Összes setup megnyitása
@@ -430,26 +449,8 @@ function Overview({
         <h2>Napi egyenleg</h2>
         <EquityChart points={data.hyperliquid.equityCurve} liveEquity={data.hyperliquid.liveEquityUsd} />
       </section>
-      <section className="panel">
-        <h2>Nyitott pozíciók</h2>
-        <PositionsTable positions={data.hyperliquid.positions} onOpen={(symbol) => onOpenChart({ kind: "hl-position", symbol })} />
-      </section>
-      <section className="panel">
-        <h2>V-Master pozíciók</h2>
-        <VmasterPositions positions={data.vmaster.positions} onOpen={(symbol) => onOpenChart({ kind: "vmaster-position", symbol })} />
-      </section>
-      <section className="panel">
-        <h2>Szkenner papírpozíciók</h2>
-        <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
-      </section>
+      <EventRadarCard radar={data.eventRadar} defaultLimit={3} onOpenMacro={onOpenMacro} />
       <BacktestLedgerPanel ledger={data.backtestLedger} />
-      <section className="panel">
-        <h2>Szkenner</h2>
-        <MoverCards
-          movers={data.scanner.top5}
-          onOpen={(mover) => onOpenChart({ kind: "scanner-mover", symbol: mover.symbol, assetClass: mover.assetClass })}
-        />
-      </section>
     </div>
   );
 }

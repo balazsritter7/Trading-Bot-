@@ -7,6 +7,7 @@ import {
   emptyNightWatch,
   exposureLabelHu,
   nightWatchLabelHu,
+  nightWatchNeedsAttention,
   normalizeBacktestLedger,
   normalizeEventRadar,
   normalizeNightWatch,
@@ -83,4 +84,13 @@ test("normalizeBacktestLedger keeps PASS/KILL verdicts and empty state", () => {
   assert.equal(feed.entries[0]?.verdict, "KILL");
   assert.equal(feed.entries[0]?.failedGates[0], "min_sample_size");
   assert.equal(countdownHu(5), "5 óra múlva");
+});
+
+test("nightWatchNeedsAttention expands only for warning, critical, or KILL", () => {
+  assert.equal(nightWatchNeedsAttention("OK", false), false);
+  assert.equal(nightWatchNeedsAttention(null, false), false);
+  assert.equal(nightWatchNeedsAttention("WARNING", false), true);
+  assert.equal(nightWatchNeedsAttention("CRITICAL", false), true);
+  assert.equal(nightWatchNeedsAttention("OK", true), true);
+  assert.equal(nightWatchLabelHu("OK", false), "OK");
 });

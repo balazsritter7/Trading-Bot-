@@ -1,10 +1,21 @@
 "use client";
 
+import { useState } from "react";
 import { formatBudapestShort } from "@/lib/format";
 import { countdownHu, exposureLabelHu, planLabelHu } from "@/lib/deskModules";
 import type { EventRadarFeed } from "@/lib/types";
 
-export function EventRadarCard({ radar }: { radar: EventRadarFeed }) {
+export function EventRadarCard({
+  radar,
+  defaultLimit,
+  onOpenMacro,
+}: {
+  radar: EventRadarFeed;
+  defaultLimit?: number;
+  onOpenMacro?: () => void;
+}) {
+  const [expanded, setExpanded] = useState(false);
+
   if (!radar.available) {
     return (
       <section className="panel">
@@ -14,11 +25,14 @@ export function EventRadarCard({ radar }: { radar: EventRadarFeed }) {
     );
   }
 
-  const events = (radar.upcomingEvents.length > 0 ? radar.upcomingEvents : radar.nextEvents).slice(0, 5);
+  const allEvents = radar.upcomingEvents.length > 0 ? radar.upcomingEvents : radar.nextEvents;
+  const limit = defaultLimit && !expanded ? defaultLimit : allEvents.length;
+  const events = allEvents.slice(0, defaultLimit ? limit : Math.max(allEvents.length, 0));
+  const hiddenCount = defaultLimit ? Math.max(0, allEvents.length - defaultLimit) : 0;
   const exposureClass = radar.exposure === "HIGH" ? "badge-off" : radar.exposure === "MEDIUM" ? "badge-neutral" : "badge-on";
 
   return (
-    <section className="panel">
+    <section className="panel event-radar-card">
       <div className="strategy-card-head">
         <div>
           <h2>Közelgő makró események</h2>
@@ -53,6 +67,20 @@ export function EventRadarCard({ radar }: { radar: EventRadarFeed }) {
           ))}
         </div>
       )}
+      {hiddenCount > 0 || onOpenMacro ? (
+        <div className="event-radar-actions">
+          {hiddenCount > 0 ? (
+            <button className="text-btn" type="button" onClick={() => setExpanded((open) => !open)}>
+              {expanded ? "Kevesebb esemény" : `További ${hiddenCount} esemény`}
+            </button>
+          ) : null}
+          {onOpenMacro ? (
+            <button className="text-btn" type="button" onClick={onOpenMacro}>
+              Teljes Event Radar a Makró fülön
+            </button>
+          ) : null}
+        </div>
+      ) : null}
     </section>
   );
 }
