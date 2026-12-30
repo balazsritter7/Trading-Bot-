@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-30T14:01:04Z",
+  "updated_at": "2026-12-30T14:16:21Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798639913830SSPRCtCSFPfUA1S",
+      "timestamp_utc": "2026-12-30T14:11:53Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
+      "summary_hu": "Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
+      "raw_text": "Snap: Settlement Pact Requires Changes to Certain Snapchat Features, Practices for Users Ages 13-17 >SNAP",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798639529194SAtPUt5MiSRtUCTUoSS",
+      "timestamp_utc": "2026-12-30T14:05:29Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
+      "summary_hu": "Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
+      "raw_text": "Snap Agrees to Pay Up to $500 Million in Settlement Relating to U.S. Child, Teen Use of Snapchat >SNAP",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798639274073SESWGO3SA",
+      "timestamp_utc": "2026-12-30T14:01:14Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
+      "summary_hu": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
+      "raw_text": "SNAP ENTERS SETTLEMENT WITH GROUP OF 38 STATE AGS",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798639256672STICTSFFTUUSSFR",
+      "timestamp_utc": "2026-12-30T14:00:56Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
+      "summary_hu": "SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
+      "raw_text": "SNAP - TO IMPLEMENT CHANGES TO SNAPCHAT FEATURES FOR TEEN USERS UNDER SETTLEMENT - SEC FILING",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798639246970SESAW3AGADOCATUSFR",
       "timestamp_utc": "2026-12-30T14:00:46Z",
@@ -371,64 +431,6 @@
       "tickers": [],
       "url": "https://x.com/circle/status/2138047410282877438",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798581276508U3eCarfUaamsR",
-      "timestamp_utc": "2026-12-29T21:54:36Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "summary_hu": "UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "raw_text": "UPDATE 3-FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138030088444641541",
-      "timestamp_utc": "2026-12-29T21:51:10Z",
-      "source_handle": "@CurveFinance",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: Post-mortem for the old CRV/ETH pool is out.",
-      "summary_hu": "Post-mortem for the old CRV/ETH pool is out. It was drained in 2023 because of the Vyper compiler bug, and we believed it was completely borked. Apparently not: the remaining 33 ETH were still extractable, so they were extracted to the DAO treasury. Thanks to the anon researcher and to who reported it and @BoundlessHQ! http://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up/",
-      "raw_text": "Post-mortem for the old CRV/ETH pool is out. It was drained in 2023 because of the Vyper compiler bug, and we believed it was completely borked. Apparently not: the remaining 33 ETH were still extractable, so they were extracted to the DAO treasury. Thanks to the anon researcher and to who reported it and @BoundlessHQ! http://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up/",
-      "tickers": [
-        "CRV",
-        "ETH"
-      ],
-      "url": "https://x.com/CurveFinance/status/2138030088444641541",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798580249884CIdCpc",
-      "timestamp_utc": "2026-12-29T21:37:29Z",
-      "source_handle": "CRV",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: CRV: Incident disclosure: CRV/ETH pool clean-up",
-      "summary_hu": "CRV: Incident disclosure: CRV/ETH pool clean-up",
-      "raw_text": "CRV: Incident disclosure: CRV/ETH pool clean-up",
-      "tickers": [
-        "CRV",
-        "ETH"
-      ],
-      "url": "https://news.curve.finance/incident-disclosure-crv-eth-pool-clean-up",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106756",
-      "timestamp_utc": "2026-12-29T21:34:21Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BitMart founder and liquidators blame each other over unauthorized December crypto transfers",
-      "summary_hu": "📉 📉 📉 BitMart founder and liquidators blame each other over unauthorized December crypto transfers Read Analysis",
-      "raw_text": "📉 📉 📉 BitMart founder and liquidators blame each other over unauthorized December crypto transfers Read Analysis",
-      "tickers": [],
-      "url": "https://whale-alert.io/stories/868f02eae9e6e0/BitMart-founder-and-liquidators-blame-each-other-over-unauthorized-December-crypto-transfers",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
