@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10297.120618310908,
+  "cash_usd": 10294.412197023428,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -256,8 +256,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.376559,
-    "daily_pnl_usd": -38.868668,
+    "daily_pnl_pct": -0.264496,
+    "daily_pnl_usd": -27.301459,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -693,9 +693,14 @@
       "equity_usd": 10283.197508943806,
       "event": "mark",
       "timestamp_utc": "2026-12-30T14:30:28Z"
+    },
+    {
+      "equity_usd": 10294.764717283924,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T14:45:32Z"
     }
   ],
-  "equity_usd": 10283.197508943806,
+  "equity_usd": 10294.764717283924,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1446,6 +1451,80 @@
       "reason": "target",
       "symbol": "PUMP",
       "type": "simulated_exit"
+    },
+    {
+      "symbol": "ASML",
+      "type": "signal_expired"
+    },
+    {
+      "account_id": "paper:stock:CRWD",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "daily_trend": "UP",
+      "expires_at_utc": "2027-01-01T14:45:32Z",
+      "grade": "PASS",
+      "grade_reasons": [
+        "Daily: UP",
+        "4H: UP",
+        "Daily and 4H aligned",
+        "Daily \u00e9s 4H egy ir\u00e1nyba mutat"
+      ],
+      "h4_trend": "UP",
+      "in_mid_range": false,
+      "planned_entry": 277.135,
+      "planned_r": 2.0000000000000107,
+      "queued_at_utc": "2026-12-30T14:45:32Z",
+      "regime": "ALIGNED",
+      "side": "LONG",
+      "signal_px": 277.135009765625,
+      "status": "pending",
+      "stop": 271.781,
+      "symbol": "CRWD",
+      "target": 287.843,
+      "tp1": 287.843,
+      "tp2": 293.197,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 277.27356749999996,
+      "symbol": "CRWD",
+      "type": "simulated_fill"
+    },
+    {
+      "account_id": "paper:stock:PLTR",
+      "asset_class": "stock",
+      "bar_status": "active",
+      "daily_trend": "UP",
+      "expires_at_utc": "2027-01-01T14:45:32Z",
+      "grade": "PASS",
+      "grade_reasons": [
+        "Daily: UP",
+        "4H: UP",
+        "Daily and 4H aligned",
+        "Daily \u00e9s 4H egy ir\u00e1nyba mutat"
+      ],
+      "h4_trend": "UP",
+      "in_mid_range": false,
+      "planned_entry": 214.77,
+      "planned_r": 1.9996066089693136,
+      "queued_at_utc": "2026-12-30T14:45:32Z",
+      "regime": "ALIGNED",
+      "side": "LONG",
+      "signal_px": 214.77000427246094,
+      "status": "pending",
+      "stop": 212.228,
+      "symbol": "PLTR",
+      "target": 219.853,
+      "tp1": 219.853,
+      "tp2": 222.395,
+      "type": "signal"
+    },
+    {
+      "entry_rule": "immediate_close",
+      "fill_px": 214.877385,
+      "symbol": "PLTR",
+      "type": "simulated_fill"
     }
   ],
   "hyrotrader_profile": {
@@ -1464,20 +1543,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.832,
+    "cumulative_return_pct": 2.9476,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10283.197509,
+    "equity_usd": 10294.764717,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 2.83% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.95% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.495,
-    "open_notional_usd": 4950.3214,
-    "phase1_progress_pct": 28.32,
+    "notional_multiplier": 0.986,
+    "open_notional_usd": 9860.4482,
+    "phase1_progress_pct": 29.48,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 56.64,
+    "phase2_progress_pct": 58.95,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -1488,9 +1567,24 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T14:30:28Z",
+    "at_utc": "2026-12-30T14:45:32Z",
     "skipped": [],
-    "taken": []
+    "taken": [
+      {
+        "direction": "LONG",
+        "grade": "PASS",
+        "status": "TAKEN",
+        "symbol": "CRWD",
+        "timestamp_utc": "2026-12-30T14:45:32Z"
+      },
+      {
+        "direction": "LONG",
+        "grade": "PASS",
+        "status": "TAKEN",
+        "symbol": "PLTR",
+        "timestamp_utc": "2026-12-30T14:45:32Z"
+      }
+    ]
   },
   "mode": "paper",
   "open_positions": [
@@ -1524,7 +1618,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 65.861,
+      "mark_px": 65.487,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1536,27 +1630,82 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": -13.923109367102741
+      "unrealized_pnl_usd": 0.35252026049659824
+    },
+    {
+      "account_id": "paper:stock:CRWD",
+      "actual_r": 1.9243154499239485,
+      "asset_class": "stock",
+      "bar_status": "active",
+      "daily_trend": "UP",
+      "entry": 277.27356749999996,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2027-01-01T14:45:32Z",
+      "grade": "PASS",
+      "grade_reasons": [
+        "Daily: UP",
+        "4H: UP",
+        "Daily and 4H aligned",
+        "Daily \u00e9s 4H egy ir\u00e1nyba mutat"
+      ],
+      "h4_trend": "UP",
+      "in_mid_range": false,
+      "mark_px": 277.27356749999996,
+      "opened_at_utc": "2026-12-30T14:45:32Z",
+      "planned_entry": 277.135,
+      "planned_r": 2.0000000000000107,
+      "qty": 8.475506978252335,
+      "queued_at_utc": "2026-12-30T14:45:32Z",
+      "regime": "ALIGNED",
+      "side": "LONG",
+      "signal_px": 277.135009765625,
+      "status": "open",
+      "stop": 271.781,
+      "symbol": "CRWD",
+      "target": 287.843,
+      "tp1": 287.843,
+      "tp2": 293.197,
+      "unrealized_pnl_usd": 0.0
+    },
+    {
+      "account_id": "paper:stock:PLTR",
+      "actual_r": 1.8780264099026807,
+      "asset_class": "stock",
+      "bar_status": "active",
+      "daily_trend": "UP",
+      "entry": 214.877385,
+      "entry_rule": "immediate_close",
+      "expires_at_utc": "2027-01-01T14:45:32Z",
+      "grade": "PASS",
+      "grade_reasons": [
+        "Daily: UP",
+        "4H: UP",
+        "Daily and 4H aligned",
+        "Daily \u00e9s 4H egy ir\u00e1nyba mutat"
+      ],
+      "h4_trend": "UP",
+      "in_mid_range": false,
+      "mark_px": 214.877385,
+      "opened_at_utc": "2026-12-30T14:45:32Z",
+      "planned_entry": 214.77,
+      "planned_r": 1.9996066089693136,
+      "qty": 11.980638561116383,
+      "queued_at_utc": "2026-12-30T14:45:32Z",
+      "regime": "ALIGNED",
+      "side": "LONG",
+      "signal_px": 214.77000427246094,
+      "status": "open",
+      "stop": 212.228,
+      "symbol": "PLTR",
+      "target": 219.853,
+      "tp1": 219.853,
+      "tp2": 222.395,
+      "unrealized_pnl_usd": 0.0
     }
   ],
   "paper_trading_only": true,
   "peak_equity_usd": 10331.774651614654,
   "pending_signals": [
-    {
-      "account_id": "paper:stock:ASML",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T14:45:29Z",
-      "planned_entry": 1368.04,
-      "planned_r": 2.0,
-      "queued_at_utc": "2026-12-28T14:45:29Z",
-      "side": "LONG",
-      "signal_px": 1372.530029296875,
-      "status": "pending",
-      "stop": 1354.56,
-      "symbol": "ASML",
-      "target": 1395.0
-    },
     {
       "account_id": "paper:stock:MU",
       "asset_class": "stock",
@@ -1770,5 +1919,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T14:30:28Z"
+  "updated_at_utc": "2026-12-30T14:45:32Z"
 }
