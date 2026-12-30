@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T04:01:01Z",
+  "updated_at": "2026-12-30T04:16:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106757",
+      "timestamp_utc": "2026-12-30T04:04:39Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw",
+      "summary_hu": "📉 📉 📉 Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw Read Analysis",
+      "raw_text": "📉 📉 📉 Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw Read Analysis",
+      "tickers": [
+        "SOL",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/stories/8b8f02acbb2f89/Coinbase-says-Christmas-Day-exploit-caused-875-million-loss-via-Solana-deposit-verification-flaw",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11821",
       "timestamp_utc": "2026-12-30T02:48:44Z",
@@ -379,21 +395,6 @@
         "USDT"
       ],
       "url": "https://whale-alert.io/transaction/tron/6aaa5f7fbb912bf9e6a61611cb33480668ff6e2eb40bc87e469fe7bc71cf8370",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106750",
-      "timestamp_utc": "2026-12-29T16:02:25Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,133 $BTC (102,835,316 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/39bfe4445f9a051e56a3d3159e84ae46a51109434ab1087c097fb02656f85326",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
