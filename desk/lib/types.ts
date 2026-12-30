@@ -334,6 +334,10 @@ export type DeskPayload = {
   strategies: StrategyScorecard[];
   news: BreakingNewsFeed;
   tradeSetups: TradeSetupFeed;
+  eventRadar: EventRadarFeed;
+  nightWatch: NightWatchFeed;
+  backtestLedger: BacktestLedgerFeed;
+  killSwitchActive: boolean;
 };
 
 export type TradeSetupKind = "catalyst" | "volume_only";
@@ -502,6 +506,74 @@ export type TradeJournalEntry = {
   tp1: number | null;
   tp2: number | null;
   barTimeUtc: string | null;
+};
+
+export type EventRadarExposure = "HIGH" | "MEDIUM" | "LOW";
+export type EventRadarPlan = "HOLD" | "TRIM" | "PAUSE_NEW_ENTRIES";
+
+export type EventRadarEvent = {
+  id: string;
+  kind: string;
+  title: string;
+  date: string | null;
+  releaseAtUtc: string | null;
+  unconfirmed: boolean;
+  hoursUntil: number | null;
+  within24h: boolean;
+  within7d: boolean;
+  source: string | null;
+};
+
+export type EventRadarFeed = {
+  available: boolean;
+  updatedAtUtc: string | null;
+  calendarSource: string | null;
+  exposure: EventRadarExposure | null;
+  plan: EventRadarPlan | null;
+  planNoteHu: string | null;
+  within24h: boolean;
+  hoursToNext: number | null;
+  upcomingEvents: EventRadarEvent[];
+  nextEvents: EventRadarEvent[];
+  openPositionCount: number;
+  relevantPositionCount: number;
+};
+
+export type NightWatchStatus = "OK" | "WARNING" | "CRITICAL";
+
+export type NightWatchAlert = {
+  code: string;
+  severity: string;
+  message: string;
+  messageHu: string;
+};
+
+export type NightWatchFeed = {
+  available: boolean;
+  updatedAtUtc: string | null;
+  status: NightWatchStatus | null;
+  killSwitchActive: boolean;
+  alerts: NightWatchAlert[];
+  dailyPnlPct: number | null;
+};
+
+export type BacktestLedgerEntry = {
+  evaluatedAtUtc: string | null;
+  strategyId: string;
+  version: string;
+  verdict: "PASS" | "KILL";
+  failedGates: string[];
+  trades: number | null;
+  tStat: number | null;
+  sharpe: number | null;
+  oosSharpe: number | null;
+  oosReturnPct: number | null;
+};
+
+export type BacktestLedgerFeed = {
+  available: boolean;
+  updatedAtUtc: string | null;
+  entries: BacktestLedgerEntry[];
 };
 
 export type TradeJournalFeed = {

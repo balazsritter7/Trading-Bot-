@@ -14,6 +14,14 @@ import { isNewsFeedStale, safeNewsUrl } from "./news";
 import { buildScannerEquityCurve } from "./scannerEquity";
 import { emptyTradeSetupFeed, normalizeTradeSetups, type TradeSetupsJson } from "./tradeSetups";
 import {
+  emptyBacktestLedger,
+  emptyEventRadar,
+  emptyNightWatch,
+  normalizeBacktestLedger,
+  normalizeEventRadar,
+  normalizeNightWatch,
+} from "./deskModules";
+import {
   emptyDailyRisk,
   emptyHyrotraderReadiness,
   emptyTradeJournalFeed,
@@ -218,6 +226,7 @@ type PaperPortfolioJson = {
   paper_trading_only?: boolean;
   daily_risk?: DailyRiskJson;
   hyrotrader_readiness?: Record<string, unknown>;
+  kill_switch_active?: boolean;
 };
 
 type VmasterStateJson = {
@@ -431,9 +440,12 @@ async function buildPayload(): Promise<DeskPayload> {
   const localNews = await readRepoJson<BreakingNewsJson>("scanner/breaking_news.json");
   const localSetups = await readRepoJson<TradeSetupsJson>("scanner/trade_setups.json");
   const localTradeJournal = await readRepoJson<TradeJournalJson>("scanner/trade_journal.json");
+  const localEventRadar = await readRepoJson<Record<string, unknown>>("scanner/event_radar.json");
+  const localNightWatch = await readRepoJson<Record<string, unknown>>("scanner/night_watch.json");
+  const localBacktestLedger = await readRepoJson<Record<string, unknown>>("scanner/backtest_ledger.json");
   const apiFetchedAtUtc = new Date().toISOString();
 
-  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradeSetups, tradeJournal, vmasterState, mids] = await Promise.all([
+  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradeSetups, tradeJournal, vmasterState, mids, eventRadarRaw, nightWatchRaw, backtestLedgerRaw] = await Promise.all([
     localPortfolio ? Promise.resolve(localPortfolio) : fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
     localEquity ? Promise.resolve(localEquity) : fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
     localTrades ? Promise.resolve(localTrades) : fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
@@ -476,6 +488,15 @@ async function buildPayload(): Promise<DeskPayload> {
       console.error("hyperliquid mids failed", error instanceof Error ? error.message : "unknown");
       return null;
     }),
+    localEventRadar
+      ? Promise.resolve(localEventRadar)
+      : fetchJson<Record<string, unknown>>(`${RAW}/scanner/event_radar.json`).catch(() => null),
+    localNightWatch
+      ? Promise.resolve(localNightWatch)
+      : fetchJson<Record<string, unknown>>(`${RAW}/scanner/night_watch.json`).catch(() => null),
+    localBacktestLedger
+      ? Promise.resolve(localBacktestLedger)
+      : fetchJson<Record<string, unknown>>(`${RAW}/scanner/backtest_ledger.json`).catch(() => null),
   ]);
 
   const positions: HlPosition[] = Object.entries(portfolio.positions ?? {}).map(([symbol, pos]) => {
@@ -1007,6 +1028,12 @@ async function buildPayload(): Promise<DeskPayload> {
     }),
     news: normalizeNews(breakingNews ?? (breakingNewsFallback as BreakingNewsJson), Boolean(breakingNews)),
     tradeSetups: tradeSetups ? normalizeTradeSetups(tradeSetups, true) : emptyTradeSetupFeed(),
+    eventRadar: eventRadarRaw ? normalizeEventRadar(eventRadarRaw) : emptyEventRadar(),
+    nightWatch: nightWatchRaw
+      ? normalizeNightWatch(nightWatchRaw, Boolean(paperBook?.kill_switch_active))
+      : { ...emptyNightWatch(), killSwitchActive: Boolean(paperBook?.kill_switch_active) },
+    backtestLedger: backtestLedgerRaw ? normalizeBacktestLedger(backtestLedgerRaw) : emptyBacktestLedger(),
+    killSwitchActive: Boolean(paperBook?.kill_switch_active) || Boolean(nightWatchRaw && (nightWatchRaw as { kill_switch_active?: boolean }).kill_switch_active),
   };
 }
 

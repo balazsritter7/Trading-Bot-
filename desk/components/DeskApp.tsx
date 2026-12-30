@@ -12,6 +12,9 @@ import { PositionDetail } from "@/components/PositionDetail";
 import { MoverCards, SpikeCard } from "@/components/ScanCards";
 import { TradeSetupsPanel } from "@/components/TradeSetupsPanel";
 import { DailyRiskBanner, HyrotraderReadinessCard, TradeJournalPanel } from "@/components/TradeJournalPanel";
+import { NightWatchBanner } from "@/components/NightWatchBanner";
+import { EventRadarCard } from "@/components/EventRadarCard";
+import { BacktestLedgerPanel } from "@/components/BacktestLedgerPanel";
 import {
   formatBudapest,
   formatBudapestClock,
@@ -274,8 +277,11 @@ export function DeskApp() {
             ) : null}
             {tab === "scanner" ? (
               <>
+                <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
+                <EventRadarCard radar={data.eventRadar} />
                 <DailyRiskBanner risk={data.scanner.dailyRisk} />
                 <HyrotraderReadinessCard readiness={data.scanner.hyrotraderReadiness} />
+                <BacktestLedgerPanel ledger={data.backtestLedger} />
                 <TradeSetupsPanel feed={data.tradeSetups} onOpenSetup={(id) => setSelectedChart({ kind: "setup", id })} />
                 <ScannerView data={data} onOpenChart={setSelectedChart} />
                 <TradeJournalPanel
@@ -359,6 +365,8 @@ function Overview({
   const macroPct = macro?.ok ? formatPctPlain(macro.probabilities[macro.dominant]) : null;
   return (
     <div className="overview-stack">
+      <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} />
+      <EventRadarCard radar={data.eventRadar} />
       <section className="hero-block">
         <span className="micro">Összesített PnL</span>
         <strong className={`hero-amount tabular ${pnlClass(pnl)}`}>{formatUsd(pnl)}</strong>
@@ -434,6 +442,7 @@ function Overview({
         <h2>Szkenner papírpozíciók</h2>
         <ScannerPositions positions={data.scanner.paperPositions} onOpen={(symbol) => onOpenChart({ kind: "scanner-position", symbol })} />
       </section>
+      <BacktestLedgerPanel ledger={data.backtestLedger} />
       <section className="panel">
         <h2>Szkenner</h2>
         <MoverCards
