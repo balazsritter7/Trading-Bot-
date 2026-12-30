@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T18:15:59Z",
+  "updated_at": "2026-12-30T18:31:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798654698163WJDbtSotAoC",
+      "timestamp_utc": "2026-12-30T18:18:18Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITEHOUSE: Joint Declaration by the Shield of the Americas on Cuba",
+      "summary_hu": "WHITEHOUSE: Joint Declaration by the Shield of the Americas on Cuba",
+      "raw_text": "WHITEHOUSE: Joint Declaration by the Shield of the Americas on Cuba",
+      "tickers": [],
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106763",
       "timestamp_utc": "2026-12-30T17:30:27Z",
@@ -414,21 +427,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11831",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106758",
-      "timestamp_utc": "2026-12-30T06:29:10Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower",
-      "summary_hu": "📉 📉 📉 Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower Read Analysis",
-      "raw_text": "📉 📉 📉 Suspected hacker swaps $7.9M of Bittensor (TAO) for Ethereum, pressuring TAO lower Read Analysis",
-      "tickers": [
-        "ETH"
-      ],
-      "url": "https://whale-alert.io/stories/908f02dc60dd33/Suspected-hacker-swaps-79M-of-Bittensor-TAO-for-Ethereum-pressuring-TAO-lower",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
