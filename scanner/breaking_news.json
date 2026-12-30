@@ -1,7 +1,119 @@
 {
-  "updated_at": "2026-12-30T13:46:09Z",
+  "updated_at": "2026-12-30T14:01:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798639246970SESAW3AGADOCATUSFR",
+      "timestamp_utc": "2026-12-30T14:00:46Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
+      "summary_hu": "SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
+      "raw_text": "SNAP - ENTERS SETTLEMENT AGREEMENT WITH 38 ATTORNEYS GENERAL AND D.C. ON CHILD AND TEEN USE - SEC FILING",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798639241158SF8EIDAS",
+      "timestamp_utc": "2026-12-30T14:00:41Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Snap Files 8K - Entry Into Definitive Agreement >SNAP",
+      "summary_hu": "Snap Files 8K - Entry Into Definitive Agreement >SNAP",
+      "raw_text": "Snap Files 8K - Entry Into Definitive Agreement >SNAP",
+      "tickers": [
+        "SNAP"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798639193716BASFdbrc",
+      "timestamp_utc": "2026-12-30T13:59:53Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
+      "summary_hu": "BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
+      "raw_text": "BLEEPINGCOMPUTER: Apache Software Foundation discloses breach, resets credentials",
+      "tickers": [],
+      "url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11836",
+      "timestamp_utc": "2026-12-30T13:59:26Z",
+      "source_handle": "@lookonchain",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 7D NetFlow: +9,523 $BTC(+$462.99M) #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 7D NetFlo…",
+      "summary_hu": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 🟢 7D NetFlow: +9,523 $BTC(+$462.99M) 🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 🔴 7D NetFlow: -9,202 $ETH(-$14.49M) 🔴",
+      "raw_text": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M) 🟢 7D NetFlow: +9,523 $BTC(+$462.99M) 🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M) 🔴 7D NetFlow: -9,202 $ETH(-$14.49M) 🔴",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11836",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11835",
+      "timestamp_utc": "2026-12-30T13:54:05Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.",
+      "summary_hu": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
+      "raw_text": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
+      "tickers": [
+        "BTC",
+        "BNB"
+      ],
+      "url": "https://t.me/lookonchainchannel/11835",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2138271828103553075",
+      "timestamp_utc": "2026-12-30T13:51:46Z",
+      "source_handle": "@StaniKulechov",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: Fully Closing the WETH Deficit on Aave V3 Ethereum Core",
+      "summary_hu": "Fully Closing the WETH Deficit on Aave V3 Ethereum Core Following the approval of a governance proposal, the Aave DAO has used its own treasury to cover the remaining WETH deficit on Aave V3 Ethereum Core resulting from the Kelp DAO rsETH incident. The contingency credit facilities established during DeFi United are also being terminated. As a result, the deficit stemming from April’s rsETH incident has been fully r…",
+      "raw_text": "Fully Closing the WETH Deficit on Aave V3 Ethereum Core Following the approval of a governance proposal, the Aave DAO has used its own treasury to cover the remaining WETH deficit on Aave V3 Ethereum Core resulting from the Kelp DAO rsETH incident. The contingency credit facilities established during DeFi United are also being terminated. As a result, the deficit stemming from April’s rsETH incident has been fully resolved in Aave’s largest market. April Recap In April, an attacker exploited Kelp DAO’s rsETH bridge (infrastructure outside of the Aave Protocol) to release rsETH that had no backing, then supplied that rsETH as collateral on Aave V3 Ethereum Core and borrowed WETH against it. At no point were Aave's smart contracts exploited. Aave Labs and Aave DAO service providers led “DeFi United” in response, which was a coordinated effort across protocols, DAOs, companies, and individuals to restore rsETH's backing in full to protect users. As part of that effort, the Aave DAO liquidated the attacker's positions and sent the recovered rsETH toward restoring rsETH's bridge backing. The liquidation took the collateral but left the WETH the attacker borrowed unpaid, so that borrowe…",
+      "tickers": [
+        "AAVE",
+        "LINK",
+        "ZRO",
+        "LINEA",
+        "ETH",
+        "ETHFI",
+        "ENA",
+        "GLM"
+      ],
+      "url": "https://x.com/StaniKulechov/status/2138271828103553075",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11834",
+      "timestamp_utc": "2026-12-30T13:49:18Z",
+      "source_handle": "@lookonchain",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Smart trader 0x1cf0 made $779K by buying the $wTAO dip!",
+      "summary_hu": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip! While the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25. After $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K). https://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
+      "raw_text": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip! While the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25. After $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K). https://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
+      "tickers": [
+        "WTAO"
+      ],
+      "url": "https://t.me/lookonchainchannel/11834",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798637558816C2FULHFCMSIIRIaB",
       "timestamp_utc": "2026-12-30T13:32:38Z",
@@ -153,22 +265,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-lookonchainchannel-11827",
-      "timestamp_utc": "2026-12-30T06:53:32Z",
-      "source_handle": "@lookonchain",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: It looks like a hacker is dumping $TAO! Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M). Selling is ongoing — be careful! https://arkm.com/explorer/ad…",
-      "summary_hu": "It looks like a hacker is dumping $TAO! 🚨 Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M). Selling is ongoing — be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
-      "raw_text": "It looks like a hacker is dumping $TAO! 🚨 Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M). Selling is ongoing — be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
-      "tickers": [
-        "TAO",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11827",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tg-whale_alert_io-106758",
       "timestamp_utc": "2026-12-30T06:29:10Z",
       "source_handle": "@whale_alert",
@@ -230,22 +326,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-lookonchainchannel-11821",
-      "timestamp_utc": "2026-12-30T02:48:44Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.",
-      "summary_hu": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours. Since Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now). Of these, 201,531 $ETH ($316M) have already been staked. https://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
-      "raw_text": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours. Since Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now). Of these, 201,531 $ETH ($316M) have already been staked. https://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11821",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798598405733OBU1TBOCI",
       "timestamp_utc": "2026-12-30T02:40:05Z",
       "source_handle": "Bloomberg",
@@ -259,22 +339,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11820",
-      "timestamp_utc": "2026-12-30T02:25:30Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago.",
-      "summary_hu": "Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago. Over the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI. https://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
-      "raw_text": "Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago. Over the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI. https://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
-      "tickers": [
-        "ETH",
-        "UNI"
-      ],
-      "url": "https://t.me/lookonchainchannel/11820",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-2138084383991218600",
@@ -365,62 +429,6 @@
       "tickers": [],
       "url": "https://whale-alert.io/stories/868f02eae9e6e0/BitMart-founder-and-liquidators-blame-each-other-over-unauthorized-December-crypto-transfers",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-17985792857392DEF8OAFCT",
-      "timestamp_utc": "2026-12-29T21:21:25Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: 21Shares Dogecoin ETF Files 8K - Operations And Financial Condition >TDOG",
-      "summary_hu": "21Shares Dogecoin ETF Files 8K - Operations And Financial Condition >TDOG",
-      "raw_text": "21Shares Dogecoin ETF Files 8K - Operations And Financial Condition >TDOG",
-      "tickers": [
-        "DOGE"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-17985792853042DEF8TODAT",
-      "timestamp_utc": "2026-12-29T21:21:25Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: 21Shares Dogecoin ETF Files 8K - Termination Of Definitive Agreement >TDOG",
-      "summary_hu": "21Shares Dogecoin ETF Files 8K - Termination Of Definitive Agreement >TDOG",
-      "raw_text": "21Shares Dogecoin ETF Files 8K - Termination Of Definitive Agreement >TDOG",
-      "tickers": [
-        "DOGE"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-16994",
-      "timestamp_utc": "2026-12-29T21:10:13Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month.",
-      "summary_hu": "JUST IN: 🇺🇸 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/16994",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798576953387NYTREFtCS",
-      "timestamp_utc": "2026-12-29T20:42:33Z",
-      "source_handle": "NEW YORK TIMES",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
-      "summary_hu": "NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
-      "raw_text": "NEW YORK TIMES: Ripple Effects From the Cuba Strikes",
-      "tickers": [],
-      "url": "https://nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
