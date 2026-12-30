@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T23:31:20Z",
+  "updated_at": "2026-12-30T23:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7260",
+      "timestamp_utc": "2026-12-30T23:35:59Z",
+      "source_handle": "@solidintel",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: ANTHROPIC CEO DARIO AMODEI PLANS BIGGER SECURITY PUSH, EVEN IF IT SLOWS NEW AI MODELS",
+      "summary_hu": "INTEL: ANTHROPIC CEO DARIO AMODEI PLANS BIGGER SECURITY PUSH, EVEN IF IT SLOWS NEW AI MODELS Amodei says Anthropic has already moved some of its best people from making its AI more powerful to security over the past few months. He plans to push that further in January. He says Anthropic avoided being breached in this week's attacks. But he warns that luck can play a big part in who holds up, and that the company's s…",
+      "raw_text": "INTEL: ANTHROPIC CEO DARIO AMODEI PLANS BIGGER SECURITY PUSH, EVEN IF IT SLOWS NEW AI MODELS Amodei says Anthropic has already moved some of its best people from making its AI more powerful to security over the past few months. He plans to push that further in January. He says Anthropic avoided being breached in this week's attacks. But he warns that luck can play a big part in who holds up, and that the company's security needs to get much stronger soon. Amodei still wants democracies to stay ahead of autocracies in AI. He agrees with critics that a lead is pointless if the technology can simply be stolen. He wants the whole industry to step up together. He also broadly supports laws that would link how much computing power can go into AI research to clear security standards. Updates • Anthropic backs laws tying AI compute access to clear security standards Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138418863708463464",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17005",
       "timestamp_utc": "2026-12-30T23:26:20Z",
@@ -385,21 +398,6 @@
       "title_hu": "Makró: FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
       "summary_hu": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
       "raw_text": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201252FMSPRTRPORTSPCSEABAMPIAURTIR",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSI…",
-      "summary_hu": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
-      "raw_text": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
       "tickers": [
         "SPY"
       ],
