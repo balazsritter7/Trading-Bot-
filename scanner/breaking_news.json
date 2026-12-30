@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T10:01:05Z",
+  "updated_at": "2026-12-30T10:16:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11832",
+      "timestamp_utc": "2026-12-30T10:03:02Z",
+      "source_handle": "@lookonchain",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: The #Bittensor is really smart!",
+      "summary_hu": "The #Bittensor is really smart! He not only stole and dumped $wTAO but also bought the dip with another wallet and sold after the rebound, making $787K in profit. Wallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash . It spent 198 $ETH ($312K) to buy 9,406 $wTAO at $33, then sold 6,534 $wTAO at $117 for 487 $ETH ($767K). It still holds…",
+      "raw_text": "The #Bittensor is really smart! He not only stole and dumped $wTAO but also bought the dip with another wallet and sold after the rebound, making $787K in profit. Wallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash . It spent 198 $ETH ($312K) to buy 9,406 $wTAO at $33, then sold 6,534 $wTAO at $117 for 487 $ETH ($767K). It still holds 2,871 $wTAO ($332K), bringing its total profit to $787K. Given the timing of their creation, we strongly suspect both wallets belong to the same hacker. https://arkm.com/explorer/address/0x6A067EaeD8D0D428B0EeAc239C9c111100EA8580 https://arkm.com/explorer/address/0xb8875cC642e952492D781652966AFab7035F0Bee",
+      "tickers": [
+        "WTAO",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11832",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798623497707CMSLRLMtDCAEaHFSF",
       "timestamp_utc": "2026-12-30T09:38:17Z",
@@ -213,21 +229,6 @@
         "UNI"
       ],
       "url": "https://t.me/lookonchainchannel/11820",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11819",
-      "timestamp_utc": "2026-12-30T02:21:07Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.",
-      "summary_hu": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool. https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "raw_text": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool. https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "https://t.me/lookonchainchannel/11819",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
