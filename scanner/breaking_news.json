@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T18:31:00Z",
+  "updated_at": "2026-12-30T18:46:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798655597187CCIUMoKaKPWPUFA2EB",
+      "timestamp_utc": "2026-12-30T18:33:17Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: CROWDFUNDINSIDER: Coinbase Incident Unveils Months of Kraken and KuCoin Probing While Protecting User Funds Amid 2026 Exchange Breaches",
+      "summary_hu": "CROWDFUNDINSIDER: Coinbase Incident Unveils Months of Kraken and KuCoin Probing While Protecting User Funds Amid 2026 Exchange Breaches",
+      "raw_text": "CROWDFUNDINSIDER: Coinbase Incident Unveils Months of Kraken and KuCoin Probing While Protecting User Funds Amid 2026 Exchange Breaches",
+      "tickers": [
+        "COIN"
+      ],
+      "url": "https://crowdfundinsider.com/2026/12/332930-coinbase-incident-unveils-months-of-kraken-and-kucoin-probing-while-protecting-user-funds-amid-2026-exchange-breaches",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798654698163WJDbtSotAoC",
       "timestamp_utc": "2026-12-30T18:18:18Z",
@@ -410,23 +425,6 @@
       "tickers": [],
       "url": "https://whale-alert.io/stories/968f027dd77669/Kaspersky-says-fake-Android-VPN-app-uses-patched-flaw-to-steal-crypto-wallet-keys-and-drain-funds",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11831",
-      "timestamp_utc": "2026-12-30T07:01:36Z",
-      "source_handle": "@lookonchain",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Bittensor ($TAO) appears to have been exploited! Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This cause…",
-      "summary_hu": "Bittensor ($TAO) appears to have been exploited! 🚨 Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta…",
-      "raw_text": "Bittensor ($TAO) appears to have been exploited! 🚨 Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta…",
-      "tickers": [
-        "TAO",
-        "WTAO",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11831",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }
