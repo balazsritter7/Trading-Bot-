@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T16:01:06Z",
+  "updated_at": "2026-12-30T16:16:13Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17000",
+      "timestamp_utc": "2026-12-30T16:10:35Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.",
+      "summary_hu": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system. @WatcherGuru",
+      "raw_text": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system. @WatcherGuru",
+      "tickers": [
+        "SOL",
+        "COIN"
+      ],
+      "url": "https://t.me/WatcherGuru/17000",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138304296265584909",
       "timestamp_utc": "2026-12-30T16:00:47Z",
@@ -415,22 +431,6 @@
       ],
       "url": "https://coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106757",
-      "timestamp_utc": "2026-12-30T04:04:39Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw",
-      "summary_hu": "📉 📉 📉 Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw Read Analysis",
-      "raw_text": "📉 📉 📉 Coinbase says Christmas Day exploit caused $87.5 million loss via Solana deposit verification flaw Read Analysis",
-      "tickers": [
-        "SOL",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/stories/8b8f02acbb2f89/Coinbase-says-Christmas-Day-exploit-caused-875-million-loss-via-Solana-deposit-verification-flaw",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }

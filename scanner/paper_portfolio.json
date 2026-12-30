@@ -256,8 +256,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.142095,
-    "daily_pnl_usd": -14.667146,
+    "daily_pnl_pct": -0.07923,
+    "daily_pnl_usd": -8.178223,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -728,9 +728,14 @@
       "equity_usd": 10307.399031205676,
       "event": "mark",
       "timestamp_utc": "2026-12-30T16:00:33Z"
+    },
+    {
+      "equity_usd": 10313.887953763677,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T16:15:32Z"
     }
   ],
-  "equity_usd": 10307.399031205676,
+  "equity_usd": 10313.887953763677,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1699,6 +1704,34 @@
       "reason": "COOLDOWN",
       "symbol": "NOW",
       "type": "signal_skipped"
+    },
+    {
+      "symbol": "UNG",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "ORCL",
+      "type": "signal_expired"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "NVDA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SNOW",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "TSM",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "NOW",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -1717,20 +1750,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 3.074,
+    "cumulative_return_pct": 3.1389,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10307.399031,
+    "equity_usd": 10313.887954,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 3.07% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.14% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9848,
-    "open_notional_usd": 9847.8138,
-    "phase1_progress_pct": 30.74,
+    "notional_multiplier": 0.9841,
+    "open_notional_usd": 9841.3249,
+    "phase1_progress_pct": 31.39,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 61.48,
+    "phase2_progress_pct": 62.78,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -1741,26 +1774,8 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T16:00:33Z",
+    "at_utc": "2026-12-30T16:15:32Z",
     "skipped": [
-      {
-        "asset_class": "stock",
-        "bar_time_utc": "2026-12-30T14:30:00Z",
-        "daily_trend": "DOWN",
-        "direction": "SHORT",
-        "entry": 344.44,
-        "grade": "FAIL",
-        "h4_trend": "DOWN",
-        "in_mid_range": true,
-        "regime": "ALIGNED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 347.651,
-        "symbol": "TSM",
-        "timestamp_utc": "2026-12-30T16:00:33Z",
-        "tp1": 338.018,
-        "tp2": 334.807
-      },
       {
         "asset_class": "stock",
         "bar_time_utc": "2026-12-30T14:30:00Z",
@@ -1775,27 +1790,9 @@
         "status": "SKIPPED",
         "stop": 139.717,
         "symbol": "NVDA",
-        "timestamp_utc": "2026-12-30T16:00:33Z",
+        "timestamp_utc": "2026-12-30T16:15:32Z",
         "tp1": 134.492,
         "tp2": 132.75
-      },
-      {
-        "asset_class": "stock",
-        "bar_time_utc": "2026-12-30T14:30:00Z",
-        "daily_trend": "UP",
-        "direction": "LONG",
-        "entry": 633.26,
-        "grade": "PASS",
-        "h4_trend": "UP",
-        "in_mid_range": false,
-        "regime": "ALIGNED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 628.514,
-        "symbol": "LMT",
-        "timestamp_utc": "2026-12-30T16:00:33Z",
-        "tp1": 642.752,
-        "tp2": 647.498
       },
       {
         "asset_class": "stock",
@@ -1811,9 +1808,27 @@
         "status": "SKIPPED",
         "stop": 311.537,
         "symbol": "SNOW",
-        "timestamp_utc": "2026-12-30T16:00:33Z",
+        "timestamp_utc": "2026-12-30T16:15:32Z",
         "tp1": 325.766,
         "tp2": 330.509
+      },
+      {
+        "asset_class": "stock",
+        "bar_time_utc": "2026-12-30T14:30:00Z",
+        "daily_trend": "DOWN",
+        "direction": "SHORT",
+        "entry": 344.44,
+        "grade": "FAIL",
+        "h4_trend": "DOWN",
+        "in_mid_range": true,
+        "regime": "ALIGNED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 347.652,
+        "symbol": "TSM",
+        "timestamp_utc": "2026-12-30T16:15:32Z",
+        "tp1": 338.016,
+        "tp2": 334.804
       },
       {
         "asset_class": "stock",
@@ -1829,7 +1844,7 @@
         "status": "SKIPPED",
         "stop": 80.8082,
         "symbol": "NOW",
-        "timestamp_utc": "2026-12-30T16:00:33Z",
+        "timestamp_utc": "2026-12-30T16:15:32Z",
         "tp1": 83.7685,
         "tp2": 84.7553
       }
@@ -1868,7 +1883,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 65.156,
+      "mark_px": 64.986,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1880,7 +1895,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 12.986834182248211
+      "unrealized_pnl_usd": 19.475756740247814
     },
     {
       "account_id": "paper:stock:CRWD",
@@ -1957,36 +1972,6 @@
   "peak_equity_usd": 10331.774651614654,
   "pending_signals": [
     {
-      "account_id": "paper:stock:UNG",
-      "asset_class": "stock",
-      "bar_status": "completed",
-      "expires_at_utc": "2026-12-30T16:15:30Z",
-      "planned_entry": 9.09934,
-      "planned_r": 1.9999999999999938,
-      "queued_at_utc": "2026-12-28T16:15:30Z",
-      "side": "SHORT",
-      "signal_px": 9.005000114440918,
-      "status": "pending",
-      "stop": 9.38236,
-      "symbol": "UNG",
-      "target": 8.5333
-    },
-    {
-      "account_id": "paper:stock:ORCL",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T16:15:30Z",
-      "planned_entry": 116.382,
-      "planned_r": 2.000000000000014,
-      "queued_at_utc": "2026-12-28T16:15:30Z",
-      "side": "SHORT",
-      "signal_px": 115.72000122070312,
-      "status": "pending",
-      "stop": 118.368,
-      "symbol": "ORCL",
-      "target": 112.41
-    },
-    {
       "account_id": "paper:crypto:VVV",
       "asset_class": "crypto",
       "bar_status": "active",
@@ -2034,5 +2019,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T16:00:33Z"
+  "updated_at_utc": "2026-12-30T16:15:32Z"
 }
