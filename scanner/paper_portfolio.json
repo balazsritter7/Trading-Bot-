@@ -256,8 +256,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.130262,
-    "daily_pnl_usd": -13.445701,
+    "daily_pnl_pct": -0.140616,
+    "daily_pnl_usd": -14.514465,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -708,9 +708,14 @@
       "equity_usd": 10308.62047545189,
       "event": "mark",
       "timestamp_utc": "2026-12-30T15:15:31Z"
+    },
+    {
+      "equity_usd": 10307.551711736452,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T15:30:53Z"
     }
   ],
-  "equity_usd": 10308.62047545189,
+  "equity_usd": 10307.551711736452,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1548,6 +1553,55 @@
       "reason": "MAX_POSITIONS",
       "symbol": "SNOW",
       "type": "signal_skipped"
+    },
+    {
+      "symbol": "SMH",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "TGT",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "USO",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "NVDA",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "AMAT",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "INTC",
+      "type": "signal_expired"
+    },
+    {
+      "symbol": "LRCX",
+      "type": "signal_expired"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "NVDA",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "TSM",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "MAX_POSITIONS",
+      "symbol": "LMT",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SNOW",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -1566,20 +1620,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 3.0862,
+    "cumulative_return_pct": 3.0755,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10308.620475,
+    "equity_usd": 10307.551712,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 3.09% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.08% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9847,
-    "open_notional_usd": 9846.5924,
-    "phase1_progress_pct": 30.86,
+    "notional_multiplier": 0.9848,
+    "open_notional_usd": 9847.6612,
+    "phase1_progress_pct": 30.76,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 61.72,
+    "phase2_progress_pct": 61.51,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -1590,25 +1644,79 @@
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T15:15:31Z",
+    "at_utc": "2026-12-30T15:30:53Z",
     "skipped": [
       {
         "asset_class": "stock",
         "bar_time_utc": "2026-12-30T14:30:00Z",
         "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 137.975,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 139.717,
+        "symbol": "NVDA",
+        "timestamp_utc": "2026-12-30T15:30:53Z",
+        "tp1": 134.492,
+        "tp2": 132.75
+      },
+      {
+        "asset_class": "stock",
+        "bar_time_utc": "2026-12-30T14:30:00Z",
+        "daily_trend": "DOWN",
+        "direction": "SHORT",
+        "entry": 344.44,
+        "grade": "FAIL",
+        "h4_trend": "DOWN",
+        "in_mid_range": true,
+        "regime": "ALIGNED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 347.651,
+        "symbol": "TSM",
+        "timestamp_utc": "2026-12-30T15:30:53Z",
+        "tp1": 338.018,
+        "tp2": 334.807
+      },
+      {
+        "asset_class": "stock",
+        "bar_time_utc": "2026-12-30T14:30:00Z",
+        "daily_trend": "UP",
         "direction": "LONG",
-        "entry": 314.1,
+        "entry": 633.155,
+        "grade": "PASS",
+        "h4_trend": "UP",
+        "in_mid_range": false,
+        "regime": "ALIGNED",
+        "skip_reason": "MAX_POSITIONS",
+        "status": "SKIPPED",
+        "stop": 628.409,
+        "symbol": "LMT",
+        "timestamp_utc": "2026-12-30T15:30:53Z",
+        "tp1": 642.647,
+        "tp2": 647.393
+      },
+      {
+        "asset_class": "stock",
+        "bar_time_utc": "2026-12-30T14:30:00Z",
+        "daily_trend": "RANGE",
+        "direction": "LONG",
+        "entry": 316.28,
         "grade": "PASS",
         "h4_trend": "UP",
         "in_mid_range": false,
         "regime": "MIXED",
-        "skip_reason": "MAX_POSITIONS",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 309.357,
+        "stop": 311.537,
         "symbol": "SNOW",
-        "timestamp_utc": "2026-12-30T15:15:31Z",
-        "tp1": 323.586,
-        "tp2": 328.329
+        "timestamp_utc": "2026-12-30T15:30:53Z",
+        "tp1": 325.766,
+        "tp2": 330.509
       }
     ],
     "taken": []
@@ -1645,7 +1753,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 65.124,
+      "mark_px": 65.152,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -1657,7 +1765,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 14.208278428460297
+      "unrealized_pnl_usd": 13.139514713024857
     },
     {
       "account_id": "paper:stock:CRWD",
@@ -1733,111 +1841,6 @@
   "paper_trading_only": true,
   "peak_equity_usd": 10331.774651614654,
   "pending_signals": [
-    {
-      "account_id": "paper:stock:SMH",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T15:15:41Z",
-      "planned_entry": 445.291,
-      "planned_r": 2.00033195020748,
-      "queued_at_utc": "2026-12-28T15:15:41Z",
-      "side": "LONG",
-      "signal_px": 447.29998779296875,
-      "status": "pending",
-      "stop": 439.266,
-      "symbol": "SMH",
-      "target": 457.343
-    },
-    {
-      "account_id": "paper:stock:TGT",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T15:15:41Z",
-      "planned_entry": 161.682,
-      "planned_r": 2.0000000000000138,
-      "queued_at_utc": "2026-12-28T15:15:41Z",
-      "side": "LONG",
-      "signal_px": 162.37249755859375,
-      "status": "pending",
-      "stop": 159.611,
-      "symbol": "TGT",
-      "target": 165.824
-    },
-    {
-      "account_id": "paper:stock:USO",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T15:15:41Z",
-      "planned_entry": 135.203,
-      "planned_r": 1.9994897959183648,
-      "queued_at_utc": "2026-12-28T15:15:41Z",
-      "side": "SHORT",
-      "signal_px": 134.5500030517578,
-      "status": "pending",
-      "stop": 137.163,
-      "symbol": "USO",
-      "target": 131.284
-    },
-    {
-      "account_id": "paper:stock:NVDA",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-30T15:15:41Z",
-      "planned_entry": 139.112,
-      "planned_r": 2.000361271676302,
-      "queued_at_utc": "2026-12-28T15:15:41Z",
-      "side": "LONG",
-      "signal_px": 140.03500366210938,
-      "status": "pending",
-      "stop": 136.344,
-      "symbol": "NVDA",
-      "target": 144.649
-    },
-    {
-      "account_id": "paper:stock:AMAT",
-      "asset_class": "stock",
-      "bar_status": "completed",
-      "expires_at_utc": "2026-12-30T15:30:27Z",
-      "planned_entry": 297.691,
-      "planned_r": 1.9998157700810655,
-      "queued_at_utc": "2026-12-28T15:30:27Z",
-      "side": "LONG",
-      "signal_px": 299.5,
-      "status": "pending",
-      "stop": 292.263,
-      "symbol": "AMAT",
-      "target": 308.546
-    },
-    {
-      "account_id": "paper:stock:INTC",
-      "asset_class": "stock",
-      "bar_status": "completed",
-      "expires_at_utc": "2026-12-30T15:30:27Z",
-      "planned_entry": 56.7569,
-      "planned_r": 2.0,
-      "queued_at_utc": "2026-12-28T15:30:27Z",
-      "side": "LONG",
-      "signal_px": 57.154998779296875,
-      "status": "pending",
-      "stop": 55.5626,
-      "symbol": "INTC",
-      "target": 59.1455
-    },
-    {
-      "account_id": "paper:stock:LRCX",
-      "asset_class": "stock",
-      "bar_status": "completed",
-      "expires_at_utc": "2026-12-30T15:30:27Z",
-      "planned_entry": 181.07,
-      "planned_r": 1.9997127262281023,
-      "queued_at_utc": "2026-12-28T15:30:27Z",
-      "side": "LONG",
-      "signal_px": 182.22999572753906,
-      "status": "pending",
-      "stop": 177.589,
-      "symbol": "LRCX",
-      "target": 188.031
-    },
     {
       "account_id": "paper:stock:UNG",
       "asset_class": "stock",
@@ -1916,5 +1919,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T15:15:31Z"
+  "updated_at_utc": "2026-12-30T15:30:53Z"
 }
