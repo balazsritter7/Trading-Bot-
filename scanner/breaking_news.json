@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T23:16:09Z",
+  "updated_at": "2026-12-30T23:31:20Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17005",
+      "timestamp_utc": "2026-12-30T23:26:20Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Dozens of Italian financial firms hit by cyberattack, including Deutsche Bank Italy.",
+      "summary_hu": "JUST IN: 🇮🇹 Dozens of Italian financial firms hit by cyberattack, including Deutsche Bank Italy. The attack on shared IT provider Xchanging Italy occurred in late September to early October, but its full scope was only disclosed today. Around 30 financial firms were affected. Stolen customer data included addresses and social security numbers. @WatcherGuru",
+      "raw_text": "JUST IN: 🇮🇹 Dozens of Italian financial firms hit by cyberattack, including Deutsche Bank Italy. The attack on shared IT provider Xchanging Italy occurred in late September to early October, but its full scope was only disclosed today. Around 30 financial firms were affected. Stolen customer data included addresses and social security numbers. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17005",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798671806786SAIAOPDIRCCDR",
       "timestamp_utc": "2026-12-30T23:03:26Z",
@@ -387,21 +400,6 @@
       "title_hu": "Makró: FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSI…",
       "summary_hu": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
       "raw_text": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201248FMAPS2RHR",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
-      "summary_hu": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
-      "raw_text": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
       "tickers": [
         "SPY"
       ],
