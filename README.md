@@ -51,7 +51,7 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | --- | --- | --- |
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
-| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` |
+| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` then `python scanner/event_radar.py` then `python scanner/night_watch.py` |
 | `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
@@ -95,6 +95,21 @@ The scanner paper book defaults to HyroTrader Two-Step (Bybit USDT Perpetual) si
 ```bash
 python3 scanner/trade_journal.py --dry-run
 python3 -m pytest tests/test_regime_filter.py tests/test_daily_stop.py tests/test_trade_journal.py
+```
+
+## Event Radar, Overfit Killer, Night Watch, and KILL switch
+These layers are 0-token: no LLM or AI API calls.
+
+- `scanner/event_radar.py` writes `scanner/event_radar.json` with the verified 2027 FOMC / CPI / NFP calendar (public BLS fetch with a built-in fallback). Unconfirmed dates are marked `unconfirmed: true`. The radar matches the next 7 days against open scanner, Hyperliquid, and V-Master positions and emits a read-only `HOLD` / `TRIM` / `PAUSE_NEW_ENTRIES` plan.
+- `scanner/overfit_killer.py` is a causal next-bar backtester with a locked 70/30 split, 2× cost stress, and six luck gates. Default verdict is `KILL`. CLI: `python -m scanner.overfit_killer --demo`.
+- A hard `KILL` file at the repo root or `scanner/KILL`, or `TRADING_BOT_KILL=1`, blocks new paper entries while SL/TP management continues. Skipped signals are journaled as `KILL_SWITCH`.
+- `scanner/night_watch.py` writes `scanner/night_watch.json` with `OK` / `WARNING` / `CRITICAL` status. It never opens a position. A `CRITICAL` alert pings `N8N_ERROR_WEBHOOK_URL` when that secret is set.
+
+```bash
+python3 scanner/event_radar.py --dry-run --no-fetch
+python3 scanner/night_watch.py --dry-run --no-probe
+python3 -m scanner.overfit_killer --demo
+python3 -m pytest tests/test_event_radar.py tests/test_overfit_killer.py tests/test_night_watch.py tests/test_kill_switch.py
 ```
 
 ## Local Quick Start

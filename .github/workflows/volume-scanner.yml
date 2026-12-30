@@ -55,12 +55,27 @@ jobs:
         continue-on-error: true
         run: python scanner/trade_journal.py
 
+      - name: Update Event Radar
+        continue-on-error: true
+        run: python scanner/event_radar.py
+
+      - name: Run Night Watch watchdog
+        continue-on-error: true
+        env:
+          N8N_ERROR_WEBHOOK_URL: ${{ secrets.N8N_ERROR_WEBHOOK_URL }}
+        run: python scanner/night_watch.py
+
       - name: Commit updated scanner state
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scanner/state.json scanner/paper_portfolio.json scanner/breaking_news.json scanner/trade_setups.json scanner/trade_journal.json
+          for extra in scanner/event_radar.json scanner/night_watch.json scanner/backtest_ledger.json; do
+            if [ -f "$extra" ]; then
+              git add "$extra"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "No scanner state changes to commit."
             exit 0

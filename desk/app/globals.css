@@ -2290,6 +2290,41 @@ td .chart-hint-label {
   background: var(--red-dim);
 }
 
+.night-watch-banner {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.night-watch-banner.ok {
+  border-color: rgba(34, 197, 94, 0.28);
+  background: var(--green-dim);
+}
+
+.night-watch-banner.warning {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: var(--amber-dim);
+}
+
+.night-watch-banner.critical {
+  border-color: rgba(239, 68, 68, 0.4);
+  background: var(--red-dim);
+}
+
+.night-watch-alerts {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--silver);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
 .learning-cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2312,7 +2347,8 @@ td .chart-hint-label {
 
 @media (max-width: 767px) {
   .learning-cards,
-  .daily-risk-banner {
+  .daily-risk-banner,
+  .night-watch-banner {
     grid-template-columns: 1fr;
     display: grid;
   }

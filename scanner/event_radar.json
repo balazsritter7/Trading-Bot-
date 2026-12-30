@@ -1,0 +1,290 @@
+{
+  "updated_at_utc": "2026-12-30T19:12:09Z",
+  "paper_trading_only": true,
+  "source": "0-token Event Radar",
+  "calendar_source": "public_fetch_with_builtin_fallback",
+  "horizon_days": 7,
+  "within_24h": false,
+  "hours_to_next": 210.3,
+  "exposure": "LOW",
+  "plan": "HOLD",
+  "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
+  "relevant_position_count": 12,
+  "open_position_count": 12,
+  "upcoming_events": [],
+  "next_events": [
+    {
+      "id": "NFP-2027-01-08",
+      "kind": "NFP",
+      "title": "US NFP munkaerőpiac",
+      "date": "2027-01-08",
+      "release_at_utc": "2027-01-08T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public NFP calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 210.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "CPI-2027-01-13",
+      "kind": "CPI",
+      "title": "US CPI infláció",
+      "date": "2027-01-13",
+      "release_at_utc": "2027-01-13T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public CPI calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 330.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "FOMC-2027-01-27",
+      "kind": "FOMC",
+      "title": "Fed kamatdöntés",
+      "date": "2027-01-27",
+      "release_at_utc": "2027-01-27T19:00:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": true,
+      "source": "federalreserve.gov FOMC calendar (tentative until prior meeting)",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 671.8,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "NFP-2027-02-05",
+      "kind": "NFP",
+      "title": "US NFP munkaerőpiac",
+      "date": "2027-02-05",
+      "release_at_utc": "2027-02-05T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public NFP calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 882.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "CPI-2027-02-11",
+      "kind": "CPI",
+      "title": "US CPI infláció",
+      "date": "2027-02-11",
+      "release_at_utc": "2027-02-11T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public CPI calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 1026.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "NFP-2027-03-05",
+      "kind": "NFP",
+      "title": "US NFP munkaerőpiac",
+      "date": "2027-03-05",
+      "release_at_utc": "2027-03-05T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public NFP calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 1554.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "CPI-2027-03-10",
+      "kind": "CPI",
+      "title": "US CPI infláció",
+      "date": "2027-03-10",
+      "release_at_utc": "2027-03-10T13:30:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": false,
+      "source": "public CPI calendar + built-in fallback",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 1674.3,
+      "within_24h": false,
+      "within_7d": false
+    },
+    {
+      "id": "FOMC-2027-03-17",
+      "kind": "FOMC",
+      "title": "Fed kamatdöntés",
+      "date": "2027-03-17",
+      "release_at_utc": "2027-03-17T18:00:00Z",
+      "timezone": "America/New_York",
+      "unconfirmed": true,
+      "source": "federalreserve.gov FOMC calendar (tentative until prior meeting)",
+      "impact": "HIGH",
+      "relevant_books": [
+        "crypto",
+        "gold",
+        "oil",
+        "indices"
+      ],
+      "hours_until": 1846.8,
+      "within_24h": false,
+      "within_7d": false
+    }
+  ],
+  "open_positions": [
+    {
+      "book": "scanner",
+      "symbol": "MSTR",
+      "side": "SHORT",
+      "asset_class": "stock",
+      "bucket": "indices",
+      "qty": 39.303726931100094,
+      "mark_px": 61.98899000000001
+    },
+    {
+      "book": "scanner",
+      "symbol": "HYPE",
+      "side": "SHORT",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 38.17013269411492,
+      "mark_px": 64.589
+    },
+    {
+      "book": "scanner",
+      "symbol": "CRWD",
+      "side": "LONG",
+      "asset_class": "stock",
+      "bucket": "indices",
+      "qty": 8.475506978252335,
+      "mark_px": 277.27356749999996
+    },
+    {
+      "book": "scanner",
+      "symbol": "PLTR",
+      "side": "LONG",
+      "asset_class": "stock",
+      "bucket": "indices",
+      "qty": 11.980638561116383,
+      "mark_px": 214.877385
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "TAO",
+      "side": "LONG",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 11.527000000000003,
+      "mark_px": 167.33
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "VVV",
+      "side": "LONG",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 53.54999999999999,
+      "mark_px": 36.015
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "SUI",
+      "side": "SHORT",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": -2310.7000000000003,
+      "mark_px": 0.55932
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "AVAX",
+      "side": "SHORT",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": -230.54000000000002,
+      "mark_px": 5.582
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "ETH",
+      "side": "LONG",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 1.2238,
+      "mark_px": 1576.1
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "XRP",
+      "side": "SHORT",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": -1699.0,
+      "mark_px": 0.75693
+    },
+    {
+      "book": "vmaster",
+      "symbol": "BIL",
+      "side": "LONG",
+      "asset_class": "stock",
+      "bucket": "indices",
+      "qty": 68.0,
+      "mark_px": null
+    },
+    {
+      "book": "vmaster",
+      "symbol": "UUP",
+      "side": "LONG",
+      "asset_class": "stock",
+      "bucket": "indices",
+      "qty": 125.0,
+      "mark_px": null
+    }
+  ],
+  "errors": [],
+  "read_only": true,
+  "auto_close": false
+}

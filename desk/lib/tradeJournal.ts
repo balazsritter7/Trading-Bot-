@@ -272,5 +272,6 @@ export function skipReasonLabelHu(reason: string | null): string {
   if (reason === "MAX_POSITIONS") return "Max. pozíció";
   if (reason === "COOLDOWN") return "Cooldown";
   if (reason === "MAX_EXPOSURE_2X") return "2,0× kitettségi plafon";
+  if (reason === "KILL_SWITCH") return "KILL kapcsoló";
   return reason;
 }

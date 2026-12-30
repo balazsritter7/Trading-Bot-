@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Set
 
 BASE_DIR = Path(__file__).resolve().parent
+REPO_ROOT = BASE_DIR.parent
 PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
 
 STARTING_EQUITY_USD = 10_000.0
@@ -51,6 +52,17 @@ class CorruptPortfolioError(RuntimeError):
 
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
+
+
+def kill_switch_active(path: Optional[Path] = None) -> bool:
+    """Hard KILL: repo-root KILL, scanner/KILL, or TRADING_BOT_KILL=1."""
+    raw = str(os.environ.get("TRADING_BOT_KILL") or "").strip().lower()
+    if raw in {"1", "true", "yes", "on"}:
+        return True
+    portfolio = Path(path) if path is not None else PORTFOLIO_PATH
+    scanner_dir = portfolio.resolve().parent
+    repo_root = scanner_dir.parent
+    return (repo_root / "KILL").is_file() or (scanner_dir / "KILL").is_file()
 
 
 def iso(dt: datetime) -> str:
@@ -88,6 +100,7 @@ def new_portfolio(now: Optional[datetime] = None) -> dict:
         "last_cycle": {"taken": [], "skipped": []},
         "hyrotrader_profile": hyrotrader_profile(),
         "hyrotrader_readiness": empty_hyrotrader_readiness(STARTING_EQUITY_USD),
+        "kill_switch_active": False,
     }
 
 
@@ -191,6 +204,7 @@ def load_portfolio(path: Optional[Path] = None, now: Optional[datetime] = None, 
     data.setdefault("closed_trades", [])
     data.setdefault("last_cycle", {"taken": [], "skipped": []})
     data.setdefault("hyrotrader_profile", hyrotrader_profile())
+    data.setdefault("kill_switch_active", False)
     data["paper_trading_only"] = True
     return data
 
@@ -324,6 +338,12 @@ def enter_signal_now(
     bar: Optional[dict] = None,
 ) -> bool:
     """Fill a new spike immediately at the detection-time executable price."""
+    if portfolio.get("kill_switch_active") or kill_switch_active():
+        portfolio["last_skip_reason"] = "KILL_SWITCH"
+        portfolio.setdefault("events", []).append(
+            {"type": "signal_skipped", "symbol": spike.get("symbol"), "reason": "KILL_SWITCH"}
+        )
+        return False
     planned_entry = executable_signal_px(spike, bar)
     stop = _finite_px(spike.get("stop_loss"))
     target = _finite_px(spike.get("target_2r"))
@@ -377,6 +397,7 @@ def _executable_hit(side: str, planned: float, bar: dict) -> bool:
 
 def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: datetime) -> dict:
     still = []
+    blocked = bool(portfolio.get("kill_switch_active")) or kill_switch_active()
     for signal in portfolio.get("pending_signals") or []:
         if parse_iso(signal["expires_at_utc"]) <= now:
             signal["status"] = "expired"
@@ -392,6 +413,12 @@ def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: date
             continue
         if not _executable_hit(signal["side"], signal["planned_entry"], bar):
             still.append(signal)
+            continue
+        if blocked:
+            still.append(signal)
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "KILL_SWITCH"}
+            )
             continue
         if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
             still.append(signal)
@@ -725,14 +752,19 @@ def run_execute_cycle(
     portfolio = load_portfolio(path, now=now, allow_init=True)
     skip_reasons = skip_reasons or {}
     allowed_set = allowed_grades() if allowed is None else {str(item).upper() for item in allowed}
+    killed = kill_switch_active(path)
+    portfolio["kill_switch_active"] = killed
     # Score positions opened on earlier cycles only. New fills wait until the next bar.
     evaluate_open_positions(portfolio, bars_by_symbol, now)
     equity = mark_to_market(portfolio, bars_by_symbol)
     risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
-    if not risk.get("daily_stop_triggered"):
+    if not risk.get("daily_stop_triggered") and not killed:
         try_fill_pending(portfolio, bars_by_symbol, now)
         equity = mark_to_market(portfolio, bars_by_symbol)
         risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
+    elif killed:
+        # Keep pending limits queued; do not open them while KILL is active.
+        try_fill_pending(portfolio, bars_by_symbol, now)
     open_symbols = {pos.get("symbol") for pos in portfolio.get("open_positions") or []}
     pending_symbols = {sig.get("symbol") for sig in portfolio.get("pending_signals") or []}
     taken: List[dict] = []
@@ -757,6 +789,12 @@ def run_execute_cycle(
             skipped.append(skip_record(spike, reason, now))
             portfolio.setdefault("events", []).append(
                 {"type": "signal_skipped", "symbol": symbol, "reason": reason, "grade": spike.get("grade")}
+            )
+            continue
+        if killed:
+            skipped.append(skip_record(spike, "KILL_SWITCH", now))
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": "KILL_SWITCH"}
             )
             continue
         if risk.get("daily_stop_triggered"):
@@ -791,6 +829,7 @@ def run_execute_cycle(
     update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
     portfolio["hyrotrader_profile"] = hyrotrader_profile()
     portfolio["hyrotrader_readiness"] = compute_hyrotrader_readiness(portfolio)
+    portfolio["kill_switch_active"] = killed
     portfolio["last_cycle"] = {"taken": taken, "skipped": skipped, "at_utc": iso(now)}
     portfolio.setdefault("equity_history", []).append(
         {"timestamp_utc": iso(now), "equity_usd": float(portfolio["equity_usd"]), "event": "mark"}
