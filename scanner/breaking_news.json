@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T17:17:01Z",
+  "updated_at": "2026-12-30T17:31:18Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106763",
+      "timestamp_utc": "2026-12-30T17:30:27Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused",
+      "summary_hu": "📉 📉 📉 Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused Read Analysis",
+      "raw_text": "📉 📉 📉 Attacker drains 730,000 BONE from Shiba Inu staking contract and sells most for 2 ETH; staking and bridges remain paused Read Analysis",
+      "tickers": [
+        "ETH"
+      ],
+      "url": "https://whale-alert.io/stories/af8f027b66043c/Attacker-drains-730000-BONE-from-Shiba-Inu-staking-contract-and-sells-most-for-2-ETH-staking-and-bridges-remain-paused",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7256",
       "timestamp_utc": "2026-12-30T17:01:39Z",
@@ -414,19 +429,6 @@
       ],
       "url": "https://whale-alert.io/stories/908f02dc60dd33/Suspected-hacker-swaps-79M-of-Bittensor-TAO-for-Ethereum-pressuring-TAO-lower",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798611977732TOIIsik3Hoiowh5hawioO7",
-      "timestamp_utc": "2026-12-30T06:26:17Z",
-      "source_handle": "TIMES OF ISRAEL",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
-      "summary_hu": "TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
-      "raw_text": "TIMES OF ISRAEL: IDF says it killed 3 Hamas operatives, including one who held 5 hostages, another who invaded on Oct. 7",
-      "tickers": [],
-      "url": "https://timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
