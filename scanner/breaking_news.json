@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-30T19:00:57Z",
+  "updated_at": "2026-12-30T19:16:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17002",
+      "timestamp_utc": "2026-12-30T19:09:59Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Nearly all Fed officials say another interest rate hike will likely be necessary.",
+      "summary_hu": "JUST IN: 🇺🇸 Nearly all Fed officials say another interest rate hike will likely be necessary. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 Nearly all Fed officials say another interest rate hike will likely be necessary. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17002",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106765",
+      "timestamp_utc": "2026-12-30T19:04:40Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials",
+      "summary_hu": "📉 📉 📉 Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials Read Analysis",
+      "raw_text": "📉 📉 📉 Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials Read Analysis",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/stories/b68f0234e6138b/BitcoinTax-says-hackers-accessed-cloud-backups-for-12-days-potentially-exposing-customer-data-and-exchange-API-credentials",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798657221682FMSAOSDRH",
       "timestamp_utc": "2026-12-30T19:00:21Z",
@@ -396,36 +424,6 @@
         "GLM"
       ],
       "url": "https://x.com/StaniKulechov/status/2138271828103553075",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11834",
-      "timestamp_utc": "2026-12-30T13:49:18Z",
-      "source_handle": "@lookonchain",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Smart trader 0x1cf0 made $779K by buying the $wTAO dip!",
-      "summary_hu": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip! While the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25. After $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K). https://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
-      "raw_text": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip! While the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25. After $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K). https://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
-      "tickers": [
-        "WTAO"
-      ],
-      "url": "https://t.me/lookonchainchannel/11834",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798637558816C2FULHFCMSIIRIaB",
-      "timestamp_utc": "2026-12-30T13:32:38Z",
-      "source_handle": "CROWDFUNDINSIDER",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
-      "summary_hu": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
-      "raw_text": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://crowdfundinsider.com/2026/12/332406-2027-fomc-update-losing-hawkish-fed-chiefs-may-significantly-impact-interest-rates-inflation-and-bitcoin",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
