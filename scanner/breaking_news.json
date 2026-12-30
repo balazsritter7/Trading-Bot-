@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T04:46:02Z",
+  "updated_at": "2026-12-30T05:01:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798606242613CBagsaCflyZj7",
+      "timestamp_utc": "2026-12-30T04:50:42Z",
+      "source_handle": "COINDESK",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "summary_hu": "COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "raw_text": "COINDESK: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "tickers": [
+        "ZEC",
+        "BTC",
+        "PAXG"
+      ],
+      "url": "https://coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106757",
       "timestamp_utc": "2026-12-30T04:04:39Z",
@@ -396,22 +413,6 @@
       ],
       "url": "https://whale-alert.io/transaction/tron/6aaa5f7fbb912bf9e6a61611cb33480668ff6e2eb40bc87e469fe7bc71cf8370",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798559973416MWACRiCVPC",
-      "timestamp_utc": "2026-12-29T15:59:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
-      "summary_hu": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
-      "raw_text": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
-      "tickers": [
-        "MRNA",
-        "PFE"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
