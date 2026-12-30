@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T15:46:17Z",
+  "updated_at": "2026-12-30T16:01:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138304296265584909",
+      "timestamp_utc": "2026-12-30T16:00:47Z",
+      "source_handle": "@Grayscale",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: Solana is next-generation technology.",
+      "summary_hu": "Solana is next-generation technology. Learn more about Grayscale’s Solana Staking ETF here: https://etfs.grayscale.com/gsol",
+      "raw_text": "Solana is next-generation technology. Learn more about Grayscale’s Solana Staking ETF here: https://etfs.grayscale.com/gsol",
+      "tickers": [
+        "SOL"
+      ],
+      "url": "https://x.com/Grayscale/status/2138304296265584909",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798645069430SATBCSFTOLOCFTAR",
       "timestamp_utc": "2026-12-30T15:37:49Z",
@@ -416,21 +431,6 @@
       ],
       "url": "https://whale-alert.io/stories/8b8f02acbb2f89/Coinbase-says-Christmas-Day-exploit-caused-875-million-loss-via-Solana-deposit-verification-flaw",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798598405733OBU1TBOCI",
-      "timestamp_utc": "2026-12-30T02:40:05Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
-      "summary_hu": "ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
-      "raw_text": "ORACLE BORROWING UPTO $16B TO BUY OPENAI'S CHIPS: INFORMATION",
-      "tickers": [
-        "ORCL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
