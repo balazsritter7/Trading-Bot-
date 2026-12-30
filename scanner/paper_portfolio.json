@@ -188,8 +188,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.099476,
-    "daily_pnl_usd": -10.267927,
+    "daily_pnl_pct": -0.124127,
+    "daily_pnl_usd": -12.812468,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10322.066176774773,
@@ -345,9 +345,14 @@
       "equity_usd": 10311.798249752654,
       "event": "mark",
       "timestamp_utc": "2026-12-30T00:49:58Z"
+    },
+    {
+      "equity_usd": 10309.253708679214,
+      "event": "mark",
+      "timestamp_utc": "2026-12-30T01:00:30Z"
     }
   ],
-  "equity_usd": 10311.798249752654,
+  "equity_usd": 10309.253708679214,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -880,6 +885,11 @@
       "reason": "COOLDOWN",
       "symbol": "NEAR",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "NEAR",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -898,49 +908,49 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 3.118,
+    "cumulative_return_pct": 3.0925,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10311.79825,
+    "equity_usd": 10309.253709,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 2 / 4.",
-      "Kumul\u00e1lt hozam 3.12% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 3.09% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.6691,
-    "open_notional_usd": 6691.0093,
-    "phase1_progress_pct": 31.18,
+    "notional_multiplier": 0.6699,
+    "open_notional_usd": 6698.7707,
+    "phase1_progress_pct": 30.93,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 62.36,
+    "phase2_progress_pct": 61.85,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
     "static_dd_limit_pct": 10.0,
     "status": "FIGYELEM",
     "trading_days": 2,
-    "worst_daily_dd_pct": -0.0995,
+    "worst_daily_dd_pct": -0.1241,
     "worst_static_dd_pct": 0.0
   },
   "last_cycle": {
-    "at_utc": "2026-12-30T00:49:58Z",
+    "at_utc": "2026-12-30T01:00:30Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-30T00:00:00Z",
         "daily_trend": "DOWN",
         "direction": "LONG",
-        "entry": 2.36,
+        "entry": 2.3342,
         "grade": "FAIL",
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 2.30094,
+        "stop": 2.27514,
         "symbol": "NEAR",
-        "timestamp_utc": "2026-12-30T00:49:58Z",
-        "tp1": 2.47811,
-        "tp2": 2.53717
+        "timestamp_utc": "2026-12-30T01:00:30Z",
+        "tp1": 2.45231,
+        "tp2": 2.51137
       }
     ],
     "taken": []
@@ -977,7 +987,7 @@
       "entry": 65.4962355,
       "entry_rule": "immediate_close",
       "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 64.886,
+      "mark_px": 65.021,
       "opened_at_utc": "2026-12-29T17:45:49Z",
       "planned_entry": 65.529,
       "planned_r": 2.0,
@@ -989,7 +999,7 @@
       "stop": 66.6167,
       "symbol": "HYPE",
       "target": 63.3536,
-      "unrealized_pnl_usd": 23.29277000965963
+      "unrealized_pnl_usd": 18.13980209595392
     },
     {
       "account_id": "paper:crypto:PUMP",
@@ -998,7 +1008,7 @@
       "bar_status": "completed",
       "entry": 0.003347602965,
       "expires_at_utc": "2026-12-30T21:00:32Z",
-      "mark_px": 0.003408,
+      "mark_px": 0.003413,
       "opened_at_utc": "2026-12-29T19:30:36Z",
       "planned_entry": 0.00334593,
       "planned_r": 1.9998891598315285,
@@ -1010,7 +1020,7 @@
       "stop": 0.00325571,
       "symbol": "PUMP",
       "target": 0.00352636,
-      "unrealized_pnl_usd": 31.50824943331314
+      "unrealized_pnl_usd": 34.11667627358037
     }
   ],
   "paper_trading_only": true,
@@ -1244,5 +1254,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-30T00:49:58Z"
+  "updated_at_utc": "2026-12-30T01:00:30Z"
 }
