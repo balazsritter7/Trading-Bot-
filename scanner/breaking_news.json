@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-30T09:31:11Z",
+  "updated_at": "2026-12-30T09:39:25Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798623497707CMSLRLMtDCAEaHFSF",
+      "timestamp_utc": "2026-12-30T09:38:17Z",
+      "source_handle": "CHAINWIRE",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
+      "summary_hu": "CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
+      "raw_text": "CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
+      "tickers": [],
+      "url": "https://chainwire.org/2026/12/30/match-systems-launches-radar-leak-monitor-to-detect-crypto-attacks-early-and-help-freeze-stolen-funds",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138198683476738553",
       "timestamp_utc": "2026-12-30T09:01:06Z",
@@ -404,19 +417,6 @@
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7250",
-      "timestamp_utc": "2026-12-29T19:56:32Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS",
-      "summary_hu": "INTEL: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS The CFTC plans to appeal the decision, which came from the federal court for the Southern District of New York. CFTC Chairman Selig has posted a statement on the ruling. Twitter | News",
-      "raw_text": "INTEL: CFTC WILL FIGHT COURT RULING THAT BLOCKED NEVER-EXPIRING FUTURES ON SINGLE STOCKS The CFTC plans to appeal the decision, which came from the federal court for the Southern District of New York. CFTC Chairman Selig has posted a statement on the ruling. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2138001242659921979",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
