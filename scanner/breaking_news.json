@@ -1,7 +1,127 @@
 {
-  "updated_at": "2026-12-30T18:46:07Z",
+  "updated_at": "2026-12-30T19:00:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798657221682FMSAOSDRH",
+      "timestamp_utc": "2026-12-30T19:00:21Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Fed Minutes Show All Officials Supported December Rate Hike",
+      "summary_hu": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "raw_text": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657220303FRMotFOMCD82",
+      "timestamp_utc": "2026-12-30T19:00:20Z",
+      "source_handle": "FEDERAL RESERVE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary_hu": "FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "raw_text": "FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201752FSIFWHTTOPFOMOFGGI2A2WALSR",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
+      "summary_hu": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
+      "raw_text": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201719FMMPAPT2IGHSR",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
+      "summary_hu": "FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
+      "raw_text": "FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201558FMACOPJRHGT2BPMBAIIFTSCPT2R",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
+      "summary_hu": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
+      "raw_text": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201252FMSPRTRPORTSPCSEABAMPIAURTIR",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSI…",
+      "summary_hu": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
+      "raw_text": "FED MINUTES: SOME PARTICIPANTS RAISED THEIR RATE PATH OUTLOOK RELATIVE TO SEPTEMBER PROJECTIONS, CITING STRONGER ECONOMIC ACTIVITY, BROADER AND MORE PERSISTENT INFLATION, AND UPSIDE RISKS TO INFLATION",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201248FMAPS2RHR",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
+      "summary_hu": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
+      "raw_text": "FED MINUTES: ALL PARTICIPANTS SUPPORTED 25-BASIS-POINT RATE HIKE",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798657201245AAPAFD8MJFRHWLBAUTBOR",
+      "timestamp_utc": "2026-12-30T19:00:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
+      "summary_hu": "ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
+      "raw_text": "ALMOST ALL PARTICIPANTS AT FED'S DECEMBER 8-9 MEETING JUDGED FURTHER RATE HIKES WOULD LIKELY BE APPROPRIATE UNDER THEIR BASELINE OUTLOOKS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798655597187CCIUMoKaKPWPUFA2EB",
       "timestamp_utc": "2026-12-30T18:33:17Z",
@@ -307,124 +427,6 @@
       ],
       "url": "https://crowdfundinsider.com/2026/12/332406-2027-fomc-update-losing-hawkish-fed-chiefs-may-significantly-impact-interest-rates-inflation-and-bitcoin",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7254",
-      "timestamp_utc": "2026-12-30T13:31:02Z",
-      "source_handle": "@solidintel",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m",
-      "summary_hu": "INTEL: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m The $27m includes today's Bittensor attack. It counts about $12.36m that one wallet got from selling TAO, as tracked by Lookonchain. That is not the full loss. TraceFast estimates about 229,000 TAO left five accounts. Onchain analyst Naeven bases the link on money moving between wallets.…",
-      "raw_text": "INTEL: Onchain analyst says today's Bittensor $TAO hacker is linked to 19 other crypto attacks since September totaling over $27m The $27m includes today's Bittensor attack. It counts about $12.36m that one wallet got from selling TAO, as tracked by Lookonchain. That is not the full loss. TraceFast estimates about 229,000 TAO left five accounts. Onchain analyst Naeven bases the link on money moving between wallets. The strongest clue is a transfer of about 9,900 wrapped TAO, a version of the token on Ethereum. It went straight from a wallet tied to an attack on SynFutures to the wallet selling TAO. The wider list includes Hylo and Kai Finance. The link is still a suspicion and does not show who is behind the attacks. Bittensor stopped its blockchain while it investigates. Twitter | News",
-      "tickers": [
-        "TAO",
-        "ETH"
-      ],
-      "url": "https://x.com/solidintel_x/status/2138266615456080034",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7252",
-      "timestamp_utc": "2026-12-30T12:25:11Z",
-      "source_handle": "@solidintel",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wall…",
-      "summary_hu": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling.…",
-      "raw_text": "INTEL: POTENTIAL BITTENSOR EXPLOIT. HACKER DUMPS $7.9 MILLION IN $TAO WITHIN AN HOUR, UPBIT FREEZES DEPOSITS AND WITHDRAWALS. $WTAO CRASHES 77% Onchain tracker Lookonchain flagged a wallet that sold 55,734 TAO for 5,067 ETH in an hour and was still selling.…",
-      "tickers": [
-        "TAO",
-        "WTAO",
-        "ETH"
-      ],
-      "url": "https://t.me/solidintel/7252",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106761",
-      "timestamp_utc": "2026-12-30T10:28:20Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital",
-      "summary_hu": "🚨 🚨 🚨 🚨 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital Details",
-      "raw_text": "🚨 🚨 🚨 🚨 2,000 $BTC (97,301,767 USD) transferred from #Kraken to Abraxas Capital Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/9e534cd000893eca3dc6c9794610950a810ada8f68a8c94885e34c4c5cd7e9c2",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11832",
-      "timestamp_utc": "2026-12-30T10:03:02Z",
-      "source_handle": "@lookonchain",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: The #Bittensor is really smart!",
-      "summary_hu": "The #Bittensor is really smart! He not only stole and dumped $wTAO but also bought the dip with another wallet and sold after the rebound, making $787K in profit. Wallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash . It spent 198 $ETH ($312K) to buy 9,406 $wTAO at $33, then sold 6,534 $wTAO at $117 for 487 $ETH ($767K). It still holds…",
-      "raw_text": "The #Bittensor is really smart! He not only stole and dumped $wTAO but also bought the dip with another wallet and sold after the rebound, making $787K in profit. Wallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash . It spent 198 $ETH ($312K) to buy 9,406 $wTAO at $33, then sold 6,534 $wTAO at $117 for 487 $ETH ($767K). It still holds 2,871 $wTAO ($332K), bringing its total profit to $787K. Given the timing of their creation, we strongly suspect both wallets belong to the same hacker. https://arkm.com/explorer/address/0x6A067EaeD8D0D428B0EeAc239C9c111100EA8580 https://arkm.com/explorer/address/0xb8875cC642e952492D781652966AFab7035F0Bee",
-      "tickers": [
-        "WTAO",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11832",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798623497707CMSLRLMtDCAEaHFSF",
-      "timestamp_utc": "2026-12-30T09:38:17Z",
-      "source_handle": "CHAINWIRE",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
-      "summary_hu": "CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
-      "raw_text": "CHAINWIRE: Match Systems Launches Radar & Leak Monitor to Detect Crypto Attacks Early and Help Freeze Stolen Funds",
-      "tickers": [],
-      "url": "https://chainwire.org/2026/12/30/match-systems-launches-radar-leak-monitor-to-detect-crypto-attacks-early-and-help-freeze-stolen-funds",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138198683476738553",
-      "timestamp_utc": "2026-12-30T09:01:06Z",
-      "source_handle": "@TheBlockCo",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454…",
-      "summary_hu": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-      "raw_text": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-      "tickers": [],
-      "url": "https://x.com/TheBlockCo/status/2138198683476738553",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798621225882TBChlhar9bi2mtt2lD",
-      "timestamp_utc": "2026-12-30T09:00:25Z",
-      "source_handle": "THE BLOCK",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "summary_hu": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "raw_text": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "tickers": [
-        "THE"
-      ],
-      "url": "https://theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106759",
-      "timestamp_utc": "2026-12-30T08:59:21Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds",
-      "summary_hu": "📉 📉 📉 Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds Read Analysis",
-      "raw_text": "📉 📉 📉 Kaspersky says fake Android VPN app uses patched flaw to steal crypto wallet keys and drain funds Read Analysis",
-      "tickers": [],
-      "url": "https://whale-alert.io/stories/968f027dd77669/Kaspersky-says-fake-Android-VPN-app-uses-patched-flaw-to-steal-crypto-wallet-keys-and-drain-funds",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
