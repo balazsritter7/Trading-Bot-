@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T07:01:04Z",
+  "updated_at": "2026-12-30T07:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11831",
+      "timestamp_utc": "2026-12-30T07:01:36Z",
+      "source_handle": "@lookonchain",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Bittensor ($TAO) appears to have been exploited! Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This cause…",
+      "summary_hu": "Bittensor ($TAO) appears to have been exploited! 🚨 Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta…",
+      "raw_text": "Bittensor ($TAO) appears to have been exploited! 🚨 Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M). This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta…",
+      "tickers": [
+        "TAO",
+        "WTAO",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11831",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7251",
       "timestamp_utc": "2026-12-30T06:58:05Z",
@@ -157,23 +174,6 @@
         "ZEC"
       ],
       "url": "https://t.me/lookonchainchannel/11819",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11817",
-      "timestamp_utc": "2026-12-30T01:45:12Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave .",
-      "summary_hu": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave . The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave . https://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F",
-      "raw_text": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave . The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave . https://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F",
-      "tickers": [
-        "ETH",
-        "AAVE",
-        "BNB"
-      ],
-      "url": "https://t.me/lookonchainchannel/11817",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
