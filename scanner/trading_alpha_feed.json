@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:01:04Z",
+  "updated_at": "2026-12-31T21:16:09Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-NickTimiraos-2138742522876764192",
+      "timestamp_utc": "2026-12-31T21:02:08Z",
+      "author": "Nick Timiraos",
+      "handle": "NickTimiraos",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "The 2-year Treasury yield rose 0.144 point to 4.983% on Thursday. It closed at a new 52-week high (highest yield since April 2024). The 2-year yield w...",
+      "summary": "The 2-year Treasury yield rose 0.144 point to 4.983% on Thursday. It closed at a new 52-week high (highest yield since April 2024). The 2-year yield was up 1.516 point this year. The low for the year was 3.377% on Feb. 27, the last trading day before the U.S. bombing of Iran.",
+      "url": "https://x.com/NickTimiraos/status/2138742522876764192",
+      "source_type": "x",
+      "source_label": "X @NickTimiraos"
+    },
+    {
+      "id": "x-FirstSquawk-2138742417239249366",
+      "timestamp_utc": "2026-12-31T21:01:42Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "NASDAQ UNOFFICIALLY CLOSES DOWN 243.10 POINTS, OR 0.98%, AT 24,486.72.",
+      "summary": "NASDAQ UNOFFICIALLY CLOSES DOWN 243.10 POINTS, OR 0.98%, AT 24,486.72.",
+      "url": "https://x.com/FirstSquawk/status/2138742417239249366",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138742368044306931",
+      "timestamp_utc": "2026-12-31T21:01:31Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "S&P 500 UNOFFICIALLY CLOSES DOWN 68.80 POINTS, OR 0.94%, AT 7,262.64.",
+      "summary": "S&P 500 UNOFFICIALLY CLOSES DOWN 68.80 POINTS, OR 0.94%, AT 7,262.64.",
+      "url": "https://x.com/FirstSquawk/status/2138742368044306931",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138742325006467546",
+      "timestamp_utc": "2026-12-31T21:01:20Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "DOW JONES UNOFFICIALLY CLOSES DOWN 473.83 POINTS, OR 0.95%, AT 49,488.68.",
+      "summary": "DOW JONES UNOFFICIALLY CLOSES DOWN 473.83 POINTS, OR 0.95%, AT 49,488.68.",
+      "url": "https://x.com/FirstSquawk/status/2138742325006467546",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2138742071691506101",
+      "timestamp_utc": "2026-12-31T21:00:20Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain...",
+      "summary": "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain.",
+      "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
       "id": "x-FirstSquawk-2138738811354092017",
       "timestamp_utc": "2026-12-31T20:47:23Z",
       "author": "First Squawk",
@@ -107,45 +172,6 @@
       "title": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
       "summary": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
       "url": "https://x.com/FirstSquawk/status/2138735673372995641",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138733274218533275",
-      "timestamp_utc": "2026-12-31T20:25:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "QATARI EMIR AND TRUMP DISCUSS DIPLOMATIC EFFORTS TO DE-ESCALATE AND PREVENT WIDENING OF REGIONAL CONFLICT IN PHONE CALL, AMIRI DIWAN SAYS.",
-      "summary": "QATARI EMIR AND TRUMP DISCUSS DIPLOMATIC EFFORTS TO DE-ESCALATE AND PREVENT WIDENING OF REGIONAL CONFLICT IN PHONE CALL, AMIRI DIWAN SAYS.",
-      "url": "https://x.com/FirstSquawk/status/2138733274218533275",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138730909620941121",
-      "timestamp_utc": "2026-12-31T20:15:59Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "KUSHNER SAYS LARGEST PRISONER EXCHANGE OF THE WAR IS COMPLETE, REUNITING 3,404 FAMILIES BY YEAR-END; UKRAINE ALSO RETURNED 10 RUSSIAN CIVILIANS, WITH ...",
-      "summary": "KUSHNER SAYS LARGEST PRISONER EXCHANGE OF THE WAR IS COMPLETE, REUNITING 3,404 FAMILIES BY YEAR-END; UKRAINE ALSO RETURNED 10 RUSSIAN CIVILIANS, WITH TALKS ON FURTHER EXCHANGES ONGOING.",
-      "url": "https://x.com/FirstSquawk/status/2138730909620941121",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138730618934690243",
-      "timestamp_utc": "2026-12-31T20:14:49Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "LESLIE'S - WELCOMES BACK STEVEN L. ORTEGA AS CEO; COMPANY NOW PRIVATELY OWNED BY TERM LOAN INVESTORS LED BY PACELINE EQUITY PARTNERS AND GREY HELM CAP...",
-      "summary": "LESLIE'S - WELCOMES BACK STEVEN L. ORTEGA AS CEO; COMPANY NOW PRIVATELY OWNED BY TERM LOAN INVESTORS LED BY PACELINE EQUITY PARTNERS AND GREY HELM CAPITAL.",
-      "url": "https://x.com/FirstSquawk/status/2138730618934690243",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -328,19 +354,6 @@
       "title": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Ru...",
       "summary": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Russell 1000 Growth Index is down -5.3%, on track for its worst annual performance since 2022. This brings the performance gap between the 2 indexes to 26.1 percentage points, on track for the largest annual outperformance by Value since 2000. The gap has widened significantly since the first week of October, when it stood below…",
       "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2138648224789344511",
-      "timestamp_utc": "2026-12-31T14:47:25Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "[Subscribers Only] An update on our S&P 500 outlook: This is an …",
-      "summary": "[Subscribers Only] An update on our S&P 500 outlook: This is an …",
-      "url": "https://x.com/KobeissiLetter/status/2138648224789344511",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
@@ -577,19 +590,6 @@
       "url": "https://x.com/coinglass_com/status/2137956106928611506",
       "source_type": "x",
       "source_label": "X @coinglass_com"
-    },
-    {
-      "id": "x-glassnode-2137948423122735420",
-      "timestamp_utc": "2026-12-29T16:26:39Z",
-      "author": "glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in t…",
-      "summary": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in this week's Week On-chain. https://t.co/aWElaswVVU",
-      "url": "https://x.com/glassnode/status/2137948423122735420",
-      "source_type": "x",
-      "source_label": "X @glassnode"
     }
   ]
 }

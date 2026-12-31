@@ -1,7 +1,66 @@
 {
-  "updated_at": "2026-12-31T21:01:03Z",
+  "updated_at": "2026-12-31T21:16:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798751700075WSATtAIoAaTPitUS",
+      "timestamp_utc": "2026-12-31T21:15:00Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+      "summary_hu": "WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+      "raw_text": "WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106800",
+      "timestamp_utc": "2026-12-31T21:11:40Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/c3148681370b14f3bf5d78b21b75e7e758cd884c5d8f08b0d35917e66a81d830",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117882955905792965",
+      "timestamp_utc": "2026-12-31T21:05:59Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the Unite…",
+      "summary_hu": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role…",
+      "raw_text": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
+      "tickers": [],
+      "url": "https://truthsocial.com/@realDonaldTrump/117882955905792965",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106799",
+      "timestamp_utc": "2026-12-31T21:03:36Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet Details",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/2f5e47e604d1cfdb2e26d682ed7137344fd883f46dc57a771ab00e26e789982b",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106798",
       "timestamp_utc": "2026-12-31T20:46:41Z",
@@ -137,21 +196,6 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106792",
-      "timestamp_utc": "2026-12-31T16:47:28Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet Details",
-      "tickers": [
-        "USDC"
-      ],
-      "url": "https://whale-alert.io/transaction/solana/3W6aAYbhnLo7erWoXDKba8wFdFcrm3WMZKzTm3gLZZGzndt47HGuppcGHS4N9VfBGbYMZ1yxPfEtCZLKpG9g3P9b",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tg-WatcherGuru-17018",
       "timestamp_utc": "2026-12-31T16:47:03Z",
       "source_handle": "@WatcherGuru",
@@ -178,22 +222,6 @@
       ],
       "url": "https://discord.com/channels/978714252934258779/1101553339755413564/1588236012876996620",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106790",
-      "timestamp_utc": "2026-12-31T16:32:42Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional",
-      "summary_hu": "🚨 🚨 🚨 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional Details",
-      "raw_text": "🚨 🚨 🚨 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional Details",
-      "tickers": [
-        "ETH",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798733193387PADTIFEPSDR",
@@ -377,37 +405,6 @@
       "tickers": [],
       "url": "https://t.me/solidintel/7266",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798725592334SCSYHHBDDNMISRSR",
-      "timestamp_utc": "2026-12-31T13:59:52Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI-LED COALITION SAYS YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
-      "summary_hu": "SAUDI-LED COALITION SAYS YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
-      "raw_text": "SAUDI-LED COALITION SAYS YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11855",
-      "timestamp_utc": "2026-12-31T13:55:07Z",
-      "source_handle": "@lookonchain",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M) 7D NetFlow: +9,091 $BTC(+$462.14M) #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66.39M) 7D NetFlow…",
-      "summary_hu": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M) 🟢 7D NetFlow: +9,091 $BTC(+$462.14M) 🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66.39M) 🟢 7D NetFlow: +40,405 $ETH(+$66.06M) 🟢",
-      "raw_text": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M) 🟢 7D NetFlow: +9,091 $BTC(+$462.14M) 🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66.39M) 🟢 7D NetFlow: +40,405 $ETH(+$66.06M) 🟢",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11855",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }

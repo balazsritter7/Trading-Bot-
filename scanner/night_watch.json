@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T21:01:24Z",
+  "updated_at_utc": "2026-12-31T21:20:31Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,7 +10,7 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 0.92
+    "scanner_age_minutes": 4.95
   },
   "daily_pnl_pct": -0.661282,
   "open_positions": 10,
@@ -75,14 +75,14 @@
       "book": "vmaster",
       "symbol": "BIL",
       "side": "LONG",
-      "mark_px": 91.35000000000001,
+      "mark_px": 91.4066,
       "stop": null
     },
     "vmaster:UUP": {
       "book": "vmaster",
       "symbol": "UUP",
       "side": "LONG",
-      "mark_px": 29.965,
+      "mark_px": 30.115,
       "stop": null
     }
   },
