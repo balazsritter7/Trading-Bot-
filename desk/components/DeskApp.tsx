@@ -281,7 +281,7 @@ export function DeskApp() {
                 />
               </>
             ) : null}
-            {tab === "news" ? <NewsFeed feed={data.news} /> : null}
+            {tab === "news" ? <NewsFeed feed={data.news} tradingAlpha={data.tradingAlpha} /> : null}
             {tab === "macro" ? (
               <>
                 <MacroView macro={macro} range={macroRange} onRange={setMacroRange} />

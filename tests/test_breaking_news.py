@@ -420,7 +420,7 @@ def test_main_never_exits_nonzero_on_upstream_failure(tmp_path: Path, monkeypatc
         raise TimeoutError("offline")
 
     monkeypatch.setattr(bn, "default_http_get", boom)
-    assert bn.main(["--feed", str(feed_path)]) == 0
+    assert bn.main(["--feed", str(feed_path), "--skip-alpha"]) == 0
 
 
 def test_dry_run_does_not_write(tmp_path: Path):

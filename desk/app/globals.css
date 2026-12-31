@@ -1032,6 +1032,23 @@ th.num {
   gap: 6px;
 }
 
+.trading-alpha {
+  margin-bottom: 14px;
+}
+
+.alpha-handles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 12px;
+}
+
+.alpha-rss {
+  color: var(--amber);
+  border-color: rgba(245, 158, 11, 0.28);
+}
+
 .news-stale {
   color: #fbbf24;
   background: var(--amber-dim);
