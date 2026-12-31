@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:01:10Z",
+  "updated_at": "2026-12-31T12:15:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138606314276463016",
+      "timestamp_utc": "2026-12-31T12:00:53Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SIGNS AVIATION SAFETY BILL, WHITE HOUSE SAYS",
+      "summary": "TRUMP SIGNS AVIATION SAFETY BILL, WHITE HOUSE SAYS",
+      "url": "https://x.com/FirstSquawk/status/2138606314276463016",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138604977119723758",
       "timestamp_utc": "2026-12-31T11:55:34Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "ELI LILLY - REGULAR PRICE FOR ZEPBOUND IS $299 FOR 2.5 MG AND $399 FOR 5 MG",
       "summary": "ELI LILLY - REGULAR PRICE FOR ZEPBOUND IS $299 FOR 2.5 MG AND $399 FOR 5 MG",
       "url": "https://x.com/FirstSquawk/status/2138602953254850675",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138597976356561097",
-      "timestamp_utc": "2026-12-31T11:27:45Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WHO: NO SECONDARY CASES HAVE BEEN REPORTED AMONG CONTACTS WHO HAVE COMPLETED FOLLOW-UP",
-      "summary": "WHO: NO SECONDARY CASES HAVE BEEN REPORTED AMONG CONTACTS WHO HAVE COMPLETED FOLLOW-UP",
-      "url": "https://x.com/FirstSquawk/status/2138597976356561097",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

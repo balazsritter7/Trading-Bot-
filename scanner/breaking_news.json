@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T12:01:10Z",
+  "updated_at": "2026-12-31T12:15:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138609293314179385",
+      "timestamp_utc": "2026-12-31T12:12:43Z",
+      "source_handle": "@CertiK",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: December closed 2026 with ~$179.6M lost to exploits and phishing. That's the lowest monthly total since June and about 34% below November.",
+      "summary_hu": "December closed 2026 with ~$179.6M lost to exploits and phishing. That's the lowest monthly total since June and about 34% below November. One quieter month doesn't change the bigger picture. Attack patterns keep evolving, and security has to cover every layer heading into 2027.",
+      "raw_text": "December closed 2026 with ~$179.6M lost to exploits and phishing. That's the lowest monthly total since June and about 34% below November. One quieter month doesn't change the bigger picture. Attack patterns keep evolving, and security has to cover every layer heading into 2027.",
+      "tickers": [
+        "CTK"
+      ],
+      "url": "https://x.com/CertiK/status/2138609293314179385",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798715181913KSedetua",
       "timestamp_utc": "2026-12-31T11:06:21Z",
@@ -399,22 +414,6 @@
       "title_hu": "Makró: WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
       "summary_hu": "WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
       "raw_text": "WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
-      "tickers": [
-        "SPY",
-        "CPER"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798684789647UTI1TORCJ12",
-      "timestamp_utc": "2026-12-31T02:39:49Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
-      "summary_hu": "US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
-      "raw_text": "US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
       "tickers": [
         "SPY",
         "CPER"
