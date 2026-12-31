@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:31:11Z",
+  "updated_at": "2026-12-31T18:45:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,45 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138705882313892231",
+      "timestamp_utc": "2026-12-31T18:36:32Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SPOT PLATINUM SET TO FALL 29% AND PALLADIUM MORE THAN 40%, BOTH HEADING FOR THEIR WORST YEARS SINCE 2008.",
+      "summary": "SPOT PLATINUM SET TO FALL 29% AND PALLADIUM MORE THAN 40%, BOTH HEADING FOR THEIR WORST YEARS SINCE 2008.",
+      "url": "https://x.com/FirstSquawk/status/2138705882313892231",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138705870603321550",
+      "timestamp_utc": "2026-12-31T18:36:29Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SPOT SILVER SET TO DROP MORE THAN 40%, ITS WORST YEAR ON RECORD SINCE 1983",
+      "summary": "SPOT SILVER SET TO DROP MORE THAN 40%, ITS WORST YEAR ON RECORD SINCE 1983",
+      "url": "https://x.com/FirstSquawk/status/2138705870603321550",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138705839758446701",
+      "timestamp_utc": "2026-12-31T18:36:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SPOT GOLD SET TO FALL MORE THAN 16% IN 2026, ITS WORST YEAR SINCE 2013.",
+      "summary": "SPOT GOLD SET TO FALL MORE THAN 16% IN 2026, ITS WORST YEAR SINCE 2013.",
+      "url": "https://x.com/FirstSquawk/status/2138705839758446701",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138700542964883854",
       "timestamp_utc": "2026-12-31T18:15:19Z",
@@ -163,19 +202,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138690924557566219",
-      "timestamp_utc": "2026-12-31T17:37:06Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "DATADOG HACKERS BREACHED ITS SYSTEMS AND ACCESSED PARTNER ORGANISATION DETAILS, SETTINGS AND USER NAMES AND EMAIL ADDRESSES; UNAUTHORISED ACCESS HAS B...",
-      "summary": "DATADOG HACKERS BREACHED ITS SYSTEMS AND ACCESSED PARTNER ORGANISATION DETAILS, SETTINGS AND USER NAMES AND EMAIL ADDRESSES; UNAUTHORISED ACCESS HAS BEEN REMOVED AND INVOLVED IP ADDRESSES BLOCKED, THE INFORMATION REPORTS.",
-      "url": "https://x.com/FirstSquawk/status/2138690924557566219",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2138690280974909713",
       "timestamp_utc": "2026-12-31T17:34:32Z",
       "author": "Walter Bloomberg",
@@ -187,19 +213,6 @@
       "url": "https://x.com/DeItaone/status/2138690280974909713",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138688853590573345",
-      "timestamp_utc": "2026-12-31T17:28:52Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US 30-YR FIXED RATE MORTGAGE AVERAGES 7.25% IN DEC 31 WEEK VS 7.21% PRIOR WEEK - FREDDIE MAC",
-      "summary": "US 30-YR FIXED RATE MORTGAGE AVERAGES 7.25% IN DEC 31 WEEK VS 7.21% PRIOR WEEK - FREDDIE MAC",
-      "url": "https://x.com/FirstSquawk/status/2138688853590573345",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2138682903345139973",
@@ -265,19 +278,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138673787688333543",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138673107296727247",
-      "timestamp_utc": "2026-12-31T16:26:18Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
-      "summary": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
-      "url": "https://x.com/FirstSquawk/status/2138673107296727247",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-JavierBlas-2138665589837082865",
