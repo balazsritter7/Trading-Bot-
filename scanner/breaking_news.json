@@ -1,7 +1,68 @@
 {
-  "updated_at": "2026-12-31T21:31:16Z",
+  "updated_at": "2026-12-31T21:46:20Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798753500230ARTRNCLSN",
+      "timestamp_utc": "2026-12-31T21:45:00Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+      "summary_hu": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+      "raw_text": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+      "tickers": [
+        "ABR"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798753435048WHCIICATT3",
+      "timestamp_utc": "2026-12-31T21:43:55Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
+      "summary_hu": "WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
+      "raw_text": "WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
+      "tickers": [
+        "SPY",
+        "GM"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798753102287WHFCPVACAPTQFPTUUTWOATVONCIVOPR",
+      "timestamp_utc": "2026-12-31T21:38:22Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN…",
+      "summary_hu": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
+      "raw_text": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752732966WHATROO3CT",
+      "timestamp_utc": "2026-12-31T21:32:12Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
+      "summary_hu": "WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
+      "raw_text": "WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798752532417WPTDfONHbStHTCoAVA",
       "timestamp_utc": "2026-12-31T21:28:52Z",
@@ -147,6 +208,38 @@
       "raw_text": "WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
       "tickers": [
         "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751610436HSIF8UESP",
+      "timestamp_utc": "2026-12-31T21:13:30Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
+      "summary_hu": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
+      "raw_text": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
+      "tickers": [
+        "HYPE",
+        "PURR"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751610276HSIF8EIDAP",
+      "timestamp_utc": "2026-12-31T21:13:30Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
+      "summary_hu": "Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
+      "raw_text": "Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
+      "tickers": [
+        "HYPE",
+        "PURR"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
@@ -327,91 +420,6 @@
         "HD"
       ],
       "url": "https://x.com/eCash/status/2138688452006650345",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17018",
-      "timestamp_utc": "2026-12-31T16:47:03Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: France shuts down online passport, ID card and driver's license services following cyberattack.",
-      "summary_hu": "JUST IN: 🇫🇷 France shuts down online passport, ID card and driver's license services following cyberattack. @WatcherGuru",
-      "raw_text": "JUST IN: 🇫🇷 France shuts down online passport, ID card and driver's license services following cyberattack. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17018",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798735375254ZD2AYiG2ctacwta",
-      "timestamp_utc": "2026-12-31T16:42:55Z",
-      "source_handle": "@Zcash",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: ## ZecHub DAO 2026: A Year in Governance",
-      "summary_hu": "## ZecHub DAO 2026: A Year in Governance :: As 2026 comes to a close, we're taking a look back at a year of community-driven governance, ecosystem development, and collective decision-making. :: :: 2026 in Numbers :: 🔸 76 proposals reviewed 🔸 40 proposals approved 🔸 36 proposals not approved 🔸 1,030 votes cast 🔸 65% of votes in favor 🔸 25 distinct voting addresses 🔸 55.4% aggregate voting participation 🔸 $98,165 USD…",
-      "raw_text": "## ZecHub DAO 2026: A Year in Governance :: As 2026 comes to a close, we're taking a look back at a year of community-driven governance, ecosystem development, and collective decision-making. :: :: 2026 in Numbers :: 🔸 76 proposals reviewed 🔸 40 proposals approved 🔸 36 proposals not approved 🔸 1,030 votes cast 🔸 65% of votes in favor 🔸 25 distinct voting addresses 🔸 55.4% aggregate voting participation 🔸 $98,165 USD in identifiable approved budgets and initial commitments, plus amounts denominated in other currencies. :: Throughout the year, the DAO supported developer education, regional communities, Zcash adoption, multilingual resources, and ecosystem infrastructure. :: The annual review also includes a breakdown of every proposal, publicly reported outcomes, voter participation rankings, and an updated treasury snapshot. :: Thank you to everyone who contributed, submitted proposals, participated in discussions, and voted throughout 2026. :: Here's to another year of decentralized collaboration and community-driven growth. 💛 :: - | Substack (https://zechub.substack.com/p/zechub-dao-2026-a-year-in-proposals) - | Free2Z (https://free2z.cash/ZecHub/zechub-dao-2026-a-year-in-propos…",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "https://discord.com/channels/978714252934258779/1101553339755413564/1588236012876996620",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798733193387PADTIFEPSDR",
-      "timestamp_utc": "2026-12-31T16:06:33Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
-      "summary_hu": "PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
-      "raw_text": "PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798732972948CNdmBmmdhbaTactmIs",
-      "timestamp_utc": "2026-12-31T16:02:52Z",
-      "source_handle": "COINDESK",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "summary_hu": "COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "raw_text": "COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "tickers": [
-        "BTC",
-        "CPER"
-      ],
-      "url": "https://coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798732842631KGSWo2SMCaS5EGS",
-      "timestamp_utc": "2026-12-31T16:00:42Z",
-      "source_handle": "KUCOIN",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
-      "summary_hu": "KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
-      "raw_text": "KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
-      "tickers": [],
-      "url": "https://kucoin.com/blog/goldman-sachs-2027-stock-market-pullback",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798732189739BVRdbepio8mg",
-      "timestamp_utc": "2026-12-31T15:49:49Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "summary_hu": "BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "raw_text": "BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "tickers": [
-        "MTN"
-      ],
-      "url": "https://bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
