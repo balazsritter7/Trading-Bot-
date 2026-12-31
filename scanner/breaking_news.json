@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-31T01:31:08Z",
+  "updated_at": "2026-12-31T01:46:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11839",
+      "timestamp_utc": "2026-12-31T01:38:07Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: $BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://…",
+      "summary_hu": "$BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
+      "raw_text": "$BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "BNB"
+      ],
+      "url": "https://t.me/lookonchainchannel/11839",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798680665339TCNSoIW",
+      "timestamp_utc": "2026-12-31T01:31:05Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump Considers New Strikes on Iran -- WSJ",
+      "summary_hu": "Trump Considers New Strikes on Iran -- WSJ",
+      "raw_text": "Trump Considers New Strikes on Iran -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798678801382NNSAWANCWLfKDSW",
       "timestamp_utc": "2026-12-31T01:00:01Z",
@@ -374,36 +406,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/17002",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657221682FMSAOSDRH",
-      "timestamp_utc": "2026-12-30T19:00:21Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Fed Minutes Show All Officials Supported December Rate Hike",
-      "summary_hu": "Fed Minutes Show All Officials Supported December Rate Hike",
-      "raw_text": "Fed Minutes Show All Officials Supported December Rate Hike",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657220303FRMotFOMCD82",
-      "timestamp_utc": "2026-12-30T19:00:20Z",
-      "source_handle": "FEDERAL RESERVE",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "summary_hu": "FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "raw_text": "FEDERAL RESERVE: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }

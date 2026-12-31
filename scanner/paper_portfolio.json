@@ -284,8 +284,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": 0.210175,
-    "daily_pnl_usd": 21.576831,
+    "daily_pnl_pct": -0.052218,
+    "daily_pnl_usd": -5.360774,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -951,9 +951,14 @@
       "equity_usd": 10287.713948938825,
       "event": "mark",
       "timestamp_utc": "2026-12-31T01:30:27Z"
+    },
+    {
+      "equity_usd": 10260.776343797483,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T01:45:25Z"
     }
   ],
-  "equity_usd": 10287.713948938825,
+  "equity_usd": 10260.776343797483,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2165,6 +2170,26 @@
       "reason": "COOLDOWN",
       "symbol": "SOL",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "AVAX",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2183,19 +2208,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.8771,
+    "cumulative_return_pct": 2.6078,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10287.713949,
+    "equity_usd": 10260.776344,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.88% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.61% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9963,
-    "open_notional_usd": 9963.1939,
-    "phase1_progress_pct": 28.77,
+    "notional_multiplier": 0.9936,
+    "open_notional_usd": 9936.2563,
+    "phase1_progress_pct": 26.08,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 57.54,
+    "phase2_progress_pct": 52.16,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2207,7 +2232,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T01:30:27Z",
+    "at_utc": "2026-12-31T01:45:25Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -2223,7 +2248,7 @@
         "status": "SKIPPED",
         "stop": 5.6923,
         "symbol": "AVAX",
-        "timestamp_utc": "2026-12-31T01:30:27Z",
+        "timestamp_utc": "2026-12-31T01:45:25Z",
         "tp1": 5.9821,
         "tp2": 6.0787
       },
@@ -2241,7 +2266,7 @@
         "status": "SKIPPED",
         "stop": 0.003514,
         "symbol": "PUMP",
-        "timestamp_utc": "2026-12-31T01:30:27Z",
+        "timestamp_utc": "2026-12-31T01:45:25Z",
         "tp1": 0.00391,
         "tp2": 0.004042
       },
@@ -2259,7 +2284,7 @@
         "status": "SKIPPED",
         "stop": 50260.93,
         "symbol": "BTC",
-        "timestamp_utc": "2026-12-31T01:30:27Z",
+        "timestamp_utc": "2026-12-31T01:45:25Z",
         "tp1": 52604.14,
         "tp2": 53385.21
       },
@@ -2277,7 +2302,7 @@
         "status": "SKIPPED",
         "stop": 60.5027,
         "symbol": "SOL",
-        "timestamp_utc": "2026-12-31T01:30:27Z",
+        "timestamp_utc": "2026-12-31T01:45:25Z",
         "tp1": 63.4586,
         "tp2": 64.4439
       }
@@ -2396,7 +2421,7 @@
       ],
       "h4_trend": "UP",
       "in_mid_range": false,
-      "mark_px": 1652.0,
+      "mark_px": 1634.9,
       "opened_at_utc": "2026-12-31T00:45:31Z",
       "planned_entry": 1625.7,
       "planned_r": 2.000367782272886,
@@ -2411,7 +2436,7 @@
       "target": 1680.09,
       "tp1": 1680.09,
       "tp2": 1707.28,
-      "unrealized_pnl_usd": 40.149870343752276
+      "unrealized_pnl_usd": 13.212265202410226
     }
   ],
   "paper_trading_only": true,
@@ -2450,5 +2475,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T01:30:27Z"
+  "updated_at_utc": "2026-12-31T01:45:25Z"
 }
