@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:31:14Z",
+  "updated_at": "2026-12-31T13:46:11Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138629207878205782",
+      "timestamp_utc": "2026-12-31T13:31:51Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
+      "summary": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
+      "url": "https://x.com/FirstSquawk/status/2138629207878205782",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138629028588462429",
+      "timestamp_utc": "2026-12-31T13:31:08Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US JOBLESS CLAIMS 188,000 IN DEC. 26 WEEK; EST. 190K",
+      "summary": "US JOBLESS CLAIMS 188,000 IN DEC. 26 WEEK; EST. 190K",
+      "url": "https://x.com/FirstSquawk/status/2138629028588462429",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138627817567146063",
       "timestamp_utc": "2026-12-31T13:26:20Z",
       "author": "First Squawk",
@@ -133,32 +159,6 @@
       "title": "TESLA'S SALES RELY HEAVILY ON THE HIGHLY SUCCESSFUL MODEL Y CROSSOVER SUV.",
       "summary": "TESLA'S SALES RELY HEAVILY ON THE HIGHLY SUCCESSFUL MODEL Y CROSSOVER SUV.",
       "url": "https://x.com/FirstSquawk/status/2138618175319359606",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138617000628998280",
-      "timestamp_utc": "2026-12-31T12:43:21Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TURKEY TO ALLOW DUTY-FREE IMPORTS OF SOME UKRAINIAN FARM GOODS",
-      "summary": "TURKEY TO ALLOW DUTY-FREE IMPORTS OF SOME UKRAINIAN FARM GOODS",
-      "url": "https://x.com/FirstSquawk/status/2138617000628998280",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138615530160607292",
-      "timestamp_utc": "2026-12-31T12:37:30Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "GERMAN CHANCELLOR FRIEDRICH MERZ'S PARTY IS LOOKING TO THE COUNTRY'S FOOTBALL GREATS FOR TIPS ON HOW TO MOULD A SUCCESSFUL TEAM",
-      "summary": "GERMAN CHANCELLOR FRIEDRICH MERZ'S PARTY IS LOOKING TO THE COUNTRY'S FOOTBALL GREATS FOR TIPS ON HOW TO MOULD A SUCCESSFUL TEAM",
-      "url": "https://x.com/FirstSquawk/status/2138615530160607292",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
