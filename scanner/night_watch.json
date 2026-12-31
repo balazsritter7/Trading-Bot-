@@ -1,18 +1,25 @@
 {
-  "updated_at_utc": "2026-12-31T15:34:11Z",
+  "updated_at_utc": "2026-12-31T15:47:43Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
-  "status": "OK",
+  "status": "WARNING",
   "kill_switch_active": false,
-  "alerts": [],
-  "alert_count": 0,
+  "alerts": [
+    {
+      "code": "FEED_DEGRADED",
+      "severity": "WARNING",
+      "message": "Yahoo market-data feed is degraded or unreachable.",
+      "message_hu": "A Yahoo piaci adatfolyam gyenge vagy nem elérhető."
+    }
+  ],
+  "alert_count": 1,
   "feed_health": {
     "hyperliquid": "ok",
-    "yahoo": "ok",
+    "yahoo": "degraded",
     "scanner_state": "ok",
-    "scanner_age_minutes": 3.71
+    "scanner_age_minutes": 2.18
   },
-  "daily_pnl_pct": -0.124338,
+  "daily_pnl_pct": -0.251698,
   "open_positions": 12,
   "last_marks": {
     "scanner:MSTR": {
@@ -40,7 +47,7 @@
       "book": "scanner",
       "symbol": "ETH",
       "side": "LONG",
-      "mark_px": 1630.2,
+      "mark_px": 1621.9,
       "stop": 1598.51
     },
     "hyperliquid:TAO": {

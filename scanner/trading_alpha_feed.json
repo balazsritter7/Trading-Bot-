@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:31:05Z",
+  "updated_at": "2026-12-31T15:46:09Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2138661815919767784",
+      "timestamp_utc": "2026-12-31T15:41:25Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may...",
+      "summary": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may have compromised personal data The agency manages systems for passports, national ID cards and driving licenses. All online services have been temporarily disabled while authorities investigate the breach and secure affected systems. The attack follows a wave of cyber incidents targeting French government infrastructure. Prime…",
+      "url": "https://x.com/DeItaone/status/2138661815919767784",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138660980892782902",
+      "timestamp_utc": "2026-12-31T15:38:06Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "NASDAQ 100 FALLS 1.1% TO SESSION LOW; S&P 500 DOWN 0.9%",
+      "summary": "NASDAQ 100 FALLS 1.1% TO SESSION LOW; S&P 500 DOWN 0.9%",
+      "url": "https://x.com/FirstSquawk/status/2138660980892782902",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138660766706495809",
+      "timestamp_utc": "2026-12-31T15:37:15Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US TREASURY 2- TO 5-YEAR YIELDS EXTEND CLIMB, REACH DAY'S HIGHS",
+      "summary": "US TREASURY 2- TO 5-YEAR YIELDS EXTEND CLIMB, REACH DAY'S HIGHS",
+      "url": "https://x.com/FirstSquawk/status/2138660766706495809",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2138660268238377022",
+      "timestamp_utc": "2026-12-31T15:35:16Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
+      "summary": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
+      "url": "https://x.com/DeItaone/status/2138660268238377022",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138659369562890241",
+      "timestamp_utc": "2026-12-31T15:31:42Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "EIA SAYS US NATURAL-GAS STOCKPILES FELL 79 BCF LAST WEEK",
+      "summary": "EIA SAYS US NATURAL-GAS STOCKPILES FELL 79 BCF LAST WEEK",
+      "url": "https://x.com/FirstSquawk/status/2138659369562890241",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2138658689372332475",
+      "timestamp_utc": "2026-12-31T15:29:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Ru...",
+      "summary": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Russell 1000 Growth Index is down -5.3%, on track for its worst annual performance since 2022. This brings the performance gap between the 2 indexes to 26.1 percentage points, on track for the largest annual outperformance by Value since 2000. The gap has widened significantly since the first week of October, when it stood below…",
+      "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
       "id": "x-FirstSquawk-2138655511507820718",
       "timestamp_utc": "2026-12-31T15:16:22Z",
       "author": "First Squawk",
@@ -111,45 +189,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138655387624808491",
-      "timestamp_utc": "2026-12-31T15:15:53Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HASSETT, ON CYBERSECURITY: WE'RE FOLLOWING AS CLOSELY AS WE CAN",
-      "summary": "HASSETT, ON CYBERSECURITY: WE'RE FOLLOWING AS CLOSELY AS WE CAN",
-      "url": "https://x.com/FirstSquawk/status/2138655387624808491",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138655368373023088",
-      "timestamp_utc": "2026-12-31T15:15:48Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US HASSETT: TRUMP HAS FAITH THAT WARSH CAN HERD CATS AT THE FED",
-      "summary": "US HASSETT: TRUMP HAS FAITH THAT WARSH CAN HERD CATS AT THE FED",
-      "url": "https://x.com/FirstSquawk/status/2138655368373023088",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138653517753799121",
-      "timestamp_utc": "2026-12-31T15:08:27Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US NATURAL GAS EXTENDS LOSSES AS JANUARY FORECASTS SHIFT WARMER",
-      "summary": "US NATURAL GAS EXTENDS LOSSES AS JANUARY FORECASTS SHIFT WARMER",
-      "url": "https://x.com/FirstSquawk/status/2138653517753799121",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2138649421407572078",
       "timestamp_utc": "2026-12-31T14:52:10Z",
       "author": "Walter Bloomberg",
@@ -159,6 +198,19 @@
       "title": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
       "summary": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
       "url": "https://x.com/DeItaone/status/2138649421407572078",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2138649051205861741",
+      "timestamp_utc": "2026-12-31T14:50:42Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
+      "summary": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
+      "url": "https://x.com/DeItaone/status/2138649051205861741",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -215,19 +267,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2138644475236741207",
-      "timestamp_utc": "2026-12-31T14:32:31Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "YIELD ON 10-YEAR TREASURY NOTE RISES TO 5.175%, HIGHEST SINCE OCT 14, LAST UP 11.9 BASIS POINTS AT 5.17%",
-      "summary": "YIELD ON 10-YEAR TREASURY NOTE RISES TO 5.175%, HIGHEST SINCE OCT 14, LAST UP 11.9 BASIS POINTS AT 5.17%",
-      "url": "https://x.com/DeItaone/status/2138644475236741207",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2138643213464572266",
       "timestamp_utc": "2026-12-31T14:27:30Z",
       "author": "The Kobeissi Letter",
@@ -239,32 +278,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138643213464572266",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138642666657087632",
-      "timestamp_utc": "2026-12-31T14:25:20Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$SPY $QQQ - S&P 500 FACES FIRST FOUR-MONTH LOSING STREAK SINCE 1941 BTIG's Jonathan Krinsky warns that an S&P 500 close below 7,344 today would mark f...",
-      "summary": "$SPY $QQQ - S&P 500 FACES FIRST FOUR-MONTH LOSING STREAK SINCE 1941 BTIG's Jonathan Krinsky warns that an S&P 500 close below 7,344 today would mark four consecutive monthly declines from September through December — a pattern not seen since 1941. Krinsky remains bearish heading into 2027, citing weakening market breadth, sticky inflation, a hawkish Fed and complacent investor sentiment. BTIG maintains a downside target near 6,600 for the S&P 500, roughly 10% below the 7,344…",
-      "url": "https://x.com/DeItaone/status/2138642666657087632",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138642347755716760",
-      "timestamp_utc": "2026-12-31T14:24:04Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,000 to 188,000 in the week ended December 26, remaining near l...",
-      "summary": "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,000 to 188,000 in the week ended December 26, remaining near levels last seen in the 1960s. Continuing claims held near 1.64 million, their lowest level since 2023, suggesting layoffs remain limited despite uneven hiring. However, cyberattacks disrupting state unemployment systems are distorting the data, with some states still reporting estimates or incomplete figures. Bloomberg Economic…",
-      "url": "https://x.com/DeItaone/status/2138642347755716760",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-lookonchain-2138635052913484031",
@@ -369,19 +382,6 @@
       "url": "https://x.com/lookonchain/status/2138483474764042482",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-KobeissiLetter-2138474834686324784",
-      "timestamp_utc": "2026-12-31T03:18:26Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters. The legislation also authorizes ...",
-      "summary": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters. The legislation also authorizes the US Commerce Department to extend the ban indefinitely, potentially keeping Chinese automakers out of the US market for an entire generation. The ban will expand to include Chinese heavy-duty trucks and buses by 2032.",
-      "url": "https://x.com/KobeissiLetter/status/2138474834686324784",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-NickTimiraos-2138351388040294757",

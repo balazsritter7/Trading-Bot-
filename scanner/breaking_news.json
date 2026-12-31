@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-31T15:31:04Z",
+  "updated_at": "2026-12-31T15:46:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7267",
+      "timestamp_utc": "2026-12-31T15:43:30Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES",
+      "summary_hu": "INTEL: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES More than 1,300 American troops and civilian contractors, along with families of those killed, are in line for the money. They were affected by attacks in Iraq and Afghanistan between 2003 and 2019. It is being paid out under a New York federal court's rulings in five combined lawsuits. US Central Command said on…",
+      "raw_text": "INTEL: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES More than 1,300 American troops and civilian contractors, along with families of those killed, are in line for the money. They were affected by attacks in Iraq and Afghanistan between 2003 and 2019. It is being paid out under a New York federal court's rulings in five combined lawsuits. US Central Command said on X that the crypto is tied to Iran's central bank. About $350 million was announced as frozen in October. Another $125 million was added in the past two months through joint work with government agencies and private companies. The military says the goal is to cut off money Tehran uses to sponsor terrorism. It is still working to uncover income sources of Iran's Revolutionary Guard. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2138662341260550648",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2138660708896153830",
+      "timestamp_utc": "2026-12-31T15:37:02Z",
+      "source_handle": "@injective",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2026 was the biggest year in Injective history.",
+      "summary_hu": "2026 was the biggest year in Injective history. We launched the $INJ ETF and rang the @Nasdaq opening bell. More than $2B in RWAs are now onchain, with major banks and institutions from BNY to Hamilton Lane bringing funds to Injective. POSCO International and LG chose Injective for their live trade finance pilot. Institutional Rail went live and Injective Institutional Services became an SEC-registered transfer agen…",
+      "raw_text": "2026 was the biggest year in Injective history. We launched the $INJ ETF and rang the @Nasdaq opening bell. More than $2B in RWAs are now onchain, with major banks and institutions from BNY to Hamilton Lane bringing funds to Injective. POSCO International and LG chose Injective for their live trade finance pilot. Institutional Rail went live and Injective Institutional Services became an SEC-registered transfer agent. Injective USDC became the canonical standard across 20+ chains, while $INJ went live on @solana and @base with access across dozens more. We launched Injective One to give users a single point of access to the ecosystem. Injective reached 199 actively traded RWA markets, with a wave of new ecosystem dApps and releases across perps and agentic finance. We launched Injective Options on testnet and closed the year with CypherOS and Frontier, the first phase of our privacy and post-quantum infrastructure, live on public testnet. Each of these milestones serves the same ambition: bringing the full financial stack onto one network and making Injective the world’s leading blockchain for finance and the new internet economy 🧵",
+      "tickers": [
+        "INJ",
+        "USDC",
+        "SOL"
+      ],
+      "url": "https://x.com/injective/status/2138660708896153830",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17017",
       "timestamp_utc": "2026-12-31T15:30:39Z",
@@ -387,34 +417,6 @@
         "SPY",
         "GM"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11850",
-      "timestamp_utc": "2026-12-31T05:56:35Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29…",
-      "summary_hu": "The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
-      "raw_text": "The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "https://t.me/lookonchainchannel/11850",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798694793740UihnftCidmcbTssR",
-      "timestamp_utc": "2026-12-31T05:26:33Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "summary_hu": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "raw_text": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
