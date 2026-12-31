@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-31T07:01:05Z",
+  "updated_at": "2026-12-31T07:16:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798700913643MRTTSCCBB",
+      "timestamp_utc": "2026-12-31T07:08:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Mao Responds as Trump Signs Chinese Car Ban Bill",
+      "summary_hu": "Mao Responds as Trump Signs Chinese Car Ban Bill",
+      "raw_text": "Mao Responds as Trump Signs Chinese Car Ban Bill",
+      "tickers": [
+        "SPY",
+        "GM"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11850",
       "timestamp_utc": "2026-12-31T05:56:35Z",
@@ -404,21 +420,6 @@
         "USDC"
       ],
       "url": "https://whale-alert.io/transaction/solana/3XqGydxVZnGMQuN7CoCGPPF2vbdU1i7Kkh6UNghs8TwAK3BaSidg9LSC1Wnq4XCacYwHwx8v2GzMYycjrDH7zzKf",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106772",
-      "timestamp_utc": "2026-12-31T00:36:33Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "USDC"
-      ],
-      "url": "https://whale-alert.io/transaction/solana/411pfWFhtZPFyJ8sJ4ez3cCi61HQRqsaYFjAAKBhFSwwWrQn87GaK4egZtpP3XeKyzuVL6vz3qjfUZEyThQndMsQ",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
