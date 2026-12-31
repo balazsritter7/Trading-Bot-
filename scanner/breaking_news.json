@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-31T11:01:04Z",
+  "updated_at": "2026-12-31T11:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798715181913KSedetua",
+      "timestamp_utc": "2026-12-31T11:06:21Z",
+      "source_handle": "KASPERSKY",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: KASPERSKY: Securing embedded devices exposed to unauthorized access",
+      "summary_hu": "KASPERSKY: Securing embedded devices exposed to unauthorized access",
+      "raw_text": "KASPERSKY: Securing embedded devices exposed to unauthorized access",
+      "tickers": [],
+      "url": "https://kaspersky.com/blog/embedded-systems-in-open-access-environment/58986",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798715033141XEW2HDCP",
+      "timestamp_utc": "2026-12-31T11:03:53Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
+      "summary_hu": "XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
+      "raw_text": "XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
+      "tickers": [
+        "XEL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11854",
       "timestamp_utc": "2026-12-31T10:26:35Z",
@@ -393,38 +421,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798684741784WFSATtAIoCitUS",
-      "timestamp_utc": "2026-12-31T02:39:01Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-      "summary_hu": "WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-      "raw_text": "WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-      "tickers": [
-        "SPY",
-        "CPER"
-      ],
-      "url": "https://whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11845",
-      "timestamp_utc": "2026-12-31T02:37:36Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken .",
-      "summary_hu": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken . https://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19 https://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
-      "raw_text": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken . https://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19 https://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
-      "tickers": [
-        "ETH",
-        "SOL"
-      ],
-      "url": "https://t.me/lookonchainchannel/11845",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }
