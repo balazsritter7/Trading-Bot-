@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-31T02:16:10Z",
+  "updated_at": "2026-12-31T02:30:53Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138462724044853290",
+      "timestamp_utc": "2026-12-31T02:30:19Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including:",
+      "summary_hu": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including: 5,581 $PAXG ($19.6M) 6,625 $ETH ($10.5M) 162.3 $BTCB ($7.93M) 333.88B $PEPE ($1.3M) 1.5M $XRP ($1.13M) https://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d https://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
+      "raw_text": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including: 5,581 $PAXG ($19.6M) 6,625 $ETH ($10.5M) 162.3 $BTCB ($7.93M) 333.88B $PEPE ($1.3M) 1.5M $XRP ($1.13M) https://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d https://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
+      "tickers": [
+        "PAXG",
+        "ETH",
+        "PEPE",
+        "XRP",
+        "BNB",
+        "BTCB"
+      ],
+      "url": "https://x.com/lookonchain/status/2138462724044853290",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17009",
+      "timestamp_utc": "2026-12-31T02:29:54Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: President Trump officially signs executive order to ban money transfers from US to Somalia.",
+      "summary_hu": "JUST IN: 🇺🇸 🇸🇴 President Trump officially signs executive order to ban money transfers from US to Somalia. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇸🇴 President Trump officially signs executive order to ban money transfers from US to Somalia. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17009",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11842",
+      "timestamp_utc": "2026-12-31T02:16:44Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: The market rally wiped out trader 0x6fad's $10.87M shorts!",
+      "summary_hu": "The market rally wiped out trader 0x6fad's $10.87M shorts! His shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated. https://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
+      "raw_text": "The market rally wiped out trader 0x6fad's $10.87M shorts! His shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated. https://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "HYPE"
+      ],
+      "url": "https://t.me/lookonchainchannel/11842",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798683335665WFSPDJTPUNSbEMTtS",
       "timestamp_utc": "2026-12-31T02:15:35Z",
@@ -365,47 +415,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/17003",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138356414989193416",
-      "timestamp_utc": "2026-12-30T19:27:52Z",
-      "source_handle": "@LTCFoundation",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin",
-      "summary_hu": "In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/ltcc-424b3_123026.htm",
-      "raw_text": "In a SEC filing @CanaryFunds are adding to the LTCC Litecoin ETF the ability for sponsor (broker) fees to be paid \"in cash or in-kind in LTC\"? #PaywithLitecoin https://www.sec.gov/Archives/edgar/data/2039461/000199937126028859/ltcc-424b3_123026.htm",
-      "tickers": [
-        "LTC"
-      ],
-      "url": "https://x.com/LTCFoundation/status/2138356414989193416",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798658715036WHSFNOCTCA",
-      "timestamp_utc": "2026-12-30T19:25:15Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
-      "summary_hu": "WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
-      "raw_text": "WHITE HOUSE SENDS FORMAL NOTIFICATION ON CUBA TO CONGRESS: ABC",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7257",
-      "timestamp_utc": "2026-12-30T19:22:21Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Cuba is weighing a direct military attack on the United States",
-      "summary_hu": "INTEL: Cuba is weighing a direct military attack on the United States Twitter | News",
-      "raw_text": "INTEL: Cuba is weighing a direct military attack on the United States Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2138355031426392566",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
