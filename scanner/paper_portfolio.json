@@ -284,8 +284,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.251698,
-    "daily_pnl_usd": -25.839655,
+    "daily_pnl_pct": -0.466522,
+    "daily_pnl_usd": -47.893835,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -1246,9 +1246,14 @@
       "equity_usd": 10240.297462695878,
       "event": "mark",
       "timestamp_utc": "2026-12-31T15:45:33Z"
+    },
+    {
+      "equity_usd": 10218.243283047996,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T16:00:26Z"
     }
   ],
-  "equity_usd": 10240.297462695878,
+  "equity_usd": 10218.243283047996,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2613,6 +2618,32 @@
       "reason": "COOLDOWN",
       "symbol": "SNOW",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SNOW",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2631,19 +2662,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.403,
+    "cumulative_return_pct": 2.1824,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10240.297463,
+    "equity_usd": 10218.243283,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.40% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.18% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9916,
-    "open_notional_usd": 9915.7774,
-    "phase1_progress_pct": 24.03,
+    "notional_multiplier": 0.9894,
+    "open_notional_usd": 9893.7232,
+    "phase1_progress_pct": 21.82,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 48.06,
+    "phase2_progress_pct": 43.65,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2655,79 +2686,79 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T15:45:33Z",
+    "at_utc": "2026-12-31T16:00:26Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-31T15:00:00Z",
         "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 0.2274,
-        "grade": "FAIL",
-        "h4_trend": "UP",
-        "in_mid_range": true,
+        "entry": 0.22923,
+        "grade": "PASS",
+        "h4_trend": "DOWN",
+        "in_mid_range": false,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.23473,
+        "stop": 0.23656,
         "symbol": "WLD",
-        "timestamp_utc": "2026-12-31T15:45:33Z",
-        "tp1": 0.212741,
-        "tp2": 0.205411
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2026-12-31T14:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 0.003808,
-        "grade": "FAIL",
-        "h4_trend": "RANGE",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 0.00388536,
-        "symbol": "kPEPE",
-        "timestamp_utc": "2026-12-31T15:45:33Z",
-        "tp1": 0.00365329,
-        "tp2": 0.00357593
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2026-12-31T14:00:00Z",
-        "daily_trend": "UP",
-        "direction": "SHORT",
-        "entry": 34.784,
-        "grade": "FAIL",
-        "h4_trend": "RANGE",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 35.8998,
-        "symbol": "VVV",
-        "timestamp_utc": "2026-12-31T15:45:33Z",
-        "tp1": 32.5524,
-        "tp2": 31.4366
+        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "tp1": 0.214571,
+        "tp2": 0.207241
       },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-31T15:00:00Z",
         "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 0.1241,
-        "grade": "WAIT",
-        "h4_trend": "UP",
-        "in_mid_range": false,
+        "entry": 0.1235,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "WAIT",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.127565,
+        "stop": 0.126997,
         "symbol": "ENA",
-        "timestamp_utc": "2026-12-31T15:45:33Z",
-        "tp1": 0.11717,
-        "tp2": 0.113705
+        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "tp1": 0.116506,
+        "tp2": 0.113009
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T15:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 49649.0,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 50334.39,
+        "symbol": "BTC",
+        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "tp1": 48278.21,
+        "tp2": 47592.82
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T15:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 59.889,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 61.0113,
+        "symbol": "SOL",
+        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "tp1": 57.6444,
+        "tp2": 56.522
       },
       {
         "asset_class": "stock",
@@ -2735,15 +2766,15 @@
         "daily_trend": "RANGE",
         "direction": "LONG",
         "entry": 313.39,
-        "grade": "FAIL",
+        "grade": "PASS",
         "h4_trend": "UP",
-        "in_mid_range": true,
+        "in_mid_range": false,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 307.75,
         "symbol": "SNOW",
-        "timestamp_utc": "2026-12-31T15:45:33Z",
+        "timestamp_utc": "2026-12-31T16:00:26Z",
         "tp1": 324.671,
         "tp2": 330.311
       }
@@ -2862,7 +2893,7 @@
       ],
       "h4_trend": "UP",
       "in_mid_range": false,
-      "mark_px": 1621.9,
+      "mark_px": 1607.9,
       "opened_at_utc": "2026-12-31T00:45:31Z",
       "planned_entry": 1625.7,
       "planned_r": 2.000367782272886,
@@ -2877,7 +2908,7 @@
       "target": 1680.09,
       "tp1": 1680.09,
       "tp2": 1707.28,
-      "unrealized_pnl_usd": -7.266615899194953
+      "unrealized_pnl_usd": -29.320795547077452
     }
   ],
   "paper_trading_only": true,
@@ -2885,5 +2916,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T15:45:33Z"
+  "updated_at_utc": "2026-12-31T16:00:26Z"
 }

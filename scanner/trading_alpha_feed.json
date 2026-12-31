@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:46:09Z",
+  "updated_at": "2026-12-31T16:01:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-JavierBlas-2138665589837082865",
+      "timestamp_utc": "2026-12-31T15:56:25Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "U.S. President Donald Trump announces a 15% tariff on imports of refined copper from Jan 2027 (raising to 30% from Jan 2028) to “address the national...",
+      "summary": "U.S. President Donald Trump announces a 15% tariff on imports of refined copper from Jan 2027 (raising to 30% from Jan 2028) to “address the national security threat posed by refined copper imports into the United States” https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "url": "https://x.com/JavierBlas/status/2138665589837082865",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
+    {
+      "id": "x-FirstSquawk-2138663895476924838",
+      "timestamp_utc": "2026-12-31T15:49:41Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95%",
+      "summary": "TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95%",
+      "url": "https://x.com/FirstSquawk/status/2138663895476924838",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-DeItaone-2138661815919767784",
       "timestamp_utc": "2026-12-31T15:41:25Z",
@@ -172,19 +198,6 @@
       "title": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
       "summary": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
       "url": "https://x.com/FirstSquawk/status/2138655487549948116",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138655416880152585",
-      "timestamp_utc": "2026-12-31T15:16:00Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HASSETT: WE'RE ADVISING A MOVE TO POST-QUANTUM ENCRYPTION",
-      "summary": "HASSETT: WE'RE ADVISING A MOVE TO POST-QUANTUM ENCRYPTION",
-      "url": "https://x.com/FirstSquawk/status/2138655416880152585",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -575,19 +588,6 @@
       "title": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Grok Bot (or just tag bot) 3. Tell it this: \"Read this blueprin...",
       "summary": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Grok Bot (or just tag bot) 3. Tell it this: \"Read this blueprint, run overnight market research and build me a trading bot that hunts profitable strategies 24/7\" You're welcome. Roan: Grok Bot builds MOST powerful trading agents right now It gives you an army of agents that can do work for you 24/7 If you set it up correctly, you gain super powers In this article, I cover how to build a te…",
       "url": "https://x.com/RohOnChain/status/2137921723001638988",
-      "source_type": "x",
-      "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-RohOnChain-2137627978200920304",
-      "timestamp_utc": "2026-12-28T19:13:19Z",
-      "author": "RohOnChain",
-      "handle": "RohOnChain",
-      "category": "quant_ai",
-      "category_hu": "Quant / AI",
-      "title": "this is f*cking DANGEROUS i just connected an AI to my Gmail & calendar last night this morning the work was already done, just waiting for my yes: > ...",
-      "summary": "this is f*cking DANGEROUS i just connected an AI to my Gmail & calendar last night this morning the work was already done, just waiting for my yes: > a payment reminder to a client who still hasn't paid me. already written > replies to the emails i'd been ignoring for a week. drafted > a call with a founder. time picked, ready to book i swiped right 3 times. Polsia did the rest no dashboard. no to-do list. you set the goal, it brings you the cards AI traders: your bot runs t…",
-      "url": "https://x.com/RohOnChain/status/2137627978200920304",
       "source_type": "x",
       "source_label": "X @RohOnChain"
     }

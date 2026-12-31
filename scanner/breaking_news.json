@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-31T15:46:09Z",
+  "updated_at": "2026-12-31T16:01:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798732842631KGSWo2SMCaS5EGS",
+      "timestamp_utc": "2026-12-31T16:00:42Z",
+      "source_handle": "KUCOIN",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
+      "summary_hu": "KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
+      "raw_text": "KUCOIN: Goldman Sachs Warns of 2027 Stock Market Correction as S&P 500 Earnings Growth Slows",
+      "tickers": [],
+      "url": "https://kucoin.com/blog/goldman-sachs-2027-stock-market-pullback",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798732189739BVRdbepio8mg",
+      "timestamp_utc": "2026-12-31T15:49:49Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary_hu": "BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "raw_text": "BLEEPINGCOMPUTER: Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "tickers": [
+        "MTN"
+      ],
+      "url": "https://bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7267",
       "timestamp_utc": "2026-12-31T15:43:30Z",
@@ -385,37 +413,6 @@
       "raw_text": "IRAN'S FOREIGN MINISTER: IRAN READY FOR WAR MORE THAN ANYTIME BEFORE",
       "tickers": [
         "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106781",
-      "timestamp_utc": "2026-12-31T07:32:10Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/d5ef42d7a7b9dc03ec581bb14cb712f635ef24bdfc7ab0a208f026b2353ae9d5",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798700913643MRTTSCCBB",
-      "timestamp_utc": "2026-12-31T07:08:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Mao Responds as Trump Signs Chinese Car Ban Bill",
-      "summary_hu": "Mao Responds as Trump Signs Chinese Car Ban Bill",
-      "raw_text": "Mao Responds as Trump Signs Chinese Car Ban Bill",
-      "tickers": [
-        "SPY",
-        "GM"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
