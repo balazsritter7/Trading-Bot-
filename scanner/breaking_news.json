@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-31T03:16:05Z",
+  "updated_at": "2026-12-31T03:31:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17012",
+      "timestamp_utc": "2026-12-31T03:29:54Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: Crypto theft hits an all-time high of $10,000,000,000 in 2026.",
+      "summary_hu": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026. @WatcherGuru",
+      "raw_text": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17012",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798687378103CChlmtttarhi2wota1b",
+      "timestamp_utc": "2026-12-31T03:22:58Z",
+      "source_handle": "CNBC",
+      "category": "hack",
+      "severity": "critical",
+      "title_hu": "Hack: CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "summary_hu": "CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "raw_text": "CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "tickers": [],
+      "url": "https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17010",
+      "timestamp_utc": "2026-12-31T03:17:18Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: President Trump officially signs bill banning Chinese cars until 2042.",
+      "summary_hu": "JUST IN: 🇺🇸 🇨🇳 President Trump officially signs bill banning Chinese cars until 2042. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇨🇳 President Trump officially signs bill banning Chinese cars until 2042. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17010",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798686993883WTTCAUtAGaOAafOP",
+      "timestamp_utc": "2026-12-31T03:16:33Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+      "summary_hu": "WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+      "raw_text": "WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+      "tickers": [],
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798686476020TSLTBCCR",
       "timestamp_utc": "2026-12-31T03:07:56Z",
@@ -367,62 +419,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798668000163AwosNivaR",
-      "timestamp_utc": "2026-12-30T22:00:00Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "summary_hu": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "raw_text": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798667218339CAgAwLoB6MROPa9pS",
-      "timestamp_utc": "2026-12-30T21:46:58Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ContextLogic Advances gChem Acquisition with Launch of Backstopped $650 Million Rights Offering Priced at $9.00 per Share",
-      "summary_hu": "ContextLogic Advances gChem Acquisition with Launch of Backstopped $650 Million Rights Offering Priced at $9.00 per Share",
-      "raw_text": "ContextLogic Advances gChem Acquisition with Launch of Backstopped $650 Million Rights Offering Priced at $9.00 per Share",
-      "tickers": [
-        "LOGC"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798666557588U4stafSsatsaArR",
-      "timestamp_utc": "2026-12-30T21:35:57Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-      "summary_hu": "UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-      "raw_text": "UPDATE 4- Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7259",
-      "timestamp_utc": "2026-12-30T21:34:46Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS",
-      "summary_hu": "INTEL: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS Trump has not made a decision yet. One U.S. official said he is considering new strikes to try to push Iran back to the negotiating table. The same official said this discussion has come up several times over the last few months. The meeting was set for Wednesday evening at Mar-a-Lago. Vice President JD Vance, Secretary of State…",
-      "raw_text": "INTEL: TRUMP WEIGHS RESUMING MAJOR COMBAT IN IRAN, CALLS IN TOP SECURITY TEAM | PER CBS Trump has not made a decision yet. One U.S. official said he is considering new strikes to try to push Iran back to the negotiating table. The same official said this discussion has come up several times over the last few months. The meeting was set for Wednesday evening at Mar-a-Lago. Vice President JD Vance, Secretary of State Marco Rubio and Defense Secretary Pete Hegseth were expected to attend. So were CIA Director John Ratcliffe and the top U.S. general, Dan Caine. Military leaders at U.S. Central Command also discussed options on Iran earlier in the day. Vance met an Israeli team on Tuesday about next steps. Only last week, Trump told Axios that strikes on Iran were \"not urgent.\" Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2138388352667701758",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
