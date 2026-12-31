@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T16:19:55Z",
+  "updated_at_utc": "2026-12-31T16:35:46Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,18 +10,11 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 4.4
+    "scanner_age_minutes": 5.16
   },
-  "daily_pnl_pct": -0.636357,
-  "open_positions": 11,
+  "daily_pnl_pct": -0.661282,
+  "open_positions": 10,
   "last_marks": {
-    "scanner:MSTR": {
-      "book": "scanner",
-      "symbol": "MSTR",
-      "side": "SHORT",
-      "mark_px": 61.98899000000001,
-      "stop": 64.4093
-    },
     "scanner:CRWD": {
       "book": "scanner",
       "symbol": "CRWD",

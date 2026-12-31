@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10200.807885181162,
+  "cash_usd": 10198.248996919141,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -320,13 +320,41 @@
       "tp2": 1707.28,
       "uncertain": false,
       "unrealized_pnl_usd": -29.320795547077452
+    },
+    {
+      "account_id": "paper:stock:MSTR",
+      "actual_r": 1.9616040920378044,
+      "asset_class": "stock",
+      "bar_status": "completed",
+      "closed_at_utc": "2026-12-31T16:30:37Z",
+      "entry": 61.98899000000001,
+      "entry_rule": "immediate_close",
+      "exit": 62.019984495,
+      "expires_at_utc": "2026-12-31T16:30:33Z",
+      "gross_pnl_usd": -1.2181991678471316,
+      "mark_px": 61.98899000000001,
+      "net_pnl_usd": -2.5588882620215294,
+      "opened_at_utc": "2026-12-29T16:30:33Z",
+      "planned_entry": 62.02,
+      "planned_r": 2.0000418532624633,
+      "qty": 39.303726931100094,
+      "queued_at_utc": "2026-12-29T16:30:33Z",
+      "reason": "time_stop",
+      "side": "SHORT",
+      "signal_px": 62.02000045776367,
+      "status": "open",
+      "stop": 64.4093,
+      "symbol": "MSTR",
+      "target": 57.2413,
+      "uncertain": false,
+      "unrealized_pnl_usd": 0.0
     }
   ],
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.636357,
-    "daily_pnl_usd": -65.329233,
+    "daily_pnl_pct": -0.661282,
+    "daily_pnl_usd": -67.888121,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -1297,9 +1325,14 @@
       "equity_usd": 10200.807885181162,
       "event": "mark",
       "timestamp_utc": "2026-12-31T16:15:31Z"
+    },
+    {
+      "equity_usd": 10198.248996919141,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T16:30:37Z"
     }
   ],
-  "equity_usd": 10200.807885181162,
+  "equity_usd": 10198.248996919141,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2726,6 +2759,42 @@
       "reason": "COOLDOWN",
       "symbol": "SNOW",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "time_stop",
+      "symbol": "MSTR",
+      "type": "simulated_exit"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "FARTCOIN",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "ETH",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2744,19 +2813,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.0081,
+    "cumulative_return_pct": 1.9825,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10200.807885,
+    "equity_usd": 10198.248997,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.01% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 1.98% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.7361,
-    "open_notional_usd": 7360.8007,
-    "phase1_progress_pct": 20.08,
+    "notional_multiplier": 0.4924,
+    "open_notional_usd": 4924.4023,
+    "phase1_progress_pct": 19.82,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 40.16,
+    "phase2_progress_pct": 39.65,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2768,25 +2837,25 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T16:15:31Z",
+    "at_utc": "2026-12-31T16:30:37Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-31T16:00:00Z",
         "daily_trend": "RANGE",
         "direction": "LONG",
-        "entry": 0.05983,
+        "entry": 0.05923,
         "grade": "WAIT",
         "h4_trend": "DOWN",
         "in_mid_range": false,
         "regime": "MIXED",
-        "skip_reason": "WAIT",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.0573293,
+        "stop": 0.0566993,
         "symbol": "FARTCOIN",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
-        "tp1": 0.0648314,
-        "tp2": 0.0673321
+        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "tp1": 0.0642914,
+        "tp2": 0.0668221
       },
       {
         "asset_class": "crypto",
@@ -2802,7 +2871,7 @@
         "status": "SKIPPED",
         "stop": 0.23656,
         "symbol": "WLD",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
+        "timestamp_utc": "2026-12-31T16:30:37Z",
         "tp1": 0.214571,
         "tp2": 0.207241
       },
@@ -2820,7 +2889,7 @@
         "status": "SKIPPED",
         "stop": 0.126997,
         "symbol": "ENA",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
+        "timestamp_utc": "2026-12-31T16:30:37Z",
         "tp1": 0.116506,
         "tp2": 0.113009
       },
@@ -2838,9 +2907,27 @@
         "status": "SKIPPED",
         "stop": 50334.39,
         "symbol": "BTC",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
+        "timestamp_utc": "2026-12-31T16:30:37Z",
         "tp1": 48278.21,
         "tp2": 47592.82
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T16:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 1584.3,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 1606.3,
+        "symbol": "ETH",
+        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "tp1": 1540.31,
+        "tp2": 1518.31
       },
       {
         "asset_class": "crypto",
@@ -2856,55 +2943,15 @@
         "status": "SKIPPED",
         "stop": 61.0113,
         "symbol": "SOL",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
+        "timestamp_utc": "2026-12-31T16:30:37Z",
         "tp1": 57.6444,
         "tp2": 56.522
-      },
-      {
-        "asset_class": "stock",
-        "bar_time_utc": "2026-12-31T14:30:00Z",
-        "daily_trend": "RANGE",
-        "direction": "LONG",
-        "entry": 313.39,
-        "grade": "PASS",
-        "h4_trend": "UP",
-        "in_mid_range": false,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 307.75,
-        "symbol": "SNOW",
-        "timestamp_utc": "2026-12-31T16:15:31Z",
-        "tp1": 324.671,
-        "tp2": 330.311
       }
     ],
     "taken": []
   },
   "mode": "paper",
   "open_positions": [
-    {
-      "account_id": "paper:stock:MSTR",
-      "actual_r": 1.9616040920378044,
-      "asset_class": "stock",
-      "bar_status": "completed",
-      "entry": 61.98899000000001,
-      "entry_rule": "immediate_close",
-      "expires_at_utc": "2026-12-31T16:30:33Z",
-      "mark_px": 61.98899000000001,
-      "opened_at_utc": "2026-12-29T16:30:33Z",
-      "planned_entry": 62.02,
-      "planned_r": 2.0000418532624633,
-      "qty": 39.303726931100094,
-      "queued_at_utc": "2026-12-29T16:30:33Z",
-      "side": "SHORT",
-      "signal_px": 62.02000045776367,
-      "status": "open",
-      "stop": 64.4093,
-      "symbol": "MSTR",
-      "target": 57.2413,
-      "unrealized_pnl_usd": 0.0
-    },
     {
       "account_id": "paper:stock:CRWD",
       "actual_r": 1.9243154499239485,
@@ -2981,5 +3028,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T16:15:31Z"
+  "updated_at_utc": "2026-12-31T16:30:37Z"
 }

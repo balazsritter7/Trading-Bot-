@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-31T16:19:54Z",
+  "updated_at_utc": "2026-12-31T16:35:46Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 189.17,
+  "hours_to_next": 188.9,
   "exposure": "LOW",
   "plan": "HOLD",
   "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
-  "relevant_position_count": 11,
-  "open_position_count": 11,
+  "relevant_position_count": 10,
+  "open_position_count": 10,
   "upcoming_events": [],
   "next_events": [
     {
@@ -29,7 +29,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 189.17,
+      "hours_until": 188.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -49,7 +49,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 309.17,
+      "hours_until": 308.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -69,7 +69,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 650.67,
+      "hours_until": 650.4,
       "within_24h": false,
       "within_7d": false
     },
@@ -89,7 +89,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 861.17,
+      "hours_until": 860.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -109,7 +109,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1005.17,
+      "hours_until": 1004.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -129,7 +129,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1533.17,
+      "hours_until": 1532.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -149,7 +149,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1653.17,
+      "hours_until": 1652.9,
       "within_24h": false,
       "within_7d": false
     },
@@ -169,21 +169,12 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1825.67,
+      "hours_until": 1825.4,
       "within_24h": false,
       "within_7d": false
     }
   ],
   "open_positions": [
-    {
-      "book": "scanner",
-      "symbol": "MSTR",
-      "side": "SHORT",
-      "asset_class": "stock",
-      "bucket": "indices",
-      "qty": 39.303726931100094,
-      "mark_px": 61.98899000000001
-    },
     {
       "book": "scanner",
       "symbol": "CRWD",

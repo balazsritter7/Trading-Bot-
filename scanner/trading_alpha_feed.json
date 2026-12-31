@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:16:18Z",
+  "updated_at": "2026-12-31T16:31:14Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138673107296727247",
+      "timestamp_utc": "2026-12-31T16:26:18Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "summary": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "url": "https://x.com/FirstSquawk/status/2138673107296727247",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138673088862761320",
+      "timestamp_utc": "2026-12-31T16:26:13Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "summary": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "url": "https://x.com/FirstSquawk/status/2138673088862761320",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138672208813908410",
+      "timestamp_utc": "2026-12-31T16:22:43Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE",
+      "summary": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE",
+      "url": "https://x.com/FirstSquawk/status/2138672208813908410",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138672121417269499",
+      "timestamp_utc": "2026-12-31T16:22:23Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR",
+      "summary": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR",
+      "url": "https://x.com/FirstSquawk/status/2138672121417269499",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138669140449874416",
       "timestamp_utc": "2026-12-31T16:10:32Z",
       "author": "First Squawk",
@@ -124,19 +176,6 @@
       "source_label": "X @RohOnChain"
     },
     {
-      "id": "x-FirstSquawk-2138663895476924838",
-      "timestamp_utc": "2026-12-31T15:49:41Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95%",
-      "summary": "TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95%",
-      "url": "https://x.com/FirstSquawk/status/2138663895476924838",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2138661815919767784",
       "timestamp_utc": "2026-12-31T15:41:25Z",
       "author": "Walter Bloomberg",
@@ -150,32 +189,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2138660980892782902",
-      "timestamp_utc": "2026-12-31T15:38:06Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "NASDAQ 100 FALLS 1.1% TO SESSION LOW; S&P 500 DOWN 0.9%",
-      "summary": "NASDAQ 100 FALLS 1.1% TO SESSION LOW; S&P 500 DOWN 0.9%",
-      "url": "https://x.com/FirstSquawk/status/2138660980892782902",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138660766706495809",
-      "timestamp_utc": "2026-12-31T15:37:15Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US TREASURY 2- TO 5-YEAR YIELDS EXTEND CLIMB, REACH DAY'S HIGHS",
-      "summary": "US TREASURY 2- TO 5-YEAR YIELDS EXTEND CLIMB, REACH DAY'S HIGHS",
-      "url": "https://x.com/FirstSquawk/status/2138660766706495809",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2138660268238377022",
       "timestamp_utc": "2026-12-31T15:35:16Z",
       "author": "Walter Bloomberg",
@@ -187,19 +200,6 @@
       "url": "https://x.com/DeItaone/status/2138660268238377022",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138659369562890241",
-      "timestamp_utc": "2026-12-31T15:31:42Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EIA SAYS US NATURAL-GAS STOCKPILES FELL 79 BCF LAST WEEK",
-      "summary": "EIA SAYS US NATURAL-GAS STOCKPILES FELL 79 BCF LAST WEEK",
-      "url": "https://x.com/FirstSquawk/status/2138659369562890241",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138658689372332475",
@@ -321,12 +321,12 @@
     {
       "id": "x-glassnode-2138613637875167647",
       "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is…",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see. https://t.co/pgYGJUbmIY",
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -490,12 +490,12 @@
     {
       "id": "x-glassnode-2138042729611350433",
       "timestamp_utc": "2026-12-29T22:41:24Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, r...",
-      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including o…",
+      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institution…",
+      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. https://t.co/tmuuFUvDKv",
       "url": "https://x.com/glassnode/status/2138042729611350433",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -503,12 +503,12 @@
     {
       "id": "x-glassnode-2137994417235497121",
       "timestamp_utc": "2026-12-29T19:29:25Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared o...",
-      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options, macro liquidit…",
+      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took m…",
+      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. https://t.co/v813WQaaJE",
       "url": "https://x.com/glassnode/status/2137994417235497121",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -542,12 +542,12 @@
     {
       "id": "x-glassnode-2137966957286625282",
       "timestamp_utc": "2026-12-29T17:40:18Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return ...",
-      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped.",
+      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
+      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
       "url": "https://x.com/glassnode/status/2137966957286625282",
       "source_type": "x",
       "source_label": "X @glassnode"
