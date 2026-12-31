@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-31T16:31:13Z",
+  "updated_at": "2026-12-31T16:46:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798735375254ZD2AYiG2ctacwta",
+      "timestamp_utc": "2026-12-31T16:42:55Z",
+      "source_handle": "@Zcash",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: ## ZecHub DAO 2026: A Year in Governance",
+      "summary_hu": "## ZecHub DAO 2026: A Year in Governance :: As 2026 comes to a close, we're taking a look back at a year of community-driven governance, ecosystem development, and collective decision-making. :: :: 2026 in Numbers :: 🔸 76 proposals reviewed 🔸 40 proposals approved 🔸 36 proposals not approved 🔸 1,030 votes cast 🔸 65% of votes in favor 🔸 25 distinct voting addresses 🔸 55.4% aggregate voting participation 🔸 $98,165 USD…",
+      "raw_text": "## ZecHub DAO 2026: A Year in Governance :: As 2026 comes to a close, we're taking a look back at a year of community-driven governance, ecosystem development, and collective decision-making. :: :: 2026 in Numbers :: 🔸 76 proposals reviewed 🔸 40 proposals approved 🔸 36 proposals not approved 🔸 1,030 votes cast 🔸 65% of votes in favor 🔸 25 distinct voting addresses 🔸 55.4% aggregate voting participation 🔸 $98,165 USD in identifiable approved budgets and initial commitments, plus amounts denominated in other currencies. :: Throughout the year, the DAO supported developer education, regional communities, Zcash adoption, multilingual resources, and ecosystem infrastructure. :: The annual review also includes a breakdown of every proposal, publicly reported outcomes, voter participation rankings, and an updated treasury snapshot. :: Thank you to everyone who contributed, submitted proposals, participated in discussions, and voted throughout 2026. :: Here's to another year of decentralized collaboration and community-driven growth. 💛 :: - | Substack (https://zechub.substack.com/p/zechub-dao-2026-a-year-in-proposals) - | Free2Z (https://free2z.cash/ZecHub/zechub-dao-2026-a-year-in-propos…",
+      "tickers": [
+        "ZEC"
+      ],
+      "url": "https://discord.com/channels/978714252934258779/1101553339755413564/1588236012876996620",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106790",
+      "timestamp_utc": "2026-12-31T16:32:42Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional",
+      "summary_hu": "🚨 🚨 🚨 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional Details",
+      "raw_text": "🚨 🚨 🚨 39,559 $ETH (62,735,083 USD) transferred from unknown wallet to Coinbase Institutional Details",
+      "tickers": [
+        "ETH",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106789",
       "timestamp_utc": "2026-12-31T16:27:37Z",
@@ -382,36 +413,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11852",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106783",
-      "timestamp_utc": "2026-12-31T09:43:06Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/691ca35e32bbe59d12c4b74d1495a0c2e72ab73c14bf9df449b64f2f535096c3",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17015",
-      "timestamp_utc": "2026-12-31T09:19:31Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
-      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran. @WatcherGuru",
-      "tickers": [
-        "OIL"
-      ],
-      "url": "https://t.me/WatcherGuru/17015",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }

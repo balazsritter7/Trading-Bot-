@@ -1330,6 +1330,11 @@
       "equity_usd": 10198.248996919141,
       "event": "mark",
       "timestamp_utc": "2026-12-31T16:30:37Z"
+    },
+    {
+      "equity_usd": 10198.248996919141,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T16:45:25Z"
     }
   ],
   "equity_usd": 10198.248996919141,
@@ -2795,6 +2800,36 @@
       "reason": "COOLDOWN",
       "symbol": "SOL",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "FARTCOIN",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ETH",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2837,25 +2872,25 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T16:30:37Z",
+    "at_utc": "2026-12-31T16:45:25Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-31T16:00:00Z",
         "daily_trend": "RANGE",
         "direction": "LONG",
-        "entry": 0.05923,
+        "entry": 0.0594,
         "grade": "WAIT",
         "h4_trend": "DOWN",
         "in_mid_range": false,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.0566993,
+        "stop": 0.0568693,
         "symbol": "FARTCOIN",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
-        "tp1": 0.0642914,
-        "tp2": 0.0668221
+        "timestamp_utc": "2026-12-31T16:45:25Z",
+        "tp1": 0.0644614,
+        "tp2": 0.0669921
       },
       {
         "asset_class": "crypto",
@@ -2871,7 +2906,7 @@
         "status": "SKIPPED",
         "stop": 0.23656,
         "symbol": "WLD",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "timestamp_utc": "2026-12-31T16:45:25Z",
         "tp1": 0.214571,
         "tp2": 0.207241
       },
@@ -2889,9 +2924,27 @@
         "status": "SKIPPED",
         "stop": 0.126997,
         "symbol": "ENA",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "timestamp_utc": "2026-12-31T16:45:25Z",
         "tp1": 0.116506,
         "tp2": 0.113009
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T16:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 1584.8,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 1607.02,
+        "symbol": "ETH",
+        "timestamp_utc": "2026-12-31T16:45:25Z",
+        "tp1": 1540.36,
+        "tp2": 1518.14
       },
       {
         "asset_class": "crypto",
@@ -2907,27 +2960,9 @@
         "status": "SKIPPED",
         "stop": 50334.39,
         "symbol": "BTC",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "timestamp_utc": "2026-12-31T16:45:25Z",
         "tp1": 48278.21,
         "tp2": 47592.82
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2026-12-31T16:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 1584.3,
-        "grade": "FAIL",
-        "h4_trend": "UP",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "FAIL",
-        "status": "SKIPPED",
-        "stop": 1606.3,
-        "symbol": "ETH",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
-        "tp1": 1540.31,
-        "tp2": 1518.31
       },
       {
         "asset_class": "crypto",
@@ -2943,7 +2978,7 @@
         "status": "SKIPPED",
         "stop": 61.0113,
         "symbol": "SOL",
-        "timestamp_utc": "2026-12-31T16:30:37Z",
+        "timestamp_utc": "2026-12-31T16:45:25Z",
         "tp1": 57.6444,
         "tp2": 56.522
       }
@@ -3028,5 +3063,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T16:30:37Z"
+  "updated_at_utc": "2026-12-31T16:45:25Z"
 }

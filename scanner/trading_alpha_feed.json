@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:31:14Z",
+  "updated_at": "2026-12-31T16:46:07Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2138673787688333543",
+      "timestamp_utc": "2026-12-31T16:29:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Cybersecurity stocks are having a historic year: So far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, an...",
+      "summary": "Cybersecurity stocks are having a historic year: So far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs. The Cybersecurity and Tech ETF, $IHAK, is up +84.7%, also at its all-time high. Since the April 2026 low, $BUG, $HACK and $IHAK, are up +182.7%, +127.7%, and +111.8%, respectively. Meanwhile, $BUG has attracted +$1.2 billion in inflows so far in December, on track for its largest monthly i…",
+      "url": "https://x.com/KobeissiLetter/status/2138673787688333543",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-FirstSquawk-2138673107296727247",
       "timestamp_utc": "2026-12-31T16:26:18Z",
@@ -321,12 +334,12 @@
     {
       "id": "x-glassnode-2138613637875167647",
       "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is…",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see. https://t.co/pgYGJUbmIY",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -356,19 +369,6 @@
       "url": "https://x.com/lookonchain/status/2138581362127053273",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-KobeissiLetter-2138578526458843603",
-      "timestamp_utc": "2026-12-31T10:10:28Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran.",
-      "summary": "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran.",
-      "url": "https://x.com/KobeissiLetter/status/2138578526458843603",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-lookonchain-2138571507093704923",
@@ -490,12 +490,12 @@
     {
       "id": "x-glassnode-2138042729611350433",
       "timestamp_utc": "2026-12-29T22:41:24Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institution…",
-      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. https://t.co/tmuuFUvDKv",
+      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, r...",
+      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including o…",
       "url": "https://x.com/glassnode/status/2138042729611350433",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -503,12 +503,12 @@
     {
       "id": "x-glassnode-2137994417235497121",
       "timestamp_utc": "2026-12-29T19:29:25Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took m…",
-      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. https://t.co/v813WQaaJE",
+      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared o...",
+      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options, macro liquidit…",
       "url": "https://x.com/glassnode/status/2137994417235497121",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -542,12 +542,12 @@
     {
       "id": "x-glassnode-2137966957286625282",
       "timestamp_utc": "2026-12-29T17:40:18Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
-      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
+      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return ...",
+      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped.",
       "url": "https://x.com/glassnode/status/2137966957286625282",
       "source_type": "x",
       "source_label": "X @glassnode"
