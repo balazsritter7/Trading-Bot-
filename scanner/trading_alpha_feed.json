@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:00:59Z",
+  "updated_at": "2026-12-31T13:16:20Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138624817314324981",
+      "timestamp_utc": "2026-12-31T13:14:24Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "STOCK FUTURES DROPPED THURSDAY MORNING AS INVESTORS EVALUATED NEW INFLATION CONCERNS.",
+      "summary": "STOCK FUTURES DROPPED THURSDAY MORNING AS INVESTORS EVALUATED NEW INFLATION CONCERNS.",
+      "url": "https://x.com/FirstSquawk/status/2138624817314324981",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138622388149592506",
+      "timestamp_utc": "2026-12-31T13:04:45Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "MEXICAN OFFICIALS URGENTLY MET IN SECRET AS CONCERNS GREW ABOUT A POSSIBLE INCLUSION ON A GLOBAL WATCHLIST FOR DIRTY MONEY.",
+      "summary": "MEXICAN OFFICIALS URGENTLY MET IN SECRET AS CONCERNS GREW ABOUT A POSSIBLE INCLUSION ON A GLOBAL WATCHLIST FOR DIRTY MONEY.",
+      "url": "https://x.com/FirstSquawk/status/2138622388149592506",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-DeItaone-2138621080616993063",
       "timestamp_utc": "2026-12-31T12:59:33Z",
@@ -146,32 +172,6 @@
       "title": "RUSSIA'S GOVERNMENT SPENT 4.5 TRILLION RUBLES ($55 BILLION) ABOVE THE INITIAL BUDGET IN 2026, MAINLY DUE TO DEFENSE AND SECURITY EXPENSES, ACCORDING T...",
       "summary": "RUSSIA'S GOVERNMENT SPENT 4.5 TRILLION RUBLES ($55 BILLION) ABOVE THE INITIAL BUDGET IN 2026, MAINLY DUE TO DEFENSE AND SECURITY EXPENSES, ACCORDING TO FINANCE MINISTER ANTON SILUANOV.",
       "url": "https://x.com/FirstSquawk/status/2138612523415007577",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138612494398828877",
-      "timestamp_utc": "2026-12-31T12:25:26Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE.",
-      "summary": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE.",
-      "url": "https://x.com/FirstSquawk/status/2138612494398828877",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138610827112624565",
-      "timestamp_utc": "2026-12-31T12:18:49Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "META IS INVESTING IN ITS CONSUMER AI AGENT MUSE TO REDEFINE HOW PEOPLE INTERACT ONLINE.",
-      "summary": "META IS INVESTING IN ITS CONSUMER AI AGENT MUSE TO REDEFINE HOW PEOPLE INTERACT ONLINE.",
-      "url": "https://x.com/FirstSquawk/status/2138610827112624565",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
