@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-31T14:31:01Z",
+  "updated_at": "2026-12-31T14:46:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798728331920BZcdbahcea",
+      "timestamp_utc": "2026-12-31T14:45:31Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
+      "summary_hu": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
+      "raw_text": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
+      "tickers": [],
+      "url": "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798727830131TBBdftasfb2Ttfs",
+      "timestamp_utc": "2026-12-31T14:37:10Z",
+      "source_handle": "THE BLOCK",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "summary_hu": "THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "raw_text": "THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "tickers": [
+        "TAO",
+        "THE"
+      ],
+      "url": "https://theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7266",
       "timestamp_utc": "2026-12-31T14:29:04Z",
@@ -392,32 +421,6 @@
       "raw_text": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026. @WatcherGuru",
       "tickers": [],
       "url": "https://t.me/WatcherGuru/17012",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798687378103CChlmtttarhi2wota1b",
-      "timestamp_utc": "2026-12-31T03:22:58Z",
-      "source_handle": "CNBC",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "summary_hu": "CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "raw_text": "CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "tickers": [],
-      "url": "https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17010",
-      "timestamp_utc": "2026-12-31T03:17:18Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: President Trump officially signs bill banning Chinese cars until 2042.",
-      "summary_hu": "JUST IN: 🇺🇸 🇨🇳 President Trump officially signs bill banning Chinese cars until 2042. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇨🇳 President Trump officially signs bill banning Chinese cars until 2042. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17010",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]

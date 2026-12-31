@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:31:01Z",
+  "updated_at": "2026-12-31T14:46:12Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2138646330532643209",
+      "timestamp_utc": "2026-12-31T14:39:53Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY Nearly all Fed officials expect further monetary tightening in 2027, with core PCE inf...",
+      "summary": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY Nearly all Fed officials expect further monetary tightening in 2027, with core PCE inflation still elevated at 3.4%. Prediction market odds for the number of hikes in 2027: 🔸 Exactly 1 hike — 26% 🔸 Exactly 2 hikes — 31% 🔸 Exactly 3 hikes — 23% Some policymakers are even prepared to consider hikes larger than 25bps if inflation fails to improve. The S&P 500 fell nearly 1% following the Fed minutes.",
+      "url": "https://x.com/DeItaone/status/2138646330532643209",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2138645104214614144",
+      "timestamp_utc": "2026-12-31T14:35:01Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran. Oi...",
+      "summary": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran. Oil prices are now up over +5% on the day and trading above $80/barrel.",
+      "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2138644786647126059",
+      "timestamp_utc": "2026-12-31T14:33:45Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CRYPTO STOCKS RALLY AS BITCOIN GAINS 4.1% Crypto stocks 🔸 Strategy: +6.9% 🔸 Circle: +5.8% 🔸 Coinbase: +5.2% 🔸 Robinhood: +2.3% 🔸 Riot P...",
+      "summary": "CRYPTO STOCKS RALLY AS BITCOIN GAINS 4.1% Crypto stocks 🔸 Strategy: +6.9% 🔸 Circle: +5.8% 🔸 Coinbase: +5.2% 🔸 Robinhood: +2.3% 🔸 Riot Platforms: +2.2% Bitcoin ETFs 🔸 ProShares Bitcoin Strategy ETF: +5.9% 🔸 iShares Bitcoin Trust: +5.8%",
+      "url": "https://x.com/DeItaone/status/2138644786647126059",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2138644475236741207",
+      "timestamp_utc": "2026-12-31T14:32:31Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "YIELD ON 10-YEAR TREASURY NOTE RISES TO 5.175%, HIGHEST SINCE OCT 14, LAST UP 11.9 BASIS POINTS AT 5.17%",
+      "summary": "YIELD ON 10-YEAR TREASURY NOTE RISES TO 5.175%, HIGHEST SINCE OCT 14, LAST UP 11.9 BASIS POINTS AT 5.17%",
+      "url": "https://x.com/DeItaone/status/2138644475236741207",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138644352348172567",
+      "timestamp_utc": "2026-12-31T14:32:02Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "DOW JONES DOWN 162.34 POINTS, OR 0.32 %, AT 49,800.17 AFTER MARKET OPEN S&P 500 DOWN 14.21 POINTS, OR 0.19 PERCENT, AT 7,317.23 AFTER MARKET OPEN NASD...",
+      "summary": "DOW JONES DOWN 162.34 POINTS, OR 0.32 %, AT 49,800.17 AFTER MARKET OPEN S&P 500 DOWN 14.21 POINTS, OR 0.19 PERCENT, AT 7,317.23 AFTER MARKET OPEN NASDAQ DOWN 43.58 POINTS, OR 0.18 PERCENT, AT 24,686.24 AFTER MARKET OPEN",
+      "url": "https://x.com/FirstSquawk/status/2138644352348172567",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138643450765717935",
+      "timestamp_utc": "2026-12-31T14:28:27Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
+      "summary": "US TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
+      "url": "https://x.com/FirstSquawk/status/2138643450765717935",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-KobeissiLetter-2138643213464572266",
       "timestamp_utc": "2026-12-31T14:27:30Z",
       "author": "The Kobeissi Letter",
@@ -83,6 +161,19 @@
       "url": "https://x.com/KobeissiLetter/status/2138643213464572266",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2138642666657087632",
+      "timestamp_utc": "2026-12-31T14:25:20Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$SPY $QQQ - S&P 500 FACES FIRST FOUR-MONTH LOSING STREAK SINCE 1941 BTIG's Jonathan Krinsky warns that an S&P 500 close below 7,344 today would mark f...",
+      "summary": "$SPY $QQQ - S&P 500 FACES FIRST FOUR-MONTH LOSING STREAK SINCE 1941 BTIG's Jonathan Krinsky warns that an S&P 500 close below 7,344 today would mark four consecutive monthly declines from September through December — a pattern not seen since 1941. Krinsky remains bearish heading into 2027, citing weakening market breadth, sticky inflation, a hawkish Fed and complacent investor sentiment. BTIG maintains a downside target near 6,600 for the S&P 500, roughly 10% below the 7,344…",
+      "url": "https://x.com/DeItaone/status/2138642666657087632",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-DeItaone-2138642347755716760",
@@ -159,32 +250,6 @@
       "title": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
       "summary": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
       "url": "https://x.com/FirstSquawk/status/2138629207878205782",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138629028588462429",
-      "timestamp_utc": "2026-12-31T13:31:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US JOBLESS CLAIMS 188,000 IN DEC. 26 WEEK; EST. 190K",
-      "summary": "US JOBLESS CLAIMS 188,000 IN DEC. 26 WEEK; EST. 190K",
-      "url": "https://x.com/FirstSquawk/status/2138629028588462429",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138627817567146063",
-      "timestamp_utc": "2026-12-31T13:26:20Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "PREMIER PETER MAGYAR URGED HUNGARIANS TO REMAIN CALM AFTER A NINE-YEAR-OLD ROMA GIRL WAS KILLED BY A NEIGHBOR WHO HAD PREVIOUSLY SHARED RACIST THREATS...",
-      "summary": "PREMIER PETER MAGYAR URGED HUNGARIANS TO REMAIN CALM AFTER A NINE-YEAR-OLD ROMA GIRL WAS KILLED BY A NEIGHBOR WHO HAD PREVIOUSLY SHARED RACIST THREATS ONLINE.",
-      "url": "https://x.com/FirstSquawk/status/2138627817567146063",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -319,19 +384,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-KobeissiLetter-2138432352967598203",
-      "timestamp_utc": "2026-12-31T00:29:37Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes.",
-      "summary": "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes.",
-      "url": "https://x.com/KobeissiLetter/status/2138432352967598203",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
       "id": "x-NickTimiraos-2138351388040294757",
       "timestamp_utc": "2026-12-30T19:07:54Z",
       "author": "Nick Timiraos",
@@ -351,8 +403,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
-      "summary": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
+      "title": "magma-finance:native Shorts got REKT",
+      "summary": "magma-finance:native Shorts got REKT",
       "url": "https://x.com/coinglass_com/status/2138309741935751676",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -371,19 +423,6 @@
       "source_label": "X @RohOnChain"
     },
     {
-      "id": "x-DeItaone-2138285698633388226",
-      "timestamp_utc": "2026-12-30T14:46:52Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS French Prime Minister Sébastien Lecornu warns France is facing cyberattacks of unprecedented sc...",
-      "summary": "FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS French Prime Minister Sébastien Lecornu warns France is facing cyberattacks of unprecedented scale and intensity, increasingly enabled by artificial intelligence. Authorities may temporarily block access to certain digital services to contain attacks on critical systems. Recent targets include government ministries, tax infrastructure and telecommunications systems. France is strengthening national cyberdefenses, accelera…",
-      "url": "https://x.com/DeItaone/status/2138285698633388226",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-lookonchain-2138277578188476724",
       "timestamp_utc": "2026-12-30T14:14:36Z",
       "author": "Lookonchain",
@@ -397,53 +436,14 @@
       "source_label": "X @lookonchain"
     },
     {
-      "id": "x-DeItaone-2138271853437497445",
-      "timestamp_utc": "2026-12-30T13:51:51Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP: EUROPEAN LEADERS WOULD LIKE TO SEE PEACE - THAT IS A POWERFUL COMBINATION",
-      "summary": "TRUMP: EUROPEAN LEADERS WOULD LIKE TO SEE PEACE - THAT IS A POWERFUL COMBINATION *Walter Bloomberg: TRUMP: I GET STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END WAR, AND SEE PEACE Link: https://x.com/DeItaone/status/2138271716141158468",
-      "url": "https://x.com/DeItaone/status/2138271853437497445",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138271716141158468",
-      "timestamp_utc": "2026-12-30T13:51:18Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP: I GET STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END WAR, AND SEE PEACE",
-      "summary": "TRUMP: I GET STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END WAR, AND SEE PEACE",
-      "url": "https://x.com/DeItaone/status/2138271716141158468",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138264459793604733",
-      "timestamp_utc": "2026-12-30T13:22:28Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "GOLD SLIDES AS STRONG DOLLAR AND HAWKISH FED PRESSURE METALS Gold fell 0.4% to $3,528.40/oz, hitting its lowest level since November 25, as the U.S. d...",
-      "summary": "GOLD SLIDES AS STRONG DOLLAR AND HAWKISH FED PRESSURE METALS Gold fell 0.4% to $3,528.40/oz, hitting its lowest level since November 25, as the U.S. dollar held near a 22-month high. Gold is down more than 17% in 2026, heading for its worst annual performance since 2013 and a fourth consecutive monthly decline. Markets price an 85% probability of another Fed rate hike in January, ahead of Wednesday’s Fed minutes. Silver -0.8% | Platinum -1.6% | Palladium -3.4% Despite geopol…",
-      "url": "https://x.com/DeItaone/status/2138264459793604733",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-coinglass_com-2138254703917994212",
       "timestamp_utc": "2026-12-30T12:43:42Z",
       "author": "CoinGlass",
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
-      "summary": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
+      "title": "When can we get there😶‍🌫️😶‍🌫️",
+      "summary": "When can we get there😶‍🌫️😶‍🌫️",
       "url": "https://x.com/coinglass_com/status/2138254703917994212",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -455,8 +455,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Nice call right? https://t.co/IQLmwdZ5Ez",
-      "summary": "Nice call right? https://t.co/IQLmwdZ5Ez",
+      "title": "Nice call right?",
+      "summary": "Nice call right? CoinGlass: $47777.7 Link: https://x.com/coinglass_com/status/2137983204103803267",
       "url": "https://x.com/coinglass_com/status/2138196014503018849",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -494,8 +494,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "$47777.7 https://t.co/ftlLlCzDX8",
-      "summary": "$47777.7 https://t.co/ftlLlCzDX8",
+      "title": "$47777.7",
+      "summary": "$47777.7 CoinGlass: Nice bid on $47777 Link: https://x.com/coinglass_com/status/2137906310498676832",
       "url": "https://x.com/coinglass_com/status/2137983204103803267",
       "source_type": "x",
       "source_label": "X @coinglass_com"
