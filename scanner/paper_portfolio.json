@@ -1355,6 +1355,11 @@
       "equity_usd": 10198.248996919141,
       "event": "mark",
       "timestamp_utc": "2026-12-31T17:31:43Z"
+    },
+    {
+      "equity_usd": 10198.248996919141,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T17:45:30Z"
     }
   ],
   "equity_usd": 10198.248996919141,
@@ -2892,7 +2897,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T17:31:43Z",
+    "at_utc": "2026-12-31T17:45:30Z",
     "skipped": [],
     "taken": []
   },
@@ -2974,5 +2979,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T17:31:43Z"
+  "updated_at_utc": "2026-12-31T17:45:30Z"
 }

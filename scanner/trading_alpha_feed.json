@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:32:18Z",
+  "updated_at": "2026-12-31T17:46:06Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,71 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138692278369894451",
+      "timestamp_utc": "2026-12-31T17:42:28Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "DATADOG SHARES FALL 4% AFTER REPORT OF HACKERS BREACHING INTERNAL SYSTEMS AND ACCESSING PARTNER DATA, THE INFORMATION REPORTS.",
+      "summary": "DATADOG SHARES FALL 4% AFTER REPORT OF HACKERS BREACHING INTERNAL SYSTEMS AND ACCESSING PARTNER DATA, THE INFORMATION REPORTS.",
+      "url": "https://x.com/FirstSquawk/status/2138692278369894451",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138691583826632970",
+      "timestamp_utc": "2026-12-31T17:39:43Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HACKERS BREACH DATADOG SYSTEM, ACCESS PARTNER DATA: THE INFORMATION UNAUTHORIZED PARTY ACCESSED A PARTNER'S DATADOG ORGANISATION DETAILS AND SETTINGS....",
+      "summary": "HACKERS BREACH DATADOG SYSTEM, ACCESS PARTNER DATA: THE INFORMATION UNAUTHORIZED PARTY ACCESSED A PARTNER'S DATADOG ORGANISATION DETAILS AND SETTINGS. EXPOSED INFORMATION INCLUDED USER NAMES AND EMAIL ADDRESSES. DATADOG HAS REMOVED THE UNAUTHORIZED ACCESS AND BLOCKED THE IP ADDRESSES INVOLVED.",
+      "url": "https://x.com/FirstSquawk/status/2138691583826632970",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138690924557566219",
+      "timestamp_utc": "2026-12-31T17:37:06Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "DATADOG HACKERS BREACHED ITS SYSTEMS AND ACCESSED PARTNER ORGANISATION DETAILS, SETTINGS AND USER NAMES AND EMAIL ADDRESSES; UNAUTHORISED ACCESS HAS B...",
+      "summary": "DATADOG HACKERS BREACHED ITS SYSTEMS AND ACCESSED PARTNER ORGANISATION DETAILS, SETTINGS AND USER NAMES AND EMAIL ADDRESSES; UNAUTHORISED ACCESS HAS BEEN REMOVED AND INVOLVED IP ADDRESSES BLOCKED, THE INFORMATION REPORTS.",
+      "url": "https://x.com/FirstSquawk/status/2138690924557566219",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2138690280974909713",
+      "timestamp_utc": "2026-12-31T17:34:32Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$DDOG - HACKERS BREACHED DATADOG SYSTEM, ACCESSED PARTNER DATA - THE INFORMATION DATADOG HAS SINCE REMOVED UNAUTHORIZED ACCESS TO CO'S SYSTEM THROUGH ...",
+      "summary": "$DDOG - HACKERS BREACHED DATADOG SYSTEM, ACCESSED PARTNER DATA - THE INFORMATION DATADOG HAS SINCE REMOVED UNAUTHORIZED ACCESS TO CO'S SYSTEM THROUGH WHICH BREACH OCCURRED, BLOCKED IP ADDRESSES INVOLVED - THE INFORMATION",
+      "url": "https://x.com/DeItaone/status/2138690280974909713",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138688853590573345",
+      "timestamp_utc": "2026-12-31T17:28:52Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US 30-YR FIXED RATE MORTGAGE AVERAGES 7.25% IN DEC 31 WEEK VS 7.21% PRIOR WEEK - FREDDIE MAC",
+      "summary": "US 30-YR FIXED RATE MORTGAGE AVERAGES 7.25% IN DEC 31 WEEK VS 7.21% PRIOR WEEK - FREDDIE MAC",
+      "url": "https://x.com/FirstSquawk/status/2138688853590573345",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-DeItaone-2138682903345139973",
       "timestamp_utc": "2026-12-31T17:05:13Z",
@@ -176,58 +241,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138672208813908410",
-      "timestamp_utc": "2026-12-31T16:22:43Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE",
-      "summary": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE",
-      "url": "https://x.com/FirstSquawk/status/2138672208813908410",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138672121417269499",
-      "timestamp_utc": "2026-12-31T16:22:23Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR",
-      "summary": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR",
-      "url": "https://x.com/FirstSquawk/status/2138672121417269499",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138669140449874416",
-      "timestamp_utc": "2026-12-31T16:10:32Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED",
-      "summary": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED",
-      "url": "https://x.com/FirstSquawk/status/2138669140449874416",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138666729534570981",
-      "timestamp_utc": "2026-12-31T16:00:57Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
-      "summary": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
-      "url": "https://x.com/FirstSquawk/status/2138666729534570981",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-JavierBlas-2138665589837082865",
       "timestamp_utc": "2026-12-31T15:56:25Z",
       "author": "Javier Blas",
@@ -263,19 +276,6 @@
       "title": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may...",
       "summary": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may have compromised personal data The agency manages systems for passports, national ID cards and driving licenses. All online services have been temporarily disabled while authorities investigate the breach and secure affected systems. The attack follows a wave of cyber incidents targeting French government infrastructure. Prime…",
       "url": "https://x.com/DeItaone/status/2138661815919767784",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138660268238377022",
-      "timestamp_utc": "2026-12-31T15:35:16Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
-      "summary": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
-      "url": "https://x.com/DeItaone/status/2138660268238377022",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
