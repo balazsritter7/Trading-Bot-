@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T07:16:05Z",
+  "updated_at_utc": "2026-12-31T07:31:09Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -12,7 +12,7 @@
     "scanner_state": "ok",
     "scanner_age_minutes": 0.63
   },
-  "daily_pnl_pct": 0.019902,
+  "daily_pnl_pct": 0.111969,
   "open_positions": 12,
   "last_marks": {
     "scanner:MSTR": {
@@ -40,7 +40,7 @@
       "book": "scanner",
       "symbol": "ETH",
       "side": "LONG",
-      "mark_px": 1639.6,
+      "mark_px": 1645.6,
       "stop": 1598.51
     },
     "hyperliquid:TAO": {
