@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-31T15:00:58Z",
+  "updated_at": "2026-12-31T15:16:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17016",
+      "timestamp_utc": "2026-12-31T15:12:48Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.",
+      "summary_hu": "JUST IN: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones. @WatcherGuru",
+      "raw_text": "JUST IN: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17016",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798729250380WPTS7CBiL",
+      "timestamp_utc": "2026-12-31T15:00:50Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
+      "summary_hu": "WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
+      "raw_text": "WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
+      "tickers": [],
+      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798728331920BZcdbahcea",
       "timestamp_utc": "2026-12-31T14:45:31Z",
@@ -393,35 +419,6 @@
       ],
       "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11848",
-      "timestamp_utc": "2026-12-31T03:52:52Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whales are accumulating $ZEC!",
-      "summary_hu": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance . https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "raw_text": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance . https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "tickers": [
-        "ZEC",
-        "BNB"
-      ],
-      "url": "https://t.me/lookonchainchannel/11848",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17012",
-      "timestamp_utc": "2026-12-31T03:29:54Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
-      "severity": "critical",
-      "title_hu": "Hack: Crypto theft hits an all-time high of $10,000,000,000 in 2026.",
-      "summary_hu": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026. @WatcherGuru",
-      "raw_text": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17012",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }

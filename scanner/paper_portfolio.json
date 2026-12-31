@@ -284,8 +284,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.076769,
-    "daily_pnl_usd": -7.881252,
+    "daily_pnl_pct": -0.147355,
+    "daily_pnl_usd": -15.127625,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -1231,9 +1231,14 @@
       "equity_usd": 10258.25586612344,
       "event": "mark",
       "timestamp_utc": "2026-12-31T15:00:22Z"
+    },
+    {
+      "equity_usd": 10251.009492810563,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T15:15:31Z"
     }
   ],
-  "equity_usd": 10258.25586612344,
+  "equity_usd": 10251.009492810563,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2541,6 +2546,20 @@
       "reason": "FAIL",
       "symbol": "VVV",
       "type": "signal_skipped"
+    },
+    {
+      "symbol": "PPLT",
+      "type": "signal_expired"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "kPEPE",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "VVV",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2559,19 +2578,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.5826,
+    "cumulative_return_pct": 2.5101,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10258.255866,
+    "equity_usd": 10251.009493,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.58% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.51% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9934,
-    "open_notional_usd": 9933.7358,
-    "phase1_progress_pct": 25.83,
+    "notional_multiplier": 0.9926,
+    "open_notional_usd": 9926.4894,
+    "phase1_progress_pct": 25.1,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 51.65,
+    "phase2_progress_pct": 50.2,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2583,7 +2602,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T15:00:22Z",
+    "at_utc": "2026-12-31T15:15:31Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -2595,11 +2614,11 @@
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 0.00388536,
         "symbol": "kPEPE",
-        "timestamp_utc": "2026-12-31T15:00:22Z",
+        "timestamp_utc": "2026-12-31T15:15:31Z",
         "tp1": 0.00365329,
         "tp2": 0.00357593
       },
@@ -2613,11 +2632,11 @@
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 35.8998,
         "symbol": "VVV",
-        "timestamp_utc": "2026-12-31T15:00:22Z",
+        "timestamp_utc": "2026-12-31T15:15:31Z",
         "tp1": 32.5524,
         "tp2": 31.4366
       }
@@ -2736,7 +2755,7 @@
       ],
       "h4_trend": "UP",
       "in_mid_range": false,
-      "mark_px": 1633.3,
+      "mark_px": 1628.7,
       "opened_at_utc": "2026-12-31T00:45:31Z",
       "planned_entry": 1625.7,
       "planned_r": 2.000367782272886,
@@ -2751,29 +2770,13 @@
       "target": 1680.09,
       "tp1": 1680.09,
       "tp2": 1707.28,
-      "unrealized_pnl_usd": 10.691787528366296
+      "unrealized_pnl_usd": 3.445414215490761
     }
   ],
   "paper_trading_only": true,
   "peak_equity_usd": 10342.172022090015,
-  "pending_signals": [
-    {
-      "account_id": "paper:stock:PPLT",
-      "asset_class": "stock",
-      "bar_status": "active",
-      "expires_at_utc": "2026-12-31T15:00:24Z",
-      "planned_entry": 12.7069,
-      "planned_r": 1.9988276670574365,
-      "queued_at_utc": "2026-12-29T15:00:24Z",
-      "side": "SHORT",
-      "signal_px": 12.650099754333496,
-      "status": "pending",
-      "stop": 12.8775,
-      "symbol": "PPLT",
-      "target": 12.3659
-    }
-  ],
+  "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T15:00:22Z"
+  "updated_at_utc": "2026-12-31T15:15:31Z"
 }
