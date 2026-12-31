@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:31:14Z",
+  "updated_at": "2026-12-31T20:46:16Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138735673372995641",
+      "timestamp_utc": "2026-12-31T20:34:54Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
+      "summary": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
+      "url": "https://x.com/FirstSquawk/status/2138735673372995641",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138733274218533275",
       "timestamp_utc": "2026-12-31T20:25:22Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "SOUTH KOREAN PRESIDENT LEE VOWED TO PURSUE DIALOGUE WITH NORTH KOREA AND EXPEDITE THE RECOVERY OF WARTIME OPERATIONAL CONTROL FROM THE US. LEE ALSO PL...",
       "summary": "SOUTH KOREAN PRESIDENT LEE VOWED TO PURSUE DIALOGUE WITH NORTH KOREA AND EXPEDITE THE RECOVERY OF WARTIME OPERATIONAL CONTROL FROM THE US. LEE ALSO PLANS TO SEEK US NUCLEAR-FUEL TALKS FOR NUCLEAR-POWERED SUBMARINES AND ADDRESS ECONOMIC POLARISATION THROUGH MORE INCLUSIVE GROWTH.",
       "url": "https://x.com/FirstSquawk/status/2138729758301282396",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138728697708548208",
-      "timestamp_utc": "2026-12-31T20:07:11Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "NEW TRUMP-APPOINTED CONSUMER WATCHDOG RESCINDS PLAN TO CUT AGENCY WORKFORCE BY TWO-THIRDS, EMAIL SAYS.",
-      "summary": "NEW TRUMP-APPOINTED CONSUMER WATCHDOG RESCINDS PLAN TO CUT AGENCY WORKFORCE BY TWO-THIRDS, EMAIL SAYS.",
-      "url": "https://x.com/FirstSquawk/status/2138728697708548208",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

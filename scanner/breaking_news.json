@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T20:31:13Z",
+  "updated_at": "2026-12-31T20:46:15Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798749816932SCSIIADCMDLBHTROPFHR",
+      "timestamp_utc": "2026-12-31T20:43:36Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
+      "summary_hu": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
+      "raw_text": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-117882536901441330",
       "timestamp_utc": "2026-12-31T19:19:25Z",
@@ -393,21 +408,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11855",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798722015349ZPJUtPPPFQA",
-      "timestamp_utc": "2026-12-31T13:00:15Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Zcash Plans January Upgrade to Protect Private Payments From Quantum Attacks",
-      "summary_hu": "Zcash Plans January Upgrade to Protect Private Payments From Quantum Attacks",
-      "raw_text": "Zcash Plans January Upgrade to Protect Private Payments From Quantum Attacks",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
