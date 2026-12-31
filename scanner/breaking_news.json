@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T22:00:58Z",
+  "updated_at": "2026-12-31T22:15:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106802",
+      "timestamp_utc": "2026-12-31T22:07:00Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/e63f6e0b516839f565618bdab8f727f0693f2b9696a3e0e4c72be0954f7c7f5e",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798753777976UPTUBMAR",
       "timestamp_utc": "2026-12-31T21:49:37Z",
@@ -401,21 +416,6 @@
         "USDT"
       ],
       "url": "https://whale-alert.io/transaction/ethereum/0xc10bd80a1d665f214a9248f1fac7626a140052a2863d0cf075bb7c50c2eb8373",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106794",
-      "timestamp_utc": "2026-12-31T18:04:57Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex Details",
-      "tickers": [
-        "USDT"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x484f92c17d1f9c4e3b8bc6bbd957f31e7742243c5a9600a978d5cf808b41426a",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:00:58Z",
+  "updated_at": "2026-12-31T22:16:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2138759301749481848",
+      "timestamp_utc": "2026-12-31T22:08:48Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence su...",
+      "summary": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence suggesting drones based in Cuba could target his Mar-a-Lago estate in Florida, NBC News reports. “We have great defense. If we didn’t know about it, it would have been dangerous. But we knew about it,” Trump said. Reuters previously reported that Israeli intelligence alleged Iran had supplied attack drones to Cuba. Iran categoric…",
+      "url": "https://x.com/DeItaone/status/2138759301749481848",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138759112104288404",
+      "timestamp_utc": "2026-12-31T22:08:03Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
+      "summary": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
+      "url": "https://x.com/FirstSquawk/status/2138759112104288404",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138759100322439496",
+      "timestamp_utc": "2026-12-31T22:08:00Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
+      "summary": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
+      "url": "https://x.com/FirstSquawk/status/2138759100322439496",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138759088486105229",
+      "timestamp_utc": "2026-12-31T22:07:57Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHITE HOUSE ON CANADA: NECESSARY AND APPROPRIATE TO INCREASE TO 35% AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
+      "summary": "WHITE HOUSE ON CANADA: NECESSARY AND APPROPRIATE TO INCREASE TO 35% AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
+      "url": "https://x.com/FirstSquawk/status/2138759088486105229",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138759075349569864",
+      "timestamp_utc": "2026-12-31T22:07:54Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE US",
+      "summary": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE US",
+      "url": "https://x.com/FirstSquawk/status/2138759075349569864",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2138758949478277165",
+      "timestamp_utc": "2026-12-31T22:07:24Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% President Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehic...",
+      "summary": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% President Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehicles from 25% to 35%, Reuters reports. Canadian core automobile parts will also face a 35% tariff, intensifying trade pressure on Canada’s automotive industry. For vehicles and parts qualifying under the USMCA trade agreement, the tariff will apply only to their non-U.S. content. The move increases tariff costs for cross-border…",
+      "url": "https://x.com/DeItaone/status/2138758949478277165",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-NickTimiraos-2138742522876764192",
       "timestamp_utc": "2026-12-31T21:02:08Z",
       "author": "Nick Timiraos",
@@ -111,19 +189,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138742325006467546",
-      "timestamp_utc": "2026-12-31T21:01:20Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "DOW JONES UNOFFICIALLY CLOSES DOWN 473.83 POINTS, OR 0.95%, AT 49,488.68.",
-      "summary": "DOW JONES UNOFFICIALLY CLOSES DOWN 473.83 POINTS, OR 0.95%, AT 49,488.68.",
-      "url": "https://x.com/FirstSquawk/status/2138742325006467546",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2138742071691506101",
       "timestamp_utc": "2026-12-31T21:00:20Z",
       "author": "The Kobeissi Letter",
@@ -135,45 +200,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138738811354092017",
-      "timestamp_utc": "2026-12-31T20:47:23Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE.",
-      "summary": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE.",
-      "url": "https://x.com/FirstSquawk/status/2138738811354092017",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138738726608261217",
-      "timestamp_utc": "2026-12-31T20:47:02Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTE...",
-      "summary": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTERN SAUDI ARABIA.",
-      "url": "https://x.com/FirstSquawk/status/2138738726608261217",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138735673372995641",
-      "timestamp_utc": "2026-12-31T20:34:54Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
-      "summary": "IRAN'S FOREIGN MINISTRY SPOKESPERSON: PLANNING TO HOLD A MEETING IN THE COMING DAYS IN IRAN WITH THE PARTICIPATION OF REGIONAL COUNTRIES",
-      "url": "https://x.com/FirstSquawk/status/2138735673372995641",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138719931944374573",
@@ -265,32 +291,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138690280974909713",
-      "timestamp_utc": "2026-12-31T17:34:32Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$DDOG - HACKERS BREACHED DATADOG SYSTEM, ACCESSED PARTNER DATA - THE INFORMATION DATADOG HAS SINCE REMOVED UNAUTHORIZED ACCESS TO CO'S SYSTEM THROUGH ...",
-      "summary": "$DDOG - HACKERS BREACHED DATADOG SYSTEM, ACCESSED PARTNER DATA - THE INFORMATION DATADOG HAS SINCE REMOVED UNAUTHORIZED ACCESS TO CO'S SYSTEM THROUGH WHICH BREACH OCCURRED, BLOCKED IP ADDRESSES INVOLVED - THE INFORMATION",
-      "url": "https://x.com/DeItaone/status/2138690280974909713",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138682903345139973",
-      "timestamp_utc": "2026-12-31T17:05:13Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
-      "summary": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
-      "url": "https://x.com/DeItaone/status/2138682903345139973",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2138678820970336490",
