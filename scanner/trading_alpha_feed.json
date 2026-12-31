@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:46:16Z",
+  "updated_at": "2026-12-31T21:01:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138738811354092017",
+      "timestamp_utc": "2026-12-31T20:47:23Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE.",
+      "summary": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE.",
+      "url": "https://x.com/FirstSquawk/status/2138738811354092017",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138738726608261217",
+      "timestamp_utc": "2026-12-31T20:47:02Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTE...",
+      "summary": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTERN SAUDI ARABIA.",
+      "url": "https://x.com/FirstSquawk/status/2138738726608261217",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138735673372995641",
       "timestamp_utc": "2026-12-31T20:34:54Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "LESLIE'S - WELCOMES BACK STEVEN L. ORTEGA AS CEO; COMPANY NOW PRIVATELY OWNED BY TERM LOAN INVESTORS LED BY PACELINE EQUITY PARTNERS AND GREY HELM CAP...",
       "summary": "LESLIE'S - WELCOMES BACK STEVEN L. ORTEGA AS CEO; COMPANY NOW PRIVATELY OWNED BY TERM LOAN INVESTORS LED BY PACELINE EQUITY PARTNERS AND GREY HELM CAPITAL.",
       "url": "https://x.com/FirstSquawk/status/2138730618934690243",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138730603768086802",
-      "timestamp_utc": "2026-12-31T20:14:46Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "LESLIE'S - EMERGES FROM CHAPTER 11, ELIMINATING ABOUT $685 MILLION IN TERM DEBT, SECURING NEW CAPITAL AND CUTTING ANNUAL CASH INTEREST COSTS BY NEARLY...",
-      "summary": "LESLIE'S - EMERGES FROM CHAPTER 11, ELIMINATING ABOUT $685 MILLION IN TERM DEBT, SECURING NEW CAPITAL AND CUTTING ANNUAL CASH INTEREST COSTS BY NEARLY $60 MILLION.",
-      "url": "https://x.com/FirstSquawk/status/2138730603768086802",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138729758301282396",
-      "timestamp_utc": "2026-12-31T20:11:24Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SOUTH KOREAN PRESIDENT LEE VOWED TO PURSUE DIALOGUE WITH NORTH KOREA AND EXPEDITE THE RECOVERY OF WARTIME OPERATIONAL CONTROL FROM THE US. LEE ALSO PL...",
-      "summary": "SOUTH KOREAN PRESIDENT LEE VOWED TO PURSUE DIALOGUE WITH NORTH KOREA AND EXPEDITE THE RECOVERY OF WARTIME OPERATIONAL CONTROL FROM THE US. LEE ALSO PLANS TO SEEK US NUCLEAR-FUEL TALKS FOR NUCLEAR-POWERED SUBMARINES AND ADDRESS ECONOMIC POLARISATION THROUGH MORE INCLUSIVE GROWTH.",
-      "url": "https://x.com/FirstSquawk/status/2138729758301282396",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
