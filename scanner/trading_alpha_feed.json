@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:30:59Z",
+  "updated_at": "2026-12-31T23:45:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138781529119817947",
+      "timestamp_utc": "2026-12-31T23:37:07Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "RUSSIAN COMMUNIST LEADER ZYUGANOV TELLS KIM RUSSIA-NORTH KOREA TIES WILL CONTINUE TO GROW, KCNA REPORTS.",
+      "summary": "RUSSIAN COMMUNIST LEADER ZYUGANOV TELLS KIM RUSSIA-NORTH KOREA TIES WILL CONTINUE TO GROW, KCNA REPORTS.",
+      "url": "https://x.com/FirstSquawk/status/2138781529119817947",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-KobeissiLetter-2138775979669467498",
       "timestamp_utc": "2026-12-31T23:15:04Z",
@@ -185,19 +198,6 @@
       "title": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
       "summary": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
       "url": "https://x.com/FirstSquawk/status/2138759112104288404",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138759100322439496",
-      "timestamp_utc": "2026-12-31T22:08:00Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-      "summary": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-      "url": "https://x.com/FirstSquawk/status/2138759100322439496",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
