@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:46:04Z",
+  "updated_at": "2026-12-31T11:01:05Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138591309707538800",
+      "timestamp_utc": "2026-12-31T11:01:15Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SAUDI ARABIA 3Q NET FOREIGN DIRECT INVESTMENT SAR17.152B",
+      "summary": "SAUDI ARABIA 3Q NET FOREIGN DIRECT INVESTMENT SAR17.152B",
+      "url": "https://x.com/FirstSquawk/status/2138591309707538800",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138591273653284916",
+      "timestamp_utc": "2026-12-31T11:01:07Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "MOSCOW AND KYIV FINALIZE A NEW PRISONER-OF-WAR EXCHANGE: \"350 FOR 350",
+      "summary": "MOSCOW AND KYIV FINALIZE A NEW PRISONER-OF-WAR EXCHANGE: \"350 FOR 350",
+      "url": "https://x.com/FirstSquawk/status/2138591273653284916",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138588285056479679",
+      "timestamp_utc": "2026-12-31T10:49:14Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "RUSSIA AND UKRAINE EXCHANGE 350 PRISONERS OF WAR EACH IN THE FINAL PHASE OF A U.S.-MEDIATED SWAP, THE RUSSIAN DEFENSE MINISTRY SAYS",
+      "summary": "RUSSIA AND UKRAINE EXCHANGE 350 PRISONERS OF WAR EACH IN THE FINAL PHASE OF A U.S.-MEDIATED SWAP, THE RUSSIAN DEFENSE MINISTRY SAYS",
+      "url": "https://x.com/FirstSquawk/status/2138588285056479679",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138588265980854312",
+      "timestamp_utc": "2026-12-31T10:49:10Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "\"UKRAINIAN ARMED FORCES CONTINUE TO FIRE ARTILLERY AND ATTACK OUR TROOPS' POSITIONS WITH DRONES IN SOME SECTORS,\" RUSSIA'S DEFENSE MINISTRY SAYS, CLAI...",
+      "summary": "\"UKRAINIAN ARMED FORCES CONTINUE TO FIRE ARTILLERY AND ATTACK OUR TROOPS' POSITIONS WITH DRONES IN SOME SECTORS,\" RUSSIA'S DEFENSE MINISTRY SAYS, CLAIMING TO HAVE RECORDED \"420 VIOLATIONS\" OF THE TRUCE",
+      "url": "https://x.com/FirstSquawk/status/2138588265980854312",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138584445573906840",
       "timestamp_utc": "2026-12-31T10:33:59Z",
       "author": "First Squawk",
@@ -98,32 +150,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138582524817457592",
-      "timestamp_utc": "2026-12-31T10:26:21Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ZELENSKIY SAYS 350 UKRAINIAN PRISONERS OF WAR RETURNED IN FOURTH STAGE OF LARGE-SCALE SWAP WITH RUSSIA",
-      "summary": "ZELENSKIY SAYS 350 UKRAINIAN PRISONERS OF WAR RETURNED IN FOURTH STAGE OF LARGE-SCALE SWAP WITH RUSSIA",
-      "url": "https://x.com/FirstSquawk/status/2138582524817457592",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138581214995075524",
-      "timestamp_utc": "2026-12-31T10:21:09Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BRENT CRUDE FUTURES RISE 6% TO $89.42 A BARREL",
-      "summary": "BRENT CRUDE FUTURES RISE 6% TO $89.42 A BARREL",
-      "url": "https://x.com/FirstSquawk/status/2138581214995075524",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2138578526458843603",
       "timestamp_utc": "2026-12-31T10:10:28Z",
       "author": "The Kobeissi Letter",
@@ -135,19 +161,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138578526458843603",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138574654491222331",
-      "timestamp_utc": "2026-12-31T09:55:05Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BMW TO RECALL 499,555 VEHICLES MADE IN CHINA",
-      "summary": "BMW TO RECALL 499,555 VEHICLES MADE IN CHINA",
-      "url": "https://x.com/FirstSquawk/status/2138574654491222331",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138474834686324784",
@@ -187,19 +200,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138432352967598203",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138428297612771337",
-      "timestamp_utc": "2026-12-31T00:13:30Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CHINA IS LIKELY TO BEGIN WITH LIMITED RETALIATION WHEN NEW US CHIP-EXPORT RESTRICTIONS TAKE EFFECT ON JAN. 2, KEEPING STRONGER MEASURES IN RESERVE AS ...",
-      "summary": "CHINA IS LIKELY TO BEGIN WITH LIMITED RETALIATION WHEN NEW US CHIP-EXPORT RESTRICTIONS TAKE EFFECT ON JAN. 2, KEEPING STRONGER MEASURES IN RESERVE AS IT ASSESSES WASHINGTON’S ENFORCEMENT; POSSIBLE RESPONSES INCLUDE ADJUSTING US AGRICULTURAL PURCHASES AND TIGHTENING EXPORTS OF CRITICAL MATERIALS. THE PHASED IMPLEMENTATION AND POTENTIAL EXEMPTIONS LEAVE ROOM FOR NEGOTIATIONS, BUT AGGRESSIVE US ENFORCEMENT COULD TRIGGER ESCALATION IN TRADE AND CRITICAL-MINERAL CONTROLS; UNCERTA…",
-      "url": "https://x.com/FirstSquawk/status/2138428297612771337",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138419390139813914",
