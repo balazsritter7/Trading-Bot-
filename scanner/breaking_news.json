@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-31T03:46:10Z",
+  "updated_at": "2026-12-31T04:01:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11848",
+      "timestamp_utc": "2026-12-31T03:52:52Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whales are accumulating $ZEC!",
+      "summary_hu": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance . https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "raw_text": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance . https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "tickers": [
+        "ZEC",
+        "BNB"
+      ],
+      "url": "https://t.me/lookonchainchannel/11848",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17012",
       "timestamp_utc": "2026-12-31T03:29:54Z",
@@ -240,23 +256,6 @@
       "tickers": [],
       "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11839",
-      "timestamp_utc": "2026-12-31T01:38:07Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: $BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://…",
-      "summary_hu": "$BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "raw_text": "$BTC and $ETH are pumping! Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "BNB"
-      ],
-      "url": "https://t.me/lookonchainchannel/11839",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798680665339TCNSoIW",
