@@ -1,20 +1,154 @@
 {
-  "updated_at": "2026-12-31T21:16:09Z",
+  "updated_at": "2026-12-31T21:31:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
     {
-      "id": "tree-1798751700075WSATtAIoAaTPitUS",
-      "timestamp_utc": "2026-12-31T21:15:00Z",
+      "id": "tree-1798752532417WPTDfONHbStHTCoAVA",
+      "timestamp_utc": "2026-12-31T21:28:52Z",
       "source_handle": "WHITEHOUSE",
       "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "summary_hu": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "raw_text": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
+      "tickers": [],
+      "url": "https://whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752346388TSD32DFAEC",
+      "timestamp_utc": "2026-12-31T21:25:46Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
       "severity": "high",
-      "title_hu": "Makró: WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
-      "summary_hu": "WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
-      "raw_text": "WHITEHOUSE: Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+      "title_hu": "Makró: TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
+      "summary_hu": "TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
+      "raw_text": "TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
       "tickers": [
         "SPY"
       ],
-      "url": "https://whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states",
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752315595WHPRPRRT3TR",
+      "timestamp_utc": "2026-12-31T21:25:15Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
+      "summary_hu": "WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
+      "raw_text": "WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752193687TTCAIIP",
+      "timestamp_utc": "2026-12-31T21:23:13Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
+      "summary_hu": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
+      "raw_text": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752158079TDNSEDFHCT",
+      "timestamp_utc": "2026-12-31T21:22:38Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
+      "summary_hu": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
+      "raw_text": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751933703WHDTIINAATIA3PAVTOCAPTAPOCR",
+      "timestamp_utc": "2026-12-31T21:18:53Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
+      "summary_hu": "WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
+      "raw_text": "WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751916765WHOCDTIINAATIT3PAVTIOPVTAPOCR",
+      "timestamp_utc": "2026-12-31T21:18:36Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
+      "summary_hu": "WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
+      "raw_text": "WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751836938WHSATTAIOAATPITUSR",
+      "timestamp_utc": "2026-12-31T21:17:16Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
+      "summary_hu": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
+      "raw_text": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751827339TSCATT3",
+      "timestamp_utc": "2026-12-31T21:17:07Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP SETS CANADA AUTO TARIFF TO 35%",
+      "summary_hu": "TRUMP SETS CANADA AUTO TARIFF TO 35%",
+      "raw_text": "TRUMP SETS CANADA AUTO TARIFF TO 35%",
+      "tickers": [
+        "SPY",
+        "GM"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798751786534WHSR3TOCA",
+      "timestamp_utc": "2026-12-31T21:16:26Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
+      "summary_hu": "WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
+      "raw_text": "WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
@@ -279,132 +413,6 @@
       ],
       "url": "https://bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7267",
-      "timestamp_utc": "2026-12-31T15:43:30Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES",
-      "summary_hu": "INTEL: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES More than 1,300 American troops and civilian contractors, along with families of those killed, are in line for the money. They were affected by attacks in Iraq and Afghanistan between 2003 and 2019. It is being paid out under a New York federal court's rulings in five combined lawsuits. US Central Command said on…",
-      "raw_text": "INTEL: US SEIZES $475 MILLION IN IRAN'S CRYPTO AND IS HANDING IT TO AMERICAN ATTACK VICTIMS AND FAMILIES More than 1,300 American troops and civilian contractors, along with families of those killed, are in line for the money. They were affected by attacks in Iraq and Afghanistan between 2003 and 2019. It is being paid out under a New York federal court's rulings in five combined lawsuits. US Central Command said on X that the crypto is tied to Iran's central bank. About $350 million was announced as frozen in October. Another $125 million was added in the past two months through joint work with government agencies and private companies. The military says the goal is to cut off money Tehran uses to sponsor terrorism. It is still working to uncover income sources of Iran's Revolutionary Guard. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2138662341260550648",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138660708896153830",
-      "timestamp_utc": "2026-12-31T15:37:02Z",
-      "source_handle": "@injective",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2026 was the biggest year in Injective history.",
-      "summary_hu": "2026 was the biggest year in Injective history. We launched the $INJ ETF and rang the @Nasdaq opening bell. More than $2B in RWAs are now onchain, with major banks and institutions from BNY to Hamilton Lane bringing funds to Injective. POSCO International and LG chose Injective for their live trade finance pilot. Institutional Rail went live and Injective Institutional Services became an SEC-registered transfer agen…",
-      "raw_text": "2026 was the biggest year in Injective history. We launched the $INJ ETF and rang the @Nasdaq opening bell. More than $2B in RWAs are now onchain, with major banks and institutions from BNY to Hamilton Lane bringing funds to Injective. POSCO International and LG chose Injective for their live trade finance pilot. Institutional Rail went live and Injective Institutional Services became an SEC-registered transfer agent. Injective USDC became the canonical standard across 20+ chains, while $INJ went live on @solana and @base with access across dozens more. We launched Injective One to give users a single point of access to the ecosystem. Injective reached 199 actively traded RWA markets, with a wave of new ecosystem dApps and releases across perps and agentic finance. We launched Injective Options on testnet and closed the year with CypherOS and Frontier, the first phase of our privacy and post-quantum infrastructure, live on public testnet. Each of these milestones serves the same ambition: bringing the full financial stack onto one network and making Injective the world’s leading blockchain for finance and the new internet economy 🧵",
-      "tickers": [
-        "INJ",
-        "USDC",
-        "SOL"
-      ],
-      "url": "https://x.com/injective/status/2138660708896153830",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17017",
-      "timestamp_utc": "2026-12-31T15:30:39Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US seizes $475,000,000 in cryptocurrency linked to Iran.",
-      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 US seizes $475,000,000 in cryptocurrency linked to Iran. US will distribute it to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families impacted by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇮🇷 US seizes $475,000,000 in cryptocurrency linked to Iran. US will distribute it to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families impacted by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019. @WatcherGuru",
-      "tickers": [
-        "PAXG"
-      ],
-      "url": "https://t.me/WatcherGuru/17017",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798731002532PLAEBC",
-      "timestamp_utc": "2026-12-31T15:30:02Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
-      "summary_hu": "PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
-      "raw_text": "PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17016",
-      "timestamp_utc": "2026-12-31T15:12:48Z",
-      "source_handle": "@WatcherGuru",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.",
-      "summary_hu": "JUST IN: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones. @WatcherGuru",
-      "raw_text": "JUST IN: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17016",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798729250380WPTS7CBiL",
-      "timestamp_utc": "2026-12-31T15:00:50Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
-      "summary_hu": "WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
-      "raw_text": "WHITEHOUSE: President Trump Signed 7 Congressional Bills into Law",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798728331920BZcdbahcea",
-      "timestamp_utc": "2026-12-31T14:45:31Z",
-      "source_handle": "BLEEPINGCOMPUTER",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
-      "summary_hu": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
-      "raw_text": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
-      "tickers": [],
-      "url": "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798727830131TBBdftasfb2Ttfs",
-      "timestamp_utc": "2026-12-31T14:37:10Z",
-      "source_handle": "THE BLOCK",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "summary_hu": "THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "raw_text": "THE BLOCK: Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "tickers": [
-        "TAO",
-        "THE"
-      ],
-      "url": "https://theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7266",
-      "timestamp_utc": "2026-12-31T14:29:04Z",
-      "source_handle": "@solidintel",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT",
-      "summary_hu": "INTEL: HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT Ripio says user balances are intact. The crypto platform serves Latin America and has not confirmed that anyone accessed customer data. That is more cautious than what founder and CEO Sebastián Serrano said earlier on X. He wrote that no personal data had been accessed. Newspaper Clarín obtained two filings Ripi…",
-      "raw_text": "INTEL: HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT Ripio says user balances are intact. The crypto platform serves Latin America and has not confirmed that anyone accessed customer data. That is more cautious than what founder and CEO Sebastián Serrano said earlier on X. He wrote that no personal data had been accessed. Newspaper Clarín obtained two filings Ripio sent to Argentina's securities regulator. In them, the company says attackers got in through a security flaw in one of its own services that was open to the internet. They went on to reach cloud accounts behind its live systems, login credentials and system settings. Ripio detected the breach on the night of Dec 27. The last recorded activity by the attackers came 30 hours later, early on Dec 29. Twitter | News",
-      "tickers": [],
-      "url": "https://t.me/solidintel/7266",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
