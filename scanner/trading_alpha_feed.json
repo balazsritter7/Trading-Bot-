@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:16:00Z",
+  "updated_at": "2026-12-31T22:30:55Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138761648840245662",
+      "timestamp_utc": "2026-12-31T22:18:08Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP PLANS TO RAISE TARIFFS ON CANADIAN VEHICLES AND PARTS TO 35% US TARIFF ON CANADIAN-MADE VEHICLES TO RISE TO 35% FROM 25%. US ALSO PLANS TO INTRO...",
+      "summary": "TRUMP PLANS TO RAISE TARIFFS ON CANADIAN VEHICLES AND PARTS TO 35% US TARIFF ON CANADIAN-MADE VEHICLES TO RISE TO 35% FROM 25%. US ALSO PLANS TO INTRODUCE A 35% TARIFF ON CANADIAN AUTO PARTS, WHICH WERE PREVIOUSLY EXEMPT. US-MADE CONTENT WITHIN CANADIAN VEHICLES WILL CONTINUE TO BE EXEMPT FROM TARIFFS. EFFECTIVE TARIFF ON CANADIAN VEHICLES IS ESTIMATED AT AROUND 17.5% AFTER EXCLUDING US CONTENT. EXACT IMPLEMENTATION DATE HAS NOT BEEN SPECIFIED. MOVE COULD DISRUPT NORTH AMERI…",
+      "url": "https://x.com/FirstSquawk/status/2138761648840245662",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138761424600252857",
+      "timestamp_utc": "2026-12-31T22:17:14Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "KIM JONG UN CONGRATULATES CUBAN PRESIDENT AND URGES HIM TO DEFEND CUBA'S SOVEREIGNTY. KIM URGES CUBA TO DELIVER A FIRM RESPONSE TO THE US ATTACK, YONH...",
+      "summary": "KIM JONG UN CONGRATULATES CUBAN PRESIDENT AND URGES HIM TO DEFEND CUBA'S SOVEREIGNTY. KIM URGES CUBA TO DELIVER A FIRM RESPONSE TO THE US ATTACK, YONHAP REPORTS, CITING NORTH KOREAN RADIO.",
+      "url": "https://x.com/FirstSquawk/status/2138761424600252857",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-DeItaone-2138759301749481848",
       "timestamp_utc": "2026-12-31T22:08:48Z",
@@ -161,32 +187,6 @@
       "url": "https://x.com/NickTimiraos/status/2138742522876764192",
       "source_type": "x",
       "source_label": "X @NickTimiraos"
-    },
-    {
-      "id": "x-FirstSquawk-2138742417239249366",
-      "timestamp_utc": "2026-12-31T21:01:42Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "NASDAQ UNOFFICIALLY CLOSES DOWN 243.10 POINTS, OR 0.98%, AT 24,486.72.",
-      "summary": "NASDAQ UNOFFICIALLY CLOSES DOWN 243.10 POINTS, OR 0.98%, AT 24,486.72.",
-      "url": "https://x.com/FirstSquawk/status/2138742417239249366",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138742368044306931",
-      "timestamp_utc": "2026-12-31T21:01:31Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "S&P 500 UNOFFICIALLY CLOSES DOWN 68.80 POINTS, OR 0.94%, AT 7,262.64.",
-      "summary": "S&P 500 UNOFFICIALLY CLOSES DOWN 68.80 POINTS, OR 0.94%, AT 7,262.64.",
-      "url": "https://x.com/FirstSquawk/status/2138742368044306931",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138742071691506101",
