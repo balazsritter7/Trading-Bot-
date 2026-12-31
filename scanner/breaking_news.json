@@ -1,7 +1,71 @@
 {
-  "updated_at": "2026-12-31T02:30:53Z",
+  "updated_at": "2026-12-31T02:46:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798684820318WHTSPAIOCIUR",
+      "timestamp_utc": "2026-12-31T02:40:20Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
+      "summary_hu": "WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
+      "raw_text": "WHITE HOUSE: TRUMP SIGNS PROCLAMATION ADJUSTING IMPORTS OF COPPER INTO US",
+      "tickers": [
+        "SPY",
+        "CPER"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798684789647UTI1TORCJ12",
+      "timestamp_utc": "2026-12-31T02:39:49Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
+      "summary_hu": "US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
+      "raw_text": "US TO IMPOSE 15% TARIFF ON REFINED COPPER JAN 1, 2027",
+      "tickers": [
+        "SPY",
+        "CPER"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798684741784WFSATtAIoCitUS",
+      "timestamp_utc": "2026-12-31T02:39:01Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "summary_hu": "WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "raw_text": "WHITEHOUSE: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "tickers": [
+        "SPY",
+        "CPER"
+      ],
+      "url": "https://whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11845",
+      "timestamp_utc": "2026-12-31T02:37:36Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken .",
+      "summary_hu": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken . https://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19 https://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
+      "raw_text": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken . https://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19 https://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
+      "tickers": [
+        "ETH",
+        "SOL"
+      ],
+      "url": "https://t.me/lookonchainchannel/11845",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138462724044853290",
       "timestamp_utc": "2026-12-31T02:30:19Z",
@@ -361,60 +425,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798662514563TSBEFIAWH",
-      "timestamp_utc": "2026-12-30T20:28:34Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
-      "summary_hu": "TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
-      "raw_text": "TRUMP SIGNS BILL EXTENDING FOREIGN INTEL AUTHORITY: WHITE HOUSE",
-      "tickers": [
-        "INTC"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798662380564WPTS1CBiLaI3V",
-      "timestamp_utc": "2026-12-30T20:26:20Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
-      "summary_hu": "WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
-      "raw_text": "WHITEHOUSE: President Trump Signed 103 Congressional Bills into Law and Issued 3 Vetoes",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798659919466AAsePgmpadadEaC",
-      "timestamp_utc": "2026-12-30T19:45:19Z",
-      "source_handle": "AP",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
-      "summary_hu": "AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
-      "raw_text": "AP: Apuestas sospechosas en Polymarket ganan mucho poco antes del ataque de EEUU a Cuba",
-      "tickers": [],
-      "url": "https://apnews.com/article/cuba-polymarket-apuestas-trump-ataque-1df5233c3a5ac5ab0237380c7824d3ce",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17003",
-      "timestamp_utc": "2026-12-30T19:36:07Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Fed officials warn cyberattacks could threaten the US economy.",
-      "summary_hu": "JUST IN: 🇺🇸 Fed officials warn cyberattacks could threaten the US economy. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 Fed officials warn cyberattacks could threaten the US economy. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17003",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     }
   ]
 }
