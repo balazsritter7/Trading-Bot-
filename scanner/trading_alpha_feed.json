@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:01:02Z",
+  "updated_at": "2026-12-31T23:16:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138773064150311311",
+      "timestamp_utc": "2026-12-31T23:03:29Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CARNEY: CANADA IS CAREFULLY REVIEWING THESE NEW U.S. TARIFFS AND, IF THEY ARE IMPLEMENTED, WE WILL NOT HESITATE TO TAKE APPROPRIATE ACTIONS TO PROTECT...",
+      "summary": "CARNEY: CANADA IS CAREFULLY REVIEWING THESE NEW U.S. TARIFFS AND, IF THEY ARE IMPLEMENTED, WE WILL NOT HESITATE TO TAKE APPROPRIATE ACTIONS TO PROTECT CANADIAN WORKERS AND BUSINESSES",
+      "url": "https://x.com/DeItaone/status/2138773064150311311",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2138772959720608119",
+      "timestamp_utc": "2026-12-31T23:03:04Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CARNEY: TARIFF ACTIONS ARE ENTIRELY UNJUSTIFIED AND DIRECTLY VIOLATE U.S. OBLIGATIONS UNDER THE CANADA–UNITED STATES–MEXICO AGREEMENT",
+      "summary": "CARNEY: TARIFF ACTIONS ARE ENTIRELY UNJUSTIFIED AND DIRECTLY VIOLATE U.S. OBLIGATIONS UNDER THE CANADA–UNITED STATES–MEXICO AGREEMENT",
+      "url": "https://x.com/DeItaone/status/2138772959720608119",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-FirstSquawk-2138767527362912474",
       "timestamp_utc": "2026-12-31T22:41:29Z",
@@ -237,32 +263,6 @@
       "title": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
       "summary": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
       "url": "https://x.com/DeItaone/status/2138712331093713121",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138696152614617493",
-      "timestamp_utc": "2026-12-31T17:57:52Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major mili...",
-      "summary": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major military campaign against Iran. “We haven't made a decision. No decisions yet,” Trump said following Wednesday's national security meeting. U.S. officials confirmed that military options were discussed, alongside the naval blockade and escalating tensions in the Strait of Hormuz. Iran warned that renewed attacks would trigger a bro…",
-      "url": "https://x.com/DeItaone/status/2138696152614617493",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138695781251244509",
-      "timestamp_utc": "2026-12-31T17:56:23Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES",
-      "summary": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES",
-      "url": "https://x.com/DeItaone/status/2138695781251244509",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
