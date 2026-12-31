@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-31T17:16:01Z",
+  "updated_at": "2026-12-31T17:28:42Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138688452006650345",
+      "timestamp_utc": "2026-12-31T17:27:17Z",
+      "source_handle": "@eCash",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: 2026 marked 5 years of eCash!",
+      "summary_hu": "2026 marked 5 years of eCash! 🎉 From network upgrades and improved wallets to new ways to use $XEC, it was a year of progress and challenges that tested our ecosystem. Let’s look back at the key milestones that shaped eCash in 2026. 👇 eCash Year in Review — 2026 2026 marked five years of eCash and another year of progress toward accessible electronic cash. Network upgrades strengthened the protocol, wallets and paym…",
+      "raw_text": "2026 marked 5 years of eCash! 🎉 From network upgrades and improved wallets to new ways to use $XEC, it was a year of progress and challenges that tested our ecosystem. Let’s look back at the key milestones that shaped eCash in 2026. 👇 eCash Year in Review — 2026 2026 marked five years of eCash and another year of progress toward accessible electronic cash. Network upgrades strengthened the protocol, wallets and payment tools improved, and new applications brought more ways to use XEC. The year also brought challenges that tested our ecosystem. Here are the key milestones that shaped eCash throughout the year. Major Upgrades & Developments Network upgrades and #TheHardening The May 15 network upgrade was completed, bringing improvements to the Avalanche Pre-Consensus and mining for higher transaction volumes. The November 15 upgrade brought important security improvements and bug fixes addressing findings from TeamSocket’s 2026 eCash node audit, marking another milestone in #TheHardening. 🛡️ 2026 eCash Security Audit On September 28, TeamSocket published its 2026 audit of the eCash node, covering findings from May through September. Nearly everything documented had been fixed by pu…",
+      "tickers": [
+        "XEC",
+        "EUR",
+        "HD"
+      ],
+      "url": "https://x.com/eCash/status/2138688452006650345",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106792",
       "timestamp_utc": "2026-12-31T16:47:28Z",
@@ -394,21 +411,6 @@
       ],
       "url": "https://x.com/lookonchain/status/2092871959864574395",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106785",
-      "timestamp_utc": "2026-12-31T10:18:46Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/027e7504212614ab34f270a97220cec14c47f5bbc2fecbd6fda380b34b10f7dd",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
