@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:31:08Z",
+  "updated_at": "2026-12-31T11:46:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,45 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138597976356561097",
+      "timestamp_utc": "2026-12-31T11:27:45Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHO: NO SECONDARY CASES HAVE BEEN REPORTED AMONG CONTACTS WHO HAVE COMPLETED FOLLOW-UP",
+      "summary": "WHO: NO SECONDARY CASES HAVE BEEN REPORTED AMONG CONTACTS WHO HAVE COMPLETED FOLLOW-UP",
+      "url": "https://x.com/FirstSquawk/status/2138597976356561097",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138597956941193528",
+      "timestamp_utc": "2026-12-31T11:27:40Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHO: MERS-COV NEUTRALIZING ANTIBODY TESTING HAD IDENTIFIED A SINGLE POSITIVE RESULT IN AN ASYMPTOMATIC HOUSEHOLD MEMBER OF ONE OF THE CONFIRMED CASES",
+      "summary": "WHO: MERS-COV NEUTRALIZING ANTIBODY TESTING HAD IDENTIFIED A SINGLE POSITIVE RESULT IN AN ASYMPTOMATIC HOUSEHOLD MEMBER OF ONE OF THE CONFIRMED CASES",
+      "url": "https://x.com/FirstSquawk/status/2138597956941193528",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138597937731227957",
+      "timestamp_utc": "2026-12-31T11:27:36Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHO: NO EPIDEMIOLOGICAL LINKS HAVE BEEN IDENTIFIED AMONG THE THREE CONFIRMED CASES TO DATE",
+      "summary": "WHO: NO EPIDEMIOLOGICAL LINKS HAVE BEEN IDENTIFIED AMONG THE THREE CONFIRMED CASES TO DATE",
+      "url": "https://x.com/FirstSquawk/status/2138597937731227957",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138597905699356745",
       "timestamp_utc": "2026-12-31T11:27:28Z",
       "author": "First Squawk",
@@ -107,45 +146,6 @@
       "title": "TRADERS BOOST ECB RATE BETS; FAVOR TWO MORE 25BPS HIKES IN 2027",
       "summary": "TRADERS BOOST ECB RATE BETS; FAVOR TWO MORE 25BPS HIKES IN 2027",
       "url": "https://x.com/FirstSquawk/status/2138593748879872043",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138592884983271850",
-      "timestamp_utc": "2026-12-31T11:07:31Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "XI: CHINA OIL PRICES, CPI REMAIN BASICALLY STABLE",
-      "summary": "XI: CHINA OIL PRICES, CPI REMAIN BASICALLY STABLE",
-      "url": "https://x.com/FirstSquawk/status/2138592884983271850",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138592863579754964",
-      "timestamp_utc": "2026-12-31T11:07:26Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "XI: CHINA ECONOMY SHOWS RESILIENCE IN 2026",
-      "summary": "XI: CHINA ECONOMY SHOWS RESILIENCE IN 2026",
-      "url": "https://x.com/FirstSquawk/status/2138592863579754964",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138592846450176413",
-      "timestamp_utc": "2026-12-31T11:07:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "XI: AI DEVELOPING QUICKLY IN CHINA",
-      "summary": "XI: AI DEVELOPING QUICKLY IN CHINA",
-      "url": "https://x.com/FirstSquawk/status/2138592846450176413",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -299,8 +299,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
-      "summary": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
+      "title": "magma-finance:native Shorts got REKT",
+      "summary": "magma-finance:native Shorts got REKT",
       "url": "https://x.com/coinglass_com/status/2138309741935751676",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -403,8 +403,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
-      "summary": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
+      "title": "When can we get there😶‍🌫️😶‍🌫️",
+      "summary": "When can we get there😶‍🌫️😶‍🌫️",
       "url": "https://x.com/coinglass_com/status/2138254703917994212",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -429,8 +429,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Nice call right? https://t.co/IQLmwdZ5Ez",
-      "summary": "Nice call right? https://t.co/IQLmwdZ5Ez",
+      "title": "Nice call right?",
+      "summary": "Nice call right? CoinGlass: $47777.7 Link: https://x.com/coinglass_com/status/2137983204103803267",
       "url": "https://x.com/coinglass_com/status/2138196014503018849",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -468,8 +468,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "$47777.7 https://t.co/ftlLlCzDX8",
-      "summary": "$47777.7 https://t.co/ftlLlCzDX8",
+      "title": "$47777.7",
+      "summary": "$47777.7 CoinGlass: Nice bid on $47777 Link: https://x.com/coinglass_com/status/2137906310498676832",
       "url": "https://x.com/coinglass_com/status/2137983204103803267",
       "source_type": "x",
       "source_label": "X @coinglass_com"
