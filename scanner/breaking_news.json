@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:01:16Z",
+  "updated_at": "2026-12-31T05:16:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798693774048CBdsbWcdNw",
+      "timestamp_utc": "2026-12-31T05:09:34Z",
+      "source_handle": "COINTELEGRAPH",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "summary_hu": "COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "raw_text": "COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11848",
       "timestamp_utc": "2026-12-31T03:52:52Z",
@@ -403,21 +418,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/17005",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798671806786SAIAOPDIRCCDR",
-      "timestamp_utc": "2026-12-30T23:03:26Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
-      "summary_hu": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
-      "raw_text": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN RIYADH CITY - CIVIL DEFENCE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
