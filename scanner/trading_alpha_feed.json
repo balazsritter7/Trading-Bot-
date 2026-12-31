@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:31:09Z",
+  "updated_at": "2026-12-31T12:46:15Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-glassnode-2138613637875167647",
+      "timestamp_utc": "2026-12-31T12:29:59Z",
+      "author": "Glassnode",
+      "handle": "glassnode",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
+      "url": "https://x.com/glassnode/status/2138613637875167647",
+      "source_type": "x",
+      "source_label": "X @glassnode"
+    },
     {
       "id": "x-FirstSquawk-2138612523415007577",
       "timestamp_utc": "2026-12-31T12:25:33Z",
@@ -551,19 +564,6 @@
       "url": "https://x.com/RohOnChain/status/2137921723001638988",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-glassnode-2137649956580139158",
-      "timestamp_utc": "2026-12-28T20:40:39Z",
-      "author": "glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "This was one of Bitcoin's fastest crashes in years, and the rebound is stronger than usual. bitcoin:native is now slightly above where it stood three weeks after most past crashes. But most of those recoveries still wen…",
-      "summary": "This was one of Bitcoin's fastest crashes in years, and the rebound is stronger than usual. bitcoin:native is now slightly above where it stood three weeks after most past crashes. But most of those recoveries still went back to the low within three months. https://t.co/cpLx2IDB1H",
-      "url": "https://x.com/glassnode/status/2137649956580139158",
-      "source_type": "x",
-      "source_label": "X @glassnode"
     },
     {
       "id": "x-RohOnChain-2137627978200920304",
