@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:16:08Z",
+  "updated_at": "2026-12-31T23:28:15Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2138775979669467498",
+      "timestamp_utc": "2026-12-31T23:15:04Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark...",
+      "summary": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ. The US-Canada trade war is ramping up again.",
+      "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2138773064150311311",
       "timestamp_utc": "2026-12-31T23:03:29Z",
@@ -343,19 +356,6 @@
       "url": "https://x.com/RohOnChain/status/2138664879259308205",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-KobeissiLetter-2138658689372332475",
-      "timestamp_utc": "2026-12-31T15:29:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Ru...",
-      "summary": "BREAKING: The Russell 1000 Value Index is up +20.8% so far in 2026, on track for its strongest annual performance since 2021. At the same time, the Russell 1000 Growth Index is down -5.3%, on track for its worst annual performance since 2022. This brings the performance gap between the 2 indexes to 26.1 percentage points, on track for the largest annual outperformance by Value since 2000. The gap has widened significantly since the first week of October, when it stood below…",
-      "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-lookonchain-2138635052913484031",
