@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T14:16:03Z",
+  "updated_at": "2026-12-31T14:31:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7266",
+      "timestamp_utc": "2026-12-31T14:29:04Z",
+      "source_handle": "@solidintel",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT",
+      "summary_hu": "INTEL: HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT Ripio says user balances are intact. The crypto platform serves Latin America and has not confirmed that anyone accessed customer data. That is more cautious than what founder and CEO Sebastián Serrano said earlier on X. He wrote that no personal data had been accessed. Newspaper Clarín obtained two filings Ripi…",
+      "raw_text": "INTEL: HACKERS BROKE INTO CRYPTO PLATFORM RIPIO'S LIVE SYSTEMS, AND CUSTOMER DATA ACCESS IS NOT RULED OUT Ripio says user balances are intact. The crypto platform serves Latin America and has not confirmed that anyone accessed customer data. That is more cautious than what founder and CEO Sebastián Serrano said earlier on X. He wrote that no personal data had been accessed. Newspaper Clarín obtained two filings Ripio sent to Argentina's securities regulator. In them, the company says attackers got in through a security flaw in one of its own services that was open to the internet. They went on to reach cloud accounts behind its live systems, login credentials and system settings. Ripio detected the breach on the night of Dec 27. The last recorded activity by the attackers came 30 hours later, early on Dec 29. Twitter | News",
+      "tickers": [],
+      "url": "https://t.me/solidintel/7266",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798725592334SCSYHHBDDNMISRSR",
       "timestamp_utc": "2026-12-31T13:59:52Z",
@@ -406,19 +419,6 @@
       "tickers": [],
       "url": "https://t.me/WatcherGuru/17010",
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798686993883WTTCAUtAGaOAafOP",
-      "timestamp_utc": "2026-12-31T03:16:33Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
-      "summary_hu": "WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
-      "raw_text": "WHITEHOUSE: To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
-      "tickers": [],
-      "url": "https://whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
