@@ -284,8 +284,8 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": 0.251605,
-    "daily_pnl_usd": 25.830137,
+    "daily_pnl_pct": 0.217847,
+    "daily_pnl_usd": 22.36448,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -1046,9 +1046,14 @@
       "equity_usd": 10291.967255013773,
       "event": "mark",
       "timestamp_utc": "2026-12-31T06:00:22Z"
+    },
+    {
+      "equity_usd": 10288.501598211964,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T06:15:33Z"
     }
   ],
-  "equity_usd": 10291.967255013773,
+  "equity_usd": 10288.501598211964,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2338,19 +2343,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.9197,
+    "cumulative_return_pct": 2.885,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10291.967255,
+    "equity_usd": 10288.501598,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.92% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.89% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9967,
-    "open_notional_usd": 9967.4472,
-    "phase1_progress_pct": 29.2,
+    "notional_multiplier": 0.9964,
+    "open_notional_usd": 9963.9815,
+    "phase1_progress_pct": 28.85,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 58.39,
+    "phase2_progress_pct": 57.7,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2362,7 +2367,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T06:00:22Z",
+    "at_utc": "2026-12-31T06:15:33Z",
     "skipped": [],
     "taken": []
   },
@@ -2478,7 +2483,7 @@
       ],
       "h4_trend": "UP",
       "in_mid_range": false,
-      "mark_px": 1654.7,
+      "mark_px": 1652.5,
       "opened_at_utc": "2026-12-31T00:45:31Z",
       "planned_entry": 1625.7,
       "planned_r": 2.000367782272886,
@@ -2493,7 +2498,7 @@
       "target": 1680.09,
       "tp1": 1680.09,
       "tp2": 1707.28,
-      "unrealized_pnl_usd": 44.40317641870112
+      "unrealized_pnl_usd": 40.93751961689094
     }
   ],
   "paper_trading_only": true,
@@ -2532,5 +2537,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T06:00:22Z"
+  "updated_at_utc": "2026-12-31T06:15:33Z"
 }

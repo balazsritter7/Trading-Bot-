@@ -1,18 +1,28 @@
 {
-  "updated_at_utc": "2026-12-31T06:01:03Z",
+  "updated_at_utc": "2026-12-31T06:16:18Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
-  "status": "OK",
+  "status": "CRITICAL",
   "kill_switch_active": false,
-  "alerts": [],
-  "alert_count": 0,
+  "alerts": [
+    {
+      "code": "ADVERSE_GAP",
+      "severity": "CRITICAL",
+      "message": "hyperliquid AVAX adverse gap 3.13% (>= 3.0%).",
+      "message_hu": "AVAX hirtelen 3.13% ellenirányú rést mutatott.",
+      "symbol": "AVAX",
+      "book": "hyperliquid",
+      "adverse_gap_pct": 3.1297
+    }
+  ],
+  "alert_count": 1,
   "feed_health": {
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 0.69
+    "scanner_age_minutes": 0.76
   },
-  "daily_pnl_pct": 0.251605,
+  "daily_pnl_pct": 0.217847,
   "open_positions": 12,
   "last_marks": {
     "scanner:MSTR": {
@@ -40,49 +50,49 @@
       "book": "scanner",
       "symbol": "ETH",
       "side": "LONG",
-      "mark_px": 1654.7,
+      "mark_px": 1652.5,
       "stop": 1598.51
     },
     "hyperliquid:TAO": {
       "book": "hyperliquid",
       "symbol": "TAO",
-      "side": "LONG",
-      "mark_px": 167.33,
+      "side": "SHORT",
+      "mark_px": 155.67,
       "stop": null
     },
     "hyperliquid:VVV": {
       "book": "hyperliquid",
       "symbol": "VVV",
       "side": "LONG",
-      "mark_px": 36.015,
-      "stop": null
-    },
-    "hyperliquid:SUI": {
-      "book": "hyperliquid",
-      "symbol": "SUI",
-      "side": "SHORT",
-      "mark_px": 0.55932,
+      "mark_px": 36.531,
       "stop": null
     },
     "hyperliquid:AVAX": {
       "book": "hyperliquid",
       "symbol": "AVAX",
       "side": "SHORT",
-      "mark_px": 5.582,
+      "mark_px": 5.7567,
       "stop": null
     },
     "hyperliquid:ETH": {
       "book": "hyperliquid",
       "symbol": "ETH",
       "side": "LONG",
-      "mark_px": 1576.1,
+      "mark_px": 1653.1,
       "stop": null
     },
     "hyperliquid:XRP": {
       "book": "hyperliquid",
       "symbol": "XRP",
       "side": "SHORT",
-      "mark_px": 0.75693,
+      "mark_px": 0.76861,
+      "stop": null
+    },
+    "hyperliquid:BTC": {
+      "book": "hyperliquid",
+      "symbol": "BTC",
+      "side": "LONG",
+      "mark_px": 51370.0,
       "stop": null
     },
     "vmaster:BIL": {
@@ -105,6 +115,6 @@
   "webhook": {
     "attempted": false,
     "ok": false,
-    "reason": "not_critical_or_disabled"
+    "reason": "unset"
   }
 }
