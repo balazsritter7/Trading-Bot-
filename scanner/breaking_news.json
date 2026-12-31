@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T07:31:04Z",
+  "updated_at": "2026-12-31T07:46:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106781",
+      "timestamp_utc": "2026-12-31T07:32:10Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,150 $BTC (109,850,883 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/d5ef42d7a7b9dc03ec581bb14cb712f635ef24bdfc7ab0a208f026b2353ae9d5",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106780",
       "timestamp_utc": "2026-12-31T07:19:22Z",
@@ -405,21 +420,6 @@
         "USDC"
       ],
       "url": "https://whale-alert.io/transaction/ethereum/0xa982c113cf0431b72e6e01938450155ea44ba92fa549973ae9833d2e0cf7b8f4",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106774",
-      "timestamp_utc": "2026-12-31T00:39:35Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury Details",
-      "tickers": [
-        "USDC"
-      ],
-      "url": "https://whale-alert.io/transaction/solana/4TBNgkNr2jEiDD1mRdKttRsyBaH8QS7PpGLwaXQimDtYQYXeHDVThyx6Ad7aG8KXidEevGz9BMUnqyNctCtRr5KX",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
