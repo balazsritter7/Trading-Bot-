@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-31T10:15:58Z",
+  "updated_at": "2026-12-31T10:31:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11854",
+      "timestamp_utc": "2026-12-31T10:26:35Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)!",
+      "summary_hu": "On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more papertrade.xyz : $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) ht…",
+      "raw_text": "On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more papertrade.xyz : $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) https://opensea.io/MachiBigBrother/activity?activityTypes=sale",
+      "tickers": [
+        "FRIEND",
+        "ETH",
+        "HYPE"
+      ],
+      "url": "https://x.com/lookonchain/status/2092871959864574395",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106785",
+      "timestamp_utc": "2026-12-31T10:18:46Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,200 $BTC (162,804,588 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/027e7504212614ab34f270a97220cec14c47f5bbc2fecbd6fda380b34b10f7dd",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106784",
+      "timestamp_utc": "2026-12-31T10:18:45Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/0c9a4c8723930c6a1041376f9ab45a1104d8d94c45179570b5119361e78e2d78",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11852",
       "timestamp_utc": "2026-12-31T09:43:07Z",
@@ -378,52 +425,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11845",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138462724044853290",
-      "timestamp_utc": "2026-12-31T02:30:19Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including:",
-      "summary_hu": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including: 5,581 $PAXG ($19.6M) 6,625 $ETH ($10.5M) 162.3 $BTCB ($7.93M) 333.88B $PEPE ($1.3M) 1.5M $XRP ($1.13M) https://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d https://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
-      "raw_text": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including: 5,581 $PAXG ($19.6M) 6,625 $ETH ($10.5M) 162.3 $BTCB ($7.93M) 333.88B $PEPE ($1.3M) 1.5M $XRP ($1.13M) https://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d https://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
-      "tickers": [
-        "PAXG",
-        "ETH",
-        "PEPE",
-        "XRP",
-        "BNB",
-        "BTCB"
-      ],
-      "url": "https://x.com/lookonchain/status/2138462724044853290",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17009",
-      "timestamp_utc": "2026-12-31T02:29:54Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: President Trump officially signs executive order to ban money transfers from US to Somalia.",
-      "summary_hu": "JUST IN: 🇺🇸 🇸🇴 President Trump officially signs executive order to ban money transfers from US to Somalia. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇸🇴 President Trump officially signs executive order to ban money transfers from US to Somalia. @WatcherGuru",
-      "tickers": [],
-      "url": "https://t.me/WatcherGuru/17009",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798683335665WFSPDJTPUNSbEMTtS",
-      "timestamp_utc": "2026-12-31T02:15:35Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: Fact Sheet President Donald J Trump Protects US National Security by Ending Money Transfers to Somalia",
-      "summary_hu": "WHITEHOUSE: Fact Sheet President Donald J Trump Protects US National Security by Ending Money Transfers to Somalia",
-      "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Protects US National Security by Ending Money Transfers to Somalia",
-      "tickers": [],
-      "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
