@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:46:12Z",
+  "updated_at": "2026-12-31T15:01:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,58 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138649421407572078",
+      "timestamp_utc": "2026-12-31T14:52:10Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
+      "summary": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
+      "url": "https://x.com/DeItaone/status/2138649421407572078",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2138649133754040745",
+      "timestamp_utc": "2026-12-31T14:51:02Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
+      "summary": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
+      "url": "https://x.com/FirstSquawk/status/2138649133754040745",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138648561038590113",
+      "timestamp_utc": "2026-12-31T14:48:45Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "S&P 1500 AIRLINES INDEX FALLS NEARLY 4%",
+      "summary": "S&P 1500 AIRLINES INDEX FALLS NEARLY 4%",
+      "url": "https://x.com/FirstSquawk/status/2138648561038590113",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2138648224789344511",
+      "timestamp_utc": "2026-12-31T14:47:25Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "[Subscribers Only] An update on our S&P 500 outlook: This is an …",
+      "summary": "[Subscribers Only] An update on our S&P 500 outlook: This is an …",
+      "url": "https://x.com/KobeissiLetter/status/2138648224789344511",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2138646330532643209",
       "timestamp_utc": "2026-12-31T14:39:53Z",
@@ -215,19 +267,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138639919572742401",
-      "timestamp_utc": "2026-12-31T14:14:25Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI-LED COALITION: YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
-      "summary": "SAUDI-LED COALITION: YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
-      "url": "https://x.com/FirstSquawk/status/2138639919572742401",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-lookonchain-2138635052913484031",
       "timestamp_utc": "2026-12-31T13:55:05Z",
       "author": "Lookonchain",
@@ -239,32 +278,6 @@
       "url": "https://x.com/lookonchain/status/2138635052913484031",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138629207878205782",
-      "timestamp_utc": "2026-12-31T13:31:51Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
-      "summary": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M",
-      "url": "https://x.com/FirstSquawk/status/2138629207878205782",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-DeItaone-2138621080616993063",
-      "timestamp_utc": "2026-12-31T12:59:33Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL PREPARES SECURITY MEETING AS U.S. WEIGHS RENEWED STRIKES ON IRAN Israel’s security cabinet will meet Thursday amid concerns over a renewed mil...",
-      "summary": "ISRAEL PREPARES SECURITY MEETING AS U.S. WEIGHS RENEWED STRIKES ON IRAN Israel’s security cabinet will meet Thursday amid concerns over a renewed military confrontation with Iran, with Prime Minister Gadi Eisenkot chairing discussions. The meeting follows talks in Washington between Israeli security chief Nitzan Alon and Vice President JD Vance. Trump is reportedly considering restarting strikes on Iran, following increased attacks on shipping near the Strait of Hormuz and s…",
-      "url": "https://x.com/DeItaone/status/2138621080616993063",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-glassnode-2138613637875167647",
@@ -367,19 +380,6 @@
       "title": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters. The legislation also authorizes ...",
       "summary": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters. The legislation also authorizes the US Commerce Department to extend the ban indefinitely, potentially keeping Chinese automakers out of the US market for an entire generation. The ban will expand to include Chinese heavy-duty trucks and buses by 2032.",
       "url": "https://x.com/KobeissiLetter/status/2138474834686324784",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2138452343993627050",
-      "timestamp_utc": "2026-12-31T01:49:03Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US consumer spending is being materially inflated by rising prices: US Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, t...",
-      "summary": "US consumer spending is being materially inflated by rising prices: US Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November. This translates into an annualized growth rate of +6.4% over this period. Meanwhile, inflation-adjusted PCE increased just +20.3%, to a record $17.0 trillion, equivalent to annualized growth of +2.7%. As a result, the gap between nominal and real consumption growth is up to 32.9 percentage…",
-      "url": "https://x.com/KobeissiLetter/status/2138452343993627050",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
