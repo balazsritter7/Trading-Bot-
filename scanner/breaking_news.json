@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T21:46:20Z",
+  "updated_at": "2026-12-31T22:00:58Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798753777976UPTUBMAR",
+      "timestamp_utc": "2026-12-31T21:49:37Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
+      "summary_hu": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
+      "raw_text": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798753500230ARTRNCLSN",
       "timestamp_utc": "2026-12-31T21:45:00Z",
@@ -100,6 +113,21 @@
       "title_hu": "Makró: WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
       "summary_hu": "WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
       "raw_text": "WHITE HOUSE POSTS REVISED PROCLAMATION REMOVING REFERENCE TO 35% TARIFFS",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798752221763TCAIDT1FQF",
+      "timestamp_utc": "2026-12-31T21:23:41Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
+      "summary_hu": "TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
+      "raw_text": "TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
       "tickers": [
         "SPY"
       ],
@@ -389,38 +417,6 @@
       ],
       "url": "https://whale-alert.io/transaction/ethereum/0x484f92c17d1f9c4e3b8bc6bbd957f31e7742243c5a9600a978d5cf808b41426a",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798740069104DOoCIAWTFSTfDC",
-      "timestamp_utc": "2026-12-31T18:01:09Z",
-      "source_handle": "DECRYPT",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "summary_hu": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "raw_text": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "tickers": [
-        "AI"
-      ],
-      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138688452006650345",
-      "timestamp_utc": "2026-12-31T17:27:17Z",
-      "source_handle": "@eCash",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: 2026 marked 5 years of eCash!",
-      "summary_hu": "2026 marked 5 years of eCash! 🎉 From network upgrades and improved wallets to new ways to use $XEC, it was a year of progress and challenges that tested our ecosystem. Let’s look back at the key milestones that shaped eCash in 2026. 👇 eCash Year in Review — 2026 2026 marked five years of eCash and another year of progress toward accessible electronic cash. Network upgrades strengthened the protocol, wallets and paym…",
-      "raw_text": "2026 marked 5 years of eCash! 🎉 From network upgrades and improved wallets to new ways to use $XEC, it was a year of progress and challenges that tested our ecosystem. Let’s look back at the key milestones that shaped eCash in 2026. 👇 eCash Year in Review — 2026 2026 marked five years of eCash and another year of progress toward accessible electronic cash. Network upgrades strengthened the protocol, wallets and payment tools improved, and new applications brought more ways to use XEC. The year also brought challenges that tested our ecosystem. Here are the key milestones that shaped eCash throughout the year. Major Upgrades & Developments Network upgrades and #TheHardening The May 15 network upgrade was completed, bringing improvements to the Avalanche Pre-Consensus and mining for higher transaction volumes. The November 15 upgrade brought important security improvements and bug fixes addressing findings from TeamSocket’s 2026 eCash node audit, marking another milestone in #TheHardening. 🛡️ 2026 eCash Security Audit On September 28, TeamSocket published its 2026 audit of the eCash node, covering findings from May through September. Nearly everything documented had been fixed by pu…",
-      "tickers": [
-        "XEC",
-        "EUR",
-        "HD"
-      ],
-      "url": "https://x.com/eCash/status/2138688452006650345",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
