@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T00:16:14Z",
+  "updated_at_utc": "2026-12-31T00:31:18Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,10 +10,10 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 0.65
+    "scanner_age_minutes": 0.7
   },
-  "daily_pnl_pct": -0.034578,
-  "open_positions": 12,
+  "daily_pnl_pct": -0.167189,
+  "open_positions": 11,
   "last_marks": {
     "scanner:MSTR": {
       "book": "scanner",
@@ -21,13 +21,6 @@
       "side": "SHORT",
       "mark_px": 61.98899000000001,
       "stop": 64.4093
-    },
-    "scanner:HYPE": {
-      "book": "scanner",
-      "symbol": "HYPE",
-      "side": "SHORT",
-      "mark_px": 66.33,
-      "stop": 66.6167
     },
     "scanner:CRWD": {
       "book": "scanner",

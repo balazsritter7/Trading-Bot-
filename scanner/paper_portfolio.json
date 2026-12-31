@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10294.412197023428,
+  "cash_usd": 10248.97331242553,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -251,13 +251,41 @@
       "target": 0.00352636,
       "uncertain": false,
       "unrealized_pnl_usd": 75.85150571785779
+    },
+    {
+      "account_id": "paper:crypto:HYPE",
+      "actual_r": 1.9122743290840565,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "closed_at_utc": "2026-12-31T00:30:36Z",
+      "entry": 65.4962355,
+      "entry_rule": "immediate_close",
+      "exit": 66.65000835,
+      "expires_at_utc": "2026-12-31T17:45:49Z",
+      "gross_pnl_usd": -44.039662783366985,
+      "mark_px": 66.33,
+      "net_pnl_usd": -45.43888459789784,
+      "opened_at_utc": "2026-12-29T17:45:49Z",
+      "planned_entry": 65.529,
+      "planned_r": 2.0,
+      "qty": 38.17013269411492,
+      "queued_at_utc": "2026-12-29T17:45:49Z",
+      "reason": "stop",
+      "side": "SHORT",
+      "signal_px": 65.529,
+      "status": "open",
+      "stop": 66.6167,
+      "symbol": "HYPE",
+      "target": 63.3536,
+      "uncertain": false,
+      "unrealized_pnl_usd": -31.824901600642413
     }
   ],
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.034578,
-    "daily_pnl_usd": -3.549822,
+    "daily_pnl_pct": -0.167189,
+    "daily_pnl_usd": -17.163805,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -898,9 +926,14 @@
       "equity_usd": 10262.587295422785,
       "event": "mark",
       "timestamp_utc": "2026-12-31T00:15:35Z"
+    },
+    {
+      "equity_usd": 10248.97331242553,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T00:30:36Z"
     }
   ],
-  "equity_usd": 10262.587295422785,
+  "equity_usd": 10248.97331242553,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -1995,6 +2028,17 @@
       "reason": "COOLDOWN",
       "symbol": "BTC",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "stop",
+      "symbol": "HYPE",
+      "type": "simulated_exit"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "AVAX",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2013,20 +2057,20 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.6259,
+    "cumulative_return_pct": 2.4897,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10262.587295,
+    "equity_usd": 10248.973312,
     "min_trading_days": 4,
     "notes": [
       "Akt\u00edv keresked\u00e9si napok: 3 / 4.",
-      "Kumul\u00e1lt hozam 2.63% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.49% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9893,
-    "open_notional_usd": 9892.6256,
-    "phase1_progress_pct": 26.26,
+    "notional_multiplier": 0.7361,
+    "open_notional_usd": 7360.8007,
+    "phase1_progress_pct": 24.9,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 52.52,
+    "phase2_progress_pct": 49.79,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2038,8 +2082,27 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T00:15:35Z",
-    "skipped": [],
+    "at_utc": "2026-12-31T00:30:36Z",
+    "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T00:00:00Z",
+        "daily_trend": "DOWN",
+        "direction": "LONG",
+        "entry": 5.7294,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 5.63911,
+        "symbol": "AVAX",
+        "timestamp_utc": "2026-12-31T00:30:36Z",
+        "tp1": 5.90998,
+        "tp2": 6.00027
+      }
+    ],
     "taken": []
   },
   "mode": "paper",
@@ -2065,28 +2128,6 @@
       "symbol": "MSTR",
       "target": 57.2413,
       "unrealized_pnl_usd": 0.0
-    },
-    {
-      "account_id": "paper:crypto:HYPE",
-      "actual_r": 1.9122743290840565,
-      "asset_class": "crypto",
-      "bar_status": "active",
-      "entry": 65.4962355,
-      "entry_rule": "immediate_close",
-      "expires_at_utc": "2026-12-31T17:45:49Z",
-      "mark_px": 66.33,
-      "opened_at_utc": "2026-12-29T17:45:49Z",
-      "planned_entry": 65.529,
-      "planned_r": 2.0,
-      "qty": 38.17013269411492,
-      "queued_at_utc": "2026-12-29T17:45:49Z",
-      "side": "SHORT",
-      "signal_px": 65.529,
-      "status": "open",
-      "stop": 66.6167,
-      "symbol": "HYPE",
-      "target": 63.3536,
-      "unrealized_pnl_usd": -31.824901600642413
     },
     {
       "account_id": "paper:stock:CRWD",
@@ -2195,5 +2236,5 @@
   ],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T00:15:35Z"
+  "updated_at_utc": "2026-12-31T00:30:36Z"
 }
