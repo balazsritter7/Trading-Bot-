@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31T02:46:06Z",
+  "updated_at": "2026-12-31T03:01:13Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798685461283CAotTCotSCoATMoCIGOiC",
+      "timestamp_utc": "2026-12-31T02:51:01Z",
+      "source_handle": "CHINA",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CHINA: Announcement of the Tariff Commission of the State Council on Adjusting Tariff Measures on Certain Imported Goods Originating in Canada",
+      "summary_hu": "CHINA: Announcement of the Tariff Commission of the State Council on Adjusting Tariff Measures on Certain Imported Goods Originating in Canada",
+      "raw_text": "CHINA: Announcement of the Tariff Commission of the State Council on Adjusting Tariff Measures on Certain Imported Goods Originating in Canada",
+      "tickers": [],
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798684820318WHTSPAIOCIUR",
       "timestamp_utc": "2026-12-31T02:40:20Z",
@@ -407,21 +420,6 @@
       "raw_text": "VARONIS SYSTEMS INC Files 8K - Entry Into Definitive Agreement",
       "tickers": [
         "VRNS"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798664584280AUNYcbRaUb",
-      "timestamp_utc": "2026-12-30T21:03:04Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
-      "summary_hu": "ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
-      "raw_text": "ALERT US-mediated New Year ceasefire between Russia and Ukraine begins",
-      "tickers": [
-        "USO"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
