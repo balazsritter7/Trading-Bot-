@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T00:31:18Z",
+  "updated_at_utc": "2026-12-31T00:46:17Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,10 +10,10 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 0.7
+    "scanner_age_minutes": 0.77
   },
-  "daily_pnl_pct": -0.167189,
-  "open_positions": 11,
+  "daily_pnl_pct": -0.193388,
+  "open_positions": 12,
   "last_marks": {
     "scanner:MSTR": {
       "book": "scanner",
@@ -35,6 +35,13 @@
       "side": "LONG",
       "mark_px": 214.877385,
       "stop": 212.228
+    },
+    "scanner:ETH": {
+      "book": "scanner",
+      "symbol": "ETH",
+      "side": "LONG",
+      "mark_px": 1625.7,
+      "stop": 1598.51
     },
     "hyperliquid:TAO": {
       "book": "hyperliquid",

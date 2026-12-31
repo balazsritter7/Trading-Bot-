@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-31T00:31:11Z",
+  "updated_at": "2026-12-31T00:46:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106774",
+      "timestamp_utc": "2026-12-31T00:39:35Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to USDC Treasury Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/solana/4TBNgkNr2jEiDD1mRdKttRsyBaH8QS7PpGLwaXQimDtYQYXeHDVThyx6Ad7aG8KXidEevGz9BMUnqyNctCtRr5KX",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106773",
+      "timestamp_utc": "2026-12-31T00:39:32Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,970,019 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/solana/3XqGydxVZnGMQuN7CoCGPPF2vbdU1i7Kkh6UNghs8TwAK3BaSidg9LSC1Wnq4XCacYwHwx8v2GzMYycjrDH7zzKf",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106772",
+      "timestamp_utc": "2026-12-31T00:36:33Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (236,033,844 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/solana/411pfWFhtZPFyJ8sJ4ez3cCi61HQRqsaYFjAAKBhFSwwWrQn87GaK4egZtpP3XeKyzuVL6vz3qjfUZEyThQndMsQ",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7260",
       "timestamp_utc": "2026-12-30T23:35:59Z",
@@ -315,21 +360,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106765",
-      "timestamp_utc": "2026-12-30T19:04:40Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials",
-      "summary_hu": "📉 📉 📉 Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials Read Analysis",
-      "raw_text": "📉 📉 📉 Bitcoin.Tax says hackers accessed cloud backups for 12 days, potentially exposing customer data and exchange API credentials Read Analysis",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/stories/b68f0234e6138b/BitcoinTax-says-hackers-accessed-cloud-backups-for-12-days-potentially-exposing-customer-data-and-exchange-API-credentials",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798657221682FMSAOSDRH",
       "timestamp_utc": "2026-12-30T19:00:21Z",
       "source_handle": "Bloomberg",
@@ -368,36 +398,6 @@
       "title_hu": "Makró: FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
       "summary_hu": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
       "raw_text": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201719FMMPAPT2IGHSR",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
-      "summary_hu": "FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
-      "raw_text": "FED MINUTES: MOST PARTICIPANTS ASSESSED PROGRESS TOWARD 2% INFLATION GOAL HAD STALLED",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201558FMACOPJRHGT2BPMBAIIFTSCPT2R",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
-      "summary_hu": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
-      "raw_text": "FED MINUTES: A COUPLE OF PARTICIPANTS JUDGED RATE HIKES GREATER THAN 25 BASIS POINTS MIGHT BECOME APPROPRIATE IF INFLATION FAILED TO SHOW CONVINCING PROGRESS TO 2%",
       "tickers": [
         "SPY"
       ],
