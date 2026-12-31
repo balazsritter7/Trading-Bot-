@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:30:55Z",
+  "updated_at": "2026-12-31T22:45:59Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138767527362912474",
+      "timestamp_utc": "2026-12-31T22:41:29Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "AI LABS ENGAGE EXTERNAL SAFETY AUDITORS UNDER WHITE HOUSE AGREEMENT - SEMAFOR",
+      "summary": "AI LABS ENGAGE EXTERNAL SAFETY AUDITORS UNDER WHITE HOUSE AGREEMENT - SEMAFOR",
+      "url": "https://x.com/FirstSquawk/status/2138767527362912474",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138765725745725459",
+      "timestamp_utc": "2026-12-31T22:34:20Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US EUROPEAN COMMAND SAYS RUSSIA-UKRAINE NEW YEAR'S CEASEFIRE REMAINS IN EFFECT, WITH NO LONG-RANGE STRIKES REPORTED; URGES BOTH SIDES TO ADHERE TO THE...",
+      "summary": "US EUROPEAN COMMAND SAYS RUSSIA-UKRAINE NEW YEAR'S CEASEFIRE REMAINS IN EFFECT, WITH NO LONG-RANGE STRIKES REPORTED; URGES BOTH SIDES TO ADHERE TO THE TRUCE.",
+      "url": "https://x.com/FirstSquawk/status/2138765725745725459",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138761648840245662",
       "timestamp_utc": "2026-12-31T22:18:08Z",
       "author": "First Squawk",
@@ -133,32 +159,6 @@
       "title": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
       "summary": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
       "url": "https://x.com/FirstSquawk/status/2138759100322439496",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138759088486105229",
-      "timestamp_utc": "2026-12-31T22:07:57Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WHITE HOUSE ON CANADA: NECESSARY AND APPROPRIATE TO INCREASE TO 35% AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
-      "summary": "WHITE HOUSE ON CANADA: NECESSARY AND APPROPRIATE TO INCREASE TO 35% AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
-      "url": "https://x.com/FirstSquawk/status/2138759088486105229",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138759075349569864",
-      "timestamp_utc": "2026-12-31T22:07:54Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE US",
-      "summary": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE US",
-      "url": "https://x.com/FirstSquawk/status/2138759075349569864",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
