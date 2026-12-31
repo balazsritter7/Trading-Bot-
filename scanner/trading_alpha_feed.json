@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:16:09Z",
+  "updated_at": "2026-12-31T11:31:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138597905699356745",
+      "timestamp_utc": "2026-12-31T11:27:28Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WHO ON MERS-COV CASES IN CHINA: NONE OF THE THREE CONFIRMED CASES HAD TRAVELLED INTERNATIONALLY DURING THE 14 DAYS PRECEDING SYMPTOM ONSET",
+      "summary": "WHO ON MERS-COV CASES IN CHINA: NONE OF THE THREE CONFIRMED CASES HAD TRAVELLED INTERNATIONALLY DURING THE 14 DAYS PRECEDING SYMPTOM ONSET",
+      "url": "https://x.com/FirstSquawk/status/2138597905699356745",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138593905872626031",
       "timestamp_utc": "2026-12-31T11:11:34Z",
@@ -150,17 +163,17 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-FirstSquawk-2138591309707538800",
-      "timestamp_utc": "2026-12-31T11:01:15Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI ARABIA 3Q NET FOREIGN DIRECT INVESTMENT SAR17.152B",
-      "summary": "SAUDI ARABIA 3Q NET FOREIGN DIRECT INVESTMENT SAR17.152B",
-      "url": "https://x.com/FirstSquawk/status/2138591309707538800",
+      "id": "x-lookonchain-2138581362127053273",
+      "timestamp_utc": "2026-12-31T10:21:44Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/ad...",
+      "summary": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more http://papertrade.xyz: $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) https://opensea.io/MachiBigBrother/activity?activityTypes=…",
+      "url": "https://x.com/lookonchain/status/2138581362127053273",
       "source_type": "x",
-      "source_label": "X @FirstSquawk"
+      "source_label": "X @lookonchain"
     },
     {
       "id": "x-KobeissiLetter-2138578526458843603",
@@ -174,6 +187,45 @@
       "url": "https://x.com/KobeissiLetter/status/2138578526458843603",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-lookonchain-2138571507093704923",
+      "timestamp_utc": "2026-12-31T09:42:34Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,0...",
+      "summary": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps https://hypurrscan.io/address/0x…",
+      "url": "https://x.com/lookonchain/status/2138571507093704923",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
+    {
+      "id": "x-lookonchain-2138514577059185005",
+      "timestamp_utc": "2026-12-31T05:56:21Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($...",
+      "summary": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($4.85M). Liq. price: $1,086.12 https://x.com/lookonchain/status/2138471685066310133 Lookonchain: The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps Link: https:/…",
+      "url": "https://x.com/lookonchain/status/2138514577059185005",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
+    {
+      "id": "x-lookonchain-2138483474764042482",
+      "timestamp_utc": "2026-12-31T03:52:46Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP ...",
+      "summary": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance. https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "url": "https://x.com/lookonchain/status/2138483474764042482",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
     },
     {
       "id": "x-KobeissiLetter-2138474834686324784",
@@ -306,19 +358,6 @@
       "source_label": "X @lookonchain"
     },
     {
-      "id": "x-lookonchain-2138272397786861836",
-      "timestamp_utc": "2026-12-30T13:54:01Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "summary": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-      "url": "https://x.com/lookonchain/status/2138272397786861836",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
       "id": "x-DeItaone-2138271853437497445",
       "timestamp_utc": "2026-12-30T13:51:51Z",
       "author": "Walter Bloomberg",
@@ -343,19 +382,6 @@
       "url": "https://x.com/DeItaone/status/2138271716141158468",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-lookonchain-2138271199641866288",
-      "timestamp_utc": "2026-12-30T13:49:15Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Smart trader 0x1cf0 made $779K by buying the ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 dip! While the #Bittensor hacker was dumping ethereum...",
-      "summary": "Smart trader 0x1cf0 made $779K by buying the ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 dip! While the #Bittensor hacker was dumping ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44, he bought 7,612 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($190K) at an average price of $25. After ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 rebounded, he sold 1,674 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($189K) at an average price of $113 and still…",
-      "url": "https://x.com/lookonchain/status/2138271199641866288",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
     },
     {
       "id": "x-DeItaone-2138264459793604733",
@@ -412,12 +438,12 @@
     {
       "id": "x-glassnode-2138042729611350433",
       "timestamp_utc": "2026-12-29T22:41:24Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institution…",
-      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. https://t.co/tmuuFUvDKv",
+      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, r...",
+      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including o…",
       "url": "https://x.com/glassnode/status/2138042729611350433",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -425,12 +451,12 @@
     {
       "id": "x-glassnode-2137994417235497121",
       "timestamp_utc": "2026-12-29T19:29:25Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took m…",
-      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. https://t.co/v813WQaaJE",
+      "title": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared o...",
+      "summary": "Bitcoin is deep in cycle-bottom territory. Price sits well below its 200-week moving average. Across Bitcoin's history, discounts this deep appeared only during the 2022 bear market. Past cycle bottoms here still took months to form. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options, macro liquidit…",
       "url": "https://x.com/glassnode/status/2137994417235497121",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -464,12 +490,12 @@
     {
       "id": "x-glassnode-2137966957286625282",
       "timestamp_utc": "2026-12-29T17:40:18Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
-      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped. https://t.co/p12dWlPhfV",
+      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return ...",
+      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped.",
       "url": "https://x.com/glassnode/status/2137966957286625282",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -490,12 +516,12 @@
     {
       "id": "x-glassnode-2137948423122735420",
       "timestamp_utc": "2026-12-29T16:26:39Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in t…",
-      "summary": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in this week's Week On-chain. https://t.co/aWElaswVVU",
+      "title": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the...",
+      "summary": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in this week's Week On-chain. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options, mac…",
       "url": "https://x.com/glassnode/status/2137948423122735420",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -564,32 +590,6 @@
       "url": "https://x.com/RohOnChain/status/2137566975438336427",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-JavierBlas-2137456912480498169",
-      "timestamp_utc": "2026-12-28T07:53:34Z",
-      "author": "Javier Blas",
-      "handle": "JavierBlas",
-      "category": "nyersanyag",
-      "category_hu": "Nyersanyag",
-      "title": "BREAKING: US President Donald Trump says Washington “launched a precision strike against Cuba to eliminate its offensive drone and missile program.”...",
-      "summary": "BREAKING: US President Donald Trump says Washington “launched a precision strike against Cuba to eliminate its offensive drone and missile program.” Several loud explosions reported in Havana, the Cuban capital. Trump’s statement ⤵️ suggests it’s a one-off attack.",
-      "url": "https://x.com/JavierBlas/status/2137456912480498169",
-      "source_type": "x",
-      "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-NickTimiraos-2137309178624397707",
-      "timestamp_utc": "2026-12-27T22:06:32Z",
-      "author": "Nick Timiraos",
-      "handle": "NickTimiraos",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Trump: “The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy.”",
-      "summary": "Trump: “The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy.”",
-      "url": "https://x.com/NickTimiraos/status/2137309178624397707",
-      "source_type": "x",
-      "source_label": "X @NickTimiraos"
     }
   ]
 }

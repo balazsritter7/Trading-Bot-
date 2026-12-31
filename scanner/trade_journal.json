@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T11:20:25Z",
+  "updated_at_utc": "2026-12-31T11:34:05Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,8 +23,8 @@
       "tp2": 1152.33,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.783,
-      "hypothetical_r": 0.783,
+      "r_multiple": 0.563,
+      "hypothetical_r": 0.563,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 7
@@ -49,8 +49,8 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.791,
-      "hypothetical_r": 0.791,
+      "r_multiple": 0.881,
+      "hypothetical_r": 0.881,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 11
@@ -75,8 +75,8 @@
       "tp2": 0.004042,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.061,
-      "hypothetical_r": -0.061,
+      "r_multiple": -0.189,
+      "hypothetical_r": -0.189,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 11
@@ -128,7 +128,7 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": 0.533,
+      "hypothetical_r": 0.519,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 11
@@ -153,8 +153,8 @@
       "tp2": 53273.21,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.202,
-      "hypothetical_r": 0.202,
+      "r_multiple": 0.183,
+      "hypothetical_r": 0.183,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 11
@@ -179,8 +179,8 @@
       "tp2": 6.00027,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.701,
-      "hypothetical_r": -0.701,
+      "r_multiple": -0.744,
+      "hypothetical_r": -0.744,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 11
@@ -1400,8 +1400,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.019994,
-    "daily_pnl_usd": -2.052647,
+    "daily_pnl_pct": 0.024505,
+    "daily_pnl_usd": 2.515719,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
