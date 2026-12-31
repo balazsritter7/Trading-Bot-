@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:46:06Z",
+  "updated_at": "2026-12-31T20:01:20Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138724318242832839",
+      "timestamp_utc": "2026-12-31T19:49:47Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BRENT CRUDE FUTURES RISE ABOUT 48% IN 2026, THEIR BIGGEST ANNUAL GAIN SINCE 2021.",
+      "summary": "BRENT CRUDE FUTURES RISE ABOUT 48% IN 2026, THEIR BIGGEST ANNUAL GAIN SINCE 2021.",
+      "url": "https://x.com/FirstSquawk/status/2138724318242832839",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138724302858207502",
+      "timestamp_utc": "2026-12-31T19:49:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BRENT CRUDE FUTURES SETTLE AT $90.33/BBL, UP $6.01 OR 7.13%.",
+      "summary": "BRENT CRUDE FUTURES SETTLE AT $90.33/BBL, UP $6.01 OR 7.13%.",
+      "url": "https://x.com/FirstSquawk/status/2138724302858207502",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138721378748805555",
       "timestamp_utc": "2026-12-31T19:38:06Z",
       "author": "First Squawk",
@@ -137,19 +163,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-FirstSquawk-2138718435127500841",
-      "timestamp_utc": "2026-12-31T19:26:25Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WSJ: FAA DEAL GIVES US GOVERNMENT WARRANT TO ACQUIRE UP TO 10% OF AIR SPACE INTELLIGENCE, VALUED AT $3 BILLION, AT A PREDETERMINED PRICE; AGREEMENT EX...",
-      "summary": "WSJ: FAA DEAL GIVES US GOVERNMENT WARRANT TO ACQUIRE UP TO 10% OF AIR SPACE INTELLIGENCE, VALUED AT $3 BILLION, AT A PREDETERMINED PRICE; AGREEMENT EXPECTED TO BE ANNOUNCED AS SOON AS THURSDAY.",
-      "url": "https://x.com/FirstSquawk/status/2138718435127500841",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2138716946527056202",
       "timestamp_utc": "2026-12-31T19:20:30Z",
       "author": "Walter Bloomberg",
@@ -174,19 +187,6 @@
       "url": "https://x.com/DeItaone/status/2138712331093713121",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138712219852718361",
-      "timestamp_utc": "2026-12-31T19:01:43Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WSJ REPORTS FAA FINALIZED DEAL GRANTING US GOVERNMENT A WARRANT TO ACQUIRE UP TO 10% STAKE IN BOSTON-BASED AI STARTUP AIR SPACE INTELLIGENCE.",
-      "summary": "WSJ REPORTS FAA FINALIZED DEAL GRANTING US GOVERNMENT A WARRANT TO ACQUIRE UP TO 10% STAKE IN BOSTON-BASED AI STARTUP AIR SPACE INTELLIGENCE.",
-      "url": "https://x.com/FirstSquawk/status/2138712219852718361",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2138696152614617493",
