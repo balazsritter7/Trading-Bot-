@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:16:10Z",
+  "updated_at": "2026-12-31T19:31:16Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138716946527056202",
+      "timestamp_utc": "2026-12-31T19:20:30Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching...",
+      "summary": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching record highs earlier in the year. Gold fell 17% to $3,584.70/oz, losing $740.90 per ounce — its largest annual dollar decline on record and worst percentage performance since 2013. Silver plunged 39% to $42.442/oz, marking its steepest annual percentage decline since 1981 and largest dollar loss ever. Both metals reversed shar…",
+      "url": "https://x.com/DeItaone/status/2138716946527056202",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2138712331093713121",
       "timestamp_utc": "2026-12-31T19:02:09Z",
@@ -237,19 +250,6 @@
       "title": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
       "summary": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
       "url": "https://x.com/DeItaone/status/2138682903345139973",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138681876546273530",
-      "timestamp_utc": "2026-12-31T17:01:08Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "U.S. MORTGAGE RATES CLIMB TO 7.25% 🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago) 🔸 15-year fixed rate: 6.63% (6.59% last week,...",
-      "summary": "U.S. MORTGAGE RATES CLIMB TO 7.25% 🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago) 🔸 15-year fixed rate: 6.63% (6.59% last week, 5.44% a year ago) Both mortgage rates increased by 4 basis points this week. *Walter Bloomberg: U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC Link: https://x.com/DeItaone/status/2138681638355652670",
-      "url": "https://x.com/DeItaone/status/2138681876546273530",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
