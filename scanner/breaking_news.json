@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-31T16:46:06Z",
+  "updated_at": "2026-12-31T17:01:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106792",
+      "timestamp_utc": "2026-12-31T16:47:28Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 243,900,000 $USDC (244,131,031 USD) transferred from USDC Treasury to unknown wallet Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/solana/3W6aAYbhnLo7erWoXDKba8wFdFcrm3WMZKzTm3gLZZGzndt47HGuppcGHS4N9VfBGbYMZ1yxPfEtCZLKpG9g3P9b",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17018",
+      "timestamp_utc": "2026-12-31T16:47:03Z",
+      "source_handle": "@WatcherGuru",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: France shuts down online passport, ID card and driver's license services following cyberattack.",
+      "summary_hu": "JUST IN: 🇫🇷 France shuts down online passport, ID card and driver's license services following cyberattack. @WatcherGuru",
+      "raw_text": "JUST IN: 🇫🇷 France shuts down online passport, ID card and driver's license services following cyberattack. @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17018",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798735375254ZD2AYiG2ctacwta",
       "timestamp_utc": "2026-12-31T16:42:55Z",
@@ -381,38 +409,6 @@
       ],
       "url": "https://whale-alert.io/transaction/bitcoin/027e7504212614ab34f270a97220cec14c47f5bbc2fecbd6fda380b34b10f7dd",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106784",
-      "timestamp_utc": "2026-12-31T10:18:45Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (106,840,511 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/0c9a4c8723930c6a1041376f9ab45a1104d8d94c45179570b5119361e78e2d78",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11852",
-      "timestamp_utc": "2026-12-31T09:43:07Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: The market is up today, but smart traders are going short.",
-      "summary_hu": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b1…",
-      "raw_text": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps https://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "ANT"
-      ],
-      "url": "https://t.me/lookonchainchannel/11852",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:46:07Z",
+  "updated_at": "2026-12-31T17:01:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,58 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138681876546273530",
+      "timestamp_utc": "2026-12-31T17:01:08Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "U.S. MORTGAGE RATES CLIMB TO 7.25% 🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago) 🔸 15-year fixed rate: 6.63% (6.59% last week,...",
+      "summary": "U.S. MORTGAGE RATES CLIMB TO 7.25% 🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago) 🔸 15-year fixed rate: 6.63% (6.59% last week, 5.44% a year ago) Both mortgage rates increased by 4 basis points this week. *Walter Bloomberg: U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC Link: https://x.com/DeItaone/status/2138681638355652670",
+      "url": "https://x.com/DeItaone/status/2138681876546273530",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2138681638355652670",
+      "timestamp_utc": "2026-12-31T17:00:12Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC",
+      "summary": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC",
+      "url": "https://x.com/DeItaone/status/2138681638355652670",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2138681151006912617",
+      "timestamp_utc": "2026-12-31T16:58:15Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$ANT - ANTHROPIC SHARES HIT ITS LOWEST LEVEL IN OVER A WEEK; LAST DOWN 7.1%",
+      "summary": "$ANT - ANTHROPIC SHARES HIT ITS LOWEST LEVEL IN OVER A WEEK; LAST DOWN 7.1%",
+      "url": "https://x.com/DeItaone/status/2138681151006912617",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2138678820970336490",
+      "timestamp_utc": "2026-12-31T16:49:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to atta...",
+      "summary": "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2138678820970336490",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-KobeissiLetter-2138673787688333543",
       "timestamp_utc": "2026-12-31T16:29:00Z",
@@ -241,19 +293,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2138649051205861741",
-      "timestamp_utc": "2026-12-31T14:50:42Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
-      "summary": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
-      "url": "https://x.com/DeItaone/status/2138649051205861741",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2138648224789344511",
       "timestamp_utc": "2026-12-31T14:47:25Z",
       "author": "The Kobeissi Letter",
@@ -267,19 +306,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-DeItaone-2138646330532643209",
-      "timestamp_utc": "2026-12-31T14:39:53Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY Nearly all Fed officials expect further monetary tightening in 2027, with core PCE inf...",
-      "summary": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY Nearly all Fed officials expect further monetary tightening in 2027, with core PCE inflation still elevated at 3.4%. Prediction market odds for the number of hikes in 2027: 🔸 Exactly 1 hike — 26% 🔸 Exactly 2 hikes — 31% 🔸 Exactly 3 hikes — 23% Some policymakers are even prepared to consider hikes larger than 25bps if inflation fails to improve. The S&P 500 fell nearly 1% following the Fed minutes.",
-      "url": "https://x.com/DeItaone/status/2138646330532643209",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2138645104214614144",
       "timestamp_utc": "2026-12-31T14:35:01Z",
       "author": "The Kobeissi Letter",
@@ -291,19 +317,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138644786647126059",
-      "timestamp_utc": "2026-12-31T14:33:45Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CRYPTO STOCKS RALLY AS BITCOIN GAINS 4.1% Crypto stocks 🔸 Strategy: +6.9% 🔸 Circle: +5.8% 🔸 Coinbase: +5.2% 🔸 Robinhood: +2.3% 🔸 Riot P...",
-      "summary": "CRYPTO STOCKS RALLY AS BITCOIN GAINS 4.1% Crypto stocks 🔸 Strategy: +6.9% 🔸 Circle: +5.8% 🔸 Coinbase: +5.2% 🔸 Robinhood: +2.3% 🔸 Riot Platforms: +2.2% Bitcoin ETFs 🔸 ProShares Bitcoin Strategy ETF: +5.9% 🔸 iShares Bitcoin Trust: +5.8%",
-      "url": "https://x.com/DeItaone/status/2138644786647126059",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2138643213464572266",
@@ -343,19 +356,6 @@
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-KobeissiLetter-2138591747974517081",
-      "timestamp_utc": "2026-12-31T11:03:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper wi...",
-      "summary": "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper will rise to 30% in 2028.",
-      "url": "https://x.com/KobeissiLetter/status/2138591747974517081",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-lookonchain-2138581362127053273",
