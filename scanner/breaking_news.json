@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T09:17:17Z",
+  "updated_at": "2026-12-31T09:31:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17015",
+      "timestamp_utc": "2026-12-31T09:19:31Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
+      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇮🇷 Oil prices surge 5% to $80 over fears US may resume strikes on Iran. @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17015",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138548991516422319",
       "timestamp_utc": "2026-12-31T08:13:07Z",
@@ -406,21 +421,6 @@
       "raw_text": "Trump Considers New Strikes on Iran -- WSJ",
       "tickers": [
         "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798678801382NNSAWANCWLfKDSW",
-      "timestamp_utc": "2026-12-31T01:00:01Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
-      "summary_hu": "National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
-      "raw_text": "National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
-      "tickers": [
-        "KTOS"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
