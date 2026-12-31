@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-31T18:01:02Z",
+  "updated_at": "2026-12-31T18:08:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106794",
+      "timestamp_utc": "2026-12-31T18:04:57Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,618,602 USD) transferred from unknown wallet to #Bitfinex Details",
+      "tickers": [
+        "USDT"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x484f92c17d1f9c4e3b8bc6bbd957f31e7742243c5a9600a978d5cf808b41426a",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798740069104DOoCIAWTFSTfDC",
+      "timestamp_utc": "2026-12-31T18:01:09Z",
+      "source_handle": "DECRYPT",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "summary_hu": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "raw_text": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "tickers": [
+        "AI"
+      ],
+      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138688452006650345",
       "timestamp_utc": "2026-12-31T17:27:17Z",
@@ -379,38 +409,6 @@
       "tickers": [],
       "url": "https://kaspersky.com/blog/embedded-systems-in-open-access-environment/58986",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798715033141XEW2HDCP",
-      "timestamp_utc": "2026-12-31T11:03:53Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
-      "summary_hu": "XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
-      "raw_text": "XCEL ENERGY WINS 20-YEAR HYPERSCALER DATA CENTER PACT",
-      "tickers": [
-        "XEL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11854",
-      "timestamp_utc": "2026-12-31T10:26:35Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)!",
-      "summary_hu": "On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more papertrade.xyz : $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) ht…",
-      "raw_text": "On-chain data shows that Machi( @machibigbrother ) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more papertrade.xyz : $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) https://opensea.io/MachiBigBrother/activity?activityTypes=sale",
-      "tickers": [
-        "FRIEND",
-        "ETH",
-        "HYPE"
-      ],
-      "url": "https://x.com/lookonchain/status/2092871959864574395",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }

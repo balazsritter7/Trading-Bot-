@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:01:02Z",
+  "updated_at": "2026-12-31T18:08:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138696152614617493",
+      "timestamp_utc": "2026-12-31T17:57:52Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major mili...",
+      "summary": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major military campaign against Iran. “We haven't made a decision. No decisions yet,” Trump said following Wednesday's national security meeting. U.S. officials confirmed that military options were discussed, alongside the naval blockade and escalating tensions in the Strait of Hormuz. Iran warned that renewed attacks would trigger a bro…",
+      "url": "https://x.com/DeItaone/status/2138696152614617493",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2138695781251244509",
       "timestamp_utc": "2026-12-31T17:56:23Z",
@@ -211,19 +224,6 @@
       "title": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC",
       "summary": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC",
       "url": "https://x.com/DeItaone/status/2138681638355652670",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138681151006912617",
-      "timestamp_utc": "2026-12-31T16:58:15Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$ANT - ANTHROPIC SHARES HIT ITS LOWEST LEVEL IN OVER A WEEK; LAST DOWN 7.1%",
-      "summary": "$ANT - ANTHROPIC SHARES HIT ITS LOWEST LEVEL IN OVER A WEEK; LAST DOWN 7.1%",
-      "url": "https://x.com/DeItaone/status/2138681151006912617",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
