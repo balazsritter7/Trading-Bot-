@@ -973,6 +973,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Update scanner/breaking_news.json from free 0-key sources.")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and print the merged feed without writing.")
     parser.add_argument("--feed", type=Path, default=FEED_PATH, help="Path to breaking_news.json")
+    parser.add_argument("--skip-alpha", action="store_true", help="Skip the Trading Alpha curated feed update.")
     parser.add_argument("--verbose", action="store_true")
     return parser
 
@@ -987,9 +988,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         feed = run_update(feed_path=args.feed, dry_run=args.dry_run)
     except Exception as exc:  # noqa: BLE001 — never fail CI on unexpected fetch bugs if we can help it
         log.error("Fetcher crashed unexpectedly: %s", exc)
-        return 0
-    if args.dry_run:
+        feed = None
+    if args.dry_run and feed is not None:
         print(json.dumps(feed, ensure_ascii=False, indent=2))
+    if not args.skip_alpha:
+        try:
+            import trading_alpha_fetcher as trading_alpha
+
+            trading_alpha.run_update(dry_run=args.dry_run)
+        except Exception as exc:  # noqa: BLE001 — Trading Alpha must never fail the news job
+            log.error("Trading Alpha update failed: %s", exc)
     return 0
 
 

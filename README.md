@@ -52,7 +52,7 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
 | `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` then `python scanner/event_radar.py` then `python scanner/night_watch.py` |
-| `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py` |
+| `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py --skip-alpha` then `python scanner/trading_alpha_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
 
@@ -76,6 +76,14 @@ python3 scanner/test_flash_crash.py
 ```bash
 python3 scanner/breaking_news_fetcher.py --dry-run
 python3 -m pytest tests/test_breaking_news.py
+```
+
+## Trading Alpha curated feed
+`scanner/trading_alpha_feed.json` tracks the 11 public handles from the Trading Alpha list (`Makró`, `Kripto`, `Nyersanyag`, `Quant / AI`). `scanner/trading_alpha_fetcher.py` pulls free public X RSS bridges and, when those fail, keeps the previous items for that handle and supplements with labeled public RSS (`source_type: "rss"`). No API keys, no LLM calls. The Mio Trading Desk **Hírek** tab shows this feed above Breaking News.
+
+```bash
+python3 scanner/trading_alpha_fetcher.py --dry-run
+python3 -m pytest tests/test_trading_alpha.py
 ```
 
 ## News + Volume Trade Setup Engine

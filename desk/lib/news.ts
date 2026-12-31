@@ -40,3 +40,27 @@ export function isNewsFeedStale(updatedAtUtc: string | null | undefined, nowMs =
   if (Number.isNaN(ts)) return true;
   return nowMs - ts > NEWS_STALE_AFTER_MS;
 }
+
+export function formatRelativeHu(iso: string | null | undefined, nowMs = Date.now()): string {
+  if (!iso) return "—";
+  const ts = Date.parse(iso);
+  if (Number.isNaN(ts)) return iso;
+  const deltaSec = Math.round((nowMs - ts) / 1000);
+  if (deltaSec < 45) return "most";
+  if (deltaSec < 90) return "1 perce";
+  if (deltaSec < 3600) return `${Math.round(deltaSec / 60)} perce`;
+  if (deltaSec < 5400) return "1 órája";
+  if (deltaSec < 86400) return `${Math.round(deltaSec / 3600)} órája`;
+  if (deltaSec < 172800) return "tegnap";
+  return `${Math.round(deltaSec / 86400)} napja`;
+}
+
+export const TRADING_ALPHA_LIST_URL = "https://x.com/i/lists/2138419801756230023";
+
+export const TRADING_ALPHA_FILTERS = [
+  { id: "all", label: "Összes" },
+  { id: "makro", label: "Makró" },
+  { id: "kripto", label: "Kripto" },
+  { id: "nyersanyag", label: "Nyersanyag" },
+  { id: "quant_ai", label: "Quant / AI" },
+] as const;

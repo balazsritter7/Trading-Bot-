@@ -333,6 +333,7 @@ export type DeskPayload = {
   };
   strategies: StrategyScorecard[];
   news: BreakingNewsFeed;
+  tradingAlpha: TradingAlphaFeed;
   tradeSetups: TradeSetupFeed;
   eventRadar: EventRadarFeed;
   nightWatch: NightWatchFeed;
@@ -438,6 +439,40 @@ export type BreakingNewsFeed = {
   live: boolean;
   stale: boolean;
   items: BreakingNewsItem[];
+};
+
+export type TradingAlphaCategory = "makro" | "kripto" | "nyersanyag" | "quant_ai";
+export type TradingAlphaSourceType = "x" | "rss";
+
+export type TradingAlphaHandle = {
+  handle: string;
+  category: TradingAlphaCategory;
+  categoryHu: string;
+  author: string;
+};
+
+export type TradingAlphaItem = {
+  id: string;
+  timestampUtc: string;
+  author: string;
+  handle: string;
+  category: TradingAlphaCategory;
+  categoryHu: string;
+  title: string;
+  summary: string;
+  url: string | null;
+  sourceType: TradingAlphaSourceType;
+  sourceLabel: string;
+};
+
+export type TradingAlphaFeed = {
+  updatedAtUtc: string | null;
+  source: string;
+  listUrl: string;
+  live: boolean;
+  stale: boolean;
+  handles: TradingAlphaHandle[];
+  items: TradingAlphaItem[];
 };
 
 export type HyrotraderStatus = "PASS" | "FIGYELEM" | "BREACH";
