@@ -109,7 +109,7 @@ python3 -m pytest tests/test_regime_filter.py tests/test_daily_stop.py tests/tes
 These layers are 0-token: no LLM or AI API calls.
 
 - `scanner/event_radar.py` writes `scanner/event_radar.json` with the verified 2027 FOMC / CPI / NFP calendar (public BLS fetch with a built-in fallback). Unconfirmed dates are marked `unconfirmed: true`. The radar matches the next 7 days against open scanner, Hyperliquid, and V-Master positions and emits a read-only `HOLD` / `TRIM` / `PAUSE_NEW_ENTRIES` plan.
-- `scanner/overfit_killer.py` is a causal next-bar backtester with a locked 70/30 split, 2× cost stress, and six luck gates. Default verdict is `KILL`. CLI: `python -m scanner.overfit_killer --demo`.
+- `scanner/overfit_killer.py` is a causal next-bar backtester with a locked 70/30 split, 2× cost stress, and nine luck gates, including three Attacker stress tests (`drop_top_5_trades`, `delayed_entry_1bar`, `shifted_start_date`). Default verdict is `KILL`. CLI: `python -m scanner.overfit_killer --demo`.
 - A hard `KILL` file at the repo root or `scanner/KILL`, or `TRADING_BOT_KILL=1`, blocks new paper entries while SL/TP management continues. Skipped signals are journaled as `KILL_SWITCH`.
 - `scanner/night_watch.py` writes `scanner/night_watch.json` with `OK` / `WARNING` / `CRITICAL` status. It never opens a position. A `CRITICAL` alert pings `N8N_ERROR_WEBHOOK_URL` when that secret is set.
 

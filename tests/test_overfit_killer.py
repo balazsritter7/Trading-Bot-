@@ -1,4 +1,4 @@
-"""Overfit Killer: next-bar fills, locked OOS, six gates, ledger persistence."""
+"""Overfit Killer: next-bar fills, locked OOS, nine gates, ledger persistence."""
 from __future__ import annotations
 
 import json
@@ -123,3 +123,166 @@ def test_signal_callable_only_sees_history_through_t():
     bars = ok.synthetic_trend_bars(12)
     ok.resolve_signals(bars, spy)
     assert seen == list(range(1, 13))
+
+
+def _pulse_trades(moves, start=100.0):
+    """Build isolated long round-trips. Signal on bar t fills on t+1."""
+    closes = [start]
+    signals = [0]
+    px = start
+    for move in moves:
+        px_entry = px
+        px_exit = px * (1.0 + move)
+        # Hold through the move, then flatten so the next-bar exit realizes it.
+        closes.extend([px_entry, px_exit, px_exit])
+        signals.extend([1, 1, 0])
+        px = px_exit
+        closes.append(px)
+        signals.append(0)
+    return _bars_from_closes(closes), signals
+
+
+def test_drop_top_5_trades_kills_outlier_driven_strategy():
+    # Five huge winners finance a long tail of small losers.
+    moves = [0.40, 0.38, 0.36, 0.34, 0.32] + [-0.03] * 20
+    bars, signals = _pulse_trades(moves)
+    metrics = ok.run_backtest(bars, signals, fee_bps=0.0, slippage_bps=0.0)
+    assert metrics["total_return"] > 0
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0, base_metrics=metrics)
+    assert attacker["drop_top_5_trades"]["dropped"] == 5
+    assert attacker["drop_top_5_trades"]["total_return"] <= 0
+    assert attacker["drop_top_5_trades"]["passed"] is False
+
+    record = ok.evaluate_strategy(
+        bars,
+        signals,
+        strategy_id="outliers",
+        version="v1",
+        persist=False,
+        fee_bps=0.0,
+        slippage_bps=0.0,
+        min_trades=1,
+    )
+    assert record["verdict"] == "KILL"
+    assert "drop_top_5_trades" in record["failed_gates"]
+    assert record["attacker"]["drop_top_5_trades"]["passed"] is False
+    assert "trade_returns" not in record["metrics"]
+
+
+def test_drop_top_5_trades_passes_robust_strategy():
+    moves = [0.02] * 30
+    bars, signals = _pulse_trades(moves)
+    metrics = ok.run_backtest(bars, signals, fee_bps=0.0, slippage_bps=0.0)
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0, base_metrics=metrics)
+    assert attacker["drop_top_5_trades"]["passed"] is True
+    assert attacker["drop_top_5_trades"]["total_return"] > 0
+    assert attacker["drop_top_5_trades"]["remaining_trades"] == metrics["trades"] - 5
+
+
+def test_delayed_entry_1bar_kills_one_bar_spike_strategy():
+    # Each spike is one bar long. Next-bar entry catches it; t+2 entry buys the top.
+    closes = [100.0]
+    signals = [0]
+    px = 100.0
+    for _ in range(12):
+        closes.extend([px, px * 1.08, px, px])
+        signals.extend([1, 0, 0, 0])
+        px = px  # spike fully reverts
+    bars = _bars_from_closes(closes)
+    base = ok.run_backtest(bars, signals, fee_bps=0.0, slippage_bps=0.0)
+    delayed = ok.run_backtest(bars, signals, fee_bps=0.0, slippage_bps=0.0, delay_bars=1)
+    assert base["total_return"] > 0
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0, base_metrics=base)
+    assert delayed["total_return"] <= 0
+    assert attacker["delayed_entry_1bar"]["passed"] is False
+    assert attacker["delayed_entry_1bar"]["total_return"] <= 0
+
+    record = ok.evaluate_strategy(
+        bars,
+        signals,
+        strategy_id="spike",
+        version="v1",
+        persist=False,
+        fee_bps=0.0,
+        slippage_bps=0.0,
+        min_trades=1,
+    )
+    assert "delayed_entry_1bar" in record["failed_gates"]
+    assert record["gates"]["delayed_entry_1bar"]["passed"] is False
+
+
+def test_delayed_entry_1bar_passes_slow_trend_strategy():
+    bars = ok.synthetic_trend_bars(240, drift=0.004)
+    signals = [1] * len(bars)
+    base = ok.run_backtest(bars, signals, fee_bps=0.0, slippage_bps=0.0)
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0, base_metrics=base)
+    assert base["total_return"] > 0
+    assert attacker["delayed_entry_1bar"]["passed"] is True
+    assert attacker["delayed_entry_1bar"]["total_return"] > 0
+
+
+def _regime_shift_bars(n=200, up_frac=0.20, up=0.01, down=-0.012):
+    closes = [100.0]
+    px = 100.0
+    cut = int(n * up_frac)
+    for i in range(1, n):
+        px *= 1.0 + (up if i <= cut else down)
+        closes.append(px)
+    return _bars_from_closes(closes)
+
+
+def test_shifted_start_date_kills_lucky_window_strategy():
+    bars = _regime_shift_bars()
+    signals = [1] * len(bars)
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0)
+    windows = attacker["shifted_start_date"]["windows"]
+    assert [row["drop_fraction"] for row in windows] == [0.10, 0.20]
+    assert any(row["total_return"] <= 0 for row in windows)
+    assert attacker["shifted_start_date"]["passed"] is False
+
+    record = ok.evaluate_strategy(
+        bars,
+        signals,
+        strategy_id="lucky_start",
+        version="v1",
+        persist=False,
+        fee_bps=0.0,
+        slippage_bps=0.0,
+        min_trades=1,
+    )
+    assert "shifted_start_date" in record["failed_gates"]
+    assert record["attacker"]["shifted_start_date"]["passed"] is False
+
+
+def test_shifted_start_date_passes_when_edge_survives_later_starts():
+    bars = ok.synthetic_trend_bars(240, drift=0.004)
+    signals = [1] * len(bars)
+    attacker = ok.run_attacker_tests(ok.normalize_bars(bars), signals, fee_bps=0.0, slippage_bps=0.0)
+    assert attacker["shifted_start_date"]["passed"] is True
+    assert all(row["total_return"] > 0 for row in attacker["shifted_start_date"]["windows"])
+
+
+def test_ledger_records_all_three_attacker_gates():
+    bars = ok.synthetic_trend_bars(160)
+    with tempfile.TemporaryDirectory() as tmp:
+        ledger = Path(tmp) / "backtest_ledger.json"
+        record = ok.evaluate_strategy(
+            bars,
+            ok.always_long_signal,
+            strategy_id="ledger_attacker",
+            version="v1",
+            min_trades=1,
+            ledger_path=ledger,
+        )
+        saved = json.loads(ledger.read_text(encoding="utf-8"))
+        entry = saved["entries"][0]
+        assert set(entry["attacker"]) == {"drop_top_5_trades", "delayed_entry_1bar", "shifted_start_date"}
+        assert "drop_top_5_trades" in entry["gates"]
+        assert "delayed_entry_1bar" in entry["gates"]
+        assert "shifted_start_date" in entry["gates"]
+        assert entry["zero_token"] is True
+        assert record["attacker"]["drop_top_5_trades"]["drop_k"] == 5
+
+
+def test_delay_signals_turns_next_bar_into_t_plus_two():
+    assert ok.delay_signals([0, 1, 1, 0, 0], 1) == [0, 0, 1, 1, 0]
