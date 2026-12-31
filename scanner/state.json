@@ -3356,7 +3356,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 8.212,
+    "btc_vs_sma20_pct": 8.045,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 41,
@@ -3387,6 +3387,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 1.065,
+        "symbol": "ATOM",
+        "vol_ratio": 6.854
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.758,
         "symbol": "BCH",
         "vol_ratio": 6.561
@@ -3399,9 +3405,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.025,
-        "symbol": "ATOM",
-        "vol_ratio": 3.746
+        "bar_return_pct": -0.184,
+        "symbol": "RENDER",
+        "vol_ratio": 3.095
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.325,
+        "symbol": "KAS",
+        "vol_ratio": 2.693
       },
       {
         "asset_class": "crypto",
@@ -3411,33 +3423,21 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.184,
-        "symbol": "RENDER",
-        "vol_ratio": 2.618
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.276,
-        "symbol": "MORPHO",
-        "vol_ratio": 2.359
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.037,
+        "bar_return_pct": 0.379,
         "symbol": "STX",
-        "vol_ratio": 2.289
+        "vol_ratio": 2.5
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.175,
-        "symbol": "SUI",
-        "vol_ratio": 2.096
+        "bar_return_pct": 0.224,
+        "symbol": "MORPHO",
+        "vol_ratio": 2.453
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.806,
-        "symbol": "AVNT",
-        "vol_ratio": 2.058
+        "bar_return_pct": -0.212,
+        "symbol": "INJ",
+        "vol_ratio": 2.163
       }
     ],
     "top5": [
@@ -3449,6 +3449,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 1.065,
+        "symbol": "ATOM",
+        "vol_ratio": 6.854
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.758,
         "symbol": "BCH",
         "vol_ratio": 6.561
@@ -3461,15 +3467,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.025,
-        "symbol": "ATOM",
-        "vol_ratio": 3.746
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -2.846,
-        "symbol": "MET",
-        "vol_ratio": 2.627
+        "bar_return_pct": -0.184,
+        "symbol": "RENDER",
+        "vol_ratio": 3.095
       }
     ],
     "triggered": [],
@@ -3478,9 +3478,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2026-12-31T08:30:43Z",
+  "last_scan_utc": "2026-12-31T08:45:28Z",
   "position_health": {
-    "checked_at_utc": "2026-12-31T08:30:43Z",
+    "checked_at_utc": "2026-12-31T08:45:28Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 6,
@@ -3488,35 +3488,35 @@
       {
         "adverse_1h_pct": 0.5346,
         "bar_high": 156.08,
-        "bar_low": 154.25,
+        "bar_low": 153.76,
         "bar_open": 155.25,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 155.636651,
-        "mark_px": 154.44,
+        "mark_px": 154.38,
         "notional": -1659.75,
         "qty": -10.661999999999997,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "TAO",
-        "unrealized_pnl_pct": 0.7689,
-        "vol_ratio": 0.2248
+        "unrealized_pnl_pct": 0.8074,
+        "vol_ratio": 0.2633
       },
       {
-        "adverse_1h_pct": 1.3791,
+        "adverse_1h_pct": 1.65,
         "bar_high": 36.952,
-        "bar_low": 36.4,
+        "bar_low": 36.3,
         "bar_open": 36.909,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 30.96434579,
-        "mark_px": 36.683,
+        "mark_px": 36.322,
         "notional": 2489.59,
         "qty": 68.14999999999999,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "VVV",
-        "unrealized_pnl_pct": 18.4685,
+        "unrealized_pnl_pct": 17.3027,
         "vol_ratio": 0.4235
       },
       {
@@ -3526,15 +3526,15 @@
         "bar_open": 5.748,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 5.72909351,
-        "mark_px": 5.7253,
+        "mark_px": 5.7255,
         "notional": -1659.71,
         "qty": -288.31,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "AVAX",
-        "unrealized_pnl_pct": 0.0662,
-        "vol_ratio": 0.0811
+        "unrealized_pnl_pct": 0.0627,
+        "vol_ratio": 0.0876
       },
       {
         "adverse_1h_pct": 0.5227,
@@ -3543,14 +3543,14 @@
         "bar_open": 1645.3,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 1590.66080769,
-        "mark_px": 1641.5,
+        "mark_px": 1638.0,
         "notional": 2489.57,
         "qty": 1.506,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "ETH",
-        "unrealized_pnl_pct": 3.1961,
+        "unrealized_pnl_pct": 2.9761,
         "vol_ratio": 0.5458
       },
       {
@@ -3560,14 +3560,14 @@
         "bar_open": 0.76653,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 0.75933725,
-        "mark_px": 0.76416,
+        "mark_px": 0.76412,
         "notional": -1659.43,
         "qty": -2159.0,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "XRP",
-        "unrealized_pnl_pct": -0.6351,
+        "unrealized_pnl_pct": -0.6299,
         "vol_ratio": 1.7819
       },
       {
@@ -3577,14 +3577,14 @@
         "bar_open": 51260.0,
         "bar_time_utc": "2026-12-31T08:00:00Z",
         "entry_price": 51389.7073,
-        "mark_px": 51131.0,
+        "mark_px": 51052.0,
         "notional": 2489.39,
         "qty": 0.04846,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "BTC",
-        "unrealized_pnl_pct": -0.5034,
+        "unrealized_pnl_pct": -0.6571,
         "vol_ratio": 1.0481
       }
     ],
