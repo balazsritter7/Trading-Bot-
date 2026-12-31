@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T05:46:04Z",
+  "updated_at_utc": "2026-12-31T06:01:00Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,11 +23,11 @@
       "tp2": 1152.33,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.021,
-      "hypothetical_r": 0.021,
+      "r_multiple": 0.246,
+      "hypothetical_r": 0.246,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 1
+      "bars_used": 2
     },
     {
       "id": "STRK-2026-12-31T00:00:00Z-SKIPPED",
@@ -49,11 +49,11 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.263,
-      "hypothetical_r": 1.263,
+      "r_multiple": 1.246,
+      "hypothetical_r": 1.246,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "PUMP-2026-12-31T00:00:00Z-SKIPPED",
@@ -75,11 +75,11 @@
       "tp2": 0.004042,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.136,
-      "hypothetical_r": 0.136,
+      "r_multiple": 0.189,
+      "hypothetical_r": 0.189,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "SOL-2026-12-31T00:00:00Z-SKIPPED",
@@ -101,11 +101,11 @@
       "tp2": 64.4439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.373,
-      "hypothetical_r": -0.373,
+      "r_multiple": -0.146,
+      "hypothetical_r": -0.146,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "ETH-2026-12-31T00:00:00Z-TAKEN",
@@ -128,10 +128,10 @@
       "status": "TAKEN",
       "outcome": "OPEN",
       "r_multiple": null,
-      "hypothetical_r": 0.805,
+      "hypothetical_r": 1.067,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "BTC-2026-12-31T00:00:00Z-SKIPPED",
@@ -153,11 +153,11 @@
       "tp2": 53273.21,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.356,
-      "hypothetical_r": 0.356,
+      "r_multiple": 0.607,
+      "hypothetical_r": 0.607,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "AVAX-2026-12-31T00:00:00Z-SKIPPED",
@@ -179,11 +179,11 @@
       "tp2": 6.00027,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.032,
-      "hypothetical_r": 0.032,
+      "r_multiple": 0.343,
+      "hypothetical_r": 0.343,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "BTC-2026-12-30T22:00:00Z-SKIPPED",
@@ -257,11 +257,11 @@
       "tp2": 2.69588,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.1,
-      "hypothetical_r": 1.1,
+      "r_multiple": 1.144,
+      "hypothetical_r": 1.144,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "SLV-2026-12-30T15:30:00Z-SKIPPED",
@@ -1400,8 +1400,8 @@
   "errors": [],
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": 0.136521,
-    "daily_pnl_usd": 14.015398,
+    "daily_pnl_pct": 0.251605,
+    "daily_pnl_usd": 25.830137,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
