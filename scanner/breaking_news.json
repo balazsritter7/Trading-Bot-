@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-31T09:31:04Z",
+  "updated_at": "2026-12-31T09:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11852",
+      "timestamp_utc": "2026-12-31T09:43:07Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: The market is up today, but smart traders are going short.",
+      "summary_hu": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b1…",
+      "raw_text": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps https://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "ANT"
+      ],
+      "url": "https://t.me/lookonchainchannel/11852",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106783",
+      "timestamp_utc": "2026-12-31T09:43:06Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,300 $BTC (167,635,728 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/691ca35e32bbe59d12c4b74d1495a0c2e72ab73c14bf9df449b64f2f535096c3",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17015",
       "timestamp_utc": "2026-12-31T09:19:31Z",
@@ -381,23 +413,6 @@
       "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-lookonchainchannel-11842",
-      "timestamp_utc": "2026-12-31T02:16:44Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: The market rally wiped out trader 0x6fad's $10.87M shorts!",
-      "summary_hu": "The market rally wiped out trader 0x6fad's $10.87M shorts! His shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated. https://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
-      "raw_text": "The market rally wiped out trader 0x6fad's $10.87M shorts! His shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated. https://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
-      "tickers": [
-        "BTC",
-        "ETH",
-        "HYPE"
-      ],
-      "url": "https://t.me/lookonchainchannel/11842",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798683335665WFSPDJTPUNSbEMTtS",
       "timestamp_utc": "2026-12-31T02:15:35Z",
       "source_handle": "WHITEHOUSE",
@@ -408,21 +423,6 @@
       "raw_text": "WHITEHOUSE: Fact Sheet President Donald J Trump Protects US National Security by Ending Money Transfers to Somalia",
       "tickers": [],
       "url": "https://whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798680665339TCNSoIW",
-      "timestamp_utc": "2026-12-31T01:31:05Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump Considers New Strikes on Iran -- WSJ",
-      "summary_hu": "Trump Considers New Strikes on Iran -- WSJ",
-      "raw_text": "Trump Considers New Strikes on Iran -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
