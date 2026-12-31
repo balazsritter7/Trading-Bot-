@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:46:11Z",
+  "updated_at": "2026-12-31T14:01:15Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138635052913484031",
+      "timestamp_utc": "2026-12-31T13:55:05Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M)🟢 7D NetFlow: +9,091 $BTC(+$462.14M)🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66...",
+      "summary": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M)🟢 7D NetFlow: +9,091 $BTC(+$462.14M)🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66.39M)🟢 7D NetFlow: +40,405 $ETH(+$66.06M)🟢",
+      "url": "https://x.com/lookonchain/status/2138635052913484031",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138629207878205782",
       "timestamp_utc": "2026-12-31T13:31:51Z",
@@ -367,19 +380,6 @@
       "title": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid. Entry price: $1...",
       "summary": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid. Entry price: $158.15 Liq. price: $192.97 https://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233 https://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
       "url": "https://x.com/lookonchain/status/2138277578188476724",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138273741201437104",
-      "timestamp_utc": "2026-12-30T13:59:21Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M)🟢 7D NetFlow: +9,523 $BTC(+$462.99M)🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$...",
-      "summary": "Dec 30 Update: #Bitcoin ETFs: 1D NetFlow: +1,418 $BTC(+$68.96M)🟢 7D NetFlow: +9,523 $BTC(+$462.99M)🟢 #Ethereum ETFs: 1D NetFlow: -23,681 $ETH(-$37.28M)🔴 7D NetFlow: -9,202 $ETH(-$14.49M)🔴",
-      "url": "https://x.com/lookonchain/status/2138273741201437104",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },
