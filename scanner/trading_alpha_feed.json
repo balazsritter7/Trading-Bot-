@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:01:10Z",
+  "updated_at": "2026-12-31T17:16:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138682903345139973",
+      "timestamp_utc": "2026-12-31T17:05:13Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
+      "summary": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7",
+      "url": "https://x.com/DeItaone/status/2138682903345139973",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2138681876546273530",
       "timestamp_utc": "2026-12-31T17:01:08Z",
@@ -278,19 +291,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138649421407572078",
-      "timestamp_utc": "2026-12-31T14:52:10Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
-      "summary": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS",
-      "url": "https://x.com/DeItaone/status/2138649421407572078",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2138648224789344511",
