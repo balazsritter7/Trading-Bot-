@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:08:03Z",
+  "updated_at": "2026-12-31T18:16:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138700542964883854",
+      "timestamp_utc": "2026-12-31T18:15:19Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SAYS NO DECISION HAS BEEN MADE ON NEW STRIKES AGAINST IRAN, AXIOS REPORTS, CITING A PHONE CALL WITH THE PRESIDENT.",
+      "summary": "TRUMP SAYS NO DECISION HAS BEEN MADE ON NEW STRIKES AGAINST IRAN, AXIOS REPORTS, CITING A PHONE CALL WITH THE PRESIDENT.",
+      "url": "https://x.com/FirstSquawk/status/2138700542964883854",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-DeItaone-2138696152614617493",
       "timestamp_utc": "2026-12-31T17:57:52Z",
@@ -263,19 +276,6 @@
       "title": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
       "summary": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
       "url": "https://x.com/FirstSquawk/status/2138673107296727247",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138673088862761320",
-      "timestamp_utc": "2026-12-31T16:26:13Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
-      "summary": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
-      "url": "https://x.com/FirstSquawk/status/2138673088862761320",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
