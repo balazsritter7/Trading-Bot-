@@ -1305,7 +1305,7 @@ function buildStrategyScorecards(input: {
       id: "hyperliquid",
       name: "Hyperliquid RS Long/Short",
       status: "Papíron fut",
-      universe: "12 kriptó, 3 long és 3 short",
+      universe: "26 kriptó, 3 long és 3 short",
       equityUsd: input.hlEquity,
       netPnlUsd: input.hlPnl,
       netPnlPct: input.hlPnlPct,

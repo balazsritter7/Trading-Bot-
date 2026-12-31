@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hyperliquid Core12 Risk-Adjusted RS Long/Short — Paper / Shadow & Testnet Bot.
+Hyperliquid 26-coin Risk-Adjusted RS Long/Short — Paper / Shadow & Testnet Bot.
 
 SAFETY GUARANTEE:
   - Mainnet (https://api.hyperliquid.xyz/info) is strictly READ-ONLY market data.
@@ -8,8 +8,10 @@ SAFETY GUARANTEE:
   - Optional Testnet execution (https://api.hyperliquid-testnet.xyz) activates ONLY
     when BOTH --testnet is passed AND HL_TESTNET_PRIVATE_KEY env var is set.
 
-Calibrated Live Strategy (Core12 Risk-Adjusted RS Long/Short):
-  - Universe: BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO
+Calibrated Live Strategy (26-coin Risk-Adjusted RS Long/Short):
+  - Universe: BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO,
+              ZEC, NEAR, PUMP, STRK, XMR, ENA, UNI, BNB, PAXG,
+              kPEPE, FARTCOIN, WIF, SPX, kBONK
   - Signal:   14-day return / 20-day annualized volatility (strictly completed UTC 1d bars)
   - Weights:  Long Top 3 (+60% -> +20% each) | Short Bottom 3 (-40% -> -13.33% each)
   - Regime:   Active ONLY when BTC completed 1d close > SMA20 (else 100% Cash)
@@ -26,7 +28,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 import requests
@@ -41,10 +43,16 @@ from macro.macro_regime import compute_macro_regime, snapshot_for_state
 HL_MAINNET_INFO_URL = "https://api.hyperliquid.xyz/info"
 HL_TESTNET_BASE_URL = "https://api.hyperliquid-testnet.xyz"
 
+# Original 12-coin universe kept as a backwards-compatible alias.
 CORE12 = [
     "BTC", "ETH", "SOL", "HYPE", "VVV", "SUI",
     "XRP", "DOGE", "AVAX", "LINK", "AAVE", "TAO",
 ]
+UNIVERSE = CORE12 + [
+    "ZEC", "NEAR", "PUMP", "STRK", "XMR", "ENA", "UNI", "BNB", "PAXG",
+    "kPEPE", "FARTCOIN", "WIF", "SPX", "kBONK",
+]
+MIN_DAILY_BARS_FOR_SCORE = 21  # r14 needs t and t-14; vol20 needs a 20-day window
 
 DEFAULT_STATE_DIR = str(Path(__file__).resolve().parent / "state")
 DEFAULT_START_CAPITAL = 10000.0
@@ -84,12 +92,15 @@ class HyperliquidInfoClient:
                 time.sleep(min(8.0, 0.8 + attempt * 1.2))
         raise RuntimeError(f"HL API exhausted retries ({payload.get('type')})")
 
-    def get_meta_and_ctxs(self) -> Dict[str, dict]:
+    def get_meta_and_ctxs(self, extra_coins: Optional[List[str]] = None) -> Dict[str, dict]:
         meta, ctxs = self.post({"type": "metaAndAssetCtxs"})
+        wanted = set(UNIVERSE)
+        if extra_coins:
+            wanted.update(extra_coins)
         out = {}
         for u, ctx in zip(meta["universe"], ctxs):
             name = u["name"]
-            if name in CORE12:
+            if name in wanted:
                 out[name] = {
                     "szDecimals": int(u.get("szDecimals", 4)),
                     "maxLeverage": float(u.get("maxLeverage", 10)),
@@ -100,9 +111,16 @@ class HyperliquidInfoClient:
                     "openInterest": float(ctx.get("openInterest", 0.0)),
                     "dayNtlVlm": float(ctx.get("dayNtlVlm", 0.0)),
                 }
-        missing = [c for c in CORE12 if c not in out]
+        if "BTC" not in out:
+            raise RuntimeError("Missing BTC in HL metaAndAssetCtxs")
+        missing = [c for c in UNIVERSE if c not in out]
         if missing:
-            raise RuntimeError(f"Missing Core12 coins in HL metaAndAssetCtxs: {missing}")
+            print(f"[WARN] Skipping coins missing from HL metaAndAssetCtxs: {missing}")
+        loaded = [c for c in UNIVERSE if c in out]
+        if len(loaded) < 2 * TOP_K:
+            raise RuntimeError(
+                f"Need at least {2 * TOP_K} universe coins in HL metaAndAssetCtxs, got {loaded}"
+            )
         return out
 
     def get_top_of_book(self, coin: str) -> Tuple[float, float, float]:
@@ -174,28 +192,47 @@ def compute_signals_and_macro(
     vt: float,
     lev: float,
 ) -> dict:
+    coins = [c for c in UNIVERSE if c in meta_ctxs]
     closes_by_coin: Dict[str, Dict[str, float]] = {}
-    for coin in CORE12:
-        closes_by_coin[coin] = client.get_completed_daily_candles(coin, days_back=230)
+    skipped: List[Tuple[str, str]] = []
+    for coin in coins:
+        try:
+            cmap = client.get_completed_daily_candles(coin, days_back=230)
+        except Exception as exc:
+            skipped.append((coin, f"candle fetch failed: {exc}"))
+            print(f"[WARN] Skipping {coin}: candle fetch failed ({exc})")
+            time.sleep(0.05)
+            continue
+        if len(cmap) < MIN_DAILY_BARS_FOR_SCORE:
+            skipped.append((coin, f"only {len(cmap)} completed daily candles"))
+            print(f"[WARN] Skipping {coin}: only {len(cmap)} completed daily candles")
+            time.sleep(0.05)
+            continue
+        closes_by_coin[coin] = cmap
         time.sleep(0.05)
+
+    if "BTC" not in closes_by_coin:
+        raise RuntimeError("Insufficient completed daily candles for BTC")
 
     dates = sorted(closes_by_coin["BTC"].keys())
     if len(dates) < 60:
         raise RuntimeError(f"Insufficient completed daily candles for BTC: {len(dates)}")
 
+    scored_coins = [c for c in coins if c in closes_by_coin]
     T = len(dates)
-    N = len(CORE12)
+    N = len(scored_coins)
     close = np.full((T, N), np.nan, dtype=np.float64)
-    for j, coin in enumerate(CORE12):
+    for j, coin in enumerate(scored_coins):
         cmap = closes_by_coin[coin]
         for t, d in enumerate(dates):
             if d in cmap:
                 close[t, j] = cmap[d]
 
-    ret = np.zeros((T, N), dtype=np.float64)
+    ret = np.full((T, N), np.nan, dtype=np.float64)
     valid = np.isfinite(close[1:]) & np.isfinite(close[:-1]) & (close[:-1] > 0)
     ret[1:][valid] = close[1:][valid] / close[:-1][valid] - 1.0
-    ret = np.clip(ret, -0.95, 3.0)
+    finite_ret = np.isfinite(ret)
+    ret[finite_ret] = np.clip(ret[finite_ret], -0.95, 3.0)
 
     def base_weights_at(t_signal: int) -> Tuple[np.ndarray, Dict[str, float]]:
         w = np.zeros(N, dtype=np.float64)
@@ -206,8 +243,16 @@ def compute_signals_and_macro(
         c0 = close[t_signal - 14]
         seg_ret = ret[t_signal - 19 : t_signal + 1]
         vol20 = np.nanstd(seg_ret, axis=0) * math.sqrt(365.0)
-        for j, coin in enumerate(CORE12):
-            if np.isfinite(c1[j]) and np.isfinite(c0[j]) and c0[j] > 0 and np.isfinite(vol20[j]) and vol20[j] >= 0.05:
+        finite_counts = np.sum(np.isfinite(seg_ret), axis=0)
+        for j, coin in enumerate(scored_coins):
+            if (
+                np.isfinite(c1[j])
+                and np.isfinite(c0[j])
+                and c0[j] > 0
+                and finite_counts[j] >= 15
+                and np.isfinite(vol20[j])
+                and vol20[j] >= 0.05
+            ):
                 r14 = c1[j] / c0[j] - 1.0
                 scores[coin] = float(r14 / vol20[j])
         if len(scores) >= 2 * TOP_K:
@@ -216,22 +261,23 @@ def compute_signals_and_macro(
             shorts = [c for c, _ in ranked[-TOP_K:] if c not in longs]
             if longs and shorts:
                 for c in longs:
-                    w[CORE12.index(c)] += LONG_WEIGHT / len(longs)
+                    w[scored_coins.index(c)] += LONG_WEIGHT / len(longs)
                 for c in shorts:
-                    w[CORE12.index(c)] -= SHORT_WEIGHT / len(shorts)
+                    w[scored_coins.index(c)] -= SHORT_WEIGHT / len(shorts)
         return w, scores
 
     g_base = np.zeros(T, dtype=np.float64)
     start_replay = max(21, T - 25)
     for t in range(start_replay, T):
         w_prev, _ = base_weights_at(t - 1)
-        g_base[t] = float(np.sum(w_prev * ret[t]))
+        contrib = w_prev * np.nan_to_num(ret[t], nan=0.0)
+        g_base[t] = float(np.sum(contrib))
 
     port_vol20 = max(0.08, float(np.std(g_base[T - 20 : T]) * math.sqrt(365.0)))
     last_completed_date = dates[-1]
     w_base, scores = base_weights_at(T - 1)
 
-    btc_idx = CORE12.index("BTC")
+    btc_idx = scored_coins.index("BTC")
     btc_close = float(close[-1, btc_idx])
     btc_sma20 = float(np.nanmean(close[T - 20 : T, btc_idx]))
     btc_sma200 = float(np.nanmean(close[T - 200 : T, btc_idx])) if T >= 200 else float("nan")
@@ -246,7 +292,7 @@ def compute_signals_and_macro(
 
     w_target_arr = scale * w_base
     target_weights = {
-        CORE12[j]: float(w_target_arr[j])
+        scored_coins[j]: float(w_target_arr[j])
         for j in range(N)
         if abs(w_target_arr[j]) > 1e-6
     }
@@ -263,7 +309,7 @@ def compute_signals_and_macro(
                 above_sma50 += 1
 
     btc_vol20 = float(np.nanstd(ret[T - 20 : T, btc_idx]) * math.sqrt(365.0))
-    fund_1h_map = {c: meta_ctxs[c]["funding1h"] for c in CORE12}
+    fund_1h_map = {c: meta_ctxs[c]["funding1h"] for c in scored_coins}
     avg_fund_1h = float(np.mean(list(fund_1h_map.values())))
     avg_fund_ann = avg_fund_1h * 24.0 * 365.0
     max_fund_coin = max(fund_1h_map.items(), key=lambda kv: kv[1])
@@ -283,6 +329,9 @@ def compute_signals_and_macro(
         "target_net_x": float(np.sum(w_target_arr)),
         "target_weights": target_weights,
         "ranked_scores": ranked_scores,
+        "universe": list(UNIVERSE),
+        "scored_coins": scored_coins,
+        "skipped_coins": skipped,
         "macro": {
             "btc_close": btc_close,
             "btc_mark": meta_ctxs["BTC"]["markPx"],
@@ -315,7 +364,7 @@ def init_portfolio(start_capital: float, vt: float, lev: float, testnet: bool) -
     now_ms = int(time.time() * 1000)
     return {
         "mode": "testnet+paper" if testnet else "paper_mainnet_data",
-        "strategy": "Core12_RiskAdj_RS_L14_K3_NL60_40_R1",
+        "strategy": "Core26_RiskAdj_RS_L14_K3_NL60_40_R1",
         "created_at_utc": now_iso,
         "last_run_utc": now_iso,
         "last_rebalance_date_utc": None,
@@ -618,7 +667,7 @@ def apply_macro_throttle(sig: dict, macro4: dict) -> dict:
 def print_macro_and_signals(sig: dict) -> None:
     m = sig["macro"]
     print("=" * 78)
-    print("HYPERLIQUID CORE12 RS LONG/SHORT — LIVE SIGNAL & CRYPTO MACRO READOUT")
+    print("HYPERLIQUID 26-COIN RS LONG/SHORT — LIVE SIGNAL & CRYPTO MACRO READOUT")
     print(f"Completed UTC Bar: {sig['last_completed_date_utc']} | Regime: {sig['regime_label']}")
     print("=" * 78)
     print(
@@ -627,7 +676,7 @@ def print_macro_and_signals(sig: dict) -> None:
         f"vs SMA200 ${m['btc_sma200']:,.2f} ({m['btc_vs_sma200_pct']:+.2f}%)"
     )
     print(
-        f"              Core12 Breadth >SMA20: {m['breadth_sma20']} | >SMA50: {m['breadth_sma50']} | "
+        f"              Universe Breadth >SMA20: {m['breadth_sma20']} | >SMA50: {m['breadth_sma50']} | "
         f"BTC 20d Vol: {m['btc_vol20_ann_pct']:.1f}% | Strategy Base 20d Vol: {sig['port_vol20_ann']*100:.1f}%"
     )
     print(
@@ -648,7 +697,17 @@ def print_macro_and_signals(sig: dict) -> None:
             f"Throttle={float(sig.get('macro_throttle') or 1.0):.2f}x"
         )
     print("-" * 78)
-    print("Core12 14d Risk-Adjusted RS Ranking (Top 3 = Long, Bottom 3 = Short when RISK-ON):")
+    ranked_coins = [c for c, _ in sig["ranked_scores"]]
+    skipped = sig.get("skipped_coins") or []
+    print(
+        f"Universe 14d Risk-Adjusted RS Ranking "
+        f"({len(ranked_coins)}/{len(sig.get('universe') or UNIVERSE)} scored; "
+        f"Top 3 = Long, Bottom 3 = Short when RISK-ON):"
+    )
+    if skipped:
+        skip_str = ", ".join(f"{c} ({reason})" for c, reason in skipped)
+        print(f"  SKIPPED:         {skip_str}")
+    print(f"  SCORED:          {', '.join(ranked_coins)}")
     top_str = ", ".join(f"{c}({s:+.2f})" for c, s in sig["ranked_scores"][:3])
     bot_str = ", ".join(f"{c}({s:+.2f})" for c, s in sig["ranked_scores"][-3:])
     mid_str = ", ".join(f"{c}({s:+.2f})" for c, s in sig["ranked_scores"][3:-3])
@@ -706,7 +765,7 @@ def print_report(state: dict) -> None:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Hyperliquid Core12 RS Long/Short Paper & Testnet Bot")
+    ap = argparse.ArgumentParser(description="Hyperliquid 26-coin RS Long/Short Paper & Testnet Bot")
     ap.add_argument("--mode", choices=["dry-run", "execute", "report"], required=True)
     ap.add_argument("--state-dir", default=DEFAULT_STATE_DIR)
     ap.add_argument("--capital", type=float, default=DEFAULT_START_CAPITAL)
@@ -730,13 +789,13 @@ def main() -> int:
             return 1
         if args.live_mark:
             client = HyperliquidInfoClient()
-            meta_ctxs = client.get_meta_and_ctxs()
+            meta_ctxs = client.get_meta_and_ctxs(extra_coins=list(state.get("positions") or {}))
             mark_portfolio(state, meta_ctxs)
         print_report(state)
         return 0
 
     client = HyperliquidInfoClient()
-    meta_ctxs = client.get_meta_and_ctxs()
+    meta_ctxs = client.get_meta_and_ctxs(extra_coins=list(state.get("positions") or {}))
     sig = compute_signals_and_macro(client, meta_ctxs, vt=args.vt, lev=args.lev)
     sig = apply_macro_throttle(sig, compute_macro_regime(include_history=False))
     print_macro_and_signals(sig)
