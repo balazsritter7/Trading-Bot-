@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:08:22Z",
+  "updated_at": "2026-12-31T03:16:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
     {
@@ -32,6 +32,22 @@
       ],
       "url": "https://t.me/lookonchainchannel/11847",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798686223963PTSLTBCCTAL2ILOWWHOR",
+      "timestamp_utc": "2026-12-31T03:03:43Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: PRESIDENT TRUMP SIGNED LEGISLATION TO BAN CHINESE CARS THROUGH AT LEAST 2042 INTO LAW ON WEDNESDAY - WHITE HOUSE OFFICIAL",
+      "summary_hu": "PRESIDENT TRUMP SIGNED LEGISLATION TO BAN CHINESE CARS THROUGH AT LEAST 2042 INTO LAW ON WEDNESDAY - WHITE HOUSE OFFICIAL",
+      "raw_text": "PRESIDENT TRUMP SIGNED LEGISLATION TO BAN CHINESE CARS THROUGH AT LEAST 2042 INTO LAW ON WEDNESDAY - WHITE HOUSE OFFICIAL",
+      "tickers": [
+        "SPY",
+        "GM"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798685461283CAotTCotSCoATMoCIGOiC",
@@ -407,23 +423,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2138388352667701758",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798665997270ZScirhCr3E",
-      "timestamp_utc": "2026-12-30T21:26:37Z",
-      "source_handle": "ZKC",
-      "category": "hack",
-      "severity": "medium",
-      "title_hu": "Hack: ZKC: Smart contract incident response: how Curve recovered 33 ETH",
-      "summary_hu": "ZKC: Smart contract incident response: how Curve recovered 33 ETH",
-      "raw_text": "ZKC: Smart contract incident response: how Curve recovered 33 ETH",
-      "tickers": [
-        "ZKC",
-        "ETH",
-        "CRV"
-      ],
-      "url": "https://boundless.network/news/smart-contract-incident-response",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
