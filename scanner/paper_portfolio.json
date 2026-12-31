@@ -1,6 +1,6 @@
 {
   "account_id": "paper:multi:strategy3",
-  "cash_usd": 10247.564078595073,
+  "cash_usd": 10200.807885181162,
   "closed_trades": [
     {
       "account_id": "paper:crypto:VVV",
@@ -279,13 +279,54 @@
       "target": 63.3536,
       "uncertain": false,
       "unrealized_pnl_usd": -31.824901600642413
+    },
+    {
+      "account_id": "paper:crypto:ETH",
+      "actual_r": 1.9132748988049557,
+      "asset_class": "crypto",
+      "bar_status": "active",
+      "closed_at_utc": "2026-12-31T16:15:31Z",
+      "daily_trend": "RANGE",
+      "entry": 1626.5128499999998,
+      "entry_rule": "immediate_close",
+      "exit": 1597.710745,
+      "expires_at_utc": "2027-01-02T00:45:31Z",
+      "grade": "PASS",
+      "grade_reasons": [
+        "Daily: RANGE",
+        "4H: UP",
+        "Clean range-edge breakout with aligned 4H",
+        "Tiszta s\u00e1vsz\u00e9li kit\u00f6r\u00e9s, 4H igazolt"
+      ],
+      "gross_pnl_usd": -45.37191413622639,
+      "h4_trend": "UP",
+      "in_mid_range": false,
+      "mark_px": 1607.9,
+      "net_pnl_usd": -46.756193413909976,
+      "opened_at_utc": "2026-12-31T00:45:31Z",
+      "planned_entry": 1625.7,
+      "planned_r": 2.000367782272886,
+      "qty": 1.5752985462773215,
+      "queued_at_utc": "2026-12-31T00:45:31Z",
+      "reason": "stop",
+      "regime": "MIXED",
+      "side": "LONG",
+      "signal_px": 1625.7,
+      "status": "open",
+      "stop": 1598.51,
+      "symbol": "ETH",
+      "target": 1680.09,
+      "tp1": 1680.09,
+      "tp2": 1707.28,
+      "uncertain": false,
+      "unrealized_pnl_usd": -29.320795547077452
     }
   ],
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.466522,
-    "daily_pnl_usd": -47.893835,
+    "daily_pnl_pct": -0.636357,
+    "daily_pnl_usd": -65.329233,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
     "day_start_equity": 10266.13711776334,
@@ -1251,9 +1292,14 @@
       "equity_usd": 10218.243283047996,
       "event": "mark",
       "timestamp_utc": "2026-12-31T16:00:26Z"
+    },
+    {
+      "equity_usd": 10200.807885181162,
+      "event": "mark",
+      "timestamp_utc": "2026-12-31T16:15:31Z"
     }
   ],
-  "equity_usd": 10218.243283047996,
+  "equity_usd": 10200.807885181162,
   "events": [
     {
       "account_id": "paper:crypto:VVV",
@@ -2644,6 +2690,42 @@
       "reason": "COOLDOWN",
       "symbol": "SNOW",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "stop",
+      "symbol": "ETH",
+      "type": "simulated_exit"
+    },
+    {
+      "grade": "WAIT",
+      "reason": "WAIT",
+      "symbol": "FARTCOIN",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SNOW",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -2662,19 +2744,19 @@
   },
   "hyrotrader_readiness": {
     "core_daily_dd_limit_pct": 3.0,
-    "cumulative_return_pct": 2.1824,
+    "cumulative_return_pct": 2.0081,
     "daily_dd_limit_pct": 5.0,
-    "equity_usd": 10218.243283,
+    "equity_usd": 10200.807885,
     "min_trading_days": 4,
     "notes": [
-      "Kumul\u00e1lt hozam 2.18% a Phase 1 +10% c\u00e9l alatt."
+      "Kumul\u00e1lt hozam 2.01% a Phase 1 +10% c\u00e9l alatt."
     ],
     "notional_cap_usd": 20000.0,
-    "notional_multiplier": 0.9894,
-    "open_notional_usd": 9893.7232,
-    "phase1_progress_pct": 21.82,
+    "notional_multiplier": 0.7361,
+    "open_notional_usd": 7360.8007,
+    "phase1_progress_pct": 20.08,
     "phase1_target_pct": 10.0,
-    "phase2_progress_pct": 43.65,
+    "phase2_progress_pct": 40.16,
     "phase2_target_pct": 5.0,
     "profile": "HyroTrader Two-Step",
     "starting_equity_usd": 10000.0,
@@ -2686,8 +2768,26 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2026-12-31T16:00:26Z",
+    "at_utc": "2026-12-31T16:15:31Z",
     "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2026-12-31T16:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "LONG",
+        "entry": 0.05983,
+        "grade": "WAIT",
+        "h4_trend": "DOWN",
+        "in_mid_range": false,
+        "regime": "MIXED",
+        "skip_reason": "WAIT",
+        "status": "SKIPPED",
+        "stop": 0.0573293,
+        "symbol": "FARTCOIN",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
+        "tp1": 0.0648314,
+        "tp2": 0.0673321
+      },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2026-12-31T15:00:00Z",
@@ -2702,7 +2802,7 @@
         "status": "SKIPPED",
         "stop": 0.23656,
         "symbol": "WLD",
-        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
         "tp1": 0.214571,
         "tp2": 0.207241
       },
@@ -2720,7 +2820,7 @@
         "status": "SKIPPED",
         "stop": 0.126997,
         "symbol": "ENA",
-        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
         "tp1": 0.116506,
         "tp2": 0.113009
       },
@@ -2734,11 +2834,11 @@
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 50334.39,
         "symbol": "BTC",
-        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
         "tp1": 48278.21,
         "tp2": 47592.82
       },
@@ -2756,7 +2856,7 @@
         "status": "SKIPPED",
         "stop": 61.0113,
         "symbol": "SOL",
-        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
         "tp1": 57.6444,
         "tp2": 56.522
       },
@@ -2774,7 +2874,7 @@
         "status": "SKIPPED",
         "stop": 307.75,
         "symbol": "SNOW",
-        "timestamp_utc": "2026-12-31T16:00:26Z",
+        "timestamp_utc": "2026-12-31T16:15:31Z",
         "tp1": 324.671,
         "tp2": 330.311
       }
@@ -2874,41 +2974,6 @@
       "tp1": 219.853,
       "tp2": 222.395,
       "unrealized_pnl_usd": 0.0
-    },
-    {
-      "account_id": "paper:crypto:ETH",
-      "actual_r": 1.9132748988049557,
-      "asset_class": "crypto",
-      "bar_status": "active",
-      "daily_trend": "RANGE",
-      "entry": 1626.5128499999998,
-      "entry_rule": "immediate_close",
-      "expires_at_utc": "2027-01-02T00:45:31Z",
-      "grade": "PASS",
-      "grade_reasons": [
-        "Daily: RANGE",
-        "4H: UP",
-        "Clean range-edge breakout with aligned 4H",
-        "Tiszta s\u00e1vsz\u00e9li kit\u00f6r\u00e9s, 4H igazolt"
-      ],
-      "h4_trend": "UP",
-      "in_mid_range": false,
-      "mark_px": 1607.9,
-      "opened_at_utc": "2026-12-31T00:45:31Z",
-      "planned_entry": 1625.7,
-      "planned_r": 2.000367782272886,
-      "qty": 1.5752985462773215,
-      "queued_at_utc": "2026-12-31T00:45:31Z",
-      "regime": "MIXED",
-      "side": "LONG",
-      "signal_px": 1625.7,
-      "status": "open",
-      "stop": 1598.51,
-      "symbol": "ETH",
-      "target": 1680.09,
-      "tp1": 1680.09,
-      "tp2": 1707.28,
-      "unrealized_pnl_usd": -29.320795547077452
     }
   ],
   "paper_trading_only": true,
@@ -2916,5 +2981,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2026-12-31T16:00:26Z"
+  "updated_at_utc": "2026-12-31T16:15:31Z"
 }

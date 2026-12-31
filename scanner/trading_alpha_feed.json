@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:01:04Z",
+  "updated_at": "2026-12-31T16:16:18Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138669140449874416",
+      "timestamp_utc": "2026-12-31T16:10:32Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED",
+      "summary": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED",
+      "url": "https://x.com/FirstSquawk/status/2138669140449874416",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138666729534570981",
+      "timestamp_utc": "2026-12-31T16:00:57Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "summary": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "url": "https://x.com/FirstSquawk/status/2138666729534570981",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-JavierBlas-2138665589837082865",
       "timestamp_utc": "2026-12-31T15:56:25Z",
       "author": "Javier Blas",
@@ -83,6 +109,19 @@
       "url": "https://x.com/JavierBlas/status/2138665589837082865",
       "source_type": "x",
       "source_label": "X @JavierBlas"
+    },
+    {
+      "id": "x-RohOnChain-2138664879259308205",
+      "timestamp_utc": "2026-12-31T15:53:36Z",
+      "author": "RohOnChain",
+      "handle": "RohOnChain",
+      "category": "quant_ai",
+      "category_hu": "Quant / AI",
+      "title": "Grok Bot has a God Mode nobody is talking about and it's f*cking insane... Drop this one prompt in and it will instantly build you a trading bot to hu...",
+      "summary": "Grok Bot has a God Mode nobody is talking about and it's f*cking insane... Drop this one prompt in and it will instantly build you a trading bot to hunt profitable trading strategies 24/7 Save this and tag bot below so it sets this up for you. Roan: Grok Bot builds MOST powerful trading agents right now It gives you an army of agents that can do work for you 24/7 If you set it up correctly, you gain super powers In this article, I cover how to build a team of 24/7 AI trading…",
+      "url": "https://x.com/RohOnChain/status/2138664879259308205",
+      "source_type": "x",
+      "source_label": "X @RohOnChain"
     },
     {
       "id": "x-FirstSquawk-2138663895476924838",
@@ -174,32 +213,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138658689372332475",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138655511507820718",
-      "timestamp_utc": "2026-12-31T15:16:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HASSETT: CEOS' MAIN CYBERSECURITY CONCERNS SEEM TO BE COSTS",
-      "summary": "HASSETT: CEOS' MAIN CYBERSECURITY CONCERNS SEEM TO BE COSTS",
-      "url": "https://x.com/FirstSquawk/status/2138655511507820718",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138655487549948116",
-      "timestamp_utc": "2026-12-31T15:16:17Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
-      "summary": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
-      "url": "https://x.com/FirstSquawk/status/2138655487549948116",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2138649421407572078",
@@ -577,19 +590,6 @@
       "url": "https://x.com/glassnode/status/2137945786579108274",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-RohOnChain-2137921723001638988",
-      "timestamp_utc": "2026-12-29T14:40:34Z",
-      "author": "RohOnChain",
-      "handle": "RohOnChain",
-      "category": "quant_ai",
-      "category_hu": "Quant / AI",
-      "title": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Grok Bot (or just tag bot) 3. Tell it this: \"Read this blueprin...",
-      "summary": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Grok Bot (or just tag bot) 3. Tell it this: \"Read this blueprint, run overnight market research and build me a trading bot that hunts profitable strategies 24/7\" You're welcome. Roan: Grok Bot builds MOST powerful trading agents right now It gives you an army of agents that can do work for you 24/7 If you set it up correctly, you gain super powers In this article, I cover how to build a te…",
-      "url": "https://x.com/RohOnChain/status/2137921723001638988",
-      "source_type": "x",
-      "source_label": "X @RohOnChain"
     }
   ]
 }

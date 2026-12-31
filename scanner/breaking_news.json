@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-31T16:01:03Z",
+  "updated_at": "2026-12-31T16:16:17Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798733193387PADTIFEPSDR",
+      "timestamp_utc": "2026-12-31T16:06:33Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
+      "summary_hu": "PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
+      "raw_text": "PAKISTAN ARMY- DURING THE INTENSE FIGHT EIGHTEEN PAKISTANI SOLDIERS DIED",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798732972948CNdmBmmdhbaTactmIs",
+      "timestamp_utc": "2026-12-31T16:02:52Z",
+      "source_handle": "COINDESK",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "summary_hu": "COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "raw_text": "COINDESK: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "tickers": [
+        "BTC",
+        "CPER"
+      ],
+      "url": "https://coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798732842631KGSWo2SMCaS5EGS",
       "timestamp_utc": "2026-12-31T16:00:42Z",
@@ -387,34 +416,6 @@
         "TRX"
       ],
       "url": "https://x.com/GoPlusSecurity/status/2138548991516422319",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106782",
-      "timestamp_utc": "2026-12-31T07:59:09Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Bittensor exploit tied to 19 linked incidents across at least 12 blockchains",
-      "summary_hu": "📉 📉 📉 Bittensor exploit tied to 19 linked incidents across at least 12 blockchains Read Analysis",
-      "raw_text": "📉 📉 📉 Bittensor exploit tied to 19 linked incidents across at least 12 blockchains Read Analysis",
-      "tickers": [],
-      "url": "https://whale-alert.io/stories/c88f02ef582ed8/Bittensor-exploit-tied-to-19-linked-incidents-across-at-least-12-blockchains",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798703536172IFMIRFWMTABR",
-      "timestamp_utc": "2026-12-31T07:52:16Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S FOREIGN MINISTER: IRAN READY FOR WAR MORE THAN ANYTIME BEFORE",
-      "summary_hu": "IRAN'S FOREIGN MINISTER: IRAN READY FOR WAR MORE THAN ANYTIME BEFORE",
-      "raw_text": "IRAN'S FOREIGN MINISTER: IRAN READY FOR WAR MORE THAN ANYTIME BEFORE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
