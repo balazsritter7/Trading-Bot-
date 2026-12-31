@@ -1,6 +1,9 @@
 import type {
+  BacktestAttacker,
+  BacktestAttackerGate,
   BacktestLedgerEntry,
   BacktestLedgerFeed,
+  BacktestShiftedWindow,
   EventRadarEvent,
   EventRadarExposure,
   EventRadarFeed,
@@ -143,6 +146,80 @@ export function emptyBacktestLedger(): BacktestLedgerFeed {
   return { available: false, updatedAtUtc: null, entries: [] };
 }
 
+const OVERFIT_GATE_LABELS_HU: Record<string, string> = {
+  reproducibility_drift: "reprodukálhatóság",
+  min_sample_size: "mintaméret",
+  t_stat: "t-statisztika",
+  deflated_sharpe: "deflált Sharpe",
+  locked_oos: "zárolt OOS",
+  stress_2x_costs: "2× költségstressz",
+  drop_top_5_trades: "top 5 ügylet nélkül",
+  delayed_entry_1bar: "1 gyertyás késleltetés",
+  shifted_start_date: "eltolt kezdődátum",
+};
+
+export function overfitGateLabelHu(gate: string): string {
+  return OVERFIT_GATE_LABELS_HU[gate] ?? gate;
+}
+
+function asBool(value: unknown): boolean | null {
+  return typeof value === "boolean" ? value : null;
+}
+
+function normalizeAttackerGate(raw: unknown): BacktestAttackerGate | null {
+  if (!raw || typeof raw !== "object") return null;
+  const row = raw as Record<string, unknown>;
+  return {
+    passed: asBool(row.passed),
+    totalReturn: num(row.total_return),
+    sharpe: num(row.sharpe),
+  };
+}
+
+function normalizeShiftedWindows(raw: unknown): BacktestShiftedWindow[] {
+  if (!Array.isArray(raw)) return [];
+  return raw.flatMap((item) => {
+    if (!item || typeof item !== "object") return [];
+    const row = item as Record<string, unknown>;
+    return [
+      {
+        dropFraction: num(row.drop_fraction),
+        totalReturn: num(row.total_return),
+        sharpe: num(row.sharpe),
+        passed: asBool(row.passed),
+      },
+    ];
+  });
+}
+
+export function normalizeBacktestAttacker(raw: unknown): BacktestAttacker | null {
+  if (!raw || typeof raw !== "object") return null;
+  const row = raw as Record<string, unknown>;
+  const shifted = row.shifted_start_date && typeof row.shifted_start_date === "object" ? (row.shifted_start_date as Record<string, unknown>) : null;
+  const attacker: BacktestAttacker = {
+    dropTop5Trades: normalizeAttackerGate(row.drop_top_5_trades),
+    delayedEntry1Bar: normalizeAttackerGate(row.delayed_entry_1bar),
+    shiftedStartDate: shifted
+      ? {
+          passed: asBool(shifted.passed),
+          windows: normalizeShiftedWindows(shifted.windows),
+        }
+      : null,
+  };
+  if (!attacker.dropTop5Trades && !attacker.delayedEntry1Bar && !attacker.shiftedStartDate) return null;
+  return attacker;
+}
+
+export function attackerSummaryHu(attacker: BacktestAttacker | null): string | null {
+  if (!attacker) return null;
+  const mark = (passed: boolean | null) => (passed === true ? "PASS" : passed === false ? "KILL" : "—");
+  return [
+    `top 5 ügylet nélkül ${mark(attacker.dropTop5Trades?.passed ?? null)}`,
+    `1 gyertyás késleltetés ${mark(attacker.delayedEntry1Bar?.passed ?? null)}`,
+    `eltolt kezdődátum ${mark(attacker.shiftedStartDate?.passed ?? null)}`,
+  ].join(" · ");
+}
+
 export function normalizeBacktestLedger(raw: unknown): BacktestLedgerFeed {
   if (!raw || typeof raw !== "object") return emptyBacktestLedger();
   const row = raw as Record<string, unknown>;
@@ -155,6 +232,7 @@ export function normalizeBacktestLedger(raw: unknown): BacktestLedgerFeed {
         const metrics = entry.metrics && typeof entry.metrics === "object" ? (entry.metrics as Record<string, unknown>) : {};
         const oos = entry.locked_oos && typeof entry.locked_oos === "object" ? (entry.locked_oos as Record<string, unknown>) : {};
         const verdict = entry.verdict === "PASS" ? "PASS" : "KILL";
+        const attackerRaw = entry.attacker ?? (entry.gates && typeof entry.gates === "object" ? entry.gates : null);
         return [
           {
             evaluatedAtUtc: str(entry.evaluated_at_utc),
@@ -167,6 +245,7 @@ export function normalizeBacktestLedger(raw: unknown): BacktestLedgerFeed {
             sharpe: num(metrics.sharpe),
             oosSharpe: num(oos.sharpe),
             oosReturnPct: num(oos.total_return_pct),
+            attacker: normalizeBacktestAttacker(attackerRaw),
           },
         ];
       })

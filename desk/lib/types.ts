@@ -592,6 +592,28 @@ export type NightWatchFeed = {
   dailyPnlPct: number | null;
 };
 
+export type BacktestAttackerGate = {
+  passed: boolean | null;
+  totalReturn: number | null;
+  sharpe: number | null;
+};
+
+export type BacktestShiftedWindow = {
+  dropFraction: number | null;
+  totalReturn: number | null;
+  sharpe: number | null;
+  passed: boolean | null;
+};
+
+export type BacktestAttacker = {
+  dropTop5Trades: BacktestAttackerGate | null;
+  delayedEntry1Bar: BacktestAttackerGate | null;
+  shiftedStartDate: {
+    passed: boolean | null;
+    windows: BacktestShiftedWindow[];
+  } | null;
+};
+
 export type BacktestLedgerEntry = {
   evaluatedAtUtc: string | null;
   strategyId: string;
@@ -603,6 +625,7 @@ export type BacktestLedgerEntry = {
   sharpe: number | null;
   oosSharpe: number | null;
   oosReturnPct: number | null;
+  attacker: BacktestAttacker | null;
 };
 
 export type BacktestLedgerFeed = {

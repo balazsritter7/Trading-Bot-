@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  attackerSummaryHu,
   countdownHu,
   emptyBacktestLedger,
   emptyEventRadar,
@@ -11,6 +12,7 @@ import {
   normalizeBacktestLedger,
   normalizeEventRadar,
   normalizeNightWatch,
+  overfitGateLabelHu,
   planLabelHu,
 } from "./deskModules.ts";
 
@@ -83,7 +85,44 @@ test("normalizeBacktestLedger keeps PASS/KILL verdicts and empty state", () => {
   });
   assert.equal(feed.entries[0]?.verdict, "KILL");
   assert.equal(feed.entries[0]?.failedGates[0], "min_sample_size");
+  assert.equal(feed.entries[0]?.attacker, null);
   assert.equal(countdownHu(5), "5 óra múlva");
+});
+
+test("normalizeBacktestLedger reads Attacker gates and Hungarian labels", () => {
+  const feed = normalizeBacktestLedger({
+    entries: [
+      {
+        strategy_id: "robust",
+        version: "v2",
+        verdict: "KILL",
+        failed_gates: ["drop_top_5_trades", "delayed_entry_1bar"],
+        metrics: { trades: 40, t_stat: 2.2, sharpe: 0.4 },
+        locked_oos: { sharpe: 0.1, total_return_pct: 1.4 },
+        attacker: {
+          drop_top_5_trades: { passed: false, total_return: -0.02, sharpe: -0.1 },
+          delayed_entry_1bar: { passed: false, total_return: -0.01, sharpe: -0.05 },
+          shifted_start_date: {
+            passed: true,
+            windows: [
+              { drop_fraction: 0.1, total_return: 0.04, sharpe: 0.2, passed: true },
+              { drop_fraction: 0.2, total_return: 0.03, sharpe: 0.18, passed: true },
+            ],
+          },
+        },
+      },
+    ],
+  });
+  const entry = feed.entries[0];
+  assert.equal(entry?.attacker?.dropTop5Trades?.passed, false);
+  assert.equal(entry?.attacker?.shiftedStartDate?.windows.length, 2);
+  assert.equal(overfitGateLabelHu("drop_top_5_trades"), "top 5 ügylet nélkül");
+  assert.equal(overfitGateLabelHu("delayed_entry_1bar"), "1 gyertyás késleltetés");
+  assert.equal(overfitGateLabelHu("shifted_start_date"), "eltolt kezdődátum");
+  assert.equal(
+    attackerSummaryHu(entry?.attacker ?? null),
+    "top 5 ügylet nélkül KILL · 1 gyertyás késleltetés KILL · eltolt kezdődátum PASS",
+  );
 });
 
 test("nightWatchNeedsAttention expands only for warning, critical, or KILL", () => {

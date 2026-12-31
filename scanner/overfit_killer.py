@@ -3,8 +3,8 @@
 
 Signal on bar t executes on bar t+1 (open by default). The newest 30% of bars
 stay locked as out-of-sample. Default verdict is KILL; a strategy must earn
-PASS through six luck gates. Every evaluated version is persisted, including
-KILL. No LLM / AI API calls.
+PASS through nine luck gates, including three Attacker stress tests. Every
+evaluated version is persisted, including KILL. No LLM / AI API calls.
 """
 from __future__ import annotations
 
@@ -27,6 +27,10 @@ DEFAULT_FEE_BPS = 5.5
 DEFAULT_SLIPPAGE_BPS = 5.0
 IS_FRACTION = 0.70
 EULER_MASCHERONI = 0.5772156649015329
+DROP_TOP_TRADES = 5
+DELAY_ENTRY_BARS = 1
+SHIFTED_START_FRACTIONS = (0.10, 0.20)
+INTERNAL_METRIC_KEYS = ("trade_returns", "trade_equity_returns")
 
 SignalFn = Callable[[Sequence[dict], int], int]
 SignalLike = Union[Sequence[int], SignalFn]
@@ -112,6 +116,21 @@ def _fill_price(bar: dict, fill: str) -> float:
     return float(bar["o"])
 
 
+def delay_signals(signals: Sequence[int], delay_bars: int = DELAY_ENTRY_BARS) -> List[int]:
+    """Shift execution later: a delay of 1 turns t+1 fills into t+2 fills."""
+    delay = max(int(delay_bars), 0)
+    seq = [int(x) for x in signals]
+    if delay <= 0:
+        return seq
+    if delay >= len(seq):
+        return [0] * len(seq)
+    return [0] * delay + seq[:-delay]
+
+
+def public_metrics(metrics: dict) -> dict:
+    return {key: value for key, value in metrics.items() if key not in INTERNAL_METRIC_KEYS}
+
+
 def simulate(
     bars: Sequence[dict],
     signals: Sequence[int],
@@ -120,6 +139,7 @@ def simulate(
     slippage_bps: float = DEFAULT_SLIPPAGE_BPS,
     fill: str = "open",
     cost_mult: float = 1.0,
+    delay_bars: int = 0,
 ) -> dict:
     """Next-bar execution: signal on bar t fills on bar t+1. No same-bar lookahead."""
     bars = normalize_bars(bars)
@@ -128,6 +148,7 @@ def simulate(
         return empty_metrics()
     if len(signals) != n:
         raise ValueError("signals must align with bars")
+    signals = delay_signals(signals, delay_bars)
 
     fee = (fee_bps / 10_000.0) * cost_mult
     slip = (slippage_bps / 10_000.0) * cost_mult
@@ -138,6 +159,8 @@ def simulate(
     entry_fill = 0.0
     last_mark = 0.0
     trade_returns: List[float] = []
+    trade_equity_returns: List[float] = []
+    trade_start_equity = 1.0
     bar_returns: List[float] = []
     trades = 0
 
@@ -175,6 +198,7 @@ def simulate(
         if last_mark > 0:
             equity *= 1.0 + signed_return(position, last_mark, exit_fill)
         equity *= 1.0 - fee
+        trade_equity_returns.append((equity / trade_start_equity - 1.0) if trade_start_equity > 0 else 0.0)
         position = 0
         entry_fill = 0.0
         last_mark = 0.0
@@ -182,7 +206,8 @@ def simulate(
         max_dd = min(max_dd, (equity - peak) / peak if peak else 0.0)
 
     def open_position(side: int, raw_px: float) -> None:
-        nonlocal equity, position, entry_fill, last_mark, peak, max_dd
+        nonlocal equity, position, entry_fill, last_mark, peak, max_dd, trade_start_equity
+        trade_start_equity = equity
         entry_fill = slipped(raw_px, side, True)
         equity *= 1.0 - fee
         position = side
@@ -207,7 +232,10 @@ def simulate(
     if position != 0:
         close_position(float(bars[-1]["c"]))
 
-    return metrics_from_returns(trade_returns, bar_returns, equity - 1.0, max_dd, trades)
+    metrics = metrics_from_returns(trade_returns, bar_returns, equity - 1.0, max_dd, trades)
+    metrics["trade_returns"] = list(trade_returns)
+    metrics["trade_equity_returns"] = list(trade_equity_returns)
+    return metrics
 
 
 def empty_metrics() -> dict:
@@ -221,6 +249,10 @@ def empty_metrics() -> dict:
         "win_rate_pct": None,
         "mean_trade_return": 0.0,
         "std_trade_return": 0.0,
+        "n_bar_returns": 0,
+        "n_trade_returns": 0,
+        "trade_returns": [],
+        "trade_equity_returns": [],
     }
 
 
@@ -312,12 +344,145 @@ def relative_drift(a: float, b: float) -> float:
     return abs(a - b) / scale
 
 
+def compound_returns(returns: Sequence[float]) -> float:
+    equity = 1.0
+    for value in returns:
+        equity *= 1.0 + float(value)
+    return equity - 1.0
+
+
+def sharpe_from_returns(returns: Sequence[float]) -> float:
+    mu = _mean(returns)
+    sd = _std(returns)
+    return (mu / sd) if sd > 0 else 0.0
+
+
+def drop_top_k_trade_metrics(
+    trade_returns: Sequence[float],
+    trade_equity_returns: Sequence[float],
+    k: int = DROP_TOP_TRADES,
+) -> dict:
+    """Drop the k largest positive trades and recompute net return / Sharpe."""
+    n = min(len(trade_returns), len(trade_equity_returns))
+    ranked = [i for i in range(n) if float(trade_returns[i]) > 0]
+    ranked.sort(key=lambda i: float(trade_returns[i]), reverse=True)
+    dropped = set(ranked[: max(int(k), 0)])
+    remaining_trades = [float(trade_returns[i]) for i in range(n) if i not in dropped]
+    remaining_equity = [float(trade_equity_returns[i]) for i in range(n) if i not in dropped]
+    net = compound_returns(remaining_equity)
+    sharpe = sharpe_from_returns(remaining_trades)
+    return {
+        "dropped": len(dropped),
+        "drop_k": int(k),
+        "remaining_trades": len(remaining_trades),
+        "total_return": round(net, 8),
+        "sharpe": round(sharpe, 6),
+        "passed": bool(net > 0),
+    }
+
+
+def shifted_start_windows(
+    bars: Sequence[dict],
+    signals: Sequence[int],
+    *,
+    fee_bps: float = DEFAULT_FEE_BPS,
+    slippage_bps: float = DEFAULT_SLIPPAGE_BPS,
+    fill: str = "open",
+    fractions: Sequence[float] = SHIFTED_START_FRACTIONS,
+) -> List[dict]:
+    windows: List[dict] = []
+    n = len(bars)
+    for frac in fractions:
+        start = int(math.floor(n * float(frac)))
+        start = min(max(start, 0), max(n - 1, 0))
+        sliced_bars = list(bars[start:])
+        sliced_signals = list(signals[start:])
+        metrics = simulate(
+            sliced_bars,
+            sliced_signals,
+            fee_bps=fee_bps,
+            slippage_bps=slippage_bps,
+            fill=fill,
+            cost_mult=1.0,
+        )
+        total_return = float(metrics.get("total_return") or 0.0)
+        windows.append(
+            {
+                "drop_fraction": float(frac),
+                "start_index": start,
+                "bars": len(sliced_bars),
+                "trades": int(metrics.get("trades") or 0),
+                "total_return": total_return,
+                "sharpe": metrics.get("sharpe"),
+                "passed": bool(total_return > 0),
+            }
+        )
+    return windows
+
+
+def run_attacker_tests(
+    bars: Sequence[dict],
+    signals: Sequence[int],
+    *,
+    fee_bps: float = DEFAULT_FEE_BPS,
+    slippage_bps: float = DEFAULT_SLIPPAGE_BPS,
+    fill: str = "open",
+    base_metrics: Optional[dict] = None,
+) -> dict:
+    """Three 0-token Attacker stress tests. Fail closed on non-positive net return."""
+    base = base_metrics or simulate(bars, signals, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill)
+    drop = drop_top_k_trade_metrics(
+        base.get("trade_returns") or [],
+        base.get("trade_equity_returns") or [],
+        DROP_TOP_TRADES,
+    )
+    delayed = simulate(
+        bars,
+        signals,
+        fee_bps=fee_bps,
+        slippage_bps=slippage_bps,
+        fill=fill,
+        delay_bars=DELAY_ENTRY_BARS,
+    )
+    delayed_return = float(delayed.get("total_return") or 0.0)
+    windows = shifted_start_windows(
+        bars,
+        signals,
+        fee_bps=fee_bps,
+        slippage_bps=slippage_bps,
+        fill=fill,
+    )
+    shifted_passed = bool(windows) and all(bool(row.get("passed")) for row in windows)
+    return {
+        "drop_top_5_trades": {
+            "passed": bool(drop["passed"]),
+            "dropped": drop["dropped"],
+            "drop_k": drop["drop_k"],
+            "remaining_trades": drop["remaining_trades"],
+            "total_return": drop["total_return"],
+            "sharpe": drop["sharpe"],
+        },
+        "delayed_entry_1bar": {
+            "passed": bool(delayed_return > 0),
+            "delay_bars": DELAY_ENTRY_BARS,
+            "total_return": delayed.get("total_return"),
+            "sharpe": delayed.get("sharpe"),
+            "trades": delayed.get("trades"),
+        },
+        "shifted_start_date": {
+            "passed": shifted_passed,
+            "windows": windows,
+        },
+    }
+
+
 def evaluate_gates(
     full: dict,
     locked_oos: dict,
     stress: dict,
     repro: dict,
     dsr: dict,
+    attacker: Optional[dict] = None,
     *,
     min_trades: int = DEFAULT_MIN_TRADES,
     t_stat_min: float = DEFAULT_T_STAT,
@@ -357,6 +522,28 @@ def evaluate_gates(
             "sharpe": stress.get("sharpe"),
         },
     }
+    attacker = attacker or {}
+    drop_gate = attacker.get("drop_top_5_trades") if isinstance(attacker.get("drop_top_5_trades"), dict) else {}
+    delayed_gate = attacker.get("delayed_entry_1bar") if isinstance(attacker.get("delayed_entry_1bar"), dict) else {}
+    shifted_gate = attacker.get("shifted_start_date") if isinstance(attacker.get("shifted_start_date"), dict) else {}
+    gates["drop_top_5_trades"] = {
+        "passed": bool(drop_gate.get("passed")),
+        "total_return": drop_gate.get("total_return"),
+        "sharpe": drop_gate.get("sharpe"),
+        "dropped": drop_gate.get("dropped"),
+        "remaining_trades": drop_gate.get("remaining_trades"),
+    }
+    gates["delayed_entry_1bar"] = {
+        "passed": bool(delayed_gate.get("passed")),
+        "total_return": delayed_gate.get("total_return"),
+        "sharpe": delayed_gate.get("sharpe"),
+        "trades": delayed_gate.get("trades"),
+        "delay_bars": delayed_gate.get("delay_bars", DELAY_ENTRY_BARS),
+    }
+    gates["shifted_start_date"] = {
+        "passed": bool(shifted_gate.get("passed")),
+        "windows": shifted_gate.get("windows") or [],
+    }
     labels = {
         "reproducibility": "reproducibility_drift",
         "min_sample_size": "min_sample_size",
@@ -364,6 +551,9 @@ def evaluate_gates(
         "deflated_sharpe": "deflated_sharpe",
         "locked_oos_positive": "locked_oos",
         "stress_2x_costs": "stress_2x_costs",
+        "drop_top_5_trades": "drop_top_5_trades",
+        "delayed_entry_1bar": "delayed_entry_1bar",
+        "shifted_start_date": "shifted_start_date",
     }
     for key, row in gates.items():
         if not row["passed"]:
@@ -380,10 +570,19 @@ def run_backtest(
     slippage_bps: float = DEFAULT_SLIPPAGE_BPS,
     fill: str = "open",
     cost_mult: float = 1.0,
+    delay_bars: int = 0,
 ) -> dict:
     clean = normalize_bars(bars)
     resolved = resolve_signals(clean, signals)
-    return simulate(clean, resolved, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill, cost_mult=cost_mult)
+    return simulate(
+        clean,
+        resolved,
+        fee_bps=fee_bps,
+        slippage_bps=slippage_bps,
+        fill=fill,
+        cost_mult=cost_mult,
+        delay_bars=delay_bars,
+    )
 
 
 def evaluate_strategy(
@@ -430,12 +629,21 @@ def evaluate_strategy(
         num_trials,
         None,
     )
+    attacker = run_attacker_tests(
+        clean,
+        resolved,
+        fee_bps=fee_bps,
+        slippage_bps=slippage_bps,
+        fill=fill,
+        base_metrics=first["full"],
+    )
     judged = evaluate_gates(
         first["full"],
         first["locked_oos"],
         first["stress_2x"],
         repro,
         dsr,
+        attacker,
         min_trades=min_trades,
         t_stat_min=t_stat_min,
     )
@@ -456,12 +664,13 @@ def evaluate_strategy(
         "bars": len(clean),
         "in_sample_bars": len(is_bars),
         "locked_oos_bars": len(oos_bars),
-        "metrics": first["full"],
-        "in_sample": first["in_sample"],
-        "locked_oos": first["locked_oos"],
-        "stress_2x": first["stress_2x"],
+        "metrics": public_metrics(first["full"]),
+        "in_sample": public_metrics(first["in_sample"]),
+        "locked_oos": public_metrics(first["locked_oos"]),
+        "stress_2x": public_metrics(first["stress_2x"]),
         "reproducibility": repro,
         "deflated_sharpe": dsr,
+        "attacker": attacker,
         "paper_trading_only": True,
         "zero_token": True,
     }
