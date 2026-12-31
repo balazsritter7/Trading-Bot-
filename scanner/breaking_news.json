@@ -1,7 +1,68 @@
 {
-  "updated_at": "2026-12-31T00:46:09Z",
+  "updated_at": "2026-12-31T01:01:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798678801382NNSAWANCWLfKDSW",
+      "timestamp_utc": "2026-12-31T01:00:01Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
+      "summary_hu": "National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
+      "raw_text": "National Nuclear Security Administration Will Arm Nuclear Convoys With Lasers from Kratos Defense: Source -- WSJ",
+      "tickers": [
+        "KTOS"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106779",
+      "timestamp_utc": "2026-12-31T00:58:02Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 276,288,892 $USDC (276,356,427 USD) transferred from unknown wallet to #Aave",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 276,288,892 $USDC (276,356,427 USD) transferred from unknown wallet to #Aave Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 276,288,892 $USDC (276,356,427 USD) transferred from unknown wallet to #Aave Details",
+      "tickers": [
+        "USDC",
+        "AAVE"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x04a57df5f2d3d46da6682bea04e7edc4d04e6d7cb4fdfdac691bd6b1fb691a2a",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106778",
+      "timestamp_utc": "2026-12-31T00:54:32Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 276,299,180 $USDC (276,232,418 USD) transferred from Unknown Whale 1 to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 276,299,180 $USDC (276,232,418 USD) transferred from Unknown Whale 1 to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 276,299,180 $USDC (276,232,418 USD) transferred from Unknown Whale 1 to unknown wallet Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0xf3317a662a82424165bba975fb03d77ca8bd2cc16fa75abe7686c4bf9ef8f9fc",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106777",
+      "timestamp_utc": "2026-12-31T00:52:17Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 236,000,000 $USDC (235,950,412 USD) transferred from USDC Treasury to Unknown Whale 1",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,950,412 USD) transferred from USDC Treasury to Unknown Whale 1 Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 236,000,000 $USDC (235,950,412 USD) transferred from USDC Treasury to Unknown Whale 1 Details",
+      "tickers": [
+        "USDC"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0xa982c113cf0431b72e6e01938450155ea44ba92fa549973ae9833d2e0cf7b8f4",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106774",
       "timestamp_utc": "2026-12-31T00:39:35Z",
@@ -117,21 +178,6 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106769",
-      "timestamp_utc": "2026-12-30T21:41:35Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,376 $BTC (116,124,688 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/c83acb30d78c5b42b7948c5279dba4dcc4487d83b2511f17282ceb985eb730c4",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798666557588U4stafSsatsaArR",
       "timestamp_utc": "2026-12-30T21:35:57Z",
       "source_handle": "Terminal",
@@ -207,21 +253,6 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
-      "id": "tg-whale_alert_io-106768",
-      "timestamp_utc": "2026-12-30T21:12:20Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken",
-      "summary_hu": "🚨 🚨 🚨 🚨 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken Details",
-      "raw_text": "🚨 🚨 🚨 🚨 2,000 $BTC (96,461,388 USD) transferred from unknown wallet to #Kraken Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/56eba107ff2a03238a8199be8bae05c35ec394c6c6929bd4fb64e446258128f2",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
       "id": "tree-1798664584280AUNYcbRaUb",
       "timestamp_utc": "2026-12-30T21:03:04Z",
       "source_handle": "Bloomberg",
@@ -235,21 +266,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106767",
-      "timestamp_utc": "2026-12-30T21:01:20Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,100 $BTC (101,242,721 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/238e8a558bdb1202701a8fa38f4cda8270a519d148197a80489809dda8fc4a19",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798662514563TSBEFIAWH",
@@ -387,21 +403,6 @@
         "SPY"
       ],
       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798657201752FSIFWHTTOPFOMOFGGI2A2WALSR",
-      "timestamp_utc": "2026-12-30T19:00:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
-      "summary_hu": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
-      "raw_text": "FED STAFF INFLATION FORECAST WAS HIGHER THAN THE ONE PREPARED FOR OCTOBER MEETING; OUTLOOK FOR GDP GROWTH IN 2026 AND 2027 WAS A LITTLE STRONGER",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
