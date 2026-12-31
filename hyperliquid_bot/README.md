@@ -1,13 +1,14 @@
-# Hyperliquid Core12 RS Long/Short — Paper & Testnet Bot
+# Hyperliquid 26-coin RS Long/Short — Paper & Testnet Bot
 
-Production paper/shadow trading bot (with optional Hyperliquid Testnet mirroring) for the calibrated **Core12 Risk-Adjusted Relative Strength Long/Short** strategy.
+Production paper/shadow trading bot (with optional Hyperliquid Testnet mirroring) for the calibrated **26-coin Risk-Adjusted Relative Strength Long/Short** strategy.
 
 ## Safety Guarantee
 - **ZERO real-money orders.** Mainnet (`https://api.hyperliquid.xyz/info`) is accessed strictly read-only for live candles, mark/oracle prices, L2 orderbook spreads, and exact historical hourly funding rates.
 - Testnet execution (`https://api.hyperliquid-testnet.xyz`) is disabled by default and activates **only** if both `--testnet` is passed and `HL_TESTNET_PRIVATE_KEY` is set in the environment.
 
 ## Calibrated Live Strategy
-- **Universe (Core12):** `BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO`
+- **Universe (26 Hyperliquid perps):** `BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO, ZEC, NEAR, PUMP, STRK, XMR, ENA, UNI, BNB, PAXG, kPEPE, FARTCOIN, WIF, SPX, kBONK`
+- **History guard:** a coin with fewer than 21 completed daily candles, or a failed candle fetch, is skipped for that run instead of aborting the whole rebalance. Top 3 / Bottom 3 ranking still requires at least 6 scored coins.
 - **Signal:** 14-day return / 20-day annualized volatility (strictly completed UTC daily bars, zero lookahead)
 - **Portfolio:** Long Top 3 (+60%, +20% each) / Short Bottom 3 (-40%, -13.33% each)
 - **Regime Filter:** Active only when `BTC completed 1d close > SMA20` (otherwise 100% Cash)

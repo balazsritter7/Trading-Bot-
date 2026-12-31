@@ -3,7 +3,7 @@
 Three independent `$10,000` paper strategies, with daily GitHub Actions execution and a 24/7 volume-spike scanner:
 
 1. **V-Master Turbo** (`vmaster/vmaster_bot.py`) — Alpaca Paper multi-sleeve engine, hard-locked to `https://paper-api.alpaca.markets`. Starting paper equity is `$10,000`.
-2. **Hyperliquid Core12 RS Long/Short** (`hyperliquid_bot/hl_rs_bot.py`) — local paper ledger using public Hyperliquid market data. No API keys required. Starting paper equity is `$10,000`.
+2. **Hyperliquid 26-coin RS Long/Short** (`hyperliquid_bot/hl_rs_bot.py`) — local paper ledger using public Hyperliquid market data. No API keys required. Starting paper equity is `$10,000`. Universe: `BTC, ETH, SOL, HYPE, VVV, SUI, XRP, DOGE, AVAX, LINK, AAVE, TAO, ZEC, NEAR, PUMP, STRK, XMR, ENA, UNI, BNB, PAXG, kPEPE, FARTCOIN, WIF, SPX, kBONK`.
 3. **Volume Spike Scanner paper book** (`scanner/paper_trader.py`) plus the 24/7 scanner (`scanner/volume_scanner.py`) — zero-token scanner over Hyperliquid perps and US stocks/ETFs, with an independent `$10,000` paper account. New spikes are POSTed to a webhook that feeds the 4-role AI desk.
 
 Combined paper baseline across the three strategies is `$30,000`.
