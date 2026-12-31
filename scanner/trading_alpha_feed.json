@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:46:06Z",
+  "updated_at": "2026-12-31T18:01:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,45 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2138695781251244509",
+      "timestamp_utc": "2026-12-31T17:56:23Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES",
+      "summary": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES",
+      "url": "https://x.com/DeItaone/status/2138695781251244509",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-RohOnChain-2138694841488015521",
+      "timestamp_utc": "2026-12-31T17:52:39Z",
+      "author": "RohOnChain",
+      "handle": "RohOnChain",
+      "category": "quant_ai",
+      "category_hu": "Quant / AI",
+      "title": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Claude Opus 5.6 3. Tell it this: \"Read this guide, run overnigh...",
+      "summary": "If you want to get rich with AI trading in 2027: 1. Copy these 8 pages 2. Send them to Claude Opus 5.6 3. Tell it this: \"Read this guide, run overnight market research and build me a trading bot that hunts profitable strategies 24/7\" Save this before it takes over your timeline: Roan: Claude Opus 5.6 builds MOST powerful trading agents. That can discover new profitable trading strategies for you 24/7. Feels like Trading AGI is here. If you set it up correctly, you gain your…",
+      "url": "https://x.com/RohOnChain/status/2138694841488015521",
+      "source_type": "x",
+      "source_label": "X @RohOnChain"
+    },
+    {
+      "id": "x-KobeissiLetter-2138693165465182365",
+      "timestamp_utc": "2026-12-31T17:46:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks ...",
+      "summary": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels. The SPR has now declined in 39 of the last 40 weeks, down by a total of -159.3 million barrels. For the full year 2026, the SPR was drawn down by -157.5 million barrels, or -38%. This is more than double the amount added back to…",
+      "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-FirstSquawk-2138692278369894451",
       "timestamp_utc": "2026-12-31T17:42:28Z",
@@ -267,19 +306,6 @@
       "source_label": "X @RohOnChain"
     },
     {
-      "id": "x-DeItaone-2138661815919767784",
-      "timestamp_utc": "2026-12-31T15:41:25Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may...",
-      "summary": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may have compromised personal data The agency manages systems for passports, national ID cards and driving licenses. All online services have been temporarily disabled while authorities investigate the breach and secure affected systems. The attack follows a wave of cyber incidents targeting French government infrastructure. Prime…",
-      "url": "https://x.com/DeItaone/status/2138661815919767784",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2138658689372332475",
       "timestamp_utc": "2026-12-31T15:29:00Z",
       "author": "The Kobeissi Letter",
@@ -315,19 +341,6 @@
       "title": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran. Oi...",
       "summary": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran. Oil prices are now up over +5% on the day and trading above $80/barrel.",
       "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2138643213464572266",
-      "timestamp_utc": "2026-12-31T14:27:30Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The S&P 500 is now on track to post its first four-month losing streak since 1941. If the S&P 500 closes below 7345 today, the index will of...",
-      "summary": "BREAKING: The S&P 500 is now on track to post its first four-month losing streak since 1941. If the S&P 500 closes below 7345 today, the index will officially post its longest monthly losing streak in 85 years.",
-      "url": "https://x.com/KobeissiLetter/status/2138643213464572266",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
@@ -575,19 +588,6 @@
       "title": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in t…",
       "summary": "Bitcoin is holding near $48K below resistance, and US spot buyers are stepping in. Perps led the holiday push, while Coinbase spot buyers absorbed the pullback. More on order books, IBIT options and macro liquidity in this week's Week On-chain. https://t.co/aWElaswVVU",
       "url": "https://x.com/glassnode/status/2137948423122735420",
-      "source_type": "x",
-      "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-glassnode-2137945786579108274",
-      "timestamp_utc": "2026-12-29T16:16:11Z",
-      "author": "glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options…",
-      "summary": "Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including order book depth, IBIT options, macro liquidity and much more. https://t.co/iow8XEA1x2",
-      "url": "https://x.com/glassnode/status/2137945786579108274",
       "source_type": "x",
       "source_label": "X @glassnode"
     }
