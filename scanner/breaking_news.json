@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-31T15:16:05Z",
+  "updated_at": "2026-12-31T15:31:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17017",
+      "timestamp_utc": "2026-12-31T15:30:39Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US seizes $475,000,000 in cryptocurrency linked to Iran.",
+      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 US seizes $475,000,000 in cryptocurrency linked to Iran. US will distribute it to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families impacted by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇮🇷 US seizes $475,000,000 in cryptocurrency linked to Iran. US will distribute it to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families impacted by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019. @WatcherGuru",
+      "tickers": [
+        "PAXG"
+      ],
+      "url": "https://t.me/WatcherGuru/17017",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798731002532PLAEBC",
+      "timestamp_utc": "2026-12-31T15:30:02Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
+      "summary_hu": "PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
+      "raw_text": "PBOC LAW ADDS EXTRATERRITORIAL BLOCKING, COUNTERMEASURES",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17016",
       "timestamp_utc": "2026-12-31T15:12:48Z",
@@ -388,36 +416,6 @@
       "raw_text": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
       "tickers": [],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798694505493COECDMHBA",
-      "timestamp_utc": "2026-12-31T05:21:45Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CRYPTO.COM: OUR EXCHANGE CUSTOMERS’ DATA MAY HAVE BEEN AFFECTED",
-      "summary_hu": "CRYPTO.COM: OUR EXCHANGE CUSTOMERS’ DATA MAY HAVE BEEN AFFECTED",
-      "raw_text": "CRYPTO.COM: OUR EXCHANGE CUSTOMERS’ DATA MAY HAVE BEEN AFFECTED",
-      "tickers": [
-        "CRO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798693774048CBdsbWcdNw",
-      "timestamp_utc": "2026-12-31T05:09:34Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "summary_hu": "COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "raw_text": "COINTELEGRAPH: Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]

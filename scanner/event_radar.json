@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-31T15:18:41Z",
+  "updated_at_utc": "2026-12-31T15:34:11Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 190.19,
+  "hours_to_next": 189.93,
   "exposure": "LOW",
   "plan": "HOLD",
   "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
@@ -29,7 +29,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 190.19,
+      "hours_until": 189.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -49,7 +49,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 310.19,
+      "hours_until": 309.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -69,7 +69,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 651.69,
+      "hours_until": 651.43,
       "within_24h": false,
       "within_7d": false
     },
@@ -89,7 +89,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 862.19,
+      "hours_until": 861.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -109,7 +109,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1006.19,
+      "hours_until": 1005.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -129,7 +129,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1534.19,
+      "hours_until": 1533.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -149,7 +149,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1654.19,
+      "hours_until": 1653.93,
       "within_24h": false,
       "within_7d": false
     },
@@ -169,7 +169,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1826.69,
+      "hours_until": 1826.43,
       "within_24h": false,
       "within_7d": false
     }
@@ -209,7 +209,7 @@
       "asset_class": "crypto",
       "bucket": "crypto",
       "qty": 1.5752985462773215,
-      "mark_px": 1628.7
+      "mark_px": 1630.2
     },
     {
       "book": "hyperliquid",

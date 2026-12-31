@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:16:06Z",
+  "updated_at": "2026-12-31T15:31:05Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138655511507820718",
+      "timestamp_utc": "2026-12-31T15:16:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HASSETT: CEOS' MAIN CYBERSECURITY CONCERNS SEEM TO BE COSTS",
+      "summary": "HASSETT: CEOS' MAIN CYBERSECURITY CONCERNS SEEM TO BE COSTS",
+      "url": "https://x.com/FirstSquawk/status/2138655511507820718",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138655487549948116",
+      "timestamp_utc": "2026-12-31T15:16:17Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
+      "summary": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK",
+      "url": "https://x.com/FirstSquawk/status/2138655487549948116",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138655416880152585",
+      "timestamp_utc": "2026-12-31T15:16:00Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HASSETT: WE'RE ADVISING A MOVE TO POST-QUANTUM ENCRYPTION",
+      "summary": "HASSETT: WE'RE ADVISING A MOVE TO POST-QUANTUM ENCRYPTION",
+      "url": "https://x.com/FirstSquawk/status/2138655416880152585",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138655387624808491",
+      "timestamp_utc": "2026-12-31T15:15:53Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HASSETT, ON CYBERSECURITY: WE'RE FOLLOWING AS CLOSELY AS WE CAN",
+      "summary": "HASSETT, ON CYBERSECURITY: WE'RE FOLLOWING AS CLOSELY AS WE CAN",
+      "url": "https://x.com/FirstSquawk/status/2138655387624808491",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138655368373023088",
+      "timestamp_utc": "2026-12-31T15:15:48Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US HASSETT: TRUMP HAS FAITH THAT WARSH CAN HERD CATS AT THE FED",
+      "summary": "US HASSETT: TRUMP HAS FAITH THAT WARSH CAN HERD CATS AT THE FED",
+      "url": "https://x.com/FirstSquawk/status/2138655368373023088",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138653517753799121",
       "timestamp_utc": "2026-12-31T15:08:27Z",
       "author": "First Squawk",
@@ -96,32 +161,6 @@
       "url": "https://x.com/DeItaone/status/2138649421407572078",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138649133754040745",
-      "timestamp_utc": "2026-12-31T14:51:02Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
-      "summary": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ",
-      "url": "https://x.com/FirstSquawk/status/2138649133754040745",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138648561038590113",
-      "timestamp_utc": "2026-12-31T14:48:45Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "S&P 1500 AIRLINES INDEX FALLS NEARLY 4%",
-      "summary": "S&P 1500 AIRLINES INDEX FALLS NEARLY 4%",
-      "url": "https://x.com/FirstSquawk/status/2138648561038590113",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138648224789344511",
@@ -189,32 +228,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2138644352348172567",
-      "timestamp_utc": "2026-12-31T14:32:02Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "DOW JONES DOWN 162.34 POINTS, OR 0.32 %, AT 49,800.17 AFTER MARKET OPEN S&P 500 DOWN 14.21 POINTS, OR 0.19 PERCENT, AT 7,317.23 AFTER MARKET OPEN NASD...",
-      "summary": "DOW JONES DOWN 162.34 POINTS, OR 0.32 %, AT 49,800.17 AFTER MARKET OPEN S&P 500 DOWN 14.21 POINTS, OR 0.19 PERCENT, AT 7,317.23 AFTER MARKET OPEN NASDAQ DOWN 43.58 POINTS, OR 0.18 PERCENT, AT 24,686.24 AFTER MARKET OPEN",
-      "url": "https://x.com/FirstSquawk/status/2138644352348172567",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138643450765717935",
-      "timestamp_utc": "2026-12-31T14:28:27Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
-      "summary": "US TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
-      "url": "https://x.com/FirstSquawk/status/2138643450765717935",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2138643213464572266",
       "timestamp_utc": "2026-12-31T14:27:30Z",
       "author": "The Kobeissi Letter",
@@ -252,19 +265,6 @@
       "url": "https://x.com/DeItaone/status/2138642347755716760",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138640434629165237",
-      "timestamp_utc": "2026-12-31T14:16:28Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "XCEL ENERGY HAS ENTERED A 20-YEAR AGREEMENT WITH AN UNKNOWN HYPERSCALER TO SUPPLY POWER TO A DATA CENTER, REQUIRING AROUND $8 BILLION IN CAPITAL INVES...",
-      "summary": "XCEL ENERGY HAS ENTERED A 20-YEAR AGREEMENT WITH AN UNKNOWN HYPERSCALER TO SUPPLY POWER TO A DATA CENTER, REQUIRING AROUND $8 BILLION IN CAPITAL INVESTMENT.",
-      "url": "https://x.com/FirstSquawk/status/2138640434629165237",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2138635052913484031",
