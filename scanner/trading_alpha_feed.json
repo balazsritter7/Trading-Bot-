@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:19:23Z",
+  "updated_at": "2027-01-01T19:31:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139080970523562344",
+      "timestamp_utc": "2027-01-01T19:27:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Sinc...",
+      "summary": "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Since 2021, the number of IPOs in Japan has more than halved. As a result, IPO proceeds are estimated to decline -70% YoY this year, to $2.2 billion. This comes as rising interest rates pressured smaller-company valuations, while equity market volatility in H2 2026 made IPO pricing and timing increasingly difficult. Meanwhile, deli…",
+      "url": "https://x.com/KobeissiLetter/status/2139080970523562344",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139061184003219920",
       "timestamp_utc": "2027-01-01T18:08:22Z",
@@ -432,19 +445,6 @@
       "title": "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954. Trump says the order aims to prevent “extr...",
       "summary": "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954. Trump says the order aims to prevent “extremist organizations” operating within the US from “illegally conspiring” with Cuba or seeking to “overthrow” the US government.",
       "url": "https://x.com/KobeissiLetter/status/2138785323576611166",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2138775979669467498",
-      "timestamp_utc": "2026-12-31T23:15:04Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark...",
-      "summary": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ. The US-Canada trade war is ramping up again.",
-      "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
