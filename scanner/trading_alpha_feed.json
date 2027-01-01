@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:16:10Z",
+  "updated_at": "2027-01-01T13:31:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138989525359878396",
+      "timestamp_utc": "2027-01-01T13:23:38Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CYBERSECURITY EXPERTS WARN THAT AI HAS MADE HACKING EASIER AND CHEAPER, INCREASING THE NUMBER OF ATTACKS WE FACE.",
+      "summary": "CYBERSECURITY EXPERTS WARN THAT AI HAS MADE HACKING EASIER AND CHEAPER, INCREASING THE NUMBER OF ATTACKS WE FACE.",
+      "url": "https://x.com/FirstSquawk/status/2138989525359878396",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138989506170888377",
+      "timestamp_utc": "2027-01-01T13:23:33Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHELTENHAM EVENT CANCELLED DUE TO STORM ERIC, CARS TRAPPED IN SNOW.",
+      "summary": "CHELTENHAM EVENT CANCELLED DUE TO STORM ERIC, CARS TRAPPED IN SNOW.",
+      "url": "https://x.com/FirstSquawk/status/2138989506170888377",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138982464697884868",
       "timestamp_utc": "2027-01-01T12:55:34Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "CHINA PROMISES TO TAKE ACTION AGAINST US LAW THAT PROHIBITS CHINESE CARS.",
       "summary": "CHINA PROMISES TO TAKE ACTION AGAINST US LAW THAT PROHIBITS CHINESE CARS.",
       "url": "https://x.com/FirstSquawk/status/2138975036493218282",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138974300350853379",
-      "timestamp_utc": "2027-01-01T12:23:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EU OPPOSES ANY UNILATERAL CHANGE ACROSS TAIWAN STRAIT, SPOKESPERSON SAYS",
-      "summary": "EU OPPOSES ANY UNILATERAL CHANGE ACROSS TAIWAN STRAIT, SPOKESPERSON SAYS",
-      "url": "https://x.com/FirstSquawk/status/2138974300350853379",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138974223678967969",
-      "timestamp_utc": "2027-01-01T12:22:49Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TESLA TOPS NORWAY NEW CAR REGISTRATION IN 2026, FOR THE SIXTH CONSECUTIVE YEAR, WITH 15.9% MARKET SHARE VS 19.1% IN 2025",
-      "summary": "TESLA TOPS NORWAY NEW CAR REGISTRATION IN 2026, FOR THE SIXTH CONSECUTIVE YEAR, WITH 15.9% MARKET SHARE VS 19.1% IN 2025",
-      "url": "https://x.com/FirstSquawk/status/2138974223678967969",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
