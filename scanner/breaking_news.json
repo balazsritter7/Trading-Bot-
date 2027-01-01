@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T10:45:56Z",
+  "updated_at": "2027-01-01T11:01:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138949817686696135",
+      "timestamp_utc": "2027-01-01T10:45:51Z",
+      "source_handle": "@BinanceWallet",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: [Security Advisory] Relay Protocol Security Incident",
+      "summary_hu": "[Security Advisory] Relay Protocol Security Incident A security incident involving third-party cross-chain bridge service Relay Protocol occurred today. 🔸 According to Relay Protocol's official statement, Relay services across all supported chains have been suspended, with no confirmed timeline for resumption. Binance Wallet's cross-chain bridge service promptly suspended the route provided by Relay. We have also bl…",
+      "raw_text": "[Security Advisory] Relay Protocol Security Incident A security incident involving third-party cross-chain bridge service Relay Protocol occurred today. 🔸 According to Relay Protocol's official statement, Relay services across all supported chains have been suspended, with no confirmed timeline for resumption. Binance Wallet's cross-chain bridge service promptly suspended the route provided by Relay. We have also blacklisted the affected contracts, preventing Binance Wallet users from granting new approvals to them. Following our investigation, the funds lost in this incident were held in Relay's custodial contracts. We have not identified any asset losses among users using Binance Wallet's cross-chain bridge service. Binance Wallet will continue to monitor the situation closely. ⚠️ As a security precaution, if you have previously granted approvals to the above protocol, please go to Binance Wallet → Approval Management to review and revoke any relevant approvals. For cross-chain bridges officially announced as Binance partners, our $1 Million Cross-Chain Bridge Protection Program provides an additional layer of protection for users in the event of a security incident, while we wo…",
+      "tickers": [
+        "BNB"
+      ],
+      "url": "https://x.com/BinanceWallet/status/2138949817686696135",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106807",
       "timestamp_utc": "2027-01-01T10:08:29Z",
@@ -393,21 +408,6 @@
       "title_hu": "Makró: TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
       "summary_hu": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
       "raw_text": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798752158079TDNSEDFHCT",
-      "timestamp_utc": "2026-12-31T21:22:38Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-      "summary_hu": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-      "raw_text": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
       "tickers": [
         "SPY"
       ],

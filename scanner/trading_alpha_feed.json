@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:45:57Z",
+  "updated_at": "2027-01-01T11:01:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138952227356307717",
+      "timestamp_utc": "2027-01-01T10:55:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BINANCE: BINANCE WALLET'S CROSS-CHAIN BRIDGE SERVICE PROMPTLY SUSPENDED THE ROUTE PROVIDED BY RELAY",
+      "summary": "BINANCE: BINANCE WALLET'S CROSS-CHAIN BRIDGE SERVICE PROMPTLY SUSPENDED THE ROUTE PROVIDED BY RELAY",
+      "url": "https://x.com/FirstSquawk/status/2138952227356307717",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138952207106216257",
+      "timestamp_utc": "2027-01-01T10:55:20Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BINANCE: WE HAVE NOT IDENTIFIED ANY ASSET LOSSES AMONG USERS USING BINANCE WALLET'S CROSS-CHAIN BRIDGE SERVICE",
+      "summary": "BINANCE: WE HAVE NOT IDENTIFIED ANY ASSET LOSSES AMONG USERS USING BINANCE WALLET'S CROSS-CHAIN BRIDGE SERVICE",
+      "url": "https://x.com/FirstSquawk/status/2138952207106216257",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138952187925672112",
+      "timestamp_utc": "2027-01-01T10:55:16Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BINANCE: WE HAVE ALSO BLACKLISTED THE AFFECTED CONTRACTS, PREVENTING BINANCE WALLET USERS FROM GRANTING NEW APPROVALS TO THEM.",
+      "summary": "BINANCE: WE HAVE ALSO BLACKLISTED THE AFFECTED CONTRACTS, PREVENTING BINANCE WALLET USERS FROM GRANTING NEW APPROVALS TO THEM.",
+      "url": "https://x.com/FirstSquawk/status/2138952187925672112",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138952169709801761",
+      "timestamp_utc": "2027-01-01T10:55:11Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BINANCE: A SECURITY INCIDENT INVOLVING THIRD-PARTY CROSS-CHAIN BRIDGE SERVICE RELAY PROTOCOL OCCURRED TODAY.",
+      "summary": "BINANCE: A SECURITY INCIDENT INVOLVING THIRD-PARTY CROSS-CHAIN BRIDGE SERVICE RELAY PROTOCOL OCCURRED TODAY.",
+      "url": "https://x.com/FirstSquawk/status/2138952169709801761",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138947900331995499",
       "timestamp_utc": "2027-01-01T10:38:13Z",
       "author": "First Squawk",
@@ -94,32 +146,6 @@
       "title": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATI...",
       "summary": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATIONAL SHIPPING",
       "url": "https://x.com/FirstSquawk/status/2138947843255902707",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138944456317710669",
-      "timestamp_utc": "2027-01-01T10:24:32Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "RBI KEEPS COUPON ON FRSB 2020 (T) UNCHANGED AT 8.05% FOR JANUARY-JUNE 2027, PAYABLE JULY 1, 2027",
-      "summary": "RBI KEEPS COUPON ON FRSB 2020 (T) UNCHANGED AT 8.05% FOR JANUARY-JUNE 2027, PAYABLE JULY 1, 2027",
-      "url": "https://x.com/FirstSquawk/status/2138944456317710669",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138928025723154801",
-      "timestamp_utc": "2027-01-01T09:19:15Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "RUSSIAN DEFENCE MINISTRY SAYS UKRAINE BREACHED CEASEFIRE 4,007 TIMES, INTERFAX REPORTS",
-      "summary": "RUSSIAN DEFENCE MINISTRY SAYS UKRAINE BREACHED CEASEFIRE 4,007 TIMES, INTERFAX REPORTS",
-      "url": "https://x.com/FirstSquawk/status/2138928025723154801",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -148,32 +174,6 @@
       "url": "https://x.com/lookonchain/status/2138920698903200077",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138920525611282933",
-      "timestamp_utc": "2027-01-01T08:49:27Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HOUTHI-RUN AL MASIRAH SAYS SAUDI STRIKE ON HOUSING AT CEMENT FACTORY NORTH OF SANAA KILLED 11 AND WOUNDED 17; SAUDI SIDE HAS NOT COMMENTED",
-      "summary": "HOUTHI-RUN AL MASIRAH SAYS SAUDI STRIKE ON HOUSING AT CEMENT FACTORY NORTH OF SANAA KILLED 11 AND WOUNDED 17; SAUDI SIDE HAS NOT COMMENTED",
-      "url": "https://x.com/FirstSquawk/status/2138920525611282933",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138898275461628118",
-      "timestamp_utc": "2027-01-01T07:21:02Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data f...",
-      "summary": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data from its AI chatbot Claude with third-party fraud-detection firm Sift, following growing criticism over undisclosed data collection practices. According to an email sent to affected customers, the information included chat and project titles, page addresses and potentially the text of user prompts. The company said the incident…",
-      "url": "https://x.com/FirstSquawk/status/2138898275461628118",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2138866058593542634",
