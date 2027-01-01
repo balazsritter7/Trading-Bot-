@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:16:21Z",
+  "updated_at": "2027-01-01T01:31:19Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138811124799897618",
+      "timestamp_utc": "2027-01-01T01:34:43Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price...",
+      "summary": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005 Lookonchain: The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($4.85M). Liq. price: $1,086.12 https://x.com/lookonchain/status/2138471685066310133 Link: https://x.c…",
+      "url": "https://x.com/lookonchain/status/2138811124799897618",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138801817312252174",
       "timestamp_utc": "2027-01-01T00:57:44Z",
@@ -473,19 +486,6 @@
       "url": "https://x.com/RohOnChain/status/2138285821002424803",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-lookonchain-2138277578188476724",
-      "timestamp_utc": "2026-12-30T14:14:36Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid. Entry price: $1...",
-      "summary": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid. Entry price: $158.15 Liq. price: $192.97 https://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233 https://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
-      "url": "https://x.com/lookonchain/status/2138277578188476724",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
     },
     {
       "id": "x-coinglass_com-2138254703917994212",
