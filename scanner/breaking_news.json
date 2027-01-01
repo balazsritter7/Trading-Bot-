@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T21:31:22Z",
+  "updated_at": "2027-01-01T21:46:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798839094643BHIMAUGEDBNR",
+      "timestamp_utc": "2027-01-01T21:31:34Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
+      "summary_hu": "BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
+      "raw_text": "BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2139112042925797671",
       "timestamp_utc": "2027-01-01T21:30:28Z",
@@ -391,21 +406,6 @@
       "title_hu": "Makró: TRUMP: 'NOTHING IMMINENT' ON IRAN",
       "summary_hu": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
       "raw_text": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798768353209TOINI",
-      "timestamp_utc": "2027-01-01T01:52:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump Says Nothing Imminent on Iran",
-      "summary_hu": "Trump Says Nothing Imminent on Iran",
-      "raw_text": "Trump Says Nothing Imminent on Iran",
       "tickers": [
         "USO"
       ],
