@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:46:06Z",
+  "updated_at": "2027-01-01T05:00:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-HyperliquidX-2138862718635647271",
+      "timestamp_utc": "2027-01-01T04:59:44Z",
+      "author": "Hyperliquid",
+      "handle": "HyperliquidX",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
+      "url": "https://x.com/HyperliquidX/status/2138862718635647271",
+      "source_type": "x",
+      "source_label": "X @HyperliquidX"
+    },
+    {
+      "id": "x-lookonchain-2138862102374990011",
+      "timestamp_utc": "2027-01-01T04:57:17Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Garrett (@GarrettBullish) is buying #gold! He withdrew 100 $PAXG ($355K) from #Binance an hour ago. https://arkm.com/explorer/address/0x4F83BEe69D2058...",
+      "summary": "Garrett (@GarrettBullish) is buying #gold! He withdrew 100 $PAXG ($355K) from #Binance an hour ago. https://arkm.com/explorer/address/0x4F83BEe69D205836024A1A0b5c9738854649C2a3",
+      "url": "https://x.com/lookonchain/status/2138862102374990011",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138850720334090381",
       "timestamp_utc": "2027-01-01T04:12:04Z",
@@ -436,19 +462,6 @@
       "source_label": "X @glassnode"
     },
     {
-      "id": "x-lookonchain-2138581362127053273",
-      "timestamp_utc": "2026-12-31T10:21:44Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/ad...",
-      "summary": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more http://papertrade.xyz: $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) https://opensea.io/MachiBigBrother/activity?activityTypes=…",
-      "url": "https://x.com/lookonchain/status/2138581362127053273",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
       "id": "x-NickTimiraos-2138351388040294757",
       "timestamp_utc": "2026-12-30T19:07:54Z",
       "author": "Nick Timiraos",
@@ -577,19 +590,6 @@
       "url": "https://x.com/glassnode/status/2137966957286625282",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-coinglass_com-2137956106928611506",
-      "timestamp_utc": "2026-12-29T16:57:11Z",
-      "author": "CoinGlass",
-      "handle": "coinglass_com",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "$49500 and $47500? Chop chop https://t.co/vRTlbYChOA",
-      "summary": "$49500 and $47500? Chop chop https://t.co/vRTlbYChOA",
-      "url": "https://x.com/coinglass_com/status/2137956106928611506",
-      "source_type": "x",
-      "source_label": "X @coinglass_com"
     }
   ]
 }
