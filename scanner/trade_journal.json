@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2027-01-01T20:49:02Z",
+  "updated_at_utc": "2027-01-01T21:03:40Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
+    {
+      "id": "ENA-2027-01-01T20:00:00Z-SKIPPED",
+      "timestamp_utc": "2027-01-01T21:00:17Z",
+      "signal_time_utc": "2027-01-01T20:00:00Z",
+      "bar_time_utc": "2027-01-01T20:00:00Z",
+      "symbol": "ENA",
+      "asset_class": "crypto",
+      "direction": "SHORT",
+      "grade": "FAIL",
+      "daily_trend": "RANGE",
+      "h4_trend": "UP",
+      "in_mid_range": true,
+      "regime": "MIXED",
+      "skip_reason": "FAIL",
+      "entry": 0.12962,
+      "stop": 0.133687,
+      "tp1": 0.121486,
+      "tp2": 0.117419,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": 0.039,
+      "hypothetical_r": 0.039,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 1
+    },
     {
       "id": "VVV-2027-01-01T18:00:00Z-SKIPPED",
       "timestamp_utc": "2027-01-01T19:00:22Z",
@@ -23,11 +49,11 @@
       "tp2": 34.8531,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.4,
-      "hypothetical_r": 0.4,
+      "r_multiple": 0.567,
+      "hypothetical_r": 0.567,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 2
+      "bars_used": 3
     },
     {
       "id": "PUMP-2027-01-01T16:00:00Z-SKIPPED",
@@ -74,12 +100,12 @@
       "tp1": 41.1137,
       "tp2": 42.2351,
       "status": "SKIPPED",
-      "outcome": "OPEN",
-      "r_multiple": -0.688,
-      "hypothetical_r": -0.688,
+      "outcome": "SL",
+      "r_multiple": -1.0,
+      "hypothetical_r": -1.0,
       "paper_trading_only": true,
-      "resolved_at_utc": null,
-      "bars_used": 4
+      "resolved_at_utc": "2027-01-01T20:00:00Z",
+      "bars_used": 5
     },
     {
       "id": "VVV-2027-01-01T13:00:00Z-SKIPPED",
@@ -257,11 +283,11 @@
       "tp2": 47592.82,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.106,
-      "hypothetical_r": 1.106,
+      "r_multiple": 1.245,
+      "hypothetical_r": 1.245,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 29
+      "bars_used": 30
     },
     {
       "id": "SOL-2026-12-31T15:00:00Z-SKIPPED",
@@ -517,11 +543,11 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.345,
-      "hypothetical_r": 0.345,
+      "r_multiple": 0.411,
+      "hypothetical_r": 0.411,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 44
+      "bars_used": 45
     },
     {
       "id": "PUMP-2026-12-31T00:00:00Z-SKIPPED",
@@ -1869,17 +1895,17 @@
         "total_r": -0.501
       },
       "SKIPPED": {
-        "count": 47,
-        "resolved": 42,
+        "count": 48,
+        "resolved": 43,
         "wins": 17,
-        "win_rate_pct": 40.5,
-        "avg_r": 0.214,
-        "total_r": 9.0
+        "win_rate_pct": 39.5,
+        "avg_r": 0.186,
+        "total_r": 8.0
       }
     },
     "by_grade": {
       "FAIL": {
-        "count": 33,
+        "count": 34,
         "resolved": 30,
         "wins": 14,
         "win_rate_pct": 46.7,
@@ -1888,11 +1914,11 @@
       },
       "PASS": {
         "count": 23,
-        "resolved": 21,
+        "resolved": 22,
         "wins": 2,
-        "win_rate_pct": 9.5,
-        "avg_r": -0.622,
-        "total_r": -13.066
+        "win_rate_pct": 9.1,
+        "avg_r": -0.639,
+        "total_r": -14.066
       },
       "WAIT": {
         "count": 13,
@@ -1913,7 +1939,7 @@
     },
     "by_skip_reason": {
       "FAIL": {
-        "count": 1,
+        "count": 2,
         "resolved": 0,
         "wins": 0,
         "win_rate_pct": null,
@@ -1922,14 +1948,22 @@
       },
       "COOLDOWN": {
         "count": 46,
-        "resolved": 42,
+        "resolved": 43,
         "wins": 17,
-        "win_rate_pct": 40.5,
-        "avg_r": 0.214,
-        "total_r": 9.0
+        "win_rate_pct": 39.5,
+        "avg_r": 0.186,
+        "total_r": 8.0
       }
     },
     "by_regime": {
+      "MIXED": {
+        "count": 57,
+        "resolved": 54,
+        "wins": 20,
+        "win_rate_pct": 37.0,
+        "avg_r": 0.122,
+        "total_r": 6.565
+      },
       "COUNTER_TREND": {
         "count": 1,
         "resolved": 0,
@@ -1940,24 +1974,16 @@
       },
       "ALIGNED": {
         "count": 14,
-        "resolved": 12,
+        "resolved": 13,
         "wins": 4,
-        "win_rate_pct": 33.3,
-        "avg_r": 0.161,
-        "total_r": 1.934
-      },
-      "MIXED": {
-        "count": 56,
-        "resolved": 54,
-        "wins": 20,
-        "win_rate_pct": 37.0,
-        "avg_r": 0.122,
-        "total_r": 6.565
+        "win_rate_pct": 30.8,
+        "avg_r": 0.072,
+        "total_r": 0.934
       }
     },
     "by_mid_range": {
       "mid_range": {
-        "count": 32,
+        "count": 33,
         "resolved": 30,
         "wins": 14,
         "win_rate_pct": 46.7,
@@ -1966,26 +1992,26 @@
       },
       "clean": {
         "count": 37,
-        "resolved": 34,
+        "resolved": 35,
         "wins": 9,
-        "win_rate_pct": 26.5,
-        "avg_r": -0.159,
-        "total_r": -5.389
+        "win_rate_pct": 25.7,
+        "avg_r": -0.183,
+        "total_r": -6.389
       }
     },
-    "filter_saved_r": 25.0,
+    "filter_saved_r": 26.0,
     "missed_opportunity_r": 34.0,
     "taken_count": 24,
-    "skipped_count": 47,
-    "resolved_count": 66
+    "skipped_count": 48,
+    "resolved_count": 67
   },
   "learning": {
-    "helps_hu": "A szűrő 25.0 R veszteséget fogott meg a kihagyott, később vesztes setupokon.",
+    "helps_hu": "A szűrő 26.0 R veszteséget fogott meg a kihagyott, később vesztes setupokon.",
     "hurts_hu": "A kihagyott nyertesek 34.0 R lehetőséget hagytak az asztalon. A WAIT setupok átlaga 0.591 R, ezért a várakozás néha nyerőt hagy ki.",
-    "next_hu": "Nézd meg a WAIT kihagyásokat: ha tartósan nyerők, a következő körben érdemes külön mérni őket. Eddig 66 lezárt / feloldott setup gyűlt össze.",
-    "sample_note_hu": "Eddig 66 lezárt / feloldott setup gyűlt össze.",
-    "resolved_count": 66,
-    "skipped_resolved": 42
+    "next_hu": "Nézd meg a WAIT kihagyásokat: ha tartósan nyerők, a következő körben érdemes külön mérni őket. Eddig 67 lezárt / feloldott setup gyűlt össze.",
+    "sample_note_hu": "Eddig 67 lezárt / feloldott setup gyűlt össze.",
+    "resolved_count": 67,
+    "skipped_resolved": 43
   },
   "errors": [],
   "daily_risk": {

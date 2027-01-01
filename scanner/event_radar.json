@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T20:49:03Z",
+  "updated_at_utc": "2027-01-01T21:03:42Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 160.68,
+  "hours_to_next": 160.44,
   "exposure": "HIGH",
   "plan": "TRIM",
   "plan_note_hu": "Magas kitettség a következő 7 nap makróeseményeihez. Csökkentési terv, automatikus zárás nélkül.",
@@ -28,7 +28,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 160.68,
+      "hours_until": 160.44,
       "within_24h": false,
       "within_7d": true,
       "matched_positions": [
@@ -100,7 +100,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 160.68,
+      "hours_until": 160.44,
       "within_24h": false,
       "within_7d": true
     },
@@ -120,7 +120,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 280.68,
+      "hours_until": 280.44,
       "within_24h": false,
       "within_7d": false
     },
@@ -140,7 +140,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 622.18,
+      "hours_until": 621.94,
       "within_24h": false,
       "within_7d": false
     },
@@ -160,7 +160,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 832.68,
+      "hours_until": 832.44,
       "within_24h": false,
       "within_7d": false
     },
@@ -180,7 +180,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 976.68,
+      "hours_until": 976.44,
       "within_24h": false,
       "within_7d": false
     },
@@ -200,7 +200,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1504.68,
+      "hours_until": 1504.44,
       "within_24h": false,
       "within_7d": false
     },
@@ -220,7 +220,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1624.68,
+      "hours_until": 1624.44,
       "within_24h": false,
       "within_7d": false
     },
@@ -240,7 +240,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1797.18,
+      "hours_until": 1796.94,
       "within_24h": false,
       "within_7d": false
     }
