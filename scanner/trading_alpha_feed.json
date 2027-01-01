@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:16:02Z",
+  "updated_at": "2027-01-01T14:30:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,45 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139006123944325255",
+      "timestamp_utc": "2027-01-01T14:29:35Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expres...",
+      "summary": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. “Our Country is perfectly set to rock and roll!” Trump declared, pointing to thousands of businesses, factories and industrial facilities opening nationwide. He argued that bipartisan cooperation could deliver record-breaking results, while political divisions risk wasting time. Trum…",
+      "url": "https://x.com/DeItaone/status/2139006123944325255",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139003362339385775",
+      "timestamp_utc": "2027-01-01T14:18:36Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UNITED STATES FIRST IMPOSED THE BLOCKADE ON APRIL 13 AND LIFTED IT IN JUNE AFTER REACHING AN INTERIM DEAL WITH TEHRAN. IT WAS REINSTATED ON JULY 14 AF...",
+      "summary": "UNITED STATES FIRST IMPOSED THE BLOCKADE ON APRIL 13 AND LIFTED IT IN JUNE AFTER REACHING AN INTERIM DEAL WITH TEHRAN. IT WAS REINSTATED ON JULY 14 AFTER THE DEAL COLLAPSED.",
+      "url": "https://x.com/FirstSquawk/status/2139003362339385775",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139002800201781622",
+      "timestamp_utc": "2027-01-01T14:16:22Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships foll...",
+      "summary": "$ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift, a third-party fraud prevention provider. Some users’ mobile location data may also have been collected, although Anthropic says full conversations were not shared. The company…",
+      "url": "https://x.com/DeItaone/status/2139002800201781622",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-FirstSquawk-2139001941711831214",
       "timestamp_utc": "2027-01-01T14:12:58Z",
       "author": "First Squawk",
@@ -133,19 +172,6 @@
       "title": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF T...",
       "summary": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF TIMES.",
       "url": "https://x.com/FirstSquawk/status/2138998240578326754",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138994738963661086",
-      "timestamp_utc": "2027-01-01T13:44:21Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI FINANCE MINISTER APPROVES 2027 BORROWING PLAN WITH FINANCING NEEDS OF ABOUT 253 BLN RIYALS - STATE NEWS AGENCY",
-      "summary": "SAUDI FINANCE MINISTER APPROVES 2027 BORROWING PLAN WITH FINANCING NEEDS OF ABOUT 253 BLN RIYALS - STATE NEWS AGENCY",
-      "url": "https://x.com/FirstSquawk/status/2138994738963661086",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -382,32 +408,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138719931944374573",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138716946527056202",
-      "timestamp_utc": "2026-12-31T19:20:30Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching...",
-      "summary": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching record highs earlier in the year. Gold fell 17% to $3,584.70/oz, losing $740.90 per ounce — its largest annual dollar decline on record and worst percentage performance since 2013. Silver plunged 39% to $42.442/oz, marking its steepest annual percentage decline since 1981 and largest dollar loss ever. Both metals reversed shar…",
-      "url": "https://x.com/DeItaone/status/2138716946527056202",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138712331093713121",
-      "timestamp_utc": "2026-12-31T19:02:09Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
-      "summary": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
-      "url": "https://x.com/DeItaone/status/2138712331093713121",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-RohOnChain-2138694841488015521",

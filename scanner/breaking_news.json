@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T14:16:01Z",
+  "updated_at": "2027-01-01T14:30:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-117887045851457218",
+      "timestamp_utc": "2027-01-01T14:26:06Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial posit…",
+      "summary_hu": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Ho…",
+      "raw_text": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
+      "tickers": [],
+      "url": "https://truthsocial.com/@realDonaldTrump/117887045851457218",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798803797311CRhsa2kows1e",
       "timestamp_utc": "2027-01-01T11:43:17Z",
@@ -396,21 +409,6 @@
       "raw_text": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
       "tickers": [],
       "url": "https://whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798752346388TSD32DFAEC",
-      "timestamp_utc": "2026-12-31T21:25:46Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
-      "summary_hu": "TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
-      "raw_text": "TRUMP SETS DEC 31, 2027 DEADLINE FOR AUTO EXPANSION COMMITMENT",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
