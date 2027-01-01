@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:01:02Z",
+  "updated_at": "2027-01-01T15:16:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-KobeissiLetter-2139016030361977140",
+      "timestamp_utc": "2027-01-01T15:08:57Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995. This...",
+      "summary": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995. This figure has dropped -8.4 percentage points since 2016 and is on track for its 10th consecutive annual decline. For perspective, the US Dollar accounted for ~85.0% of global reserves in the 1970s. By comparison, the euro represents 20.6%, the Japanese Yen 5.5%, and the Chinese yuan 2.1% of global reserves. Meanwhile, total forei…",
+      "url": "https://x.com/KobeissiLetter/status/2139016030361977140",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139015398750044386",
+      "timestamp_utc": "2027-01-01T15:06:26Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said “all options are open” when asked about deploying US ground troops to Cuba, follo...",
+      "summary": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said “all options are open” when asked about deploying US ground troops to Cuba, following recent US military strikes targeting the island's alleged drone and missile capabilities. Trump reiterated his goal of ending Cuba’s communist regime but provided no timeline for further military action. Meanwhile, Cuban President Díaz-Canel expressed willingness to resolve differences through dialogue without preconditions.",
+      "url": "https://x.com/DeItaone/status/2139015398750044386",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139011606784942460",
+      "timestamp_utc": "2027-01-01T14:51:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN DENIES SENDING WEAPONS TO CUBA FOLLOWING U.S. CLAIM: \"ABSOLUTELY A LIE.\"",
+      "summary": "IRAN DENIES SENDING WEAPONS TO CUBA FOLLOWING U.S. CLAIM: \"ABSOLUTELY A LIE.\"",
+      "url": "https://x.com/FirstSquawk/status/2139011606784942460",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139011581656891643",
+      "timestamp_utc": "2027-01-01T14:51:16Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KY...",
+      "summary": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KYIV.",
+      "url": "https://x.com/FirstSquawk/status/2139011581656891643",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139010597849346513",
+      "timestamp_utc": "2027-01-01T14:47:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Trump on truth social HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and rol...",
+      "summary": "Trump on truth social HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an im…",
+      "url": "https://x.com/FirstSquawk/status/2139010597849346513",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139007553095024859",
       "timestamp_utc": "2027-01-01T14:35:16Z",
       "author": "First Squawk",
@@ -137,19 +202,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2139003362339385775",
-      "timestamp_utc": "2027-01-01T14:18:36Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UNITED STATES FIRST IMPOSED THE BLOCKADE ON APRIL 13 AND LIFTED IT IN JUNE AFTER REACHING AN INTERIM DEAL WITH TEHRAN. IT WAS REINSTATED ON JULY 14 AF...",
-      "summary": "UNITED STATES FIRST IMPOSED THE BLOCKADE ON APRIL 13 AND LIFTED IT IN JUNE AFTER REACHING AN INTERIM DEAL WITH TEHRAN. IT WAS REINSTATED ON JULY 14 AFTER THE DEAL COLLAPSED.",
-      "url": "https://x.com/FirstSquawk/status/2139003362339385775",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2139002800201781622",
       "timestamp_utc": "2027-01-01T14:16:22Z",
       "author": "Walter Bloomberg",
@@ -161,32 +213,6 @@
       "url": "https://x.com/DeItaone/status/2139002800201781622",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139001941711831214",
-      "timestamp_utc": "2027-01-01T14:12:58Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "THE AIRCRAFT CARRIER USS THEODORE ROOSEVELT AND THE GUIDED-MISSILE DESTROYER USS DONALD COOK ARE OPERATING IN THE ARABIAN SEA, IT ADDED.",
-      "summary": "THE AIRCRAFT CARRIER USS THEODORE ROOSEVELT AND THE GUIDED-MISSILE DESTROYER USS DONALD COOK ARE OPERATING IN THE ARABIAN SEA, IT ADDED.",
-      "url": "https://x.com/FirstSquawk/status/2139001941711831214",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139001861608976867",
-      "timestamp_utc": "2027-01-01T14:12:39Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CENTCOM SAID ITS FORCES REDIRECTED 323 COMMERCIAL VESSELS AND DISABLED 17 IN 2026.",
-      "summary": "CENTCOM SAID ITS FORCES REDIRECTED 323 COMMERCIAL VESSELS AND DISABLED 17 IN 2026.",
-      "url": "https://x.com/FirstSquawk/status/2139001861608976867",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-glassnode-2138973469874458931",
@@ -358,19 +384,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2138759301749481848",
-      "timestamp_utc": "2026-12-31T22:08:48Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence su...",
-      "summary": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence suggesting drones based in Cuba could target his Mar-a-Lago estate in Florida, NBC News reports. “We have great defense. If we didn’t know about it, it would have been dangerous. But we knew about it,” Trump said. Reuters previously reported that Israeli intelligence alleged Iran had supplied attack drones to Cuba. Iran categoric…",
-      "url": "https://x.com/DeItaone/status/2138759301749481848",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-NickTimiraos-2138742522876764192",
       "timestamp_utc": "2026-12-31T21:02:08Z",
       "author": "Nick Timiraos",
@@ -432,19 +445,6 @@
       "title": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels…",
       "summary": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels. The SPR has now declined in https://t.co/yy9L5gOjXm",
       "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2138678820970336490",
-      "timestamp_utc": "2026-12-31T16:49:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran. https://t.co/I4eUXve2nv",
-      "summary": "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran. https://t.co/I4eUXve2nv",
-      "url": "https://x.com/KobeissiLetter/status/2138678820970336490",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
