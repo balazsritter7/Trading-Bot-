@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:46:07Z",
+  "updated_at": "2027-01-01T17:00:56Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139041579599814718",
+      "timestamp_utc": "2027-01-01T16:50:28Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "🇨🇳CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan bask...",
+      "summary": "🇨🇳CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes 🔸 Euro: 18.375% (17.862% prior) 🔸 U.S. dollar: 15.946% (18.307% prior) Other adjustments 🔸 Increased weighting for the Japanese yen, South Korean won and Hong Kong dollar. 🔸 Changes are part of a routine annual review based on trade flows.",
+      "url": "https://x.com/DeItaone/status/2139041579599814718",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-FirstSquawk-2139033252317085951",
       "timestamp_utc": "2027-01-01T16:17:23Z",
@@ -250,19 +263,6 @@
       "title": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to Ch...",
       "summary": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI development. Beijing has warned of countermeasures and is reportedly considering an outright ban on rare-earth exports despite the six-month trade truce extension.",
       "url": "https://x.com/DeItaone/status/2139007174122606810",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139006123944325255",
-      "timestamp_utc": "2027-01-01T14:29:35Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expres...",
-      "summary": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. “Our Country is perfectly set to rock and roll!” Trump declared, pointing to thousands of businesses, factories and industrial facilities opening nationwide. He argued that bipartisan cooperation could deliver record-breaking results, while political divisions risk wasting time. Trum…",
-      "url": "https://x.com/DeItaone/status/2139006123944325255",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
