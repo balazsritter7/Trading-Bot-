@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-01T01:46:05Z",
+  "updated_at": "2027-01-01T02:01:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798768368048TNIOIR",
+      "timestamp_utc": "2027-01-01T01:52:48Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP: 'NOTHING IMMINENT' ON IRAN",
+      "summary_hu": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
+      "raw_text": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798768353209TOINI",
+      "timestamp_utc": "2027-01-01T01:52:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump Says Nothing Imminent on Iran",
+      "summary_hu": "Trump Says Nothing Imminent on Iran",
+      "raw_text": "Trump Says Nothing Imminent on Iran",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11856",
       "timestamp_utc": "2027-01-01T01:35:05Z",
@@ -385,38 +415,6 @@
       "tickers": [],
       "url": "https://truthsocial.com/@realDonaldTrump/117882955905792965",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106799",
-      "timestamp_utc": "2026-12-31T21:03:36Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 1,400 $BTC (68,913,245 USD) transferred from #Coinbase to unknown wallet Details",
-      "tickers": [
-        "BTC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/2f5e47e604d1cfdb2e26d682ed7137344fd883f46dc57a771ab00e26e789982b",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106798",
-      "timestamp_utc": "2026-12-31T20:46:41Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 1,639 $BTC (80,706,407 USD) transferred from #Coinbase to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 1,639 $BTC (80,706,407 USD) transferred from #Coinbase to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 1,639 $BTC (80,706,407 USD) transferred from #Coinbase to unknown wallet Details",
-      "tickers": [
-        "BTC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/3dc979e201be274b1fc7895ee631d0d3343a032e48182880d666b888527777a7",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
