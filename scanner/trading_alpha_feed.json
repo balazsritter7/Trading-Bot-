@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:45:59Z",
+  "updated_at": "2027-01-01T14:01:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138998240578326754",
+      "timestamp_utc": "2027-01-01T13:58:15Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF T...",
+      "summary": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF TIMES.",
+      "url": "https://x.com/FirstSquawk/status/2138998240578326754",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138994738963661086",
+      "timestamp_utc": "2027-01-01T13:44:21Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SAUDI FINANCE MINISTER APPROVES 2027 BORROWING PLAN WITH FINANCING NEEDS OF ABOUT 253 BLN RIYALS - STATE NEWS AGENCY",
+      "summary": "SAUDI FINANCE MINISTER APPROVES 2027 BORROWING PLAN WITH FINANCING NEEDS OF ABOUT 253 BLN RIYALS - STATE NEWS AGENCY",
+      "url": "https://x.com/FirstSquawk/status/2138994738963661086",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138992400844665097",
       "timestamp_utc": "2027-01-01T13:35:03Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "NEIGHBORING COUNTRIES HAVE CONSISTENTLY TURNED DOWN IRAN'S OFFERS TO PURCHASE NATURAL GAS, PRESIDENT MASOUD PEZESHKIAN CLAIMS, BLAMING THEM FOR ATTEMP...",
       "summary": "NEIGHBORING COUNTRIES HAVE CONSISTENTLY TURNED DOWN IRAN'S OFFERS TO PURCHASE NATURAL GAS, PRESIDENT MASOUD PEZESHKIAN CLAIMS, BLAMING THEM FOR ATTEMPTING TO FORCE IRAN INTO COMPLIANCE.",
       "url": "https://x.com/FirstSquawk/status/2138982464697884868",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138979254687957098",
-      "timestamp_utc": "2027-01-01T12:42:49Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL BECOMES A MEMBER OF THE UNICEF EXECUTIVE BOARD UNTIL 2027, FOCUSING ON ENHANCING THE LIVES OF CHILDREN GLOBALLY.",
-      "summary": "ISRAEL BECOMES A MEMBER OF THE UNICEF EXECUTIVE BOARD UNTIL 2027, FOCUSING ON ENHANCING THE LIVES OF CHILDREN GLOBALLY.",
-      "url": "https://x.com/FirstSquawk/status/2138979254687957098",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138979235880645117",
-      "timestamp_utc": "2027-01-01T12:42:44Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
-      "summary": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
-      "url": "https://x.com/FirstSquawk/status/2138979235880645117",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

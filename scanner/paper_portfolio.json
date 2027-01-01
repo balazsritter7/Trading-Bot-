@@ -1775,6 +1775,11 @@
       "equity_usd": 10198.248996919141,
       "event": "mark",
       "timestamp_utc": "2027-01-01T13:45:22Z"
+    },
+    {
+      "equity_usd": 10198.248996919141,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T14:00:24Z"
     }
   ],
   "equity_usd": 10198.248996919141,
@@ -3339,6 +3344,16 @@
       "reason": "COOLDOWN",
       "symbol": "PUMP",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "VVV",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3381,43 +3396,43 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T13:45:22Z",
+    "at_utc": "2027-01-01T14:00:24Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-01T13:00:00Z",
         "daily_trend": "UP",
         "direction": "LONG",
-        "entry": 36.777,
+        "entry": 37.156,
         "grade": "WAIT",
         "h4_trend": "RANGE",
         "in_mid_range": false,
         "regime": "MIXED",
-        "skip_reason": "WAIT",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 35.953,
+        "stop": 36.2887,
         "symbol": "VVV",
-        "timestamp_utc": "2027-01-01T13:45:22Z",
-        "tp1": 38.4251,
-        "tp2": 39.2491
+        "timestamp_utc": "2027-01-01T14:00:24Z",
+        "tp1": 38.8906,
+        "tp2": 39.758
       },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-01T13:00:00Z",
         "daily_trend": "UP",
         "direction": "LONG",
-        "entry": 0.003883,
+        "entry": 0.003834,
         "grade": "FAIL",
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "ALIGNED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.00378304,
+        "stop": 0.00373404,
         "symbol": "PUMP",
-        "timestamp_utc": "2027-01-01T13:45:22Z",
-        "tp1": 0.00408293,
-        "tp2": 0.00418289
+        "timestamp_utc": "2027-01-01T14:00:24Z",
+        "tp1": 0.00403393,
+        "tp2": 0.00413389
       }
     ],
     "taken": []
@@ -3500,5 +3515,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T13:45:22Z"
+  "updated_at_utc": "2027-01-01T14:00:24Z"
 }
