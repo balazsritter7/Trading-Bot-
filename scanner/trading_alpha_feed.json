@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:16:00Z",
+  "updated_at": "2027-01-01T09:31:19Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138920698903200077",
+      "timestamp_utc": "2027-01-01T08:50:08Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨 https://arkm.com/explorer/addr...",
+      "summary": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+      "url": "https://x.com/lookonchain/status/2138920698903200077",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138920525611282933",
       "timestamp_utc": "2027-01-01T08:49:27Z",
@@ -224,19 +237,6 @@
       "title": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 ...",
       "summary": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex. https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C0ea0ED375F7 https://arkm.com/explorer/address/0x478523B75b23f…",
       "url": "https://x.com/lookonchain/status/2138819873006657959",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138811124799897618",
-      "timestamp_utc": "2027-01-01T01:34:43Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price...",
-      "summary": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005 Lookonchain: The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($4.85M). Liq. price: $1,086.12 https://x.com/lookonchain/status/2138471685066310133 Link: https://x.c…",
-      "url": "https://x.com/lookonchain/status/2138811124799897618",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },
