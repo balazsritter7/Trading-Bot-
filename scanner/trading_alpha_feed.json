@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:01:04Z",
+  "updated_at": "2027-01-01T11:16:06Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,45 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138955889436770685",
+      "timestamp_utc": "2027-01-01T11:09:58Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "GERMANY IS KEEPING ITS WAR PLAN A SECRET FROM THE AFD.",
+      "summary": "GERMANY IS KEEPING ITS WAR PLAN A SECRET FROM THE AFD.",
+      "url": "https://x.com/FirstSquawk/status/2138955889436770685",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138955834071916780",
+      "timestamp_utc": "2027-01-01T11:09:45Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BYD IN CHINA REPORTS LOWEST SALES GROWTH IN SIX YEARS DUE TO STRONGER COMPETITION.",
+      "summary": "BYD IN CHINA REPORTS LOWEST SALES GROWTH IN SIX YEARS DUE TO STRONGER COMPETITION.",
+      "url": "https://x.com/FirstSquawk/status/2138955834071916780",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138955792133025874",
+      "timestamp_utc": "2027-01-01T11:09:35Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S REVOLUTIONARY GUARDS WILL CONDUCT SECURITY AND MILITARY DRILLS IN TEHRAN FROM JANUARY 6-9, MARKING ONE YEAR SINCE THE ISLAMIC REPUBLIC'S VIOLEN...",
+      "summary": "IRAN'S REVOLUTIONARY GUARDS WILL CONDUCT SECURITY AND MILITARY DRILLS IN TEHRAN FROM JANUARY 6-9, MARKING ONE YEAR SINCE THE ISLAMIC REPUBLIC'S VIOLENT RESPONSE TO NATIONWIDE PROTESTS.",
+      "url": "https://x.com/FirstSquawk/status/2138955792133025874",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138952227356307717",
       "timestamp_utc": "2027-01-01T10:55:25Z",
       "author": "First Squawk",
@@ -107,45 +146,6 @@
       "title": "BINANCE: WE HAVE ALSO BLACKLISTED THE AFFECTED CONTRACTS, PREVENTING BINANCE WALLET USERS FROM GRANTING NEW APPROVALS TO THEM.",
       "summary": "BINANCE: WE HAVE ALSO BLACKLISTED THE AFFECTED CONTRACTS, PREVENTING BINANCE WALLET USERS FROM GRANTING NEW APPROVALS TO THEM.",
       "url": "https://x.com/FirstSquawk/status/2138952187925672112",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138952169709801761",
-      "timestamp_utc": "2027-01-01T10:55:11Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BINANCE: A SECURITY INCIDENT INVOLVING THIRD-PARTY CROSS-CHAIN BRIDGE SERVICE RELAY PROTOCOL OCCURRED TODAY.",
-      "summary": "BINANCE: A SECURITY INCIDENT INVOLVING THIRD-PARTY CROSS-CHAIN BRIDGE SERVICE RELAY PROTOCOL OCCURRED TODAY.",
-      "url": "https://x.com/FirstSquawk/status/2138952169709801761",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138947900331995499",
-      "timestamp_utc": "2027-01-01T10:38:13Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EU FOREIGN AFFAIRS SPOKESPERSON: EU IS COMMITTED TO ITS ONE CHINA POLICY AND OPPOSES ANY UNILATERAL CHANGE TO THE STATUS QUO ACROSS THE TAIWAN STRAIT",
-      "summary": "EU FOREIGN AFFAIRS SPOKESPERSON: EU IS COMMITTED TO ITS ONE CHINA POLICY AND OPPOSES ANY UNILATERAL CHANGE TO THE STATUS QUO ACROSS THE TAIWAN STRAIT",
-      "url": "https://x.com/FirstSquawk/status/2138947900331995499",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138947843255902707",
-      "timestamp_utc": "2027-01-01T10:38:00Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATI...",
-      "summary": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATIONAL SHIPPING",
-      "url": "https://x.com/FirstSquawk/status/2138947843255902707",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
