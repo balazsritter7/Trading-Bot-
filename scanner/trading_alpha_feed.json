@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:16:09Z",
+  "updated_at": "2027-01-01T22:31:12Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139127028351709409",
+      "timestamp_utc": "2027-01-01T22:30:01Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The US Military is moving offensive military equipment into place for a potential second round of strikes in Cuba, pending President Trump’...",
+      "summary": "BREAKING: The US Military is moving offensive military equipment into place for a potential second round of strikes in Cuba, pending President Trump’s approval, per WSJ. US Secretary of State Marco Rubio has reportedly conveyed that “time is up, it’s over.” When asked about the reports, President Trump declined to say whether he planned to strike Cuba again. Trump also did not rule out deploying ground troops.",
+      "url": "https://x.com/KobeissiLetter/status/2139127028351709409",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139123250085212374",
+      "timestamp_utc": "2027-01-01T22:15:00Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP EXPECTED TO AUTHORIZE RENEWED AIRSTRIKES AGAINST IRAN Trump is reportedly preparing to approve a new round of intensive airstrikes against Iran,...",
+      "summary": "TRUMP EXPECTED TO AUTHORIZE RENEWED AIRSTRIKES AGAINST IRAN Trump is reportedly preparing to approve a new round of intensive airstrikes against Iran, the New York Post reports, citing sources. Democratic lawmakers are preparing measures to restrict his military authority, while Iran has warned of a significantly stronger retaliation. Meanwhile, representatives from five regional countries are expected to hold diplomatic talks in Iran on Sunday. No final authorization has be…",
+      "url": "https://x.com/DeItaone/status/2139123250085212374",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2139117809548644848",
       "timestamp_utc": "2027-01-01T21:53:23Z",
@@ -189,19 +215,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-DeItaone-2139058365066076372",
-      "timestamp_utc": "2027-01-01T17:57:10Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his natio...",
-      "summary": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. 🔸 Israel is reportedly on high alert and expected to join potential US strikes. 🔸 The UK has temporarily withdrawn embassy staff from Iran. 🔸 Five regional foreign ministers plan to visit Tehran on Sunday to prevent escalation. Trump has not yet made a…",
-      "url": "https://x.com/DeItaone/status/2139058365066076372",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-RohOnChain-2139049431194603562",
       "timestamp_utc": "2027-01-01T17:21:40Z",
       "author": "RohOnChain",
@@ -252,19 +265,6 @@
       "url": "https://x.com/FirstSquawk/status/2139032241351348422",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-KobeissiLetter-2139031142598889711",
-      "timestamp_utc": "2027-01-01T16:09:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapt...",
-      "summary": "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019. This is more than double the figure recorded in 2023 and exceeds the combined total for 2021, 2022, and 2023. By comparison, ~44 such bankruptcies were recorded during the 2020 pandemic. Rising costs of food, labor, and rent, are behind the increase in bankruptcies…",
-      "url": "https://x.com/KobeissiLetter/status/2139031142598889711",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-FirstSquawk-2139023542721396737",
