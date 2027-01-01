@@ -3982,7 +3982,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 4.257,
+    "btc_vs_sma20_pct": 4.247,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 49,
@@ -3993,7 +3993,9 @@
       "parked": 0,
       "sent": 0
     },
-    "errors": [],
+    "errors": [
+      "NOW: no bars"
+    ],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
@@ -4003,8 +4005,14 @@
     "signal_count": 0,
     "spikes": [],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
     "top10": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.493,
+        "symbol": "LDO",
+        "vol_ratio": 3.113
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": 0.097,
@@ -4049,24 +4057,24 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.056,
-        "symbol": "ICP",
-        "vol_ratio": 1.481
+        "bar_return_pct": -0.925,
+        "symbol": "PENGU",
+        "vol_ratio": 1.7
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 4.502,
-        "symbol": "FARTCOIN",
-        "vol_ratio": 1.361
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.81,
-        "symbol": "STX",
-        "vol_ratio": 1.304
+        "bar_return_pct": -0.027,
+        "symbol": "kPEPE",
+        "vol_ratio": 1.579
       }
     ],
     "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.493,
+        "symbol": "LDO",
+        "vol_ratio": 3.113
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": 0.097,
@@ -4090,12 +4098,6 @@
         "bar_return_pct": -1.834,
         "symbol": "BIGTIME",
         "vol_ratio": 2.237
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.319,
-        "symbol": "CHIP",
-        "vol_ratio": 1.896
       }
     ],
     "triggered": [],
@@ -4104,113 +4106,113 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-01T08:00:24Z",
+  "last_scan_utc": "2027-01-01T08:15:25Z",
   "position_health": {
-    "checked_at_utc": "2027-01-01T08:00:24Z",
+    "checked_at_utc": "2027-01-01T08:15:25Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 6,
     "positions": [
       {
-        "adverse_1h_pct": 0.1695,
-        "bar_high": 5.5535,
-        "bar_low": 5.5336,
-        "bar_open": 5.5441,
-        "bar_time_utc": "2027-01-01T07:00:00Z",
+        "adverse_1h_pct": 0.166,
+        "bar_high": 5.5509,
+        "bar_low": 5.5401,
+        "bar_open": 5.5417,
+        "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 5.72909351,
-        "mark_px": 5.542,
+        "mark_px": 5.5482,
         "notional": -1458.86,
         "qty": -263.28,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "AVAX",
-        "unrealized_pnl_pct": 3.2657,
+        "unrealized_pnl_pct": 3.1575,
         "vol_ratio": 0.2594
       },
       {
-        "adverse_1h_pct": 4.535,
-        "bar_high": 0.06339,
-        "bar_low": 0.06064,
-        "bar_open": 0.06064,
-        "bar_time_utc": "2027-01-01T07:00:00Z",
+        "adverse_1h_pct": 1.768,
+        "bar_high": 0.06447,
+        "bar_low": 0.06295,
+        "bar_open": 0.06335,
+        "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 0.06037094,
-        "mark_px": 0.06332,
+        "mark_px": 0.06442,
         "notional": -1458.87,
         "qty": -24157.5,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "FARTCOIN",
-        "unrealized_pnl_pct": -4.8849,
+        "unrealized_pnl_pct": -6.707,
         "vol_ratio": 1.3608
       },
       {
-        "adverse_1h_pct": 0.0028,
-        "bar_high": 3555.3,
+        "adverse_1h_pct": 0.0253,
+        "bar_high": 3556.2,
         "bar_low": 3555.3,
         "bar_open": 3555.3,
         "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 3555.366615,
-        "mark_px": 3555.4,
+        "mark_px": 3556.0,
         "notional": -1457.96,
         "qty": -0.41,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "PAXG",
-        "unrealized_pnl_pct": -0.0009,
+        "unrealized_pnl_pct": -0.0178,
         "vol_ratio": 0.1783
       },
       {
-        "adverse_1h_pct": 1.2937,
-        "bar_high": 0.003637,
-        "bar_low": 0.003586,
-        "bar_open": 0.003633,
-        "bar_time_utc": "2027-01-01T07:00:00Z",
+        "adverse_1h_pct": 0.0278,
+        "bar_high": 0.003608,
+        "bar_low": 0.003594,
+        "bar_open": 0.003595,
+        "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 0.00364655,
-        "mark_px": 0.003597,
+        "mark_px": 0.003599,
         "notional": 2188.31,
         "qty": 600689.0,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "PUMP",
-        "unrealized_pnl_pct": -1.3587,
+        "unrealized_pnl_pct": -1.3039,
         "vol_ratio": 0.3638
       },
       {
-        "adverse_1h_pct": 2.4378,
-        "bar_high": 0.07972,
-        "bar_low": 0.07764,
-        "bar_open": 0.07958,
-        "bar_time_utc": "2027-01-01T07:00:00Z",
+        "adverse_1h_pct": 0.9659,
+        "bar_high": 0.07884,
+        "bar_low": 0.07792,
+        "bar_open": 0.07868,
+        "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 0.07907186,
-        "mark_px": 0.07868,
+        "mark_px": 0.07796,
         "notional": 2188.31,
         "qty": 27644.1,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "STRK",
-        "unrealized_pnl_pct": -0.4956,
+        "unrealized_pnl_pct": -1.4061,
         "vol_ratio": 0.4792
       },
       {
-        "adverse_1h_pct": 0.3433,
-        "bar_high": 1021.8,
-        "bar_low": 1015.9,
-        "bar_open": 1019.4,
-        "bar_time_utc": "2027-01-01T07:00:00Z",
+        "adverse_1h_pct": 0.0098,
+        "bar_high": 1025.0,
+        "bar_low": 1020.4,
+        "bar_open": 1020.5,
+        "bar_time_utc": "2027-01-01T08:00:00Z",
         "entry_price": 1021.453195,
-        "mark_px": 1021.2373,
+        "mark_px": 1023.9,
         "notional": 2184.56,
         "qty": 2.14,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "ZEC",
-        "unrealized_pnl_pct": -0.0211,
+        "unrealized_pnl_pct": 0.2395,
         "vol_ratio": 0.169
       }
     ],
