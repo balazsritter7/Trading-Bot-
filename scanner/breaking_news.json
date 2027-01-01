@@ -1,7 +1,50 @@
 {
-  "updated_at": "2027-01-01T23:31:04Z",
+  "updated_at": "2027-01-01T23:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798846710268HDWABLTEWIIENWIHSJR",
+      "timestamp_utc": "2027-01-01T23:38:30Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
+      "summary_hu": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
+      "raw_text": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7276",
+      "timestamp_utc": "2027-01-01T23:37:12Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS",
+      "summary_hu": "INTEL: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS The missiles came after the U.S. and Israel launched major new strikes on Iran on Friday, their first in more than three months. Iran's state broadcaster said the country was hitting American and Israeli targets in the region. Israel's military said its air defenses were working to intercept the missiles and told people under si…",
+      "raw_text": "INTEL: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS The missiles came after the U.S. and Israel launched major new strikes on Iran on Friday, their first in more than three months. Iran's state broadcaster said the country was hitting American and Israeli targets in the region. Israel's military said its air defenses were working to intercept the missiles and told people under sirens to stay in shelters. Early reports suggest the launches at Tel Aviv were isolated ones rather than a large wave. Israel has closed its airspace and halted all commercial flights. It has also shut schools and most workplaces, with the limits currently set to last until Sunday evening. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139143938447442002",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798846307270IHTSILAPOTJUOAIPFWTAPTRR",
+      "timestamp_utc": "2027-01-01T23:31:47Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
+      "summary_hu": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
+      "raw_text": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798846051175ILOTDINP",
       "timestamp_utc": "2027-01-01T23:27:31Z",
@@ -354,49 +397,6 @@
       "title_hu": "Makró: IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
       "summary_hu": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
       "raw_text": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7272",
-      "timestamp_utc": "2027-01-01T22:39:25Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS",
-      "summary_hu": "INTEL: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS Some early reports describe the blasts as airstrikes, but that has not been confirmed Updates • Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. Twitter | News",
-      "raw_text": "INTEL: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS Some early reports describe the blasts as airstrikes, but that has not been confirmed Updates • Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139129395134570734",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798843104697EHIICTISTR",
-      "timestamp_utc": "2027-01-01T22:38:24Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
-      "summary_hu": "Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
-      "raw_text": "Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798843070755AEhiTAj",
-      "timestamp_utc": "2027-01-01T22:37:50Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Explosions heard in Tehran: AFP journalist",
-      "summary_hu": "ALERT Explosions heard in Tehran: AFP journalist",
-      "raw_text": "ALERT Explosions heard in Tehran: AFP journalist",
       "tickers": [
         "USO"
       ],

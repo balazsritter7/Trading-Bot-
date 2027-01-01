@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:31:04Z",
+  "updated_at": "2027-01-01T23:46:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-JavierBlas-2139145835619422632",
+      "timestamp_utc": "2027-01-01T23:44:45Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "President Donald Trump says the United States “struck the Islamic Republic of Iran in a missile, aerial, and drone attack” on the first day of the y...",
+      "summary": "President Donald Trump says the United States “struck the Islamic Republic of Iran in a missile, aerial, and drone attack” on the first day of the year. Full statement below. Javier Blas: BREAKING: Explosions heard in multiple cities across Iran, including Tehran, Mashhad and Isfahan, according to local media. @Axios reports the US and Israel conducted strikes against Iran. Link: https://x.com/JavierBlas/status/2139133720380510428",
+      "url": "https://x.com/JavierBlas/status/2139145835619422632",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
+    {
+      "id": "x-DeItaone-2139145226467840407",
+      "timestamp_utc": "2027-01-01T23:42:20Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY: DEFENSIVE SYSTEMS ARE OPERATING TO INTERCEPT THE THREAT",
+      "summary": "ISRAELI MILITARY: DEFENSIVE SYSTEMS ARE OPERATING TO INTERCEPT THE THREAT",
+      "url": "https://x.com/DeItaone/status/2139145226467840407",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139144570248011845",
+      "timestamp_utc": "2027-01-01T23:39:43Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
+      "summary": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
+      "url": "https://x.com/DeItaone/status/2139144570248011845",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139143968088826308",
+      "timestamp_utc": "2027-01-01T23:37:20Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "*EXPLOSIONS HEARD IN ISRAEL'S TEL AVIV",
+      "summary": "*EXPLOSIONS HEARD IN ISRAEL'S TEL AVIV",
+      "url": "https://x.com/DeItaone/status/2139143968088826308",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139143889181442130",
+      "timestamp_utc": "2027-01-01T23:37:01Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN AUTHORITIES DENY REPORT THAT PETROCHEMICALS PLANT IN SANANDAJ TARGETED - STATE BROADCASTER IRIB",
+      "summary": "IRAN AUTHORITIES DENY REPORT THAT PETROCHEMICALS PLANT IN SANANDAJ TARGETED - STATE BROADCASTER IRIB",
+      "url": "https://x.com/DeItaone/status/2139143889181442130",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139143257779265651",
+      "timestamp_utc": "2027-01-01T23:34:30Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IDF: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARDS ISRAEL",
+      "summary": "IDF: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARDS ISRAEL",
+      "url": "https://x.com/DeItaone/status/2139143257779265651",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139141549053096182",
       "timestamp_utc": "2027-01-01T23:27:43Z",
       "author": "Walter Bloomberg",
@@ -96,58 +174,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139141282429816913",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139139830948712505",
-      "timestamp_utc": "2027-01-01T23:20:53Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI MILITARY: OPENING STRIKES TARGETED MILITARY ASSETS OF THE 'TERROR' REGIME ACROSS IRAN, TARGETS INCLUDE MILITARY COMMANDERS, MISSILE LAUNCH SIT...",
-      "summary": "ISRAELI MILITARY: OPENING STRIKES TARGETED MILITARY ASSETS OF THE 'TERROR' REGIME ACROSS IRAN, TARGETS INCLUDE MILITARY COMMANDERS, MISSILE LAUNCH SITES, AND AERIAL DEFENSE SYSTEMS IN CENTRAL AND WESTERN IRAN",
-      "url": "https://x.com/DeItaone/status/2139139830948712505",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139139711558099099",
-      "timestamp_utc": "2027-01-01T23:20:25Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI MILITARY: WE HAVE RESUMED STRIKES TO DEGRADE THE NUCLEAR PROGRAM AND DISRUPT EFFORTS TO REBUILD IT",
-      "summary": "ISRAELI MILITARY: WE HAVE RESUMED STRIKES TO DEGRADE THE NUCLEAR PROGRAM AND DISRUPT EFFORTS TO REBUILD IT",
-      "url": "https://x.com/DeItaone/status/2139139711558099099",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139139576354701760",
-      "timestamp_utc": "2027-01-01T23:19:52Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI MILITARY SAYS IT HAS BEGAN LAUNCHED JOINT OPERATION WITH THE US AGAINST IRAN",
-      "summary": "ISRAELI MILITARY SAYS IT HAS BEGAN LAUNCHED JOINT OPERATION WITH THE US AGAINST IRAN",
-      "url": "https://x.com/DeItaone/status/2139139576354701760",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139139072971125067",
-      "timestamp_utc": "2027-01-01T23:17:52Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
-      "summary": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
-      "url": "https://x.com/DeItaone/status/2139139072971125067",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2139137635520032898",
@@ -187,6 +213,19 @@
       "url": "https://x.com/tier10k/status/2139136346384126429",
       "source_type": "x",
       "source_label": "X @tier10k"
+    },
+    {
+      "id": "x-JavierBlas-2139133720380510428",
+      "timestamp_utc": "2027-01-01T22:56:36Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "BREAKING: Explosions heard in multiple cities across Iran, including Tehran, Mashhad and Isfahan, according to local media. @Axios reports the US and ...",
+      "summary": "BREAKING: Explosions heard in multiple cities across Iran, including Tehran, Mashhad and Isfahan, according to local media. @Axios reports the US and Israel conducted strikes against Iran.",
+      "url": "https://x.com/JavierBlas/status/2139133720380510428",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
     },
     {
       "id": "x-KobeissiLetter-2139131781957730318",
@@ -239,19 +278,6 @@
       "url": "https://x.com/tier10k/status/2139129159532359737",
       "source_type": "x",
       "source_label": "X @tier10k"
-    },
-    {
-      "id": "x-DeItaone-2139126954921955649",
-      "timestamp_utc": "2027-01-01T22:29:43Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
-      "summary": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
-      "url": "https://x.com/DeItaone/status/2139126954921955649",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-RohOnChain-2139049431194603562",
@@ -562,32 +588,6 @@
       "title": "magma-finance:native Shorts got REKT",
       "summary": "magma-finance:native Shorts got REKT",
       "url": "https://x.com/coinglass_com/status/2138309741935751676",
-      "source_type": "x",
-      "source_label": "X @coinglass_com"
-    },
-    {
-      "id": "x-RohOnChain-2138285821002424803",
-      "timestamp_utc": "2026-12-30T14:47:21Z",
-      "author": "RohOnChain",
-      "handle": "RohOnChain",
-      "category": "quant_ai",
-      "category_hu": "Quant / AI",
-      "title": "I am begging you to build these 10 AI trading agents before 2027 (pro tip: give Grok Bot the link to this post or just tag bot for instant implementat...",
-      "summary": "I am begging you to build these 10 AI trading agents before 2027 (pro tip: give Grok Bot the link to this post or just tag bot for instant implementation) Roan: Grok Bot builds MOST powerful trading agents right now It gives you an army of agents that can do work for you 24/7 If you set it up correctly, you gain super powers In this article, I cover how to build a team of 24/7 AI trading agents from scratch How to Use Grok Bot to Build a Team of AI Trading Agents I will brea…",
-      "url": "https://x.com/RohOnChain/status/2138285821002424803",
-      "source_type": "x",
-      "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-coinglass_com-2138254703917994212",
-      "timestamp_utc": "2026-12-30T12:43:42Z",
-      "author": "CoinGlass",
-      "handle": "coinglass_com",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "When can we get there😶‍🌫️😶‍🌫️",
-      "summary": "When can we get there😶‍🌫️😶‍🌫️",
-      "url": "https://x.com/coinglass_com/status/2138254703917994212",
       "source_type": "x",
       "source_label": "X @coinglass_com"
     }
