@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:59Z",
+  "updated_at": "2027-01-01T03:15:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,45 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138836779163918776",
+      "timestamp_utc": "2027-01-01T03:16:40Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C...",
+      "summary": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
+      "url": "https://x.com/lookonchain/status/2138836779163918776",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
+    {
+      "id": "x-FirstSquawk-2138832534079520900",
+      "timestamp_utc": "2027-01-01T02:59:48Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TAKAICHI VOWS TO BOOST JAPAN’S ECONOMY THROUGH FISCAL POLICY Japanese Prime Minister Sanae Takaichi has pledged to accelerate economic growth through...",
+      "summary": "TAKAICHI VOWS TO BOOST JAPAN’S ECONOMY THROUGH FISCAL POLICY Japanese Prime Minister Sanae Takaichi has pledged to accelerate economic growth through proactive fiscal spending, aiming to create a virtuous cycle of higher investment, corporate expansion and rising wages. Her government plans to strengthen domestic investment through its growth strategy, while introducing measures to ease inflationary pressures, including a temporary reduction in the consumption tax on food. T…",
+      "url": "https://x.com/FirstSquawk/status/2138832534079520900",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-lookonchain-2138832295394246689",
+      "timestamp_utc": "2027-01-01T02:58:51Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours. https://arkm.co...",
+      "summary": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650 https://arkm.com/explorer/address/0x…",
+      "url": "https://x.com/lookonchain/status/2138832295394246689",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138825522306261016",
       "timestamp_utc": "2027-01-01T02:31:56Z",
@@ -148,19 +187,6 @@
       "url": "https://x.com/lookonchain/status/2138819873006657959",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138816642448847304",
-      "timestamp_utc": "2027-01-01T01:56:39Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS CANADA HAS BEEN TAKING ADVANTAGE OF THE U.S. FOR MANY YEARS",
-      "summary": "TRUMP SAYS CANADA HAS BEEN TAKING ADVANTAGE OF THE U.S. FOR MANY YEARS",
-      "url": "https://x.com/FirstSquawk/status/2138816642448847304",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2138811124799897618",
@@ -419,32 +445,6 @@
       "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/ad...",
       "summary": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)! Here's the breakdown: Hyperliquid: $37.66M https://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more http://papertrade.xyz: $3.94M https://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41 $FRIEND: $16.5M+ https://x.com/lookonchain/status/2092871959864574395 NFTs: ~6,600 $ETH($10.78M) https://opensea.io/MachiBigBrother/activity?activityTypes=…",
       "url": "https://x.com/lookonchain/status/2138581362127053273",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138571507093704923",
-      "timestamp_utc": "2026-12-31T09:42:34Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,0...",
-      "summary": "The market is up today, but smart traders are going short. pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M). The \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions: 2,000 $XYZ100 ($54.87M) 15,000 $ETH ($24.5M) 90,000 $ANT ($13.8M) 200 $BTC ($10.2M) https://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps https://hypurrscan.io/address/0x…",
-      "url": "https://x.com/lookonchain/status/2138571507093704923",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138514577059185005",
-      "timestamp_utc": "2026-12-31T05:56:21Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($...",
-      "summary": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($4.85M). Liq. price: $1,086.12 https://x.com/lookonchain/status/2138471685066310133 Lookonchain: The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps Link: https:/…",
-      "url": "https://x.com/lookonchain/status/2138514577059185005",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },
