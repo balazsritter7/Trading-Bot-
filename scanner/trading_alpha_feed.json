@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:45:58Z",
+  "updated_at": "2027-01-01T13:00:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138982464697884868",
+      "timestamp_utc": "2027-01-01T12:55:34Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "NEIGHBORING COUNTRIES HAVE CONSISTENTLY TURNED DOWN IRAN'S OFFERS TO PURCHASE NATURAL GAS, PRESIDENT MASOUD PEZESHKIAN CLAIMS, BLAMING THEM FOR ATTEMP...",
+      "summary": "NEIGHBORING COUNTRIES HAVE CONSISTENTLY TURNED DOWN IRAN'S OFFERS TO PURCHASE NATURAL GAS, PRESIDENT MASOUD PEZESHKIAN CLAIMS, BLAMING THEM FOR ATTEMPTING TO FORCE IRAN INTO COMPLIANCE.",
+      "url": "https://x.com/FirstSquawk/status/2138982464697884868",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138979254687957098",
       "timestamp_utc": "2027-01-01T12:42:49Z",
@@ -148,19 +161,6 @@
       "url": "https://x.com/glassnode/status/2138973469874458931",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-FirstSquawk-2138961968015044837",
-      "timestamp_utc": "2027-01-01T11:34:07Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US ENVOY JARED KUSHNER CONFIRMED TALKS ON FURTHER SWAPS AFTER THE LARGEST EXCHANGE OF THE WAR REUNITED 3,404 FAMILIES.",
-      "summary": "US ENVOY JARED KUSHNER CONFIRMED TALKS ON FURTHER SWAPS AFTER THE LARGEST EXCHANGE OF THE WAR REUNITED 3,404 FAMILIES.",
-      "url": "https://x.com/FirstSquawk/status/2138961968015044837",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-JavierBlas-2138922389425520792",
