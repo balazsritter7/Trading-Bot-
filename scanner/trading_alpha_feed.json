@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:30:58Z",
+  "updated_at": "2027-01-01T10:45:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138947900331995499",
+      "timestamp_utc": "2027-01-01T10:38:13Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "EU FOREIGN AFFAIRS SPOKESPERSON: EU IS COMMITTED TO ITS ONE CHINA POLICY AND OPPOSES ANY UNILATERAL CHANGE TO THE STATUS QUO ACROSS THE TAIWAN STRAIT",
+      "summary": "EU FOREIGN AFFAIRS SPOKESPERSON: EU IS COMMITTED TO ITS ONE CHINA POLICY AND OPPOSES ANY UNILATERAL CHANGE TO THE STATUS QUO ACROSS THE TAIWAN STRAIT",
+      "url": "https://x.com/FirstSquawk/status/2138947900331995499",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138947843255902707",
+      "timestamp_utc": "2027-01-01T10:38:00Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATI...",
+      "summary": "EU FOREIGN AFFAIRS SPOKESPERSON: CHINA’S RECENT ACTIVITIES IN THE WATERS EAST OF TAIWAN BEAR RISKS FOR REGIONAL STABILITY AND THE SAFETY OF INTERNATIONAL SHIPPING",
+      "url": "https://x.com/FirstSquawk/status/2138947843255902707",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138944456317710669",
       "timestamp_utc": "2027-01-01T10:24:32Z",
@@ -146,32 +172,6 @@
       "title": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data f...",
       "summary": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data from its AI chatbot Claude with third-party fraud-detection firm Sift, following growing criticism over undisclosed data collection practices. According to an email sent to affected customers, the information included chat and project titles, page addresses and potentially the text of user prompts. The company said the incident…",
       "url": "https://x.com/FirstSquawk/status/2138898275461628118",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138897309060534441",
-      "timestamp_utc": "2027-01-01T07:17:11Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "LAGARDE ENTERS 2027 WITH EUROZONE INFLATION STILL ABOVE ECB’S 2% TARGET European Central Bank (ECB) President Christine Lagarde is approaching the en...",
-      "summary": "LAGARDE ENTERS 2027 WITH EUROZONE INFLATION STILL ABOVE ECB’S 2% TARGET European Central Bank (ECB) President Christine Lagarde is approaching the end of her tenure with inflation in the eurozone still significantly above the central bank's 2% target. According to a survey of economists, euro-area consumer price inflation is expected to ease slightly to 3.6% in December 2026 from 3.7% in November. Inflationary pressures remain persistent across major economies, including Ger…",
-      "url": "https://x.com/FirstSquawk/status/2138897309060534441",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138897060447609237",
-      "timestamp_utc": "2027-01-01T07:16:12Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of ...",
-      "summary": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of several potential threats to global markets in 2027, including an artificial intelligence bubble, major cyberattacks, geopolitical conflicts, rising government debt and challenges to Federal Reserve independence. Concerns are growing that a slowdown in AI investment could trigger significant stock market losses, while unexpecte…",
-      "url": "https://x.com/FirstSquawk/status/2138897060447609237",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
