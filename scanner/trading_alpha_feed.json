@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:00:56Z",
+  "updated_at": "2027-01-01T04:16:18Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138850720334090381",
+      "timestamp_utc": "2027-01-01T04:12:04Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
+      "summary": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
+      "url": "https://x.com/FirstSquawk/status/2138850720334090381",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138850709563158734",
+      "timestamp_utc": "2027-01-01T04:12:01Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHINA'S COMMERCE MINISTRY FIRMLY OPPOSES US CONGRESS PUSH TO ADVANCE BILL BANNING CHINESE CARS",
+      "summary": "CHINA'S COMMERCE MINISTRY FIRMLY OPPOSES US CONGRESS PUSH TO ADVANCE BILL BANNING CHINESE CARS",
+      "url": "https://x.com/FirstSquawk/status/2138850709563158734",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-lookonchain-2138836779163918776",
       "timestamp_utc": "2027-01-01T03:16:40Z",
@@ -146,32 +172,6 @@
       "title": "PLAN TO PUBLISH USER PRIVACY PRINCIPLES, ANTHROPIC'S PATIL SAYS",
       "summary": "PLAN TO PUBLISH USER PRIVACY PRINCIPLES, ANTHROPIC'S PATIL SAYS",
       "url": "https://x.com/FirstSquawk/status/2138824999888982232",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138824812890132702",
-      "timestamp_utc": "2027-01-01T02:29:07Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC'S HEAD OF ENGINEERING, RAHUL PATIL, SAYS SOME MISTAKES WERE FOUND DURING A REVIEW PROCESS",
-      "summary": "ANTHROPIC'S HEAD OF ENGINEERING, RAHUL PATIL, SAYS SOME MISTAKES WERE FOUND DURING A REVIEW PROCESS",
-      "url": "https://x.com/FirstSquawk/status/2138824812890132702",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138822995837878489",
-      "timestamp_utc": "2027-01-01T02:21:54Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP-APPOINTED PANEL APPROVES PLAN FOR PROMENADE LINKING LINCOLN MEMORIAL TO POTOMAC RIVER",
-      "summary": "TRUMP-APPOINTED PANEL APPROVES PLAN FOR PROMENADE LINKING LINCOLN MEMORIAL TO POTOMAC RIVER",
-      "url": "https://x.com/FirstSquawk/status/2138822995837878489",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
