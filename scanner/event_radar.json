@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2027-01-01T06:34:26Z",
+  "updated_at_utc": "2027-01-01T06:48:46Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 174.93,
+  "hours_to_next": 174.69,
   "exposure": "LOW",
   "plan": "HOLD",
   "plan_note_hu": "Alacsony kitettség: nincs közeli magas hatású esemény, vagy nincs érintett nyitott pozíció.",
@@ -29,7 +29,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 174.93,
+      "hours_until": 174.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -49,7 +49,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 294.93,
+      "hours_until": 294.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -69,7 +69,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 636.43,
+      "hours_until": 636.19,
       "within_24h": false,
       "within_7d": false
     },
@@ -89,7 +89,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 846.93,
+      "hours_until": 846.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -109,7 +109,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 990.93,
+      "hours_until": 990.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -129,7 +129,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1518.93,
+      "hours_until": 1518.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -149,7 +149,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1638.93,
+      "hours_until": 1638.69,
       "within_24h": false,
       "within_7d": false
     },
@@ -169,7 +169,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1811.43,
+      "hours_until": 1811.19,
       "within_24h": false,
       "within_7d": false
     }
@@ -195,57 +195,57 @@
     },
     {
       "book": "hyperliquid",
-      "symbol": "TAO",
-      "side": "SHORT",
-      "asset_class": "crypto",
-      "bucket": "crypto",
-      "qty": -10.661999999999997,
-      "mark_px": 155.67
-    },
-    {
-      "book": "hyperliquid",
-      "symbol": "VVV",
-      "side": "LONG",
-      "asset_class": "crypto",
-      "bucket": "crypto",
-      "qty": 68.14999999999999,
-      "mark_px": 36.531
-    },
-    {
-      "book": "hyperliquid",
       "symbol": "AVAX",
       "side": "SHORT",
       "asset_class": "crypto",
       "bucket": "crypto",
-      "qty": -288.31,
-      "mark_px": 5.7567
+      "qty": -263.28,
+      "mark_px": 5.5411
     },
     {
       "book": "hyperliquid",
-      "symbol": "ETH",
-      "side": "LONG",
-      "asset_class": "crypto",
-      "bucket": "crypto",
-      "qty": 1.506,
-      "mark_px": 1653.1
-    },
-    {
-      "book": "hyperliquid",
-      "symbol": "XRP",
+      "symbol": "FARTCOIN",
       "side": "SHORT",
       "asset_class": "crypto",
       "bucket": "crypto",
-      "qty": -2159.0,
-      "mark_px": 0.76861
+      "qty": -24157.5,
+      "mark_px": 0.06039
     },
     {
       "book": "hyperliquid",
-      "symbol": "BTC",
+      "symbol": "PAXG",
+      "side": "SHORT",
+      "asset_class": "crypto",
+      "bucket": "gold",
+      "qty": -0.41,
+      "mark_px": 3556.0
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "PUMP",
       "side": "LONG",
       "asset_class": "crypto",
       "bucket": "crypto",
-      "qty": 0.04846,
-      "mark_px": 51370.0
+      "qty": 600689.0,
+      "mark_px": 0.003643
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "STRK",
+      "side": "LONG",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 27644.1,
+      "mark_px": 0.07916
+    },
+    {
+      "book": "hyperliquid",
+      "symbol": "ZEC",
+      "side": "LONG",
+      "asset_class": "crypto",
+      "bucket": "crypto",
+      "qty": 2.14,
+      "mark_px": 1020.8232
     },
     {
       "book": "vmaster",

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T06:34:26Z",
+  "updated_at_utc": "2027-01-01T06:48:46Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,7 +10,7 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 4.08
+    "scanner_age_minutes": 3.4
   },
   "daily_pnl_pct": 0.0,
   "open_positions": 10,
@@ -29,46 +29,46 @@
       "mark_px": 214.877385,
       "stop": 212.228
     },
-    "hyperliquid:TAO": {
-      "book": "hyperliquid",
-      "symbol": "TAO",
-      "side": "SHORT",
-      "mark_px": 155.67,
-      "stop": null
-    },
-    "hyperliquid:VVV": {
-      "book": "hyperliquid",
-      "symbol": "VVV",
-      "side": "LONG",
-      "mark_px": 36.531,
-      "stop": null
-    },
     "hyperliquid:AVAX": {
       "book": "hyperliquid",
       "symbol": "AVAX",
       "side": "SHORT",
-      "mark_px": 5.7567,
+      "mark_px": 5.5411,
       "stop": null
     },
-    "hyperliquid:ETH": {
+    "hyperliquid:FARTCOIN": {
       "book": "hyperliquid",
-      "symbol": "ETH",
-      "side": "LONG",
-      "mark_px": 1653.1,
-      "stop": null
-    },
-    "hyperliquid:XRP": {
-      "book": "hyperliquid",
-      "symbol": "XRP",
+      "symbol": "FARTCOIN",
       "side": "SHORT",
-      "mark_px": 0.76861,
+      "mark_px": 0.06039,
       "stop": null
     },
-    "hyperliquid:BTC": {
+    "hyperliquid:PAXG": {
       "book": "hyperliquid",
-      "symbol": "BTC",
+      "symbol": "PAXG",
+      "side": "SHORT",
+      "mark_px": 3556.0,
+      "stop": null
+    },
+    "hyperliquid:PUMP": {
+      "book": "hyperliquid",
+      "symbol": "PUMP",
       "side": "LONG",
-      "mark_px": 51370.0,
+      "mark_px": 0.003643,
+      "stop": null
+    },
+    "hyperliquid:STRK": {
+      "book": "hyperliquid",
+      "symbol": "STRK",
+      "side": "LONG",
+      "mark_px": 0.07916,
+      "stop": null
+    },
+    "hyperliquid:ZEC": {
+      "book": "hyperliquid",
+      "symbol": "ZEC",
+      "side": "LONG",
+      "mark_px": 1020.8232,
       "stop": null
     },
     "vmaster:BIL": {
