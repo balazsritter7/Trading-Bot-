@@ -1,7 +1,59 @@
 {
-  "updated_at": "2027-01-01T22:46:00Z",
+  "updated_at": "2027-01-01T23:01:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798844450989IMSWSATIR",
+      "timestamp_utc": "2027-01-01T23:00:50Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY: SIRENS WERE SOUNDED ALL THROUGHOUT ISRAEL",
+      "summary_hu": "ISRAELI MILITARY: SIRENS WERE SOUNDED ALL THROUGHOUT ISRAEL",
+      "raw_text": "ISRAELI MILITARY: SIRENS WERE SOUNDED ALL THROUGHOUT ISRAEL",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798844328042SAGOITA",
+      "timestamp_utc": "2027-01-01T22:58:48Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SIRENS ARE GOING OFF IN TEL AVIV",
+      "summary_hu": "SIRENS ARE GOING OFF IN TEL AVIV",
+      "raw_text": "SIRENS ARE GOING OFF IN TEL AVIV",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7274",
+      "timestamp_utc": "2027-01-01T22:56:47Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Ballistic missiles reportedly launched from Iran, target unknown",
+      "summary_hu": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown Awaiting confirmation Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
+      "raw_text": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown Awaiting confirmation Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139133765762851165",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7273",
+      "timestamp_utc": "2027-01-01T22:47:34Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS",
+      "summary_hu": "INTEL: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER Twitter | News",
+      "raw_text": "INTEL: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139131447768195160",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798843500700UILFSOITAROXR",
       "timestamp_utc": "2027-01-01T22:45:00Z",
@@ -343,67 +395,6 @@
       "tickers": [],
       "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106808",
-      "timestamp_utc": "2027-01-01T11:35:22Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 300,000,000 $USDC (299,964,855 USD) transferred from #Aave to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 300,000,000 $USDC (299,964,855 USD) transferred from #Aave to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 300,000,000 $USDC (299,964,855 USD) transferred from #Aave to unknown wallet Details",
-      "tickers": [
-        "USDC",
-        "AAVE"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0x25adc0ed8ac2d7773d0e3256baeca76c2b542b812da48dab568677946f8c9d79",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138959656408007143",
-      "timestamp_utc": "2027-01-01T11:24:57Z",
-      "source_handle": "@Velvet_Capital",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident.",
-      "summary_hu": "Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident. Our checks so far have found no Velvet user funds affected. As a precaution, if you’ve made cross-chain trades or perps transfers, we suggest revoking any open approvals to Relay. If a transfer hasn’t arrived, please open a ticket on Discord and our…",
-      "raw_text": "Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident. Our checks so far have found no Velvet user funds affected. As a precaution, if you’ve made cross-chain trades or perps transfers, we suggest revoking any open approvals to Relay. If a transfer hasn’t arrived, please open a ticket on Discord and our support team will assist you. Be careful with DMs or links offering refunds or asking you to connect your wallet. We’re working on enabling cross-chain trading shortly through another provider and apologize for the inconvenience.",
-      "tickers": [
-        "VELVET"
-      ],
-      "url": "https://x.com/Velvet_Capital/status/2138959656408007143",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138949817686696135",
-      "timestamp_utc": "2027-01-01T10:45:51Z",
-      "source_handle": "@BinanceWallet",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: [Security Advisory] Relay Protocol Security Incident",
-      "summary_hu": "[Security Advisory] Relay Protocol Security Incident A security incident involving third-party cross-chain bridge service Relay Protocol occurred today. 🔸 According to Relay Protocol's official statement, Relay services across all supported chains have been suspended, with no confirmed timeline for resumption. Binance Wallet's cross-chain bridge service promptly suspended the route provided by Relay. We have also bl…",
-      "raw_text": "[Security Advisory] Relay Protocol Security Incident A security incident involving third-party cross-chain bridge service Relay Protocol occurred today. 🔸 According to Relay Protocol's official statement, Relay services across all supported chains have been suspended, with no confirmed timeline for resumption. Binance Wallet's cross-chain bridge service promptly suspended the route provided by Relay. We have also blacklisted the affected contracts, preventing Binance Wallet users from granting new approvals to them. Following our investigation, the funds lost in this incident were held in Relay's custodial contracts. We have not identified any asset losses among users using Binance Wallet's cross-chain bridge service. Binance Wallet will continue to monitor the situation closely. ⚠️ As a security precaution, if you have previously granted approvals to the above protocol, please go to Binance Wallet → Approval Management to review and revoke any relevant approvals. For cross-chain bridges officially announced as Binance partners, our $1 Million Cross-Chain Bridge Protection Program provides an additional layer of protection for users in the event of a security incident, while we wo…",
-      "tickers": [
-        "BNB"
-      ],
-      "url": "https://x.com/BinanceWallet/status/2138949817686696135",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106807",
-      "timestamp_utc": "2027-01-01T10:08:29Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "TRX"
-      ],
-      "url": "https://whale-alert.io/transaction/tron/5cf82168fe90cf872ba532eaa07b96526e8b01dacc89b427b5e26654fee49c52",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }

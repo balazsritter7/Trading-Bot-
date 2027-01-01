@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:46:00Z",
+  "updated_at": "2027-01-01T23:01:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-KobeissiLetter-2139131781957730318",
+      "timestamp_utc": "2027-01-01T22:48:54Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The US and Israel have launched a massive wave of airstrikes on Iran against multiple targets, officially resuming major combat operations. ...",
+      "summary": "BREAKING: The US and Israel have launched a massive wave of airstrikes on Iran against multiple targets, officially resuming major combat operations. The strikes came after Trump met with his national security team on Friday and less than 48 hours before the new US Congress is sworn in. Initial reports indicate as many as 50+ explosions.",
+      "url": "https://x.com/KobeissiLetter/status/2139131781957730318",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-KobeissiLetter-2139130911723765907",
+      "timestamp_utc": "2027-01-01T22:45:27Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran.",
+      "summary": "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran.",
+      "url": "https://x.com/KobeissiLetter/status/2139130911723765907",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
       "id": "x-KobeissiLetter-2139129937688748416",
       "timestamp_utc": "2027-01-01T22:41:34Z",
       "author": "The Kobeissi Letter",
@@ -85,6 +111,19 @@
       "source_label": "X @KobeissiLetter"
     },
     {
+      "id": "x-tier10k-2139129159532359737",
+      "timestamp_utc": "2027-01-01T22:38:29Z",
+      "author": "Tier10k",
+      "handle": "tier10k",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Iran state media reports multiple explosions in Tehran",
+      "summary": "Iran state media reports multiple explosions in Tehran",
+      "url": "https://x.com/tier10k/status/2139129159532359737",
+      "source_type": "x",
+      "source_label": "X @tier10k"
+    },
+    {
       "id": "x-KobeissiLetter-2139127028351709409",
       "timestamp_utc": "2027-01-01T22:30:01Z",
       "author": "The Kobeissi Letter",
@@ -96,6 +135,32 @@
       "url": "https://x.com/KobeissiLetter/status/2139127028351709409",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139126954921955649",
+      "timestamp_utc": "2027-01-01T22:29:43Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
+      "summary": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
+      "url": "https://x.com/DeItaone/status/2139126954921955649",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139126872109695227",
+      "timestamp_utc": "2027-01-01T22:29:24Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP MEETS NATIONAL SECURITY TEAM ON IRAN AS POTENTIAL STRIKES LOOM - WSJ",
+      "summary": "TRUMP MEETS NATIONAL SECURITY TEAM ON IRAN AS POTENTIAL STRIKES LOOM - WSJ",
+      "url": "https://x.com/DeItaone/status/2139126872109695227",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-DeItaone-2139123250085212374",
@@ -174,58 +239,6 @@
       "url": "https://x.com/DeItaone/status/2139099887488618951",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139099364383412364",
-      "timestamp_utc": "2027-01-01T20:40:05Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as so...",
-      "summary": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2024 and December 2026. Anthropic confirmed that full conversations were not shared and pledged to audit vendor relationships, strengthen privacy practices and expand its privacy t…",
-      "url": "https://x.com/DeItaone/status/2139099364383412364",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-KobeissiLetter-2139080970523562344",
-      "timestamp_utc": "2027-01-01T19:27:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Sinc...",
-      "summary": "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Since 2021, the number of IPOs in Japan has more than halved. As a result, IPO proceeds are estimated to decline -70% YoY this year, to $2.2 billion. This comes as rising interest rates pressured smaller-company valuations, while equity market volatility in H2 2026 made IPO pricing and timing increasingly difficult. Meanwhile, deli…",
-      "url": "https://x.com/KobeissiLetter/status/2139080970523562344",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139061184003219920",
-      "timestamp_utc": "2027-01-01T18:08:22Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
-      "summary": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
-      "url": "https://x.com/DeItaone/status/2139061184003219920",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-KobeissiLetter-2139059473717096913",
-      "timestamp_utc": "2027-01-01T18:01:34Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios. Trump has discussed Iran with Israeli Pri...",
-      "summary": "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios. Trump has discussed Iran with Israeli Prime Minister Gadi Eisenkot and is expected to meet with his national security team today to consider renewed military action. Israel is reportedly on high alert, while the UK has temporarily withdrawn its embassy staff from Iran.",
-      "url": "https://x.com/KobeissiLetter/status/2139059473717096913",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-RohOnChain-2139049431194603562",
@@ -577,19 +590,6 @@
       "url": "https://x.com/coinglass_com/status/2138196014503018849",
       "source_type": "x",
       "source_label": "X @coinglass_com"
-    },
-    {
-      "id": "x-glassnode-2138042729611350433",
-      "timestamp_utc": "2026-12-29T22:41:24Z",
-      "author": "Glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, r...",
-      "summary": "IBIT options now match all crypto options volume combined. Since early 2025, BlackRock's bitcoin:native ETF climbed near 50% of total open interest, rivaling Deribit, OKX, Bybit, and Binance together. Deeper institutional flow tends to dampen daily swings during calm stretches. glassnode: Bitcoin is holding near the top of its post-crash range, and US spot buyers are stepping in to absorb the pullback. Our latest Week On-chain report contains eight more analyses, including o…",
-      "url": "https://x.com/glassnode/status/2138042729611350433",
-      "source_type": "x",
-      "source_label": "X @glassnode"
     }
   ]
 }
