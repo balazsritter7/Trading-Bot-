@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T11:16:05Z",
+  "updated_at": "2027-01-01T11:31:13Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138959656408007143",
+      "timestamp_utc": "2027-01-01T11:24:57Z",
+      "source_handle": "@Velvet_Capital",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident.",
+      "summary_hu": "Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident. Our checks so far have found no Velvet user funds affected. As a precaution, if you’ve made cross-chain trades or perps transfers, we suggest revoking any open approvals to Relay. If a transfer hasn’t arrived, please open a ticket on Discord and our…",
+      "raw_text": "Cross-chain trades on Velvet on some chains are temporarily unavailable. Our bridging provider, Relay, has paused its service while it investigates a security incident. Our checks so far have found no Velvet user funds affected. As a precaution, if you’ve made cross-chain trades or perps transfers, we suggest revoking any open approvals to Relay. If a transfer hasn’t arrived, please open a ticket on Discord and our support team will assist you. Be careful with DMs or links offering refunds or asking you to connect your wallet. We’re working on enabling cross-chain trading shortly through another provider and apologize for the inconvenience.",
+      "tickers": [
+        "VELVET"
+      ],
+      "url": "https://x.com/Velvet_Capital/status/2138959656408007143",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138949817686696135",
       "timestamp_utc": "2027-01-01T10:45:51Z",
@@ -393,21 +408,6 @@
       "title_hu": "Makró: TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
       "summary_hu": "TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
       "raw_text": "TRUMP CUTS AUTO IMPORT DUTY TO 10% FOR QUALIFYING FIRMS",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798752193687TTCAIIP",
-      "timestamp_utc": "2026-12-31T21:23:13Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
-      "summary_hu": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
-      "raw_text": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
       "tickers": [
         "SPY"
       ],
