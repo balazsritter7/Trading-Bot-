@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:46:04Z",
+  "updated_at": "2027-01-01T09:00:55Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138920525611282933",
+      "timestamp_utc": "2027-01-01T08:49:27Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "HOUTHI-RUN AL MASIRAH SAYS SAUDI STRIKE ON HOUSING AT CEMENT FACTORY NORTH OF SANAA KILLED 11 AND WOUNDED 17; SAUDI SIDE HAS NOT COMMENTED",
+      "summary": "HOUTHI-RUN AL MASIRAH SAYS SAUDI STRIKE ON HOUSING AT CEMENT FACTORY NORTH OF SANAA KILLED 11 AND WOUNDED 17; SAUDI SIDE HAS NOT COMMENTED",
+      "url": "https://x.com/FirstSquawk/status/2138920525611282933",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138898275461628118",
       "timestamp_utc": "2027-01-01T07:21:02Z",
@@ -172,19 +185,6 @@
       "title": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
       "summary": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
       "url": "https://x.com/FirstSquawk/status/2138850720334090381",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138850709563158734",
-      "timestamp_utc": "2027-01-01T04:12:01Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CHINA'S COMMERCE MINISTRY FIRMLY OPPOSES US CONGRESS PUSH TO ADVANCE BILL BANNING CHINESE CARS",
-      "summary": "CHINA'S COMMERCE MINISTRY FIRMLY OPPOSES US CONGRESS PUSH TO ADVANCE BILL BANNING CHINESE CARS",
-      "url": "https://x.com/FirstSquawk/status/2138850709563158734",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

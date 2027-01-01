@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T08:46:03Z",
+  "updated_at": "2027-01-01T09:00:54Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11867",
+      "timestamp_utc": "2027-01-01T08:50:32Z",
+      "source_handle": "@lookonchain",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.",
+      "summary_hu": "According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago. 🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+      "raw_text": "According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago. 🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+      "tickers": [],
+      "url": "https://t.me/lookonchainchannel/11867",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11865",
       "timestamp_utc": "2027-01-01T05:13:04Z",
@@ -109,21 +122,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11856",
-      "timestamp_utc": "2027-01-01T01:35:05Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation.",
-      "summary_hu": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005",
-      "raw_text": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "https://x.com/lookonchain/status/2138514577059185005",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798762383043UTREFPNO",
