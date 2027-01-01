@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:15:58Z",
+  "updated_at": "2027-01-01T07:30:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,45 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138898275461628118",
+      "timestamp_utc": "2027-01-01T07:21:02Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data f...",
+      "summary": "ANTHROPIC ADMITS UNINTENTIONAL SHARING OF CLAUDE USER DATA WITH THIRD-PARTY FIRM Anthropic has acknowledged that it unintentionally shared user data from its AI chatbot Claude with third-party fraud-detection firm Sift, following growing criticism over undisclosed data collection practices. According to an email sent to affected customers, the information included chat and project titles, page addresses and potentially the text of user prompts. The company said the incident…",
+      "url": "https://x.com/FirstSquawk/status/2138898275461628118",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138897309060534441",
+      "timestamp_utc": "2027-01-01T07:17:11Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "LAGARDE ENTERS 2027 WITH EUROZONE INFLATION STILL ABOVE ECB’S 2% TARGET European Central Bank (ECB) President Christine Lagarde is approaching the en...",
+      "summary": "LAGARDE ENTERS 2027 WITH EUROZONE INFLATION STILL ABOVE ECB’S 2% TARGET European Central Bank (ECB) President Christine Lagarde is approaching the end of her tenure with inflation in the eurozone still significantly above the central bank's 2% target. According to a survey of economists, euro-area consumer price inflation is expected to ease slightly to 3.6% in December 2026 from 3.7% in November. Inflationary pressures remain persistent across major economies, including Ger…",
+      "url": "https://x.com/FirstSquawk/status/2138897309060534441",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138897060447609237",
+      "timestamp_utc": "2027-01-01T07:16:12Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of ...",
+      "summary": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of several potential threats to global markets in 2027, including an artificial intelligence bubble, major cyberattacks, geopolitical conflicts, rising government debt and challenges to Federal Reserve independence. Concerns are growing that a slowdown in AI investment could trigger significant stock market losses, while unexpecte…",
+      "url": "https://x.com/FirstSquawk/status/2138897060447609237",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138877467238834474",
       "timestamp_utc": "2027-01-01T05:58:21Z",
@@ -163,19 +202,6 @@
       "source_label": "X @lookonchain"
     },
     {
-      "id": "x-FirstSquawk-2138832534079520900",
-      "timestamp_utc": "2027-01-01T02:59:48Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TAKAICHI VOWS TO BOOST JAPAN’S ECONOMY THROUGH FISCAL POLICY Japanese Prime Minister Sanae Takaichi has pledged to accelerate economic growth through...",
-      "summary": "TAKAICHI VOWS TO BOOST JAPAN’S ECONOMY THROUGH FISCAL POLICY Japanese Prime Minister Sanae Takaichi has pledged to accelerate economic growth through proactive fiscal spending, aiming to create a virtuous cycle of higher investment, corporate expansion and rising wages. Her government plans to strengthen domestic investment through its growth strategy, while introducing measures to ease inflationary pressures, including a temporary reduction in the consumption tax on food. T…",
-      "url": "https://x.com/FirstSquawk/status/2138832534079520900",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-lookonchain-2138832295394246689",
       "timestamp_utc": "2027-01-01T02:58:51Z",
       "author": "Lookonchain",
@@ -187,32 +213,6 @@
       "url": "https://x.com/lookonchain/status/2138832295394246689",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138825522306261016",
-      "timestamp_utc": "2027-01-01T02:31:56Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC'S PATIL SAYS COMPANY IS INCREASING STAFFING AND INFRASTRUCTURE INVESTMENTS",
-      "summary": "ANTHROPIC'S PATIL SAYS COMPANY IS INCREASING STAFFING AND INFRASTRUCTURE INVESTMENTS",
-      "url": "https://x.com/FirstSquawk/status/2138825522306261016",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138825129492914504",
-      "timestamp_utc": "2027-01-01T02:30:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC'S PATIL SAYS VENDOR RELATIONSHIPS AND DATA COLLECTION SHOULD BE AUDITED",
-      "summary": "ANTHROPIC'S PATIL SAYS VENDOR RELATIONSHIPS AND DATA COLLECTION SHOULD BE AUDITED",
-      "url": "https://x.com/FirstSquawk/status/2138825129492914504",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2138819873006657959",
