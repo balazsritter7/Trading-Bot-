@@ -1,7 +1,158 @@
 {
-  "updated_at": "2027-01-01T23:16:06Z",
+  "updated_at": "2027-01-01T23:31:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798846051175ILOTDINP",
+      "timestamp_utc": "2027-01-01T23:27:31Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
+      "summary_hu": "IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
+      "raw_text": "IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845670333TIPAC",
+      "timestamp_utc": "2027-01-01T23:21:10Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
+      "summary_hu": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
+      "raw_text": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845668577IMIMLFITTTOTSOIR",
+      "timestamp_utc": "2027-01-01T23:21:08Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
+      "summary_hu": "ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
+      "raw_text": "ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845511109TOIIIIAWSOFARETEAOEOIIAEWBSOR",
+      "timestamp_utc": "2027-01-01T23:18:31Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERA…",
+      "summary_hu": "TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED",
+      "raw_text": "TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845480598TSIWWAFNW",
+      "timestamp_utc": "2027-01-01T23:18:00Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
+      "summary_hu": "TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
+      "raw_text": "TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845479790TOIIHAADTA",
+      "timestamp_utc": "2027-01-01T23:17:59Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
+      "summary_hu": "TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
+      "raw_text": "TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845447009TOITEUSSIROIIAMAADAR",
+      "timestamp_utc": "2027-01-01T23:17:27Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
+      "summary_hu": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
+      "raw_text": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845444269TUSIIMADA",
+      "timestamp_utc": "2027-01-01T23:17:24Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
+      "summary_hu": "TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
+      "raw_text": "TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117889134011222781",
+      "timestamp_utc": "2027-01-01T23:17:09Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone att…",
+      "summary_hu": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and…",
+      "raw_text": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran's favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama's JCPOA or, as it is termed by some, The United States…",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "https://truthsocial.com/@realDonaldTrump/117889134011222781",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845421126CNISDAISNAR",
+      "timestamp_utc": "2027-01-01T23:17:01Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
+      "summary_hu": "CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
+      "raw_text": "CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798845290503IMAPOTCIWDTSAAOTCFFATEAR",
       "timestamp_utc": "2027-01-01T23:14:50Z",
@@ -128,6 +279,19 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
+      "id": "tree-1798844424147IPOMBLTI",
+      "timestamp_utc": "2027-01-01T23:00:24Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
+      "summary_hu": "IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
+      "raw_text": "IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
       "id": "tree-1798844328042SAGOITA",
       "timestamp_utc": "2027-01-01T22:58:48Z",
       "source_handle": "Bloomberg",
@@ -236,161 +400,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798843050270TONSOINYP",
-      "timestamp_utc": "2027-01-01T22:37:30Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
-      "summary_hu": "TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
-      "raw_text": "TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798842963673CTTCABaITTBSaBV",
-      "timestamp_utc": "2027-01-01T22:36:03Z",
-      "source_handle": "CROWDFUNDINSIDER",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
-      "summary_hu": "CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
-      "raw_text": "CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://crowdfundinsider.com/2027/01/333646-trump-tariffs-chinese-auto-ban-and-iran-tensions-trigger-bond-sell-off-and-bitcoin-volatility",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7271",
-      "timestamp_utc": "2027-01-01T22:35:05Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ",
-      "summary_hu": "INTEL: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ Trump has not decided whether to order another strike. US officials told the Wall Street Journal that Washington wants to leave room for a diplomatic deal. Talks have made little progress since Monday's first strike. The US wants major political and economic reforms and an end to Cuba's security ties with rivals such as Ru…",
-      "raw_text": "INTEL: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ Trump has not decided whether to order another strike. US officials told the Wall Street Journal that Washington wants to leave room for a diplomatic deal. Talks have made little progress since Monday's first strike. The US wants major political and economic reforms and an end to Cuba's security ties with rivals such as Russia and China. A person familiar with the talks said Secretary of State Marco Rubio recently told Cuban officials \"time is up, it's over.\" Trump said Thursday that \"all options are open\" and did not rule out sending ground troops. The Pentagon has also ordered plans in case Cuba hits back at US targets such as the Guantanamo Bay naval base. It is preparing for a possible collapse of the Cuban government too. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139128306133873106",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7270",
-      "timestamp_utc": "2027-01-01T22:32:58Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI",
-      "summary_hu": "INTEL: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI UPDATE: - STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER | PER AXIOS REPORTER ON X, CITING SOURCES Twitter | News",
-      "raw_text": "INTEL: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI UPDATE: - STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER | PER AXIOS REPORTER ON X, CITING SOURCES Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139127771976622483",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798839094643BHIMAUGEDBNR",
-      "timestamp_utc": "2027-01-01T21:31:34Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
-      "summary_hu": "BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
-      "raw_text": "BURNHAM HOLDS IRAN MEETING AS UK GOVERNMENT EVACUATES DIPLOMATS - BLOOMBERG NEWS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2139112042925797671",
-      "timestamp_utc": "2027-01-01T21:30:28Z",
-      "source_handle": "@LTCFoundation",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: 'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-d…",
-      "summary_hu": "'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-doubled-its-holdings-while-ltc-lost-half-its-value/",
-      "raw_text": "'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-doubled-its-holdings-while-ltc-lost-half-its-value/",
-      "tickers": [
-        "LTC"
-      ],
-      "url": "https://x.com/LTCFoundation/status/2139112042925797671",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17027",
-      "timestamp_utc": "2027-01-01T21:23:22Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.",
-      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran. Over $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇮🇷 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran. Over $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes. @WatcherGuru",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://t.me/WatcherGuru/17027",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798838258619BHIMaUGED",
-      "timestamp_utc": "2027-01-01T21:17:38Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-      "summary_hu": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-      "raw_text": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798837625065MADIKTNCUANYCER",
-      "timestamp_utc": "2027-01-01T21:07:05Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
-      "summary_hu": "MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
-      "raw_text": "MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798837344804ANYcbRaUe",
-      "timestamp_utc": "2027-01-01T21:02:24Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT New Year ceasefire between Russia and Ukraine ends",
-      "summary_hu": "ALERT New Year ceasefire between Russia and Ukraine ends",
-      "raw_text": "ALERT New Year ceasefire between Russia and Ukraine ends",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798837189893UPfPSRoCSRSDW",
-      "timestamp_utc": "2027-01-01T20:59:49Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
-      "summary_hu": "U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
-      "raw_text": "U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

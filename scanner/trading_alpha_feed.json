@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:16:07Z",
+  "updated_at": "2027-01-01T23:31:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139141549053096182",
+      "timestamp_utc": "2027-01-01T23:27:43Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP CONFIRMS NEW STRIKES ON IRAN, THREATENS ENERGY INFRASTRUCTURE Trump confirmed a large-scale US military operation against Iran, citing alleged n...",
+      "summary": "TRUMP CONFIRMS NEW STRIKES ON IRAN, THREATENS ENERGY INFRASTRUCTURE Trump confirmed a large-scale US military operation against Iran, citing alleged nuclear, security and global shipping threats. He warned that Iran’s energy infrastructure and other economic assets would be destroyed if Tehran attacks regional energy facilities. Trump also urged Congress to review recently declassified intelligence supporting his decision and reiterated that Iran would never be allowed to ac…",
+      "url": "https://x.com/DeItaone/status/2139141549053096182",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2139141282429816913",
+      "timestamp_utc": "2027-01-01T23:26:39Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump releases a statement after the US and Israel resume major combat operations in Iran.",
+      "summary": "BREAKING: President Trump releases a statement after the US and Israel resume major combat operations in Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2139141282429816913",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139139830948712505",
+      "timestamp_utc": "2027-01-01T23:20:53Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY: OPENING STRIKES TARGETED MILITARY ASSETS OF THE 'TERROR' REGIME ACROSS IRAN, TARGETS INCLUDE MILITARY COMMANDERS, MISSILE LAUNCH SIT...",
+      "summary": "ISRAELI MILITARY: OPENING STRIKES TARGETED MILITARY ASSETS OF THE 'TERROR' REGIME ACROSS IRAN, TARGETS INCLUDE MILITARY COMMANDERS, MISSILE LAUNCH SITES, AND AERIAL DEFENSE SYSTEMS IN CENTRAL AND WESTERN IRAN",
+      "url": "https://x.com/DeItaone/status/2139139830948712505",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139139711558099099",
+      "timestamp_utc": "2027-01-01T23:20:25Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY: WE HAVE RESUMED STRIKES TO DEGRADE THE NUCLEAR PROGRAM AND DISRUPT EFFORTS TO REBUILD IT",
+      "summary": "ISRAELI MILITARY: WE HAVE RESUMED STRIKES TO DEGRADE THE NUCLEAR PROGRAM AND DISRUPT EFFORTS TO REBUILD IT",
+      "url": "https://x.com/DeItaone/status/2139139711558099099",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139139576354701760",
+      "timestamp_utc": "2027-01-01T23:19:52Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY SAYS IT HAS BEGAN LAUNCHED JOINT OPERATION WITH THE US AGAINST IRAN",
+      "summary": "ISRAELI MILITARY SAYS IT HAS BEGAN LAUNCHED JOINT OPERATION WITH THE US AGAINST IRAN",
+      "url": "https://x.com/DeItaone/status/2139139576354701760",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139139072971125067",
+      "timestamp_utc": "2027-01-01T23:17:52Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
+      "summary": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
+      "url": "https://x.com/DeItaone/status/2139139072971125067",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-KobeissiLetter-2139137635520032898",
       "timestamp_utc": "2027-01-01T23:12:10Z",
       "author": "The Kobeissi Letter",
@@ -96,6 +174,19 @@
       "url": "https://x.com/KobeissiLetter/status/2139136610398568715",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-tier10k-2139136346384126429",
+      "timestamp_utc": "2027-01-01T23:07:02Z",
+      "author": "Tier10k",
+      "handle": "tier10k",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight's strikes - Axios",
+      "summary": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight's strikes - Axios",
+      "url": "https://x.com/tier10k/status/2139136346384126429",
+      "source_type": "x",
+      "source_label": "X @tier10k"
     },
     {
       "id": "x-KobeissiLetter-2139131781957730318",
@@ -150,19 +241,6 @@
       "source_label": "X @tier10k"
     },
     {
-      "id": "x-KobeissiLetter-2139127028351709409",
-      "timestamp_utc": "2027-01-01T22:30:01Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The US Military is moving offensive military equipment into place for a potential second round of strikes in Cuba, pending President Trump’...",
-      "summary": "BREAKING: The US Military is moving offensive military equipment into place for a potential second round of strikes in Cuba, pending President Trump’s approval, per WSJ. US Secretary of State Marco Rubio has reportedly conveyed that “time is up, it’s over.” When asked about the reports, President Trump declined to say whether he planned to strike Cuba again. Trump also did not rule out deploying ground troops.",
-      "url": "https://x.com/KobeissiLetter/status/2139127028351709409",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
       "id": "x-DeItaone-2139126954921955649",
       "timestamp_utc": "2027-01-01T22:29:43Z",
       "author": "Walter Bloomberg",
@@ -172,71 +250,6 @@
       "title": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
       "summary": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
       "url": "https://x.com/DeItaone/status/2139126954921955649",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139126872109695227",
-      "timestamp_utc": "2027-01-01T22:29:24Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP MEETS NATIONAL SECURITY TEAM ON IRAN AS POTENTIAL STRIKES LOOM - WSJ",
-      "summary": "TRUMP MEETS NATIONAL SECURITY TEAM ON IRAN AS POTENTIAL STRIKES LOOM - WSJ",
-      "url": "https://x.com/DeItaone/status/2139126872109695227",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139123250085212374",
-      "timestamp_utc": "2027-01-01T22:15:00Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP EXPECTED TO AUTHORIZE RENEWED AIRSTRIKES AGAINST IRAN Trump is reportedly preparing to approve a new round of intensive airstrikes against Iran,...",
-      "summary": "TRUMP EXPECTED TO AUTHORIZE RENEWED AIRSTRIKES AGAINST IRAN Trump is reportedly preparing to approve a new round of intensive airstrikes against Iran, the New York Post reports, citing sources. Democratic lawmakers are preparing measures to restrict his military authority, while Iran has warned of a significantly stronger retaliation. Meanwhile, representatives from five regional countries are expected to hold diplomatic talks in Iran on Sunday. No final authorization has be…",
-      "url": "https://x.com/DeItaone/status/2139123250085212374",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139117809548644848",
-      "timestamp_utc": "2027-01-01T21:53:23Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UK HOLDS UNSCHEDULED MEETING ON IRAN AMID DIPLOMATIC WITHDRAWAL British PM Andy Burnham held an unscheduled meeting with senior ministers and official...",
-      "summary": "UK HOLDS UNSCHEDULED MEETING ON IRAN AMID DIPLOMATIC WITHDRAWAL British PM Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss developments in Iran after the UK temporarily withdrew diplomatic staff over security concerns, Bloomberg reports, citing people familiar with the matter. Reuters could not independently verify the report.",
-      "url": "https://x.com/DeItaone/status/2139117809548644848",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139115940352495756",
-      "timestamp_utc": "2027-01-01T21:45:57Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US PREPARES FOR POSSIBLE SECOND ROUND OF STRIKES IN CUBA The Pentagon is reportedly preparing military assets for potential additional strikes against...",
-      "summary": "US PREPARES FOR POSSIBLE SECOND ROUND OF STRIKES IN CUBA The Pentagon is reportedly preparing military assets for potential additional strikes against Cuba, should President Trump authorize them, according to the WSJ, citing US officials. Washington has also renewed sweeping demands to Cuba’s leadership. Reuters could not independently verify the report.",
-      "url": "https://x.com/DeItaone/status/2139115940352495756",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139099887488618951",
-      "timestamp_utc": "2027-01-01T20:42:10Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar’s emir, President Trump reportedly spoke harshly about Iran, e...",
-      "summary": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar’s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
-      "url": "https://x.com/DeItaone/status/2139099887488618951",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -575,19 +588,6 @@
       "title": "When can we get there😶‍🌫️😶‍🌫️",
       "summary": "When can we get there😶‍🌫️😶‍🌫️",
       "url": "https://x.com/coinglass_com/status/2138254703917994212",
-      "source_type": "x",
-      "source_label": "X @coinglass_com"
-    },
-    {
-      "id": "x-coinglass_com-2138196014503018849",
-      "timestamp_utc": "2026-12-30T08:50:30Z",
-      "author": "CoinGlass",
-      "handle": "coinglass_com",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Nice call right?",
-      "summary": "Nice call right? CoinGlass: $47777.7 Link: https://x.com/coinglass_com/status/2137983204103803267",
-      "url": "https://x.com/coinglass_com/status/2138196014503018849",
       "source_type": "x",
       "source_label": "X @coinglass_com"
     }

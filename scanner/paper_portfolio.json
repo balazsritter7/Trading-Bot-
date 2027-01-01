@@ -2052,6 +2052,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T23:15:27Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T23:30:28Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4098,6 +4103,16 @@
       "reason": "COOLDOWN",
       "symbol": "TAO",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "TAO",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4140,7 +4155,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T23:15:27Z",
+    "at_utc": "2027-01-01T23:30:28Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -4156,7 +4171,7 @@
         "status": "SKIPPED",
         "stop": 0.00371025,
         "symbol": "PUMP",
-        "timestamp_utc": "2027-01-01T23:15:27Z",
+        "timestamp_utc": "2027-01-01T23:30:28Z",
         "tp1": 0.0031995,
         "tp2": 0.00302925
       },
@@ -4174,7 +4189,7 @@
         "status": "SKIPPED",
         "stop": 147.72,
         "symbol": "TAO",
-        "timestamp_utc": "2027-01-01T23:15:27Z",
+        "timestamp_utc": "2027-01-01T23:30:28Z",
         "tp1": 136.049,
         "tp2": 132.159
       }
@@ -4188,5 +4203,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T23:15:27Z"
+  "updated_at_utc": "2027-01-01T23:30:28Z"
 }
