@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-31T23:45:57Z",
+  "updated_at": "2027-01-01T00:00:58Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798761429377ToTSTISaOItCCAtPEOI",
+      "timestamp_utc": "2026-12-31T23:57:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
+      "summary_hu": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
+      "raw_text": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117883591863130778",
+      "timestamp_utc": "2026-12-31T23:47:43Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations…",
+      "summary_hu": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRU…",
+      "raw_text": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP",
+      "tickers": [],
+      "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106802",
       "timestamp_utc": "2026-12-31T22:07:00Z",
@@ -387,36 +413,6 @@
       "tickers": [],
       "url": "https://truthsocial.com/@realDonaldTrump/117882535897213269",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106797",
-      "timestamp_utc": "2026-12-31T19:13:57Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 3,100 $BTC (152,248,101 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,100 $BTC (152,248,101 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 3,100 $BTC (152,248,101 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/de8d73f5f0a41b1fdd8a9aeb07b3b8112ec166243ec7db88c8204d632313b9a7",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106795",
-      "timestamp_utc": "2026-12-31T18:55:07Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 145,700,000 $USDT (145,537,544 USD) transferred from #Bitfinex to Tether Treasury",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,537,544 USD) transferred from #Bitfinex to Tether Treasury Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 145,700,000 $USDT (145,537,544 USD) transferred from #Bitfinex to Tether Treasury Details",
-      "tickers": [
-        "USDT"
-      ],
-      "url": "https://whale-alert.io/transaction/ethereum/0xc10bd80a1d665f214a9248f1fac7626a140052a2863d0cf075bb7c50c2eb8373",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
