@@ -1750,6 +1750,11 @@
       "equity_usd": 10198.248996919141,
       "event": "mark",
       "timestamp_utc": "2027-01-01T12:30:23Z"
+    },
+    {
+      "equity_usd": 10198.248996919141,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T12:45:22Z"
     }
   ],
   "equity_usd": 10198.248996919141,
@@ -3292,6 +3297,11 @@
       "reason": "COOLDOWN",
       "symbol": "FARTCOIN",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "FARTCOIN",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3334,7 +3344,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T12:30:23Z",
+    "at_utc": "2027-01-01T12:45:22Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -3350,7 +3360,7 @@
         "status": "SKIPPED",
         "stop": 0.0661404,
         "symbol": "FARTCOIN",
-        "timestamp_utc": "2027-01-01T12:30:23Z",
+        "timestamp_utc": "2027-01-01T12:45:22Z",
         "tp1": 0.0718393,
         "tp2": 0.0737389
       }
@@ -3435,5 +3445,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T12:30:23Z"
+  "updated_at_utc": "2027-01-01T12:45:22Z"
 }

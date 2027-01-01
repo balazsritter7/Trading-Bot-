@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:30:57Z",
+  "updated_at": "2027-01-01T12:45:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138979254687957098",
+      "timestamp_utc": "2027-01-01T12:42:49Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL BECOMES A MEMBER OF THE UNICEF EXECUTIVE BOARD UNTIL 2027, FOCUSING ON ENHANCING THE LIVES OF CHILDREN GLOBALLY.",
+      "summary": "ISRAEL BECOMES A MEMBER OF THE UNICEF EXECUTIVE BOARD UNTIL 2027, FOCUSING ON ENHANCING THE LIVES OF CHILDREN GLOBALLY.",
+      "url": "https://x.com/FirstSquawk/status/2138979254687957098",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138979235880645117",
+      "timestamp_utc": "2027-01-01T12:42:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
+      "summary": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
+      "url": "https://x.com/FirstSquawk/status/2138979235880645117",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138975036493218282",
       "timestamp_utc": "2027-01-01T12:26:03Z",
       "author": "First Squawk",
@@ -133,32 +159,6 @@
       "title": "US ENVOY JARED KUSHNER CONFIRMED TALKS ON FURTHER SWAPS AFTER THE LARGEST EXCHANGE OF THE WAR REUNITED 3,404 FAMILIES.",
       "summary": "US ENVOY JARED KUSHNER CONFIRMED TALKS ON FURTHER SWAPS AFTER THE LARGEST EXCHANGE OF THE WAR REUNITED 3,404 FAMILIES.",
       "url": "https://x.com/FirstSquawk/status/2138961968015044837",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138961933915275565",
-      "timestamp_utc": "2027-01-01T11:33:59Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "LEBANESE ARMY: 24 SOLDIERS INJURED AFTER A HAND GRENADE WAS THROWN DURING PROTESTS",
-      "summary": "LEBANESE ARMY: 24 SOLDIERS INJURED AFTER A HAND GRENADE WAS THROWN DURING PROTESTS",
-      "url": "https://x.com/FirstSquawk/status/2138961933915275565",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138959274500067590",
-      "timestamp_utc": "2027-01-01T11:23:25Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UKRAINE AND RUSSIA HAVE AGREED IN PRINCIPLE TO A 500-FOR-500 PRISONER EXCHANGE ON JAN. 7, UKRAINIAN OMBUDSMAN DMYTRO LUBINETS SAID.",
-      "summary": "UKRAINE AND RUSSIA HAVE AGREED IN PRINCIPLE TO A 500-FOR-500 PRISONER EXCHANGE ON JAN. 7, UKRAINIAN OMBUDSMAN DMYTRO LUBINETS SAID.",
-      "url": "https://x.com/FirstSquawk/status/2138959274500067590",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
