@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:30:57Z",
+  "updated_at": "2027-01-01T14:46:09Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139007553095024859",
+      "timestamp_utc": "2027-01-01T14:35:16Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UK INTRODUCES A PERMANENT GENERATIONAL TOBACCO BAN: ANYONE BORN ON OR AFTER JAN 1, 2009 CAN NEVER LEGALLY BUY TOBACCO",
+      "summary": "UK INTRODUCES A PERMANENT GENERATIONAL TOBACCO BAN: ANYONE BORN ON OR AFTER JAN 1, 2009 CAN NEVER LEGALLY BUY TOBACCO",
+      "url": "https://x.com/FirstSquawk/status/2139007553095024859",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139007429597897037",
+      "timestamp_utc": "2027-01-01T14:34:46Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
+      "summary": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
+      "url": "https://x.com/FirstSquawk/status/2139007429597897037",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139007398740378111",
+      "timestamp_utc": "2027-01-01T14:34:39Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UNITED KINGDOM RANG IN THE NEW YEAR WITH A NEW LAW DESIGNED TO CREATE THE COUNTRY’S FIRST “SMOKE-FREE GENERATION.”",
+      "summary": "UNITED KINGDOM RANG IN THE NEW YEAR WITH A NEW LAW DESIGNED TO CREATE THE COUNTRY’S FIRST “SMOKE-FREE GENERATION.”",
+      "url": "https://x.com/FirstSquawk/status/2139007398740378111",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139007174122606810",
+      "timestamp_utc": "2027-01-01T14:33:45Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to Ch...",
+      "summary": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI development. Beijing has warned of countermeasures and is reportedly considering an outright ban on rare-earth exports despite the six-month trade truce extension.",
+      "url": "https://x.com/DeItaone/status/2139007174122606810",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139006123944325255",
       "timestamp_utc": "2027-01-01T14:29:35Z",
       "author": "Walter Bloomberg",
@@ -133,45 +185,6 @@
       "title": "CENTCOM SAID ITS FORCES REDIRECTED 323 COMMERCIAL VESSELS AND DISABLED 17 IN 2026.",
       "summary": "CENTCOM SAID ITS FORCES REDIRECTED 323 COMMERCIAL VESSELS AND DISABLED 17 IN 2026.",
       "url": "https://x.com/FirstSquawk/status/2139001861608976867",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139001843615461644",
-      "timestamp_utc": "2027-01-01T14:12:34Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "MORE THAN 20 US NAVY WARSHIPS ARE SUPPORTING MILITARY MISSIONS IN THE MIDDLE EAST, INCLUDING THE NAVAL BLOCKADE OF IRAN, US CENTRAL COMMAND (CENTCOM) ...",
-      "summary": "MORE THAN 20 US NAVY WARSHIPS ARE SUPPORTING MILITARY MISSIONS IN THE MIDDLE EAST, INCLUDING THE NAVAL BLOCKADE OF IRAN, US CENTRAL COMMAND (CENTCOM) SAID ON FRIDAY.",
-      "url": "https://x.com/FirstSquawk/status/2139001843615461644",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139000316175716858",
-      "timestamp_utc": "2027-01-01T14:06:30Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "AMAZON IS RECALLING THOUSANDS OF CHILDREN'S UNISEX CLOGS DUE TO A POSSIBLE CHOKING RISK.",
-      "summary": "AMAZON IS RECALLING THOUSANDS OF CHILDREN'S UNISEX CLOGS DUE TO A POSSIBLE CHOKING RISK.",
-      "url": "https://x.com/FirstSquawk/status/2139000316175716858",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138998240578326754",
-      "timestamp_utc": "2027-01-01T13:58:15Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF T...",
-      "summary": "UKRAINE SAYS RUSSIAN STRIKES KILL AT LEAST 6 PEOPLE DURING A NEW YEAR CEASEFIRE, AS BOTH SIDES ACCUSE EACH OTHER OF BREACHING THE TRUCE THOUSANDS OF TIMES.",
-      "url": "https://x.com/FirstSquawk/status/2138998240578326754",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -354,19 +367,6 @@
       "title": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence su...",
       "summary": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence suggesting drones based in Cuba could target his Mar-a-Lago estate in Florida, NBC News reports. “We have great defense. If we didn’t know about it, it would have been dangerous. But we knew about it,” Trump said. Reuters previously reported that Israeli intelligence alleged Iran had supplied attack drones to Cuba. Iran categoric…",
       "url": "https://x.com/DeItaone/status/2138759301749481848",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2138758949478277165",
-      "timestamp_utc": "2026-12-31T22:07:24Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% President Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehic...",
-      "summary": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% President Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehicles from 25% to 35%, Reuters reports. Canadian core automobile parts will also face a 35% tariff, intensifying trade pressure on Canada’s automotive industry. For vehicles and parts qualifying under the USMCA trade agreement, the tariff will apply only to their non-U.S. content. The move increases tariff costs for cross-border…",
-      "url": "https://x.com/DeItaone/status/2138758949478277165",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
