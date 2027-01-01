@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T09:45:52Z",
+  "updated_at": "2027-01-01T10:00:54Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106804",
+      "timestamp_utc": "2027-01-01T09:45:19Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains",
+      "summary_hu": "📉 📉 📉 Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains Read Analysis",
+      "raw_text": "📉 📉 📉 Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains Read Analysis",
+      "tickers": [],
+      "url": "https://whale-alert.io/stories/ef8f02291d90ce/Relay-Protocol-suspends-cross-chain-services-after-suspected-109-million-exploit-on-EVM-compatible-chains",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11867",
       "timestamp_utc": "2027-01-01T08:50:32Z",
@@ -397,22 +410,6 @@
       "raw_text": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
       "tickers": [
         "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751827339TSCATT3",
-      "timestamp_utc": "2026-12-31T21:17:07Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP SETS CANADA AUTO TARIFF TO 35%",
-      "summary_hu": "TRUMP SETS CANADA AUTO TARIFF TO 35%",
-      "raw_text": "TRUMP SETS CANADA AUTO TARIFF TO 35%",
-      "tickers": [
-        "SPY",
-        "GM"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."

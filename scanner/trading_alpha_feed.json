@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:45:52Z",
+  "updated_at": "2027-01-01T10:00:54Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138928025723154801",
+      "timestamp_utc": "2027-01-01T09:19:15Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "RUSSIAN DEFENCE MINISTRY SAYS UKRAINE BREACHED CEASEFIRE 4,007 TIMES, INTERFAX REPORTS",
+      "summary": "RUSSIAN DEFENCE MINISTRY SAYS UKRAINE BREACHED CEASEFIRE 4,007 TIMES, INTERFAX REPORTS",
+      "url": "https://x.com/FirstSquawk/status/2138928025723154801",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-JavierBlas-2138922389425520792",
+      "timestamp_utc": "2027-01-01T08:56:51Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran. “Nothing imminent, b...",
+      "summary": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran. “Nothing imminent, but Iran is misbehaving,” Trump told reporters Thursday as he attended a New Year’s Eve celebration.",
+      "url": "https://x.com/JavierBlas/status/2138922389425520792",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
     {
       "id": "x-lookonchain-2138920698903200077",
       "timestamp_utc": "2027-01-01T08:50:08Z",
@@ -187,19 +213,6 @@
       "url": "https://x.com/lookonchain/status/2138862102374990011",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138850720334090381",
-      "timestamp_utc": "2027-01-01T04:12:04Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
-      "summary": "CHINA SAYS IT WILL ANNOUNCE COUNTERMEASURES IN DUE COURSE OVER US LAW BANNING CHINESE CARS",
-      "url": "https://x.com/FirstSquawk/status/2138850720334090381",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2138836779163918776",
@@ -577,19 +590,6 @@
       "url": "https://x.com/coinglass_com/status/2137982966731010399",
       "source_type": "x",
       "source_label": "X @coinglass_com"
-    },
-    {
-      "id": "x-glassnode-2137966957286625282",
-      "timestamp_utc": "2026-12-29T17:40:18Z",
-      "author": "Glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return ...",
-      "summary": "Bitcoin is still lagging stocks. The S&P 500 rebounded sharply into the holidays but bitcoin:native remains stuck below $50k. Until dip buyers return with the same conviction, upside stays capped.",
-      "url": "https://x.com/glassnode/status/2137966957286625282",
-      "source_type": "x",
-      "source_label": "X @glassnode"
     }
   ]
 }
