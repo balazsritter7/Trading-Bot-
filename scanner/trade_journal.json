@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T09:36:23Z",
+  "updated_at_utc": "2027-01-01T09:50:30Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -49,8 +49,8 @@
       "tp2": 0.0673321,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.104,
-      "hypothetical_r": 1.104,
+      "r_multiple": 1.26,
+      "hypothetical_r": 1.26,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 17
@@ -75,8 +75,8 @@
       "tp2": 47592.82,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.16,
-      "hypothetical_r": 0.16,
+      "r_multiple": 0.118,
+      "hypothetical_r": 0.118,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 18
@@ -101,8 +101,8 @@
       "tp2": 56.522,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.494,
-      "hypothetical_r": -0.494,
+      "r_multiple": -0.763,
+      "hypothetical_r": -0.763,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 18
@@ -153,8 +153,8 @@
       "tp2": 0.113705,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.341,
-      "hypothetical_r": -0.341,
+      "r_multiple": -0.45,
+      "hypothetical_r": -0.45,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 18
@@ -335,8 +335,8 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.343,
-      "hypothetical_r": 0.343,
+      "r_multiple": 0.26,
+      "hypothetical_r": 0.26,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 33
@@ -361,8 +361,8 @@
       "tp2": 0.004042,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.098,
-      "hypothetical_r": 0.098,
+      "r_multiple": 0.106,
+      "hypothetical_r": 0.106,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 33
