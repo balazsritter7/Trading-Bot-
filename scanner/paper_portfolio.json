@@ -2027,6 +2027,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T22:00:30Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T22:15:28Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -3902,6 +3907,57 @@
       "reason": "COOLDOWN",
       "symbol": "VVV",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "TAO",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ETH",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "LIT",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "NEAR",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "WAIT",
+      "reason": "WAIT",
+      "symbol": "ZEC",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "VVV",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3944,7 +4000,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T22:00:30Z",
+    "at_utc": "2027-01-01T22:15:28Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -3960,7 +4016,7 @@
         "status": "SKIPPED",
         "stop": 0.227214,
         "symbol": "WLD",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 0.209413,
         "tp2": 0.203479
       },
@@ -3978,7 +4034,7 @@
         "status": "SKIPPED",
         "stop": 48366.21,
         "symbol": "BTC",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 46727.57,
         "tp2": 46181.36
       },
@@ -3996,7 +4052,7 @@
         "status": "SKIPPED",
         "stop": 150.479,
         "symbol": "TAO",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 140.341,
         "tp2": 136.962
       },
@@ -4014,7 +4070,7 @@
         "status": "SKIPPED",
         "stop": 1591.39,
         "symbol": "ETH",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 1530.83,
         "tp2": 1510.64
       },
@@ -4032,7 +4088,7 @@
         "status": "SKIPPED",
         "stop": 2.50298,
         "symbol": "LIT",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 2.24384,
         "tp2": 2.15746
       },
@@ -4046,11 +4102,11 @@
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 60.2805,
         "symbol": "SOL",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 57.747,
         "tp2": 56.9025
       },
@@ -4064,11 +4120,11 @@
         "h4_trend": "UP",
         "in_mid_range": false,
         "regime": "COUNTER_TREND",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 0.00379275,
         "symbol": "PUMP",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 0.0033135,
         "tp2": 0.00315375
       },
@@ -4082,11 +4138,11 @@
         "h4_trend": "UP",
         "in_mid_range": false,
         "regime": "MIXED",
-        "skip_reason": "WAIT",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 2.68952,
         "symbol": "NEAR",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 2.43986,
         "tp2": 2.35665
       },
@@ -4104,7 +4160,7 @@
         "status": "SKIPPED",
         "stop": 1029.65,
         "symbol": "ZEC",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 960.206,
         "tp2": 937.059
       },
@@ -4122,7 +4178,7 @@
         "status": "SKIPPED",
         "stop": 38.8382,
         "symbol": "VVV",
-        "timestamp_utc": "2027-01-01T22:00:30Z",
+        "timestamp_utc": "2027-01-01T22:15:28Z",
         "tp1": 34.2505,
         "tp2": 32.7213
       }
@@ -4136,5 +4192,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T22:00:30Z"
+  "updated_at_utc": "2027-01-01T22:15:28Z"
 }

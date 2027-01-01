@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:01:07Z",
+  "updated_at": "2027-01-01T22:16:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
     {
@@ -84,6 +84,19 @@
       "title_hu": "Makró: ALERT New Year ceasefire between Russia and Ukraine ends",
       "summary_hu": "ALERT New Year ceasefire between Russia and Ukraine ends",
       "raw_text": "ALERT New Year ceasefire between Russia and Ukraine ends",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798837189893UPfPSRoCSRSDW",
+      "timestamp_utc": "2027-01-01T20:59:49Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
+      "summary_hu": "U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
+      "raw_text": "U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
@@ -396,21 +409,6 @@
       ],
       "url": "https://t.me/lookonchainchannel/11857",
       "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798768368048TNIOIR",
-      "timestamp_utc": "2027-01-01T01:52:48Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP: 'NOTHING IMMINENT' ON IRAN",
-      "summary_hu": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
-      "raw_text": "TRUMP: 'NOTHING IMMINENT' ON IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
