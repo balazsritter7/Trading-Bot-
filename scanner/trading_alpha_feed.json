@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:16:05Z",
+  "updated_at": "2027-01-01T02:30:59Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138825129492914504",
+      "timestamp_utc": "2027-01-01T02:30:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC'S PATIL SAYS VENDOR RELATIONSHIPS AND DATA COLLECTION SHOULD BE AUDITED",
+      "summary": "ANTHROPIC'S PATIL SAYS VENDOR RELATIONSHIPS AND DATA COLLECTION SHOULD BE AUDITED",
+      "url": "https://x.com/FirstSquawk/status/2138825129492914504",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138824999888982232",
+      "timestamp_utc": "2027-01-01T02:29:52Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "PLAN TO PUBLISH USER PRIVACY PRINCIPLES, ANTHROPIC'S PATIL SAYS",
+      "summary": "PLAN TO PUBLISH USER PRIVACY PRINCIPLES, ANTHROPIC'S PATIL SAYS",
+      "url": "https://x.com/FirstSquawk/status/2138824999888982232",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138824812890132702",
+      "timestamp_utc": "2027-01-01T02:29:07Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC'S HEAD OF ENGINEERING, RAHUL PATIL, SAYS SOME MISTAKES WERE FOUND DURING A REVIEW PROCESS",
+      "summary": "ANTHROPIC'S HEAD OF ENGINEERING, RAHUL PATIL, SAYS SOME MISTAKES WERE FOUND DURING A REVIEW PROCESS",
+      "url": "https://x.com/FirstSquawk/status/2138824812890132702",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138822995837878489",
+      "timestamp_utc": "2027-01-01T02:21:54Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP-APPOINTED PANEL APPROVES PLAN FOR PROMENADE LINKING LINCOLN MEMORIAL TO POTOMAC RIVER",
+      "summary": "TRUMP-APPOINTED PANEL APPROVES PLAN FOR PROMENADE LINKING LINCOLN MEMORIAL TO POTOMAC RIVER",
+      "url": "https://x.com/FirstSquawk/status/2138822995837878489",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-lookonchain-2138819873006657959",
       "timestamp_utc": "2027-01-01T02:09:29Z",
       "author": "Lookonchain",
@@ -111,45 +163,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2138816389976863157",
-      "timestamp_utc": "2027-01-01T01:55:39Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS U.S. HAS A VERY GOOD RELATIONSHIP WITH CHINA",
-      "summary": "TRUMP SAYS U.S. HAS A VERY GOOD RELATIONSHIP WITH CHINA",
-      "url": "https://x.com/FirstSquawk/status/2138816389976863157",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138816379738546334",
-      "timestamp_utc": "2027-01-01T01:55:36Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS THERE IS NOTHING IMMINENT REGARDING IRAN",
-      "summary": "TRUMP SAYS THERE IS NOTHING IMMINENT REGARDING IRAN",
-      "url": "https://x.com/FirstSquawk/status/2138816379738546334",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138816369382887900",
-      "timestamp_utc": "2027-01-01T01:55:34Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS IRAN IS MISBEHAVING",
-      "summary": "TRUMP SAYS IRAN IS MISBEHAVING",
-      "url": "https://x.com/FirstSquawk/status/2138816369382887900",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-lookonchain-2138811124799897618",
       "timestamp_utc": "2027-01-01T01:34:43Z",
       "author": "Lookonchain",
@@ -161,19 +174,6 @@
       "url": "https://x.com/lookonchain/status/2138811124799897618",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-FirstSquawk-2138810873204588992",
-      "timestamp_utc": "2027-01-01T01:33:44Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FORCE MOTORS REPORTS DECEMBER TOTAL SALES OF 3,866, UP 26.8%",
-      "summary": "FORCE MOTORS REPORTS DECEMBER TOTAL SALES OF 3,866, UP 26.8%",
-      "url": "https://x.com/FirstSquawk/status/2138810873204588992",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138785323576611166",
