@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:16:01Z",
+  "updated_at": "2027-01-01T15:31:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139020468547985516",
+      "timestamp_utc": "2027-01-01T15:26:35Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LE...",
+      "summary": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+      "url": "https://x.com/DeItaone/status/2139020468547985516",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139019715926528162",
+      "timestamp_utc": "2027-01-01T15:23:35Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SONY, HITACHI, AND OTHERS TEAM UP TO SUPPORT JAPANESE CHIP DESIGN ENGINEERS.",
+      "summary": "SONY, HITACHI, AND OTHERS TEAM UP TO SUPPORT JAPANESE CHIP DESIGN ENGINEERS.",
+      "url": "https://x.com/FirstSquawk/status/2139019715926528162",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-KobeissiLetter-2139016030361977140",
       "timestamp_utc": "2027-01-01T15:08:57Z",
@@ -150,6 +176,19 @@
       "source_label": "X @FirstSquawk"
     },
     {
+      "id": "x-glassnode-2139007427840471105",
+      "timestamp_utc": "2027-01-01T14:34:46Z",
+      "author": "Glassnode",
+      "handle": "glassnode",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $...",
+      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B.",
+      "url": "https://x.com/glassnode/status/2139007427840471105",
+      "source_type": "x",
+      "source_label": "X @glassnode"
+    },
+    {
       "id": "x-FirstSquawk-2139007429597897037",
       "timestamp_utc": "2027-01-01T14:34:46Z",
       "author": "First Squawk",
@@ -159,19 +198,6 @@
       "title": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
       "summary": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
       "url": "https://x.com/FirstSquawk/status/2139007429597897037",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139007398740378111",
-      "timestamp_utc": "2027-01-01T14:34:39Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UNITED KINGDOM RANG IN THE NEW YEAR WITH A NEW LAW DESIGNED TO CREATE THE COUNTRY’S FIRST “SMOKE-FREE GENERATION.”",
-      "summary": "UNITED KINGDOM RANG IN THE NEW YEAR WITH A NEW LAW DESIGNED TO CREATE THE COUNTRY’S FIRST “SMOKE-FREE GENERATION.”",
-      "url": "https://x.com/FirstSquawk/status/2139007398740378111",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -371,19 +397,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2138772959720608119",
-      "timestamp_utc": "2026-12-31T23:03:04Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CARNEY: TARIFF ACTIONS ARE ENTIRELY UNJUSTIFIED AND DIRECTLY VIOLATE U.S. OBLIGATIONS UNDER THE CANADA–UNITED STATES–MEXICO AGREEMENT",
-      "summary": "CARNEY: TARIFF ACTIONS ARE ENTIRELY UNJUSTIFIED AND DIRECTLY VIOLATE U.S. OBLIGATIONS UNDER THE CANADA–UNITED STATES–MEXICO AGREEMENT",
-      "url": "https://x.com/DeItaone/status/2138772959720608119",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-NickTimiraos-2138742522876764192",
       "timestamp_utc": "2026-12-31T21:02:08Z",
       "author": "Nick Timiraos",
@@ -577,19 +590,6 @@
       "url": "https://x.com/glassnode/status/2137994417235497121",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-coinglass_com-2137983204103803267",
-      "timestamp_utc": "2026-12-29T18:44:52Z",
-      "author": "CoinGlass",
-      "handle": "coinglass_com",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "$47777.7",
-      "summary": "$47777.7 CoinGlass: Nice bid on $47777 Link: https://x.com/coinglass_com/status/2137906310498676832",
-      "url": "https://x.com/coinglass_com/status/2137983204103803267",
-      "source_type": "x",
-      "source_label": "X @coinglass_com"
     }
   ]
 }
