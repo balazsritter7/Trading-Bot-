@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:16:01Z",
+  "updated_at": "2027-01-01T10:30:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138944456317710669",
+      "timestamp_utc": "2027-01-01T10:24:32Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "RBI KEEPS COUPON ON FRSB 2020 (T) UNCHANGED AT 8.05% FOR JANUARY-JUNE 2027, PAYABLE JULY 1, 2027",
+      "summary": "RBI KEEPS COUPON ON FRSB 2020 (T) UNCHANGED AT 8.05% FOR JANUARY-JUNE 2027, PAYABLE JULY 1, 2027",
+      "url": "https://x.com/FirstSquawk/status/2138944456317710669",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138928025723154801",
       "timestamp_utc": "2027-01-01T09:19:15Z",
@@ -159,19 +172,6 @@
       "title": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of ...",
       "summary": "WALL STREET WARNS OF MAJOR MARKET RISKS IN 2027, FROM AI DISRUPTIONS TO US DEBT CRISIS Wall Street investors and financial strategists are warning of several potential threats to global markets in 2027, including an artificial intelligence bubble, major cyberattacks, geopolitical conflicts, rising government debt and challenges to Federal Reserve independence. Concerns are growing that a slowdown in AI investment could trigger significant stock market losses, while unexpecte…",
       "url": "https://x.com/FirstSquawk/status/2138897060447609237",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138877467238834474",
-      "timestamp_utc": "2027-01-01T05:58:21Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll",
-      "summary": "Major economies set to withstand AI jobs disruption in 2027, FT poll",
-      "url": "https://x.com/FirstSquawk/status/2138877467238834474",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
