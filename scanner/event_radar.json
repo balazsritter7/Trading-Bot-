@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2027-01-01T14:49:47Z",
+  "updated_at_utc": "2027-01-01T15:05:36Z",
   "paper_trading_only": true,
   "source": "0-token Event Radar",
   "calendar_source": "builtin_verified_fallback",
   "horizon_days": 7,
   "within_24h": false,
-  "hours_to_next": 166.67,
+  "hours_to_next": 166.41,
   "exposure": "HIGH",
   "plan": "TRIM",
   "plan_note_hu": "Magas kitettség a következő 7 nap makróeseményeihez. Csökkentési terv, automatikus zárás nélkül.",
-  "relevant_position_count": 10,
-  "open_position_count": 10,
+  "relevant_position_count": 8,
+  "open_position_count": 8,
   "upcoming_events": [
     {
       "id": "NFP-2027-01-08",
@@ -28,22 +28,10 @@
         "oil",
         "indices"
       ],
-      "hours_until": 166.67,
+      "hours_until": 166.41,
       "within_24h": false,
       "within_7d": true,
       "matched_positions": [
-        {
-          "book": "scanner",
-          "symbol": "CRWD",
-          "bucket": "indices",
-          "side": "LONG"
-        },
-        {
-          "book": "scanner",
-          "symbol": "PLTR",
-          "bucket": "indices",
-          "side": "LONG"
-        },
         {
           "book": "hyperliquid",
           "symbol": "AVAX",
@@ -112,7 +100,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 166.67,
+      "hours_until": 166.41,
       "within_24h": false,
       "within_7d": true
     },
@@ -132,7 +120,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 286.67,
+      "hours_until": 286.41,
       "within_24h": false,
       "within_7d": false
     },
@@ -152,7 +140,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 628.17,
+      "hours_until": 627.91,
       "within_24h": false,
       "within_7d": false
     },
@@ -172,7 +160,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 838.67,
+      "hours_until": 838.41,
       "within_24h": false,
       "within_7d": false
     },
@@ -192,7 +180,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 982.67,
+      "hours_until": 982.41,
       "within_24h": false,
       "within_7d": false
     },
@@ -212,7 +200,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1510.67,
+      "hours_until": 1510.41,
       "within_24h": false,
       "within_7d": false
     },
@@ -232,7 +220,7 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1630.67,
+      "hours_until": 1630.41,
       "within_24h": false,
       "within_7d": false
     },
@@ -252,30 +240,12 @@
         "oil",
         "indices"
       ],
-      "hours_until": 1803.17,
+      "hours_until": 1802.91,
       "within_24h": false,
       "within_7d": false
     }
   ],
   "open_positions": [
-    {
-      "book": "scanner",
-      "symbol": "CRWD",
-      "side": "LONG",
-      "asset_class": "stock",
-      "bucket": "indices",
-      "qty": 8.475506978252335,
-      "mark_px": 277.27356749999996
-    },
-    {
-      "book": "scanner",
-      "symbol": "PLTR",
-      "side": "LONG",
-      "asset_class": "stock",
-      "bucket": "indices",
-      "qty": 11.980638561116383,
-      "mark_px": 214.877385
-    },
     {
       "book": "hyperliquid",
       "symbol": "AVAX",
