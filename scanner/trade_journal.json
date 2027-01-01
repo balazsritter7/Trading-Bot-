@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T19:41:34Z",
+  "updated_at_utc": "2027-01-01T19:49:11Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -16,15 +16,15 @@
       "h4_trend": "UP",
       "in_mid_range": false,
       "regime": "COUNTER_TREND",
-      "skip_reason": "COOLDOWN",
+      "skip_reason": "FAIL",
       "entry": 38.599,
       "stop": 39.8476,
       "tp1": 36.1017,
       "tp2": 34.8531,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.138,
-      "hypothetical_r": -0.138,
+      "r_multiple": -0.258,
+      "hypothetical_r": -0.258,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -49,8 +49,8 @@
       "tp2": 0.00422754,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.314,
-      "hypothetical_r": -0.314,
+      "r_multiple": -0.19,
+      "hypothetical_r": -0.19,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -75,8 +75,8 @@
       "tp2": 42.2351,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.089,
-      "hypothetical_r": -0.089,
+      "r_multiple": 0.045,
+      "hypothetical_r": 0.045,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -257,8 +257,8 @@
       "tp2": 47592.82,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.781,
-      "hypothetical_r": 0.781,
+      "r_multiple": 0.766,
+      "hypothetical_r": 0.766,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 28
@@ -517,8 +517,8 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.592,
-      "hypothetical_r": 0.592,
+      "r_multiple": 0.608,
+      "hypothetical_r": 0.608,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 43
@@ -1912,8 +1912,16 @@
       }
     },
     "by_skip_reason": {
+      "FAIL": {
+        "count": 1,
+        "resolved": 0,
+        "wins": 0,
+        "win_rate_pct": null,
+        "avg_r": null,
+        "total_r": 0
+      },
       "COOLDOWN": {
-        "count": 47,
+        "count": 46,
         "resolved": 41,
         "wins": 17,
         "win_rate_pct": 41.5,
