@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:30:59Z",
+  "updated_at": "2027-01-01T00:46:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138798145370984905",
+      "timestamp_utc": "2027-01-01T00:43:09Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FRENCH NEW CAR REGISTRATIONS RISE 6.55% IN 2026 VERSUS 2025, INDUSTRY BODY SAYS",
+      "summary": "FRENCH NEW CAR REGISTRATIONS RISE 6.55% IN 2026 VERSUS 2025, INDUSTRY BODY SAYS",
+      "url": "https://x.com/FirstSquawk/status/2138798145370984905",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138798132729455052",
+      "timestamp_utc": "2027-01-01T00:43:06Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FRENCH NEW CAR REGISTRATIONS ROSE 18.31% YEAR ON YEAR TO 204,596 VEHICLES IN DECEMBER, ACCORDING TO INDUSTRY BODY DATA",
+      "summary": "FRENCH NEW CAR REGISTRATIONS ROSE 18.31% YEAR ON YEAR TO 204,596 VEHICLES IN DECEMBER, ACCORDING TO INDUSTRY BODY DATA",
+      "url": "https://x.com/FirstSquawk/status/2138798132729455052",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138797207633707392",
+      "timestamp_utc": "2027-01-01T00:39:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TAIWAN'S LAI SAYS HE HOPES DIALOGUE WILL NARROW DIFFERENCES AND EXCHANGES WILL DEEPEN UNDERSTANDING",
+      "summary": "TAIWAN'S LAI SAYS HE HOPES DIALOGUE WILL NARROW DIFFERENCES AND EXCHANGES WILL DEEPEN UNDERSTANDING",
+      "url": "https://x.com/FirstSquawk/status/2138797207633707392",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138797197210816974",
+      "timestamp_utc": "2027-01-01T00:39:23Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
+      "summary": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
+      "url": "https://x.com/FirstSquawk/status/2138797197210816974",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2138797182966956277",
+      "timestamp_utc": "2027-01-01T00:39:20Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
+      "summary": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
+      "url": "https://x.com/FirstSquawk/status/2138797182966956277",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138787642301092017",
       "timestamp_utc": "2027-01-01T00:01:25Z",
       "author": "First Squawk",
@@ -96,19 +161,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138785323576611166",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2138781529119817947",
-      "timestamp_utc": "2026-12-31T23:37:07Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "RUSSIAN COMMUNIST LEADER ZYUGANOV TELLS KIM RUSSIA-NORTH KOREA TIES WILL CONTINUE TO GROW, KCNA REPORTS.",
-      "summary": "RUSSIAN COMMUNIST LEADER ZYUGANOV TELLS KIM RUSSIA-NORTH KOREA TIES WILL CONTINUE TO GROW, KCNA REPORTS.",
-      "url": "https://x.com/FirstSquawk/status/2138781529119817947",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2138775979669467498",
@@ -148,58 +200,6 @@
       "url": "https://x.com/DeItaone/status/2138772959720608119",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138767527362912474",
-      "timestamp_utc": "2026-12-31T22:41:29Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "AI LABS ENGAGE EXTERNAL SAFETY AUDITORS UNDER WHITE HOUSE AGREEMENT - SEMAFOR",
-      "summary": "AI LABS ENGAGE EXTERNAL SAFETY AUDITORS UNDER WHITE HOUSE AGREEMENT - SEMAFOR",
-      "url": "https://x.com/FirstSquawk/status/2138767527362912474",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138765725745725459",
-      "timestamp_utc": "2026-12-31T22:34:20Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US EUROPEAN COMMAND SAYS RUSSIA-UKRAINE NEW YEAR'S CEASEFIRE REMAINS IN EFFECT, WITH NO LONG-RANGE STRIKES REPORTED; URGES BOTH SIDES TO ADHERE TO THE...",
-      "summary": "US EUROPEAN COMMAND SAYS RUSSIA-UKRAINE NEW YEAR'S CEASEFIRE REMAINS IN EFFECT, WITH NO LONG-RANGE STRIKES REPORTED; URGES BOTH SIDES TO ADHERE TO THE TRUCE.",
-      "url": "https://x.com/FirstSquawk/status/2138765725745725459",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138761648840245662",
-      "timestamp_utc": "2026-12-31T22:18:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP PLANS TO RAISE TARIFFS ON CANADIAN VEHICLES AND PARTS TO 35% US TARIFF ON CANADIAN-MADE VEHICLES TO RISE TO 35% FROM 25%. US ALSO PLANS TO INTRO...",
-      "summary": "TRUMP PLANS TO RAISE TARIFFS ON CANADIAN VEHICLES AND PARTS TO 35% US TARIFF ON CANADIAN-MADE VEHICLES TO RISE TO 35% FROM 25%. US ALSO PLANS TO INTRODUCE A 35% TARIFF ON CANADIAN AUTO PARTS, WHICH WERE PREVIOUSLY EXEMPT. US-MADE CONTENT WITHIN CANADIAN VEHICLES WILL CONTINUE TO BE EXEMPT FROM TARIFFS. EFFECTIVE TARIFF ON CANADIAN VEHICLES IS ESTIMATED AT AROUND 17.5% AFTER EXCLUDING US CONTENT. EXACT IMPLEMENTATION DATE HAS NOT BEEN SPECIFIED. MOVE COULD DISRUPT NORTH AMERI…",
-      "url": "https://x.com/FirstSquawk/status/2138761648840245662",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138761424600252857",
-      "timestamp_utc": "2026-12-31T22:17:14Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "KIM JONG UN CONGRATULATES CUBAN PRESIDENT AND URGES HIM TO DEFEND CUBA'S SOVEREIGNTY. KIM URGES CUBA TO DELIVER A FIRM RESPONSE TO THE US ATTACK, YONH...",
-      "summary": "KIM JONG UN CONGRATULATES CUBAN PRESIDENT AND URGES HIM TO DEFEND CUBA'S SOVEREIGNTY. KIM URGES CUBA TO DELIVER A FIRM RESPONSE TO THE US ATTACK, YONHAP REPORTS, CITING NORTH KOREAN RADIO.",
-      "url": "https://x.com/FirstSquawk/status/2138761424600252857",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2138759301749481848",
