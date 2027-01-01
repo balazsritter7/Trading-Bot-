@@ -1,23 +1,16 @@
 {
-  "updated_at_utc": "2027-01-01T01:36:19Z",
+  "updated_at_utc": "2027-01-01T01:49:16Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
-  "status": "WARNING",
+  "status": "OK",
   "kill_switch_active": false,
-  "alerts": [
-    {
-      "code": "FEED_DEGRADED",
-      "severity": "WARNING",
-      "message": "Yahoo market-data feed is degraded or unreachable.",
-      "message_hu": "A Yahoo piaci adatfolyam gyenge vagy nem elérhető."
-    }
-  ],
-  "alert_count": 1,
+  "alerts": [],
+  "alert_count": 0,
   "feed_health": {
     "hyperliquid": "ok",
-    "yahoo": "degraded",
+    "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 5.55
+    "scanner_age_minutes": 3.8
   },
   "daily_pnl_pct": 0.0,
   "open_positions": 10,

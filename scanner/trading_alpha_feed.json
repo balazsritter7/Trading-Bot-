@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:31:19Z",
+  "updated_at": "2027-01-01T01:46:06Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -85,6 +85,19 @@
       "source_label": "X @lookonchain"
     },
     {
+      "id": "x-FirstSquawk-2138810873204588992",
+      "timestamp_utc": "2027-01-01T01:33:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FORCE MOTORS REPORTS DECEMBER TOTAL SALES OF 3,866, UP 26.8%",
+      "summary": "FORCE MOTORS REPORTS DECEMBER TOTAL SALES OF 3,866, UP 26.8%",
+      "url": "https://x.com/FirstSquawk/status/2138810873204588992",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138801817312252174",
       "timestamp_utc": "2027-01-01T00:57:44Z",
       "author": "First Squawk",
@@ -146,19 +159,6 @@
       "title": "TAIWAN'S LAI SAYS HE HOPES DIALOGUE WILL NARROW DIFFERENCES AND EXCHANGES WILL DEEPEN UNDERSTANDING",
       "summary": "TAIWAN'S LAI SAYS HE HOPES DIALOGUE WILL NARROW DIFFERENCES AND EXCHANGES WILL DEEPEN UNDERSTANDING",
       "url": "https://x.com/FirstSquawk/status/2138797207633707392",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138797197210816974",
-      "timestamp_utc": "2027-01-01T00:39:23Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
-      "summary": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
-      "url": "https://x.com/FirstSquawk/status/2138797197210816974",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

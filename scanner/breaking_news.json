@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T01:31:18Z",
+  "updated_at": "2027-01-01T01:46:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11856",
+      "timestamp_utc": "2027-01-01T01:35:05Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation.",
+      "summary_hu": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005",
+      "raw_text": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation. He now holds a short position of 19,310 $ZEC ($19.08M). Liq. price: $1,163.35. https://x.com/lookonchain/status/2138514577059185005",
+      "tickers": [
+        "ZEC"
+      ],
+      "url": "https://x.com/lookonchain/status/2138514577059185005",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798762383043UTREFPNO",
       "timestamp_utc": "2027-01-01T00:13:03Z",
@@ -402,21 +417,6 @@
       ],
       "url": "https://whale-alert.io/transaction/bitcoin/3dc979e201be274b1fc7895ee631d0d3343a032e48182880d666b888527777a7",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798749816932SCSIIADCMDLBHTROPFHR",
-      "timestamp_utc": "2026-12-31T20:43:36Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
-      "summary_hu": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
-      "raw_text": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED CRUISE MISSILE, DRONE LAUNCHED BY HOUTHIS TOWARDS RIYADH OVER PAST FEW HOURS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
