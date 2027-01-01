@@ -1,7 +1,23 @@
 {
-  "updated_at": "2027-01-01T20:01:00Z",
+  "updated_at": "2027-01-01T20:15:55Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798834324142TSBPISOHUN",
+      "timestamp_utc": "2027-01-01T20:12:04Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
+      "summary_hu": "Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
+      "raw_text": "Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798830587624CCDFfLPCDtLB",
       "timestamp_utc": "2027-01-01T19:09:47Z",
@@ -392,22 +408,6 @@
       "raw_text": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
       "tickers": [
         "ABR"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798753435048WHCIICATT3",
-      "timestamp_utc": "2026-12-31T21:43:55Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
-      "summary_hu": "WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
-      "raw_text": "WHITE HOUSE CONFIRMS INCREASE IN CANADA AUTO TARIFFS TO 35%",
-      "tickers": [
-        "SPY",
-        "GM"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
