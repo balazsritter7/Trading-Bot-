@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:01:02Z",
+  "updated_at": "2027-01-01T23:16:07Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139137635520032898",
+      "timestamp_utc": "2027-01-01T23:12:10Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Iran has launched a large wave of ballistic missiles at Israel in retaliation for US and Israeli strikes conducted on Friday night. Israel h...",
+      "summary": "BREAKING: Iran has launched a large wave of ballistic missiles at Israel in retaliation for US and Israeli strikes conducted on Friday night. Israel has declared a state of emergency across the entire country.",
+      "url": "https://x.com/KobeissiLetter/status/2139137635520032898",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-KobeissiLetter-2139136610398568715",
+      "timestamp_utc": "2027-01-01T23:08:05Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The US and Israel attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in airstrikes conducted minutes ago, per Axios. Israeli re...",
+      "summary": "BREAKING: The US and Israel attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in airstrikes conducted minutes ago, per Axios. Israeli reports say Mojtaba Khamenei was in a building that was bombed in Mashhad, Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2139136610398568715",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-KobeissiLetter-2139131781957730318",
       "timestamp_utc": "2027-01-01T22:48:54Z",
@@ -189,19 +215,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-KobeissiLetter-2139117209448538406",
-      "timestamp_utc": "2027-01-01T21:51:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump is now expected to authorize “aggressive new airstrikes” on Iran, per NY Post. Trump is reportedly “inclined” to resume ...",
-      "summary": "BREAKING: President Trump is now expected to authorize “aggressive new airstrikes” on Iran, per NY Post. Trump is reportedly “inclined” to resume military operations in Iran as negotiations have hit a stalemate. Strikes are also reportedly expected ahead of the shift of power in US Congress.",
-      "url": "https://x.com/KobeissiLetter/status/2139117209448538406",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
       "id": "x-DeItaone-2139115940352495756",
       "timestamp_utc": "2027-01-01T21:45:57Z",
       "author": "Walter Bloomberg",
@@ -213,19 +226,6 @@
       "url": "https://x.com/DeItaone/status/2139115940352495756",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-KobeissiLetter-2139110753760370779",
-      "timestamp_utc": "2027-01-01T21:25:21Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran.",
-      "summary": "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran.",
-      "url": "https://x.com/KobeissiLetter/status/2139110753760370779",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-DeItaone-2139099887488618951",

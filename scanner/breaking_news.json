@@ -1,7 +1,119 @@
 {
-  "updated_at": "2027-01-01T23:01:01Z",
+  "updated_at": "2027-01-01T23:16:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798845290503IMAPOTCIWDTSAAOTCFFATEAR",
+      "timestamp_utc": "2027-01-01T23:14:50Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
+      "summary_hu": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
+      "raw_text": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845199499IAACAOS",
+      "timestamp_utc": "2027-01-01T23:13:19Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
+      "summary_hu": "ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
+      "raw_text": "ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845107910JUAISHRIISUOR",
+      "timestamp_utc": "2027-01-01T23:11:47Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
+      "summary_hu": "JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
+      "raw_text": "JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845091175IAISTMSR",
+      "timestamp_utc": "2027-01-01T23:11:31Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
+      "summary_hu": "ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
+      "raw_text": "ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845066709ILAOUBIRN",
+      "timestamp_utc": "2027-01-01T23:11:06Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran Launches Attacks on US Bases in Region, Nour Says",
+      "summary_hu": "Iran Launches Attacks on US Bases in Region, Nour Says",
+      "raw_text": "Iran Launches Attacks on US Bases in Region, Nour Says",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798845035304ITTAISLMKAROXCSR",
+      "timestamp_utc": "2027-01-01T23:10:35Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL TRIES TO ASSASSINATE IRAN SUPREME LEADER MOJTABA KHAMENEI -AXIOS REPORTER ON X, CITING SOURCES",
+      "summary_hu": "ISRAEL TRIES TO ASSASSINATE IRAN SUPREME LEADER MOJTABA KHAMENEI -AXIOS REPORTER ON X, CITING SOURCES",
+      "raw_text": "ISRAEL TRIES TO ASSASSINATE IRAN SUPREME LEADER MOJTABA KHAMENEI -AXIOS REPORTER ON X, CITING SOURCES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798844992685EHIBAI",
+      "timestamp_utc": "2027-01-01T23:09:52Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EXPLOSIONS HEARD IN BANDAR ABBAS: IRIB",
+      "summary_hu": "EXPLOSIONS HEARD IN BANDAR ABBAS: IRIB",
+      "raw_text": "EXPLOSIONS HEARD IN BANDAR ABBAS: IRIB",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798844493288IMTIAPATPTPFTPOMBLTIR",
+      "timestamp_utc": "2027-01-01T23:01:33Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY: THIS IS A PROACTIVE ALERT TO PREPARE THE PUBLIC FOR THE POSSIBILITY OF MISSILES BEING LAUNCHED TOWARD ISRAEL",
+      "summary_hu": "ISRAELI MILITARY: THIS IS A PROACTIVE ALERT TO PREPARE THE PUBLIC FOR THE POSSIBILITY OF MISSILES BEING LAUNCHED TOWARD ISRAEL",
+      "raw_text": "ISRAELI MILITARY: THIS IS A PROACTIVE ALERT TO PREPARE THE PUBLIC FOR THE POSSIBILITY OF MISSILES BEING LAUNCHED TOWARD ISRAEL",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798844450989IMSWSATIR",
       "timestamp_utc": "2027-01-01T23:00:50Z",
@@ -35,8 +147,8 @@
       "category": "macro",
       "severity": "high",
       "title_hu": "Makró: Ballistic missiles reportedly launched from Iran, target unknown",
-      "summary_hu": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown Awaiting confirmation Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
-      "raw_text": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown Awaiting confirmation Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
+      "summary_hu": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown CONFIRMED - IRGC launching missiles from bases in Kermanshah and Hamadan towards Israel Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
+      "raw_text": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown CONFIRMED - IRGC launching missiles from bases in Kermanshah and Hamadan towards Israel Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2139133765762851165",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
@@ -280,120 +392,6 @@
       "raw_text": "U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands -- WSJ",
       "tickers": [],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117888492347828514",
-      "timestamp_utc": "2027-01-01T20:33:58Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: \"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" I…",
-      "summary_hu": "\"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" Irving Q. Schwartz",
-      "raw_text": "\"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" Irving Q. Schwartz",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117888492347828514",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798834324142TSBPISOHUN",
-      "timestamp_utc": "2027-01-01T20:12:04Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
-      "summary_hu": "Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
-      "raw_text": "Tanker Struck by Projectile in Strait of Hormuz, UK Navy Says",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798830587624CCDFfLPCDtLB",
-      "timestamp_utc": "2027-01-01T19:09:47Z",
-      "source_handle": "CROWDFUNDINSIDER",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
-      "summary_hu": "CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
-      "raw_text": "CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
-      "tickers": [
-        "COIN"
-      ],
-      "url": "https://crowdfundinsider.com/2027/01/333716-coinbase-derivatives-files-for-long-dated-perpetual-style-contracts-due-to-legal-battle",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798826277431ItHTWRPaTWS",
-      "timestamp_utc": "2027-01-01T17:57:57Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "summary_hu": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "raw_text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106815",
-      "timestamp_utc": "2027-01-01T17:40:21Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet Details",
-      "tickers": [
-        "BTC",
-        "COIN"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/c4c568fc74d511f43ae9bf0bcef38f2793161a21c8a9052ca4a7d58522ff20e1",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7268",
-      "timestamp_utc": "2027-01-01T15:41:13Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump refuses to rule out sending US ground troops into Cuba after strikes",
-      "summary_hu": "INTEL: Trump refuses to rule out sending US ground troops into Cuba after strikes Trump said \"all options are open\" when asked about using ground troops. He did not announce a deployment or give a timeline for more military action. He repeated that he wants to end Communist rule in Cuba. The recent US strikes targeted the island's alleged drone and missile capabilities. Cuban President Díaz-Canel has said he is will…",
-      "raw_text": "INTEL: Trump refuses to rule out sending US ground troops into Cuba after strikes Trump said \"all options are open\" when asked about using ground troops. He did not announce a deployment or give a timeline for more military action. He repeated that he wants to end Communist rule in Cuba. The recent US strikes targeted the island's alleged drone and missile capabilities. Cuban President Díaz-Canel has said he is willing to settle differences through talks. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139024156792426607",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117887045851457218",
-      "timestamp_utc": "2027-01-01T14:26:06Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial posit…",
-      "summary_hu": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Ho…",
-      "raw_text": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to \"rock and roll!\" We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117887045851457218",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798803797311CRhsa2kows1e",
-      "timestamp_utc": "2027-01-01T11:43:17Z",
-      "source_handle": "COINTELEGRAPH",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: COINTELEGRAPH: Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "summary_hu": "COINTELEGRAPH: Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "raw_text": "COINTELEGRAPH: Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "tickers": [],
-      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
