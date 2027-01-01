@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:46:05Z",
+  "updated_at": "2027-01-01T22:01:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,45 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139117809548644848",
+      "timestamp_utc": "2027-01-01T21:53:23Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UK HOLDS UNSCHEDULED MEETING ON IRAN AMID DIPLOMATIC WITHDRAWAL British PM Andy Burnham held an unscheduled meeting with senior ministers and official...",
+      "summary": "UK HOLDS UNSCHEDULED MEETING ON IRAN AMID DIPLOMATIC WITHDRAWAL British PM Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss developments in Iran after the UK temporarily withdrew diplomatic staff over security concerns, Bloomberg reports, citing people familiar with the matter. Reuters could not independently verify the report.",
+      "url": "https://x.com/DeItaone/status/2139117809548644848",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2139117209448538406",
+      "timestamp_utc": "2027-01-01T21:51:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump is now expected to authorize “aggressive new airstrikes” on Iran, per NY Post. Trump is reportedly “inclined” to resume ...",
+      "summary": "BREAKING: President Trump is now expected to authorize “aggressive new airstrikes” on Iran, per NY Post. Trump is reportedly “inclined” to resume military operations in Iran as negotiations have hit a stalemate. Strikes are also reportedly expected ahead of the shift of power in US Congress.",
+      "url": "https://x.com/KobeissiLetter/status/2139117209448538406",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139115940352495756",
+      "timestamp_utc": "2027-01-01T21:45:57Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US PREPARES FOR POSSIBLE SECOND ROUND OF STRIKES IN CUBA The Pentagon is reportedly preparing military assets for potential additional strikes against...",
+      "summary": "US PREPARES FOR POSSIBLE SECOND ROUND OF STRIKES IN CUBA The Pentagon is reportedly preparing military assets for potential additional strikes against Cuba, should President Trump authorize them, according to the WSJ, citing US officials. Washington has also renewed sweeping demands to Cuba’s leadership. Reuters could not independently verify the report.",
+      "url": "https://x.com/DeItaone/status/2139115940352495756",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-KobeissiLetter-2139110753760370779",
       "timestamp_utc": "2027-01-01T21:25:21Z",
@@ -159,32 +198,6 @@
       "title": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his natio...",
       "summary": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. 🔸 Israel is reportedly on high alert and expected to join potential US strikes. 🔸 The UK has temporarily withdrawn embassy staff from Iran. 🔸 Five regional foreign ministers plan to visit Tehran on Sunday to prevent escalation. Trump has not yet made a…",
       "url": "https://x.com/DeItaone/status/2139058365066076372",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139054956338352440",
-      "timestamp_utc": "2027-01-01T17:43:37Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pa...",
-      "summary": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take control of both chambers of Congress on Sunday, following the release of their 10-point AI regulatory plan in December. Jeffries also expressed concerns over a potential AI market bu…",
-      "url": "https://x.com/DeItaone/status/2139054956338352440",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139051960879997324",
-      "timestamp_utc": "2027-01-01T17:31:43Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
-      "summary": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
-      "url": "https://x.com/DeItaone/status/2139051960879997324",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -291,19 +304,6 @@
       "url": "https://x.com/FirstSquawk/status/2139019715926528162",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-KobeissiLetter-2139016030361977140",
-      "timestamp_utc": "2027-01-01T15:08:57Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995. This...",
-      "summary": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995. This figure has dropped -8.4 percentage points since 2016 and is on track for its 10th consecutive annual decline. For perspective, the US Dollar accounted for ~85.0% of global reserves in the 1970s. By comparison, the euro represents 20.6%, the Japanese Yen 5.5%, and the Chinese yuan 2.1% of global reserves. Meanwhile, total forei…",
-      "url": "https://x.com/KobeissiLetter/status/2139016030361977140",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-FirstSquawk-2139011606784942460",
