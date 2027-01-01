@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T19:00:55Z",
+  "updated_at": "2027-01-01T19:16:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798830587624CCDFfLPCDtLB",
+      "timestamp_utc": "2027-01-01T19:09:47Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
+      "summary_hu": "CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
+      "raw_text": "CROWDFUNDINSIDER: Coinbase Derivatives Files for Long-Dated \"Perpetual-Style\" Contracts Due to Legal Battle",
+      "tickers": [
+        "COIN"
+      ],
+      "url": "https://crowdfundinsider.com/2027/01/333716-coinbase-derivatives-files-for-long-dated-perpetual-style-contracts-due-to-legal-battle",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798826277431ItHTWRPaTWS",
       "timestamp_utc": "2027-01-01T17:57:57Z",
@@ -393,21 +408,6 @@
       "tickers": [
         "SPY",
         "GM"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798753102287WHFCPVACAPTQFPTUUTWOATVONCIVOPR",
-      "timestamp_utc": "2026-12-31T21:38:22Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN…",
-      "summary_hu": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
-      "raw_text": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
-      "tickers": [
-        "SPY"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
