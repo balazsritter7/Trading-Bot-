@@ -1,7 +1,136 @@
 {
-  "updated_at": "2027-01-01T22:31:11Z",
+  "updated_at": "2027-01-01T22:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798843500700UILFSOITAROXR",
+      "timestamp_utc": "2027-01-01T22:45:00Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
+      "summary_hu": "US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
+      "raw_text": "US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798843341384IADAAEHITEOTCTMNAR",
+      "timestamp_utc": "2027-01-01T22:42:21Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
+      "summary_hu": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
+      "raw_text": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7272",
+      "timestamp_utc": "2027-01-01T22:39:25Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS",
+      "summary_hu": "INTEL: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS Some early reports describe the blasts as airstrikes, but that has not been confirmed Updates • Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. Twitter | News",
+      "raw_text": "INTEL: EXPLOSIONS HEARD IN IRAN'S CAPITAL TEHRAN, IRAN'S STATE TV SAYS Some early reports describe the blasts as airstrikes, but that has not been confirmed Updates • Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139129395134570734",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798843104697EHIICTISTR",
+      "timestamp_utc": "2027-01-01T22:38:24Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
+      "summary_hu": "Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
+      "raw_text": "Explosions Heard in Iranian Capital Tehran, Iran's State TV Says",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798843070755AEhiTAj",
+      "timestamp_utc": "2027-01-01T22:37:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT Explosions heard in Tehran: AFP journalist",
+      "summary_hu": "ALERT Explosions heard in Tehran: AFP journalist",
+      "raw_text": "ALERT Explosions heard in Tehran: AFP journalist",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798843050270TONSOINYP",
+      "timestamp_utc": "2027-01-01T22:37:30Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
+      "summary_hu": "TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
+      "raw_text": "TRUMP ORDERS NEW STRIKES ON IRAN: NEW YORK POST",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798842963673CTTCABaITTBSaBV",
+      "timestamp_utc": "2027-01-01T22:36:03Z",
+      "source_handle": "CROWDFUNDINSIDER",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
+      "summary_hu": "CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
+      "raw_text": "CROWDFUNDINSIDER: Trump Tariffs, Chinese Auto Ban, and Iran Tensions Trigger Bond Sell-Off and Bitcoin Volatility",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://crowdfundinsider.com/2027/01/333646-trump-tariffs-chinese-auto-ban-and-iran-tensions-trigger-bond-sell-off-and-bitcoin-volatility",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7271",
+      "timestamp_utc": "2027-01-01T22:35:05Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ",
+      "summary_hu": "INTEL: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ Trump has not decided whether to order another strike. US officials told the Wall Street Journal that Washington wants to leave room for a diplomatic deal. Talks have made little progress since Monday's first strike. The US wants major political and economic reforms and an end to Cuba's security ties with rivals such as Ru…",
+      "raw_text": "INTEL: US MOVES ATTACK WEAPONS INTO PLACE FOR A POSSIBLE SECOND WAVE OF CUBA STRIKES | PER WSJ Trump has not decided whether to order another strike. US officials told the Wall Street Journal that Washington wants to leave room for a diplomatic deal. Talks have made little progress since Monday's first strike. The US wants major political and economic reforms and an end to Cuba's security ties with rivals such as Russia and China. A person familiar with the talks said Secretary of State Marco Rubio recently told Cuban officials \"time is up, it's over.\" Trump said Thursday that \"all options are open\" and did not rule out sending ground troops. The Pentagon has also ordered plans in case Cuba hits back at US targets such as the Guantanamo Bay naval base. It is preparing for a possible collapse of the Cuban government too. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139128306133873106",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7270",
+      "timestamp_utc": "2027-01-01T22:32:58Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI",
+      "summary_hu": "INTEL: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI UPDATE: - STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER | PER AXIOS REPORTER ON X, CITING SOURCES Twitter | News",
+      "raw_text": "INTEL: 3 EXPLOSIONS HITS IRAN’S MASHHAD CITY. THE LIKELY TARGET OF THE EXPLOSION WAS MOSTAFA KHAMENEI UPDATE: - STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER | PER AXIOS REPORTER ON X, CITING SOURCES Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139127771976622483",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798839094643BHIMAUGEDBNR",
       "timestamp_utc": "2027-01-01T21:31:34Z",
@@ -275,140 +404,6 @@
       ],
       "url": "https://whale-alert.io/transaction/tron/5cf82168fe90cf872ba532eaa07b96526e8b01dacc89b427b5e26654fee49c52",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106806",
-      "timestamp_utc": "2027-01-01T10:07:16Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet Details",
-      "tickers": [
-        "TRX"
-      ],
-      "url": "https://whale-alert.io/transaction/tron/6008aef7d0ffc5661469e85aaec5a911fcda240d541cade308ff95afb6f286b1",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106805",
-      "timestamp_utc": "2027-01-01T10:06:16Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet",
-      "summary_hu": "🚨 🚨 🚨 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet Details",
-      "raw_text": "🚨 🚨 🚨 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet Details",
-      "tickers": [
-        "TRX"
-      ],
-      "url": "https://whale-alert.io/transaction/tron/acfc7b355e2c05f110a85634e87838a9ae92c4f3f1a26bc49fc675765f66067d",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106804",
-      "timestamp_utc": "2027-01-01T09:45:19Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains",
-      "summary_hu": "📉 📉 📉 Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains Read Analysis",
-      "raw_text": "📉 📉 📉 Relay Protocol suspends cross-chain services after suspected $10.9 million exploit on EVM-compatible chains Read Analysis",
-      "tickers": [],
-      "url": "https://whale-alert.io/stories/ef8f02291d90ce/Relay-Protocol-suspends-cross-chain-services-after-suspected-109-million-exploit-on-EVM-compatible-chains",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11867",
-      "timestamp_utc": "2027-01-01T08:50:32Z",
-      "source_handle": "@lookonchain",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.",
-      "summary_hu": "According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago. 🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
-      "raw_text": "According to @zachxbt , Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago. 🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
-      "tickers": [],
-      "url": "https://t.me/lookonchainchannel/11867",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11865",
-      "timestamp_utc": "2027-01-01T05:13:04Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.",
-      "summary_hu": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61. This guy made $9.49M in less than a month! Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
-      "raw_text": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61. This guy made $9.49M in less than a month! Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "url": "https://t.me/lookonchainchannel/11865",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798779882837TStDKCaVTt5",
-      "timestamp_utc": "2027-01-01T05:04:42Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
-      "summary_hu": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
-      "raw_text": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2138836779163918776",
-      "timestamp_utc": "2027-01-01T03:16:41Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.",
-      "summary_hu": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
-      "raw_text": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
-      "tickers": [
-        "UNI"
-      ],
-      "url": "https://x.com/lookonchain/status/2138836779163918776",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11861",
-      "timestamp_utc": "2027-01-01T02:59:07Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: 5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours.",
-      "summary_hu": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b9881691…",
-      "raw_text": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650 https://arkm.com/explorer/address/0x812664db63117Cf96A930c2Bf18AA29683995d2E",
-      "tickers": [
-        "HYPE"
-      ],
-      "url": "https://t.me/lookonchainchannel/11861",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11857",
-      "timestamp_utc": "2027-01-01T02:09:31Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whales are accumulating $ETH!",
-      "summary_hu": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex . https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C…",
-      "raw_text": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex . https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C0ea0ED375F7 https://arkm.com/explorer/address/0x478523B75b23f43f82220ED2AC08ba6473d7d2EE https://arkm.com/explorer/address/0x52369383370dE687641c149155397Fa01a8A6e67",
-      "tickers": [
-        "ETH",
-        "COIN",
-        "BNB"
-      ],
-      "url": "https://t.me/lookonchainchannel/11857",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
     }
   ]
 }

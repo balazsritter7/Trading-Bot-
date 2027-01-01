@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:31:12Z",
+  "updated_at": "2027-01-01T22:46:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139129937688748416",
+      "timestamp_utc": "2027-01-01T22:41:34Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran. The explosions come just minutes after reports emerged that Pres...",
+      "summary": "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran. The explosions come just minutes after reports emerged that President Trump was considering authorizing renewed military strikes against Iran. Israeli fighter jets are also reportedly being mobilized.",
+      "url": "https://x.com/KobeissiLetter/status/2139129937688748416",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-KobeissiLetter-2139127028351709409",
       "timestamp_utc": "2027-01-01T22:30:01Z",
@@ -226,19 +239,6 @@
       "url": "https://x.com/RohOnChain/status/2139049431194603562",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-KobeissiLetter-2139046241916920189",
-      "timestamp_utc": "2027-01-01T17:09:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "The global debt crisis is set to worsen: Government interest payments accounted for 7.4% of revenues in advanced economies in 2022-2025, up from 5.3% ...",
-      "summary": "The global debt crisis is set to worsen: Government interest payments accounted for 7.4% of revenues in advanced economies in 2022-2025, up from 5.3% in 2020-2021. Over the same period, this figure stood at 8.8% in emerging markets, up from 7.3% in 2011-2019. Low-income countries spent 14.7% of revenues on interest payments, nearly double the proportion recorded in advanced economies. Looking ahead, interest payments are projected to absorb 9.3% of revenues in advanced econo…",
-      "url": "https://x.com/KobeissiLetter/status/2139046241916920189",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-FirstSquawk-2139033252317085951",
