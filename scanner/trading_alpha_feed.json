@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:31:00Z",
+  "updated_at": "2027-01-01T15:46:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,58 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139024949423546632",
+      "timestamp_utc": "2027-01-01T15:44:23Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba’s drone program but did not...",
+      "summary": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba’s drone program but did not assess an imminent threat before Trump ordered military strikes, AP reports. Cuba has since severed remaining diplomatic ties with Washington, ordered US diplomats to leave Havana and accused the US of violating international law.",
+      "url": "https://x.com/DeItaone/status/2139024949423546632",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139023542721396737",
+      "timestamp_utc": "2027-01-01T15:38:48Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CUBA RELIED ON CHINA, POSSIBLY RUSSIA FOR DRONES: NBC",
+      "summary": "CUBA RELIED ON CHINA, POSSIBLY RUSSIA FOR DRONES: NBC",
+      "url": "https://x.com/FirstSquawk/status/2139023542721396737",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139022261852221820",
+      "timestamp_utc": "2027-01-01T15:33:42Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US INTELLIGENCE CHIEFS WARN OF CUBA'S DRONE CAPABILITIES: AXIOS",
+      "summary": "US INTELLIGENCE CHIEFS WARN OF CUBA'S DRONE CAPABILITIES: AXIOS",
+      "url": "https://x.com/FirstSquawk/status/2139022261852221820",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139021569229725894",
+      "timestamp_utc": "2027-01-01T15:30:57Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: 🔸 Cuba and Nicaragua are deve...",
+      "summary": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: 🔸 Cuba and Nicaragua are developing unmanned systems, relying heavily on China and possibly Russia for components and training. 🔸 Cuba has likely been testing unmanned surface and underwater vessels for over a year. 🔸 North Korea has ordered drone modernization, likely in response to their effectiveness in Ukraine and the Middle East. The assessment is being…",
+      "url": "https://x.com/DeItaone/status/2139021569229725894",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2139020468547985516",
       "timestamp_utc": "2027-01-01T15:26:35Z",
@@ -163,19 +215,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139007553095024859",
-      "timestamp_utc": "2027-01-01T14:35:16Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UK INTRODUCES A PERMANENT GENERATIONAL TOBACCO BAN: ANYONE BORN ON OR AFTER JAN 1, 2009 CAN NEVER LEGALLY BUY TOBACCO",
-      "summary": "UK INTRODUCES A PERMANENT GENERATIONAL TOBACCO BAN: ANYONE BORN ON OR AFTER JAN 1, 2009 CAN NEVER LEGALLY BUY TOBACCO",
-      "url": "https://x.com/FirstSquawk/status/2139007553095024859",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-glassnode-2139007427840471105",
       "timestamp_utc": "2027-01-01T14:34:46Z",
       "author": "Glassnode",
@@ -187,19 +226,6 @@
       "url": "https://x.com/glassnode/status/2139007427840471105",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-FirstSquawk-2139007429597897037",
-      "timestamp_utc": "2027-01-01T14:34:46Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
-      "summary": "CHINA VOWED ON FRIDAY TO RETALIATE AFTER WASHINGTON BANNED THE SALE OF ITS VEHICLES IN THE UNITED STATES, SLAMMING THE MOVE AS \"VILE\"",
-      "url": "https://x.com/FirstSquawk/status/2139007429597897037",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139007174122606810",
@@ -224,19 +250,6 @@
       "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expres...",
       "summary": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. “Our Country is perfectly set to rock and roll!” Trump declared, pointing to thousands of businesses, factories and industrial facilities opening nationwide. He argued that bipartisan cooperation could deliver record-breaking results, while political divisions risk wasting time. Trum…",
       "url": "https://x.com/DeItaone/status/2139006123944325255",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139002800201781622",
-      "timestamp_utc": "2027-01-01T14:16:22Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships foll...",
-      "summary": "$ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift, a third-party fraud prevention provider. Some users’ mobile location data may also have been collected, although Anthropic says full conversations were not shared. The company…",
-      "url": "https://x.com/DeItaone/status/2139002800201781622",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -382,19 +395,6 @@
       "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2138773064150311311",
-      "timestamp_utc": "2026-12-31T23:03:29Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CARNEY: CANADA IS CAREFULLY REVIEWING THESE NEW U.S. TARIFFS AND, IF THEY ARE IMPLEMENTED, WE WILL NOT HESITATE TO TAKE APPROPRIATE ACTIONS TO PROTECT...",
-      "summary": "CARNEY: CANADA IS CAREFULLY REVIEWING THESE NEW U.S. TARIFFS AND, IF THEY ARE IMPLEMENTED, WE WILL NOT HESITATE TO TAKE APPROPRIATE ACTIONS TO PROTECT CANADIAN WORKERS AND BUSINESSES",
-      "url": "https://x.com/DeItaone/status/2138773064150311311",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-NickTimiraos-2138742522876764192",

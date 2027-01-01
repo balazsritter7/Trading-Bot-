@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T15:30:59Z",
+  "updated_at": "2027-01-01T15:45:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7268",
+      "timestamp_utc": "2027-01-01T15:41:13Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump refuses to rule out sending US ground troops into Cuba after strikes",
+      "summary_hu": "INTEL: Trump refuses to rule out sending US ground troops into Cuba after strikes Trump said \"all options are open\" when asked about using ground troops. He did not announce a deployment or give a timeline for more military action. He repeated that he wants to end Communist rule in Cuba. The recent US strikes targeted the island's alleged drone and missile capabilities. Cuban President Díaz-Canel has said he is will…",
+      "raw_text": "INTEL: Trump refuses to rule out sending US ground troops into Cuba after strikes Trump said \"all options are open\" when asked about using ground troops. He did not announce a deployment or give a timeline for more military action. He repeated that he wants to end Communist rule in Cuba. The recent US strikes targeted the island's alleged drone and missile capabilities. Cuban President Díaz-Canel has said he is willing to settle differences through talks. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139024156792426607",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-117887045851457218",
       "timestamp_utc": "2027-01-01T14:26:06Z",
@@ -396,19 +409,6 @@
         "SPY"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798752532417WPTDfONHbStHTCoAVA",
-      "timestamp_utc": "2026-12-31T21:28:52Z",
-      "source_handle": "WHITEHOUSE",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "summary_hu": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "raw_text": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-      "tickers": [],
-      "url": "https://whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
