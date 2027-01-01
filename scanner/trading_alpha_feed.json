@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:00:59Z",
+  "updated_at": "2027-01-01T00:16:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138787642301092017",
+      "timestamp_utc": "2027-01-01T00:01:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "KOREA'S DECEMBER TRADE SURPLUS RISES TO PROVISIONAL $61.58 BILLION FROM $48.65 BILLION IN NOVEMBER.",
+      "summary": "KOREA'S DECEMBER TRADE SURPLUS RISES TO PROVISIONAL $61.58 BILLION FROM $48.65 BILLION IN NOVEMBER.",
+      "url": "https://x.com/FirstSquawk/status/2138787642301092017",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-KobeissiLetter-2138785323576611166",
       "timestamp_utc": "2026-12-31T23:52:12Z",
@@ -200,19 +213,6 @@
       "url": "https://x.com/DeItaone/status/2138759301749481848",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2138759112104288404",
-      "timestamp_utc": "2026-12-31T22:08:03Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
-      "summary": "WHITE HOUSE: TARIFFS ON CANADIAN PASSENGER VEHICLES WILL INCREASE FROM 25% TO 35% AD VALOREM",
-      "url": "https://x.com/FirstSquawk/status/2138759112104288404",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2138758949478277165",

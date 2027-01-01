@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-01T00:00:58Z",
+  "updated_at": "2027-01-01T00:16:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798762383043UTREFPNO",
+      "timestamp_utc": "2027-01-01T00:13:03Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
+      "summary_hu": "UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
+      "raw_text": "UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798762263458UTHRAEFAUPOTPSOTVR",
+      "timestamp_utc": "2027-01-01T00:11:03Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
+      "summary_hu": "UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
+      "raw_text": "UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798761429377ToTSTISaOItCCAtPEOI",
       "timestamp_utc": "2026-12-31T23:57:09Z",
@@ -386,32 +416,6 @@
         "USO"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117882536901441330",
-      "timestamp_utc": "2026-12-31T19:19:25Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don't I receive it, if I did, I would b…",
-      "summary_hu": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don't I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can't. It's important for me to respond to these things, even though there should be no reason to do so. In referring…",
-      "raw_text": "The story about me receiving \"graphic war pornography\" of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don't I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can't. It's important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we've lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I've won the Wars in both Venezuela and Iran. See chart attached. Don't believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that's not what MAGA is all about! President DONALD J. TRUMP",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117882536901441330",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117882535897213269",
-      "timestamp_utc": "2026-12-31T19:19:10Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: The United States is winning like never before! President DONALD J. TRUMP",
-      "summary_hu": "The United States is winning like never before! President DONALD J. TRUMP",
-      "raw_text": "The United States is winning like never before! President DONALD J. TRUMP",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117882535897213269",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
