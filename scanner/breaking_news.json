@@ -1,7 +1,23 @@
 {
-  "updated_at": "2027-01-01T17:30:52Z",
+  "updated_at": "2027-01-01T17:46:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106815",
+      "timestamp_utc": "2027-01-01T17:40:21Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 2,048 $BTC (100,860,106 USD) transferred from Coinbase Institutional to unknown new wallet Details",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "url": "https://whale-alert.io/transaction/bitcoin/c4c568fc74d511f43ae9bf0bcef38f2793161a21c8a9052ca4a7d58522ff20e1",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7268",
       "timestamp_utc": "2027-01-01T15:41:13Z",
@@ -321,21 +337,6 @@
       "tickers": [],
       "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106802",
-      "timestamp_utc": "2026-12-31T22:07:00Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 4,000 $BTC (197,737,382 USD) transferred from #Kraken to unknown wallet Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/e63f6e0b516839f565618bdab8f727f0693f2b9696a3e0e4c72be0954f7c7f5e",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     },
     {
       "id": "tree-1798753777976UPTUBMAR",

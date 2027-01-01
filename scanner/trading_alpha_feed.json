@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:30:53Z",
+  "updated_at": "2027-01-01T17:46:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139051960879997324",
+      "timestamp_utc": "2027-01-01T17:31:43Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
+      "summary": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
+      "url": "https://x.com/DeItaone/status/2139051960879997324",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-KobeissiLetter-2139046241916920189",
       "timestamp_utc": "2027-01-01T17:09:00Z",
@@ -265,19 +278,6 @@
       "url": "https://x.com/glassnode/status/2139007427840471105",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-DeItaone-2139007174122606810",
-      "timestamp_utc": "2027-01-01T14:33:45Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to Ch...",
-      "summary": "$NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI development. Beijing has warned of countermeasures and is reportedly considering an outright ban on rare-earth exports despite the six-month trade truce extension.",
-      "url": "https://x.com/DeItaone/status/2139007174122606810",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-glassnode-2138973469874458931",
