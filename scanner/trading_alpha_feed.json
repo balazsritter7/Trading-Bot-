@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:31:10Z",
+  "updated_at": "2027-01-01T13:45:59Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138992400844665097",
+      "timestamp_utc": "2027-01-01T13:35:03Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SAYS 'ALL OPTIONS ARE OPEN' ON CUBA: CNN'S TREENE ON X",
+      "summary": "TRUMP SAYS 'ALL OPTIONS ARE OPEN' ON CUBA: CNN'S TREENE ON X",
+      "url": "https://x.com/FirstSquawk/status/2138992400844665097",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138989525359878396",
       "timestamp_utc": "2027-01-01T13:23:38Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
       "summary": "CALIFORNIA SUPREME COURT DENIED GOV. GAVIN NEWSOM'S REQUEST TO CHANGE HUNDREDS OF DEATH SENTENCES TO LIFE IMPRISONMENT WITHOUT PAROLE.",
       "url": "https://x.com/FirstSquawk/status/2138979235880645117",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138975036493218282",
-      "timestamp_utc": "2027-01-01T12:26:03Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CHINA PROMISES TO TAKE ACTION AGAINST US LAW THAT PROHIBITS CHINESE CARS.",
-      "summary": "CHINA PROMISES TO TAKE ACTION AGAINST US LAW THAT PROHIBITS CHINESE CARS.",
-      "url": "https://x.com/FirstSquawk/status/2138975036493218282",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2027-01-01T13:34:56Z",
+  "updated_at_utc": "2027-01-01T13:49:23Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
+    {
+      "id": "VVV-2027-01-01T13:00:00Z-SKIPPED",
+      "timestamp_utc": "2027-01-01T13:45:22Z",
+      "signal_time_utc": "2027-01-01T13:00:00Z",
+      "bar_time_utc": "2027-01-01T13:00:00Z",
+      "symbol": "VVV",
+      "asset_class": "crypto",
+      "direction": "LONG",
+      "grade": "WAIT",
+      "daily_trend": "UP",
+      "h4_trend": "RANGE",
+      "in_mid_range": false,
+      "regime": "MIXED",
+      "skip_reason": "WAIT",
+      "entry": 36.777,
+      "stop": 35.953,
+      "tp1": 38.4251,
+      "tp2": 39.2491,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": null,
+      "hypothetical_r": null,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 0
+    },
     {
       "id": "PUMP-2027-01-01T13:00:00Z-SKIPPED",
       "timestamp_utc": "2027-01-01T13:30:26Z",
@@ -16,7 +42,7 @@
       "h4_trend": "UP",
       "in_mid_range": true,
       "regime": "ALIGNED",
-      "skip_reason": "FAIL",
+      "skip_reason": "COOLDOWN",
       "entry": 0.003888,
       "stop": 0.00378804,
       "tp1": 0.00408793,
@@ -75,8 +101,8 @@
       "tp2": 0.135525,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.129,
-      "hypothetical_r": -0.129,
+      "r_multiple": 0.052,
+      "hypothetical_r": 0.052,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -153,8 +179,8 @@
       "tp2": 47592.82,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.181,
-      "hypothetical_r": 0.181,
+      "r_multiple": 0.14,
+      "hypothetical_r": 0.14,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 22
@@ -413,8 +439,8 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.581,
-      "hypothetical_r": 0.581,
+      "r_multiple": 0.536,
+      "hypothetical_r": 0.536,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 37
@@ -1713,7 +1739,7 @@
         "total_r": -0.435
       },
       "SKIPPED": {
-        "count": 43,
+        "count": 44,
         "resolved": 38,
         "wins": 16,
         "win_rate_pct": 42.1,
@@ -1722,6 +1748,14 @@
       }
     },
     "by_grade": {
+      "WAIT": {
+        "count": 13,
+        "resolved": 12,
+        "wins": 6,
+        "win_rate_pct": 50.0,
+        "avg_r": 0.473,
+        "total_r": 5.677
+      },
       "FAIL": {
         "count": 32,
         "resolved": 28,
@@ -1729,14 +1763,6 @@
         "win_rate_pct": 50.0,
         "avg_r": 0.533,
         "total_r": 14.932
-      },
-      "WAIT": {
-        "count": 12,
-        "resolved": 12,
-        "wins": 6,
-        "win_rate_pct": 50.0,
-        "avg_r": 0.473,
-        "total_r": 5.677
       },
       "PASS": {
         "count": 19,
@@ -1756,7 +1782,7 @@
       }
     },
     "by_skip_reason": {
-      "FAIL": {
+      "WAIT": {
         "count": 1,
         "resolved": 0,
         "wins": 0,
@@ -1765,7 +1791,7 @@
         "total_r": 0
       },
       "COOLDOWN": {
-        "count": 42,
+        "count": 43,
         "resolved": 38,
         "wins": 16,
         "win_rate_pct": 42.1,
@@ -1774,6 +1800,14 @@
       }
     },
     "by_regime": {
+      "MIXED": {
+        "count": 56,
+        "resolved": 52,
+        "wins": 19,
+        "win_rate_pct": 36.5,
+        "avg_r": 0.107,
+        "total_r": 5.565
+      },
       "ALIGNED": {
         "count": 10,
         "resolved": 8,
@@ -1781,14 +1815,6 @@
         "win_rate_pct": 50.0,
         "avg_r": 0.5,
         "total_r": 4.0
-      },
-      "MIXED": {
-        "count": 55,
-        "resolved": 52,
-        "wins": 19,
-        "win_rate_pct": 36.5,
-        "avg_r": 0.107,
-        "total_r": 5.565
       }
     },
     "by_mid_range": {
@@ -1801,7 +1827,7 @@
         "total_r": 14.932
       },
       "clean": {
-        "count": 31,
+        "count": 32,
         "resolved": 30,
         "wins": 8,
         "win_rate_pct": 26.7,
@@ -1812,7 +1838,7 @@
     "filter_saved_r": 22.0,
     "missed_opportunity_r": 32.0,
     "taken_count": 22,
-    "skipped_count": 43,
+    "skipped_count": 44,
     "resolved_count": 60
   },
   "learning": {
