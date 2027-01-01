@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:01:07Z",
+  "updated_at": "2027-01-01T16:16:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2139032241351348422",
+      "timestamp_utc": "2027-01-01T16:13:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CUBA RELIES ON PARTNERSHIPS WITH IRAN AND OTHER US ADVERSARIES TO BOLSTER ITS CAPABILITIES AND POSES A SIGNIFICANT INTELLIGENCE THREAT TO THE UNITED S...",
+      "summary": "CUBA RELIES ON PARTNERSHIPS WITH IRAN AND OTHER US ADVERSARIES TO BOLSTER ITS CAPABILITIES AND POSES A SIGNIFICANT INTELLIGENCE THREAT TO THE UNITED STATES, US INTELLIGENCE CHIEFS TOLD CONGRESS.",
+      "url": "https://x.com/FirstSquawk/status/2139032241351348422",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2139031142598889711",
+      "timestamp_utc": "2027-01-01T16:09:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapt...",
+      "summary": "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019. This is more than double the figure recorded in 2023 and exceeds the combined total for 2021, 2022, and 2023. By comparison, ~44 such bankruptcies were recorded during the 2020 pandemic. Rising costs of food, labor, and rent, are behind the increase in bankruptcies…",
+      "url": "https://x.com/KobeissiLetter/status/2139031142598889711",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139024949423546632",
       "timestamp_utc": "2027-01-01T15:44:23Z",
@@ -198,19 +224,6 @@
       "title": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KY...",
       "summary": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KYIV.",
       "url": "https://x.com/FirstSquawk/status/2139011581656891643",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139010597849346513",
-      "timestamp_utc": "2027-01-01T14:47:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Trump on truth social HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and rol...",
-      "summary": "Trump on truth social HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an im…",
-      "url": "https://x.com/FirstSquawk/status/2139010597849346513",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -447,19 +460,6 @@
       "url": "https://x.com/RohOnChain/status/2138694841488015521",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-KobeissiLetter-2138693165465182365",
-      "timestamp_utc": "2026-12-31T17:46:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels…",
-      "summary": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels. The SPR has now declined in https://t.co/yy9L5gOjXm",
-      "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-JavierBlas-2138665589837082865",
