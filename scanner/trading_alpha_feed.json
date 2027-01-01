@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:46:01Z",
+  "updated_at": "2027-01-01T18:00:55Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139058365066076372",
+      "timestamp_utc": "2027-01-01T17:57:10Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his natio...",
+      "summary": "$USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. 🔸 Israel is reportedly on high alert and expected to join potential US strikes. 🔸 The UK has temporarily withdrawn embassy staff from Iran. 🔸 Five regional foreign ministers plan to visit Tehran on Sunday to prevent escalation. Trump has not yet made a…",
+      "url": "https://x.com/DeItaone/status/2139058365066076372",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139054956338352440",
+      "timestamp_utc": "2027-01-01T17:43:37Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pa...",
+      "summary": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take control of both chambers of Congress on Sunday, following the release of their 10-point AI regulatory plan in December. Jeffries also expressed concerns over a potential AI market bu…",
+      "url": "https://x.com/DeItaone/status/2139054956338352440",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2139051960879997324",
       "timestamp_utc": "2027-01-01T17:31:43Z",
@@ -202,19 +228,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2139020468547985516",
-      "timestamp_utc": "2027-01-01T15:26:35Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LE...",
-      "summary": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
-      "url": "https://x.com/DeItaone/status/2139020468547985516",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-FirstSquawk-2139019715926528162",
       "timestamp_utc": "2027-01-01T15:23:35Z",
       "author": "First Squawk",
@@ -239,19 +252,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139016030361977140",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139015398750044386",
-      "timestamp_utc": "2027-01-01T15:06:26Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said “all options are open” when asked about deploying US ground troops to Cuba, follo...",
-      "summary": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said “all options are open” when asked about deploying US ground troops to Cuba, following recent US military strikes targeting the island's alleged drone and missile capabilities. Trump reiterated his goal of ending Cuba’s communist regime but provided no timeline for further military action. Meanwhile, Cuban President Díaz-Canel expressed willingness to resolve differences through dialogue without preconditions.",
-      "url": "https://x.com/DeItaone/status/2139015398750044386",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139011606784942460",

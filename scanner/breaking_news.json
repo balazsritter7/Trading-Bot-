@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T17:46:01Z",
+  "updated_at": "2027-01-01T18:00:54Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798826277431ItHTWRPaTWS",
+      "timestamp_utc": "2027-01-01T17:57:57Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "summary_hu": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "raw_text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106815",
       "timestamp_utc": "2027-01-01T17:40:21Z",
@@ -391,21 +406,6 @@
       "title_hu": "Makró: WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN…",
       "summary_hu": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
       "raw_text": "WHITE HOUSE: FOR CANADIAN PASSENGER VEHICLES AND CORE AUTOMOBILE PARTS THAT QUALIFY FOR PREFERENTIAL TREATMENT UNDER USMCA, TARIFF WILL ONLY APPLY TO VALUE OF NON-U.S. CONTENT IN VEHICLE OR PART",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798752732966WHATROO3CT",
-      "timestamp_utc": "2026-12-31T21:32:12Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
-      "summary_hu": "WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
-      "raw_text": "WHITE HOUSE APPEARS TO REMOVE ORDER ON 35% CANADA TARIFFS",
       "tickers": [
         "SPY"
       ],
