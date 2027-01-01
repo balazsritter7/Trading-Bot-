@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:46:03Z",
+  "updated_at": "2027-01-01T01:01:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138800516864037340",
+      "timestamp_utc": "2027-01-01T00:52:34Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TAIWAN'S LAI SAYS TRUMP'S DESCRIPTIONS OF TAIWAN ARE UNTRUE, STRESSING TAIWAN IS TAIWAN AND CHINA IS CHINA",
+      "summary": "TAIWAN'S LAI SAYS TRUMP'S DESCRIPTIONS OF TAIWAN ARE UNTRUE, STRESSING TAIWAN IS TAIWAN AND CHINA IS CHINA",
+      "url": "https://x.com/FirstSquawk/status/2138800516864037340",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138798145370984905",
       "timestamp_utc": "2027-01-01T00:43:09Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
       "summary": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
       "url": "https://x.com/FirstSquawk/status/2138797182966956277",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138787642301092017",
-      "timestamp_utc": "2027-01-01T00:01:25Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "KOREA'S DECEMBER TRADE SURPLUS RISES TO PROVISIONAL $61.58 BILLION FROM $48.65 BILLION IN NOVEMBER.",
-      "summary": "KOREA'S DECEMBER TRADE SURPLUS RISES TO PROVISIONAL $61.58 BILLION FROM $48.65 BILLION IN NOVEMBER.",
-      "url": "https://x.com/FirstSquawk/status/2138787642301092017",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
