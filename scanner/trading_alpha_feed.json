@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:00:57Z",
+  "updated_at": "2027-01-01T05:16:09Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138866058593542634",
+      "timestamp_utc": "2027-01-01T05:13:01Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x lon...",
+      "summary": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61. This guy made $9.49M in less than a month! Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+      "url": "https://x.com/lookonchain/status/2138866058593542634",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-HyperliquidX-2138862718635647271",
       "timestamp_utc": "2027-01-01T04:59:44Z",
@@ -434,19 +447,6 @@
       "url": "https://x.com/RohOnChain/status/2138664879259308205",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-lookonchain-2138635052913484031",
-      "timestamp_utc": "2026-12-31T13:55:05Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M)🟢 7D NetFlow: +9,091 $BTC(+$462.14M)🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66...",
-      "summary": "Dec 31 Update: #Bitcoin ETFs: 1D NetFlow: +987 $BTC(+$50.19M)🟢 7D NetFlow: +9,091 $BTC(+$462.14M)🟢 #Ethereum ETFs: 1D NetFlow: +40,605 $ETH(+$66.39M)🟢 7D NetFlow: +40,405 $ETH(+$66.06M)🟢",
-      "url": "https://x.com/lookonchain/status/2138635052913484031",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
     },
     {
       "id": "x-glassnode-2138613637875167647",

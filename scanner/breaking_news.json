@@ -1,7 +1,38 @@
 {
-  "updated_at": "2027-01-01T05:00:57Z",
+  "updated_at": "2027-01-01T05:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11865",
+      "timestamp_utc": "2027-01-01T05:13:04Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.",
+      "summary_hu": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61. This guy made $9.49M in less than a month! Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+      "raw_text": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH. He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61. This guy made $9.49M in less than a month! Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "url": "https://t.me/lookonchainchannel/11865",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798779882837TStDKCaVTt5",
+      "timestamp_utc": "2027-01-01T05:04:42Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
+      "summary_hu": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
+      "raw_text": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
+      "tickers": [
+        "SPY"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2138836779163918776",
       "timestamp_utc": "2027-01-01T03:16:41Z",
@@ -384,37 +415,6 @@
       "tickers": [
         "SPY",
         "GM"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751786534WHSR3TOCA",
-      "timestamp_utc": "2026-12-31T21:16:26Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
-      "summary_hu": "WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
-      "raw_text": "WHITE HOUSE: SECRETARY RECOMMENDS 35% TARIFF ON CANADA AUTOS",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751610436HSIF8UESP",
-      "timestamp_utc": "2026-12-31T21:13:30Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
-      "summary_hu": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
-      "raw_text": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
-      "tickers": [
-        "HYPE",
-        "PURR"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
