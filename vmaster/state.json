@@ -40,29 +40,33 @@
     {
       "date": "2026-12-31",
       "equity": 10046.39
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 10047.25
     }
   ],
   "broker_snapshot": {
     "source": "alpaca_paper",
     "status": "ACTIVE",
-    "reconciled_at_utc": "2026-12-31T21:04:55Z",
-    "equity_usd": 10046.39,
-    "last_equity_usd": 10024.53,
+    "reconciled_at_utc": "2027-01-01T21:28:51Z",
+    "equity_usd": 10047.25,
+    "last_equity_usd": 10047.25,
     "cash_usd": 66.37,
-    "buying_power_usd": 10112.76,
+    "buying_power_usd": 10113.62,
     "positions": [
       {
         "symbol": "BIL",
         "qty": 68.0,
-        "market_value_usd": 6215.6488,
-        "unrealized_pnl_usd": 4.5288,
+        "market_value_usd": 6215.88,
+        "unrealized_pnl_usd": 4.76,
         "side": "Long"
       },
       {
         "symbol": "UUP",
         "qty": 125.0,
-        "market_value_usd": 3764.375,
-        "unrealized_pnl_usd": 41.875,
+        "market_value_usd": 3765.0,
+        "unrealized_pnl_usd": 42.5,
         "side": "Long"
       }
     ]
@@ -73,23 +77,23 @@
     "as_of": "2026-12-31",
     "dominant": "risk_off_disinflation",
     "dominant_label": "Risk-Off Disinflation",
-    "growth_z": -0.142,
-    "inflation_z": -1.216,
+    "growth_z": -0.139,
+    "inflation_z": -1.215,
     "probabilities": {
       "risk_on_inflation": 4.7,
       "risk_on_disinflation": 39.2,
       "risk_off_inflation": 6.0,
       "risk_off_disinflation": 50.1
     },
-    "risk_off_probability": 56.12625562480988,
-    "risk_off_probability_display": 56.1,
+    "risk_off_probability": 56.00852991928595,
+    "risk_off_probability_display": 56.0,
     "model_version": "macro-ewma-pandas-unbiased-v1",
     "warnings": [],
     "error": null
   },
   "macro_overlay": {
     "applied": false,
-    "risk_off_probability": 56.1,
+    "risk_off_probability": 56.0,
     "dominant": "risk_off_disinflation",
     "dominant_label": "Risk-Off Disinflation",
     "reason": "A makr\u00f3 overlay nem m\u00f3dos\u00edtotta a V-Master c\u00e9lokat.",
