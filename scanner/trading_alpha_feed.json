@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:30:58Z",
+  "updated_at": "2027-01-01T20:46:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139099887488618951",
+      "timestamp_utc": "2027-01-01T20:42:10Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar’s emir, President Trump reportedly spoke harshly about Iran, e...",
+      "summary": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar’s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+      "url": "https://x.com/DeItaone/status/2139099887488618951",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139099364383412364",
+      "timestamp_utc": "2027-01-01T20:40:05Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as so...",
+      "summary": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2024 and December 2026. Anthropic confirmed that full conversations were not shared and pledged to audit vendor relationships, strengthen privacy practices and expand its privacy t…",
+      "url": "https://x.com/DeItaone/status/2139099364383412364",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-KobeissiLetter-2139080970523562344",
       "timestamp_utc": "2027-01-01T19:27:00Z",
@@ -176,19 +202,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-DeItaone-2139041579599814718",
-      "timestamp_utc": "2027-01-01T16:50:28Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "🇨🇳CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan bask...",
-      "summary": "🇨🇳CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes 🔸 Euro: 18.375% (17.862% prior) 🔸 U.S. dollar: 15.946% (18.307% prior) Other adjustments 🔸 Increased weighting for the Japanese yen, South Korean won and Hong Kong dollar. 🔸 Changes are part of a routine annual review based on trade flows.",
-      "url": "https://x.com/DeItaone/status/2139041579599814718",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-FirstSquawk-2139033252317085951",
       "timestamp_utc": "2027-01-01T16:17:23Z",
       "author": "First Squawk",
@@ -226,19 +239,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139031142598889711",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139024949423546632",
-      "timestamp_utc": "2027-01-01T15:44:23Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba’s drone program but did not...",
-      "summary": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba’s drone program but did not assess an imminent threat before Trump ordered military strikes, AP reports. Cuba has since severed remaining diplomatic ties with Washington, ordered US diplomats to leave Havana and accused the US of violating international law.",
-      "url": "https://x.com/DeItaone/status/2139024949423546632",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139023542721396737",

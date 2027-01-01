@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01T20:30:57Z",
+  "updated_at": "2027-01-01T20:46:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-117888492347828514",
+      "timestamp_utc": "2027-01-01T20:33:58Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: \"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" I…",
+      "summary_hu": "\"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" Irving Q. Schwartz",
+      "raw_text": "\"Great job President Trump! Someday they'll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!\" Irving Q. Schwartz",
+      "tickers": [],
+      "url": "https://truthsocial.com/@realDonaldTrump/117888492347828514",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798834324142TSBPISOHUN",
       "timestamp_utc": "2027-01-01T20:12:04Z",
@@ -394,21 +407,6 @@
       "summary_hu": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
       "raw_text": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798753500230ARTRNCLSN",
-      "timestamp_utc": "2026-12-31T21:45:00Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
-      "summary_hu": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
-      "raw_text": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
-      "tickers": [
-        "ABR"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
