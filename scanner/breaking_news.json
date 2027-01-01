@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T02:46:10Z",
+  "updated_at": "2027-01-01T03:00:58Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11861",
+      "timestamp_utc": "2027-01-01T02:59:07Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: 5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours.",
+      "summary_hu": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b9881691…",
+      "raw_text": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk , #BitGo , and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650 https://arkm.com/explorer/address/0x812664db63117Cf96A930c2Bf18AA29683995d2E",
+      "tickers": [
+        "HYPE"
+      ],
+      "url": "https://t.me/lookonchainchannel/11861",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11857",
       "timestamp_utc": "2027-01-01T02:09:31Z",
@@ -404,21 +419,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106800",
-      "timestamp_utc": "2026-12-31T21:11:40Z",
-      "source_handle": "@whale_alert",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken",
-      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken Details",
-      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 2,944 $BTC (144,674,630 USD) transferred from unknown wallet to #Kraken Details",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/transaction/bitcoin/c3148681370b14f3bf5d78b21b75e7e758cd884c5d8f08b0d35917e66a81d830",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
