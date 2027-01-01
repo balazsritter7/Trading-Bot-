@@ -1,7 +1,33 @@
 {
-  "updated_at": "2027-01-01T21:00:52Z",
+  "updated_at": "2027-01-01T21:16:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798837625065MADIKTNCUANYCER",
+      "timestamp_utc": "2027-01-01T21:07:05Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
+      "summary_hu": "MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
+      "raw_text": "MISSILE ALERTS DECLARED IN KYIV, THROUGHOUT NORTHERN, CENTRAL UKRAINE AS NEW YEAR CEASEFIRE EXPIRES",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798837344804ANYcbRaUe",
+      "timestamp_utc": "2027-01-01T21:02:24Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT New Year ceasefire between Russia and Ukraine ends",
+      "summary_hu": "ALERT New Year ceasefire between Russia and Ukraine ends",
+      "raw_text": "ALERT New Year ceasefire between Russia and Ukraine ends",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-117888492347828514",
       "timestamp_utc": "2027-01-01T20:33:58Z",
@@ -380,32 +406,6 @@
       "title_hu": "Makró: Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
       "summary_hu": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
       "raw_text": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117883591863130778",
-      "timestamp_utc": "2026-12-31T23:47:43Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations…",
-      "summary_hu": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRU…",
-      "raw_text": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117883591863130778",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798753777976UPTUBMAR",
-      "timestamp_utc": "2026-12-31T21:49:37Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
-      "summary_hu": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
-      "raw_text": "UKRAINE PLANS TO USE BALLISTIC MISSILES AGAINST RUSSIA",
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."

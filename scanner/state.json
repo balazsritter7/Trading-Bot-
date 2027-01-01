@@ -4353,7 +4353,7 @@
         ],
         "timestamp_utc": "2027-01-01T21:00:17Z"
       },
-      "status": "sent"
+      "status": "duplicate_filtered"
     }
   ],
   "flash_crash_alerts": {
@@ -4378,11 +4378,11 @@
     "held": 0,
     "last_error": null,
     "parked": 0,
-    "sent": 1
+    "sent": 0
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 3.057,
+    "btc_vs_sma20_pct": 2.234,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 56,
@@ -4391,19 +4391,17 @@
       "held": 0,
       "last_error": null,
       "parked": 0,
-      "sent": 1
+      "sent": 0
     },
-    "errors": [
-      "META: no bars"
-    ],
+    "errors": [],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
-    "held": [],
-    "measure_ok": true,
-    "sent": [
+    "held": [
       "ENA"
     ],
+    "measure_ok": true,
+    "sent": [],
     "signal_count": 1,
     "spikes": [
       {
@@ -4443,8 +4441,20 @@
       }
     ],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
     "top10": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.724,
+        "symbol": "GRAM",
+        "vol_ratio": 21.17
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.897,
+        "symbol": "kSHIB",
+        "vol_ratio": 9.562
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -2.257,
@@ -4477,9 +4487,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.517,
-        "symbol": "GRAM",
-        "vol_ratio": 2.92
+        "bar_return_pct": -1.192,
+        "symbol": "TRUMP",
+        "vol_ratio": 2.914
       },
       {
         "asset_class": "crypto",
@@ -4489,24 +4499,24 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.461,
-        "symbol": "CAKE",
-        "vol_ratio": 2.775
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.69,
-        "symbol": "LDO",
-        "vol_ratio": 2.334
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.438,
-        "symbol": "PENDLE",
-        "vol_ratio": 2.261
+        "bar_return_pct": -2.0,
+        "symbol": "DOGE",
+        "vol_ratio": 2.85
       }
     ],
     "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.724,
+        "symbol": "GRAM",
+        "vol_ratio": 21.17
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.897,
+        "symbol": "kSHIB",
+        "vol_ratio": 9.562
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -2.257,
@@ -4524,18 +4534,6 @@
         "bar_return_pct": -0.885,
         "symbol": "INJ",
         "vol_ratio": 3.576
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.788,
-        "symbol": "ENA",
-        "vol_ratio": 3.286
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.261,
-        "symbol": "KAS",
-        "vol_ratio": 3.145
       }
     ],
     "triggered": [
@@ -4546,114 +4544,114 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-01T21:00:17Z",
+  "last_scan_utc": "2027-01-01T21:15:25Z",
   "position_health": {
-    "checked_at_utc": "2027-01-01T21:00:17Z",
+    "checked_at_utc": "2027-01-01T21:15:25Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 6,
     "positions": [
       {
-        "adverse_1h_pct": 0.1399,
-        "bar_high": 5.6538,
-        "bar_low": 5.5984,
-        "bar_open": 5.6459,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 0.0089,
+        "bar_high": 5.6128,
+        "bar_low": 5.55,
+        "bar_open": 5.6123,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 5.72909351,
-        "mark_px": 5.6141,
+        "mark_px": 5.5639,
         "notional": -1458.86,
         "qty": -263.28,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "AVAX",
-        "unrealized_pnl_pct": 2.0072,
-        "vol_ratio": 0.0684
+        "unrealized_pnl_pct": 2.8834,
+        "vol_ratio": 0.2824
       },
       {
-        "adverse_1h_pct": 1.377,
-        "bar_high": 0.07215,
-        "bar_low": 0.07053,
-        "bar_open": 0.07117,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 0.1836,
+        "bar_high": 0.07092,
+        "bar_low": 0.06936,
+        "bar_open": 0.07079,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 0.06037094,
-        "mark_px": 0.07086,
+        "mark_px": 0.06978,
         "notional": -1458.87,
         "qty": -24157.5,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "FARTCOIN",
-        "unrealized_pnl_pct": -17.3743,
-        "vol_ratio": 0.7233
+        "unrealized_pnl_pct": -15.5854,
+        "vol_ratio": 1.5591
       },
       {
-        "adverse_1h_pct": 0.0113,
-        "bar_high": 3554.3,
-        "bar_low": 3550.6,
-        "bar_open": 3553.9,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 0.0,
+        "bar_high": 3552.7,
+        "bar_low": 3551.7,
+        "bar_open": 3552.7,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 3555.366615,
-        "mark_px": 3552.6,
+        "mark_px": 3552.0,
         "notional": -1457.96,
         "qty": -0.41,
         "reasons": [],
         "side": "SHORT",
         "status": "OK",
         "symbol": "PAXG",
-        "unrealized_pnl_pct": 0.0778,
+        "unrealized_pnl_pct": 0.0947,
         "vol_ratio": 0.5378
       },
       {
-        "adverse_1h_pct": 3.6145,
-        "bar_high": 0.003826,
-        "bar_low": 0.00368,
-        "bar_open": 0.003818,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 1.4797,
+        "bar_high": 0.003718,
+        "bar_low": 0.003662,
+        "bar_open": 0.003717,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 0.00364655,
-        "mark_px": 0.003716,
+        "mark_px": 0.003679,
         "notional": 2188.31,
         "qty": 600689.0,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "PUMP",
-        "unrealized_pnl_pct": 1.9046,
+        "unrealized_pnl_pct": 0.89,
         "vol_ratio": 1.1471
       },
       {
-        "adverse_1h_pct": 2.3913,
-        "bar_high": 0.08085,
-        "bar_low": 0.07837,
-        "bar_open": 0.08029,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 2.2006,
+        "bar_high": 0.07919,
+        "bar_low": 0.07733,
+        "bar_open": 0.07907,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 0.07907186,
-        "mark_px": 0.07916,
+        "mark_px": 0.07764,
         "notional": 2188.31,
         "qty": 27644.1,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "STRK",
-        "unrealized_pnl_pct": 0.1115,
+        "unrealized_pnl_pct": -1.8108,
         "vol_ratio": 0.5503
       },
       {
-        "adverse_1h_pct": 1.1849,
-        "bar_high": 1034.0,
-        "bar_low": 1017.4,
-        "bar_open": 1029.6,
-        "bar_time_utc": "2027-01-01T20:00:00Z",
+        "adverse_1h_pct": 1.3299,
+        "bar_high": 1022.7,
+        "bar_low": 1009.0,
+        "bar_open": 1022.6,
+        "bar_time_utc": "2027-01-01T21:00:00Z",
         "entry_price": 1021.453195,
-        "mark_px": 1022.5996,
+        "mark_px": 1014.4,
         "notional": 2184.56,
         "qty": 2.14,
         "reasons": [],
         "side": "LONG",
         "status": "OK",
         "symbol": "ZEC",
-        "unrealized_pnl_pct": 0.1122,
-        "vol_ratio": 0.5771
+        "unrealized_pnl_pct": -0.6905,
+        "vol_ratio": 0.7158
       }
     ],
     "status": "OK",

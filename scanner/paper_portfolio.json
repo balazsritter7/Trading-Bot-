@@ -2007,6 +2007,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T21:00:17Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T21:15:25Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -3708,6 +3713,11 @@
       "reason": "FAIL",
       "symbol": "ENA",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3750,7 +3760,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T21:00:17Z",
+    "at_utc": "2027-01-01T21:15:25Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -3762,11 +3772,11 @@
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 0.133687,
         "symbol": "ENA",
-        "timestamp_utc": "2027-01-01T21:00:17Z",
+        "timestamp_utc": "2027-01-01T21:15:25Z",
         "tp1": 0.121486,
         "tp2": 0.117419
       }
@@ -3780,5 +3790,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T21:00:17Z"
+  "updated_at_utc": "2027-01-01T21:15:25Z"
 }
