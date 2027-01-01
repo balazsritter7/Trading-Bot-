@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:30:59Z",
+  "updated_at": "2027-01-01T02:46:11Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2138825522306261016",
+      "timestamp_utc": "2027-01-01T02:31:56Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC'S PATIL SAYS COMPANY IS INCREASING STAFFING AND INFRASTRUCTURE INVESTMENTS",
+      "summary": "ANTHROPIC'S PATIL SAYS COMPANY IS INCREASING STAFFING AND INFRASTRUCTURE INVESTMENTS",
+      "url": "https://x.com/FirstSquawk/status/2138825522306261016",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2138825129492914504",
       "timestamp_utc": "2027-01-01T02:30:22Z",
@@ -146,19 +159,6 @@
       "title": "TRUMP SAYS CANADA HAS BEEN TAKING ADVANTAGE OF THE U.S. FOR MANY YEARS",
       "summary": "TRUMP SAYS CANADA HAS BEEN TAKING ADVANTAGE OF THE U.S. FOR MANY YEARS",
       "url": "https://x.com/FirstSquawk/status/2138816642448847304",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138816399388917853",
-      "timestamp_utc": "2027-01-01T01:55:41Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS HE WOULD THINK THE CASTROS WOULD LEAVE CUBA",
-      "summary": "TRUMP SAYS HE WOULD THINK THE CASTROS WOULD LEAVE CUBA",
-      "url": "https://x.com/FirstSquawk/status/2138816399388917853",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
