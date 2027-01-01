@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:01:03Z",
+  "updated_at": "2027-01-01T01:16:21Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2138801817312252174",
+      "timestamp_utc": "2027-01-01T00:57:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TAIWAN'S LAI SAYS CABINET RESHUFFLE IS NOT AN URGENT PRIORITY AND IS NOT CURRENTLY UNDER CONSIDERATION",
+      "summary": "TAIWAN'S LAI SAYS CABINET RESHUFFLE IS NOT AN URGENT PRIORITY AND IS NOT CURRENTLY UNDER CONSIDERATION",
+      "url": "https://x.com/FirstSquawk/status/2138801817312252174",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2138800516864037340",
       "timestamp_utc": "2027-01-01T00:52:34Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
       "summary": "TAIWAN'S LAI SAYS BOTH SIDES SHARE RESPONSIBILITY TO PUT PEOPLE'S WELFARE FIRST AND JOINTLY PRESERVE PEACEFUL STATUS QUO",
       "url": "https://x.com/FirstSquawk/status/2138797197210816974",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2138797182966956277",
-      "timestamp_utc": "2027-01-01T00:39:20Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
-      "summary": "PEACE IS A SHARED EXPECTATION OF PEOPLE ON BOTH SIDES OF THE TAIWAN STRAIT, TAIWAN PRESIDENT LAI SAYS",
-      "url": "https://x.com/FirstSquawk/status/2138797182966956277",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
