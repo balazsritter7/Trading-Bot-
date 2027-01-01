@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:16:01Z",
+  "updated_at": "2027-01-01T21:31:23Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139110753760370779",
+      "timestamp_utc": "2027-01-01T21:25:21Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran.",
+      "summary": "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2139110753760370779",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139099887488618951",
       "timestamp_utc": "2027-01-01T20:42:10Z",
@@ -434,19 +447,6 @@
       "url": "https://x.com/lookonchain/status/2138819873006657959",
       "source_type": "x",
       "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-KobeissiLetter-2138785323576611166",
-      "timestamp_utc": "2026-12-31T23:52:12Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954. Trump says the order aims to prevent “extr...",
-      "summary": "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954. Trump says the order aims to prevent “extremist organizations” operating within the US from “illegally conspiring” with Cuba or seeking to “overthrow” the US government.",
-      "url": "https://x.com/KobeissiLetter/status/2138785323576611166",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-NickTimiraos-2138742522876764192",

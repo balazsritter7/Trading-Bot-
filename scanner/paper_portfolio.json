@@ -2012,6 +2012,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T21:15:25Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T21:30:45Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -3718,6 +3723,59 @@
       "reason": "COOLDOWN",
       "symbol": "ENA",
       "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "WLD",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "TAO",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "BTC",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "ETH",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "LIT",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "WAIT",
+      "reason": "WAIT",
+      "symbol": "NEAR",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3760,8 +3818,80 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T21:15:25Z",
+    "at_utc": "2027-01-01T21:30:45Z",
     "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 0.22007,
+        "grade": "FAIL",
+        "h4_trend": "DOWN",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 0.226004,
+        "symbol": "WLD",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 0.208203,
+        "tp2": 0.202269
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "DOWN",
+        "direction": "SHORT",
+        "entry": 146.43,
+        "grade": "FAIL",
+        "h4_trend": "DOWN",
+        "in_mid_range": true,
+        "regime": "ALIGNED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 149.809,
+        "symbol": "TAO",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 139.671,
+        "tp2": 136.292
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 47918.0,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 48439.04,
+        "symbol": "BTC",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 46875.93,
+        "tp2": 46354.89
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 1568.7,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 1588.68,
+        "symbol": "ETH",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 1528.74,
+        "tp2": 1508.75
+      },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-01T20:00:00Z",
@@ -3776,9 +3906,81 @@
         "status": "SKIPPED",
         "stop": 0.133687,
         "symbol": "ENA",
-        "timestamp_utc": "2027-01-01T21:15:25Z",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
         "tp1": 0.121486,
         "tp2": 0.117419
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 2.429,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 2.51538,
+        "symbol": "LIT",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 2.25624,
+        "tp2": 2.16986
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "UP",
+        "direction": "SHORT",
+        "entry": 0.003643,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": false,
+        "regime": "COUNTER_TREND",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 0.00380264,
+        "symbol": "PUMP",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 0.00332371,
+        "tp2": 0.00316407
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 59.335,
+        "grade": "FAIL",
+        "h4_trend": "UP",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 60.1703,
+        "symbol": "SOL",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 57.6644,
+        "tp2": 56.8291
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-01T21:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 2.597,
+        "grade": "WAIT",
+        "h4_trend": "UP",
+        "in_mid_range": false,
+        "regime": "MIXED",
+        "skip_reason": "WAIT",
+        "status": "SKIPPED",
+        "stop": 2.68022,
+        "symbol": "NEAR",
+        "timestamp_utc": "2027-01-01T21:30:45Z",
+        "tp1": 2.43056,
+        "tp2": 2.34735
       }
     ],
     "taken": []
@@ -3790,5 +3992,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T21:15:25Z"
+  "updated_at_utc": "2027-01-01T21:30:45Z"
 }

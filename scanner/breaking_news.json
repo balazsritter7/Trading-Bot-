@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-01T21:16:00Z",
+  "updated_at": "2027-01-01T21:31:22Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2139112042925797671",
+      "timestamp_utc": "2027-01-01T21:30:28Z",
+      "source_handle": "@LTCFoundation",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: 'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-d…",
+      "summary_hu": "'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-doubled-its-holdings-while-ltc-lost-half-its-value/",
+      "raw_text": "'The Canary Litecoin ETF (LTCC) finished 2026 holding ~220,905 LTC, up 143% from 90,747 LTC a year earlier.' - @thebullsignal https://thebullsignal.com/news/canarys-litecoin-etf-doubled-its-holdings-while-ltc-lost-half-its-value/",
+      "tickers": [
+        "LTC"
+      ],
+      "url": "https://x.com/LTCFoundation/status/2139112042925797671",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17027",
+      "timestamp_utc": "2027-01-01T21:23:22Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.",
+      "summary_hu": "JUST IN: 🇺🇸 🇮🇷 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran. Over $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇮🇷 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran. Over $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes. @WatcherGuru",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://t.me/WatcherGuru/17027",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798838258619BHIMaUGED",
+      "timestamp_utc": "2027-01-01T21:17:38Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+      "summary_hu": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+      "raw_text": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798837625065MADIKTNCUANYCER",
       "timestamp_utc": "2027-01-01T21:07:05Z",
@@ -364,49 +409,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798762383043UTREFPNO",
-      "timestamp_utc": "2027-01-01T00:13:03Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
-      "summary_hu": "UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
-      "raw_text": "UKMTO: TANKER REPORTED EXPLOSION FROM PROJECTILE NEAR OMAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798762263458UTHRAEFAUPOTPSOTVR",
-      "timestamp_utc": "2027-01-01T00:11:03Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
-      "summary_hu": "UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
-      "raw_text": "UKMTO: TANKER HAS REPORTED AN EXPLOSION FROM AN UNKNOWN PROJECTILE ON THE PORT SIDE OF THE VESSEL",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798761429377ToTSTISaOItCCAtPEOI",
-      "timestamp_utc": "2026-12-31T23:57:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
-      "summary_hu": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
-      "raw_text": "Trump on Truth Social: Today I Signed an Order Implementing the Communist Control Act, to Prevent Extremist Organizations Insid",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
