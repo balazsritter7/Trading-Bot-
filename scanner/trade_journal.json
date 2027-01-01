@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T18:03:46Z",
+  "updated_at_utc": "2027-01-01T18:18:50Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,8 +23,8 @@
       "tp2": 0.00422754,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.272,
-      "hypothetical_r": -0.272,
+      "r_multiple": -0.446,
+      "hypothetical_r": -0.446,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -49,8 +49,8 @@
       "tp2": 42.2351,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.003,
-      "hypothetical_r": 0.003,
+      "r_multiple": -0.324,
+      "hypothetical_r": -0.324,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -231,8 +231,8 @@
       "tp2": 47592.82,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.697,
-      "hypothetical_r": 0.697,
+      "r_multiple": 0.884,
+      "hypothetical_r": 0.884,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 27
@@ -491,8 +491,8 @@
       "tp2": 0.0925439,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.339,
-      "hypothetical_r": 0.339,
+      "r_multiple": 0.388,
+      "hypothetical_r": 0.388,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 42

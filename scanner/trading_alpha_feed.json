@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:00:55Z",
+  "updated_at": "2027-01-01T18:16:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139061184003219920",
+      "timestamp_utc": "2027-01-01T18:08:22Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+      "summary": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+      "url": "https://x.com/DeItaone/status/2139061184003219920",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2139059473717096913",
+      "timestamp_utc": "2027-01-01T18:01:34Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios. Trump has discussed Iran with Israeli Pri...",
+      "summary": "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios. Trump has discussed Iran with Israeli Prime Minister Gadi Eisenkot and is expected to meet with his national security team today to consider renewed military action. Israel is reportedly on high alert, while the UK has temporarily withdrawn its embassy staff from Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2139059473717096913",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139058365066076372",
       "timestamp_utc": "2027-01-01T17:57:10Z",
@@ -215,19 +241,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-DeItaone-2139021569229725894",
-      "timestamp_utc": "2027-01-01T15:30:57Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: 🔸 Cuba and Nicaragua are deve...",
-      "summary": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: 🔸 Cuba and Nicaragua are developing unmanned systems, relying heavily on China and possibly Russia for components and training. 🔸 Cuba has likely been testing unmanned surface and underwater vessels for over a year. 🔸 North Korea has ordered drone modernization, likely in response to their effectiveness in Ukraine and the Middle East. The assessment is being…",
-      "url": "https://x.com/DeItaone/status/2139021569229725894",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-FirstSquawk-2139019715926528162",
       "timestamp_utc": "2027-01-01T15:23:35Z",
       "author": "First Squawk",
@@ -338,8 +351,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"
@@ -436,19 +449,6 @@
       "source_label": "X @NickTimiraos"
     },
     {
-      "id": "x-KobeissiLetter-2138742071691506101",
-      "timestamp_utc": "2026-12-31T21:00:20Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain...",
-      "summary": "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain.",
-      "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
       "id": "x-RohOnChain-2138694841488015521",
       "timestamp_utc": "2026-12-31T17:52:39Z",
       "author": "RohOnChain",
@@ -520,8 +520,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "magma-finance:native Shorts got REKT",
-      "summary": "magma-finance:native Shorts got REKT",
+      "title": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
+      "summary": "magma-finance:native Shorts got REKT https://t.co/aetQ39zmVs",
       "url": "https://x.com/coinglass_com/status/2138309741935751676",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -546,8 +546,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "When can we get there😶‍🌫️😶‍🌫️",
-      "summary": "When can we get there😶‍🌫️😶‍🌫️",
+      "title": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
+      "summary": "When can we get there😶‍🌫️😶‍🌫️ https://t.co/xEgsVLVldt",
       "url": "https://x.com/coinglass_com/status/2138254703917994212",
       "source_type": "x",
       "source_label": "X @coinglass_com"
@@ -559,8 +559,8 @@
       "handle": "coinglass_com",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Nice call right?",
-      "summary": "Nice call right? CoinGlass: $47777.7 Link: https://x.com/coinglass_com/status/2137983204103803267",
+      "title": "Nice call right? https://t.co/IQLmwdZ5Ez",
+      "summary": "Nice call right? https://t.co/IQLmwdZ5Ez",
       "url": "https://x.com/coinglass_com/status/2138196014503018849",
       "source_type": "x",
       "source_label": "X @coinglass_com"
