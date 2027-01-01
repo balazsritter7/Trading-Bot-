@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-01T10:00:54Z",
+  "updated_at": "2027-01-01T10:16:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106807",
+      "timestamp_utc": "2027-01-01T10:08:29Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 200,000,000 $TRX (57,395,473 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "TRX"
+      ],
+      "url": "https://whale-alert.io/transaction/tron/5cf82168fe90cf872ba532eaa07b96526e8b01dacc89b427b5e26654fee49c52",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106806",
+      "timestamp_utc": "2027-01-01T10:07:16Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet",
+      "summary_hu": "🚨 🚨 🚨 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet Details",
+      "raw_text": "🚨 🚨 🚨 199,999,999 $TRX (57,406,010 USD) transferred from unknown wallet to unknown wallet Details",
+      "tickers": [
+        "TRX"
+      ],
+      "url": "https://whale-alert.io/transaction/tron/6008aef7d0ffc5661469e85aaec5a911fcda240d541cade308ff95afb6f286b1",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106805",
+      "timestamp_utc": "2027-01-01T10:06:16Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet",
+      "summary_hu": "🚨 🚨 🚨 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet Details",
+      "raw_text": "🚨 🚨 🚨 199,999,999 $TRX (57,382,164 USD) transferred from unknown wallet to unknown new wallet Details",
+      "tickers": [
+        "TRX"
+      ],
+      "url": "https://whale-alert.io/transaction/tron/acfc7b355e2c05f110a85634e87838a9ae92c4f3f1a26bc49fc675765f66067d",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106804",
       "timestamp_utc": "2027-01-01T09:45:19Z",
@@ -363,51 +408,6 @@
       "title_hu": "Makró: TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
       "summary_hu": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
       "raw_text": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751933703WHDTIINAATIA3PAVTOCAPTAPOCR",
-      "timestamp_utc": "2026-12-31T21:18:53Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
-      "summary_hu": "WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
-      "raw_text": "WHITE HOUSE: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO IMPOSE A 35 PERCENT AD VALOREM TARIFF ON CORE AUTOMOBILE PARTS THAT ARE PRODUCTS OF CANADA",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751916765WHOCDTIINAATIT3PAVTIOPVTAPOCR",
-      "timestamp_utc": "2026-12-31T21:18:36Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
-      "summary_hu": "WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
-      "raw_text": "WHITE HOUSE ON CANADA: DETERMINE THAT IT IS NECESSARY AND APPROPRIATE TO INCREASE TO 35 PERCENT AD VALOREM TARIFFS IMPOSED ON PASSENGER VEHICLES THAT ARE PRODUCTS OF CANADA",
-      "tickers": [
-        "SPY"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751836938WHSATTAIOAATPITUSR",
-      "timestamp_utc": "2026-12-31T21:17:16Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
-      "summary_hu": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
-      "raw_text": "WHITE HOUSE: STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF AUTOMOBILES AND THEIR PARTS INTO THE UNITED STATES",
       "tickers": [
         "SPY"
       ],
