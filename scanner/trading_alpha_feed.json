@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:01:04Z",
+  "updated_at": "2027-01-01T02:16:05Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2138819873006657959",
+      "timestamp_utc": "2027-01-01T02:09:29Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 ...",
+      "summary": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex. https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C0ea0ED375F7 https://arkm.com/explorer/address/0x478523B75b23f…",
+      "url": "https://x.com/lookonchain/status/2138819873006657959",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-FirstSquawk-2138816642448847304",
       "timestamp_utc": "2027-01-01T01:56:39Z",
@@ -432,19 +445,6 @@
       "title": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($...",
       "summary": "The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M! He then opened another 10x short on 4,677 $ZEC ($4.85M). Liq. price: $1,086.12 https://x.com/lookonchain/status/2138471685066310133 Lookonchain: The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps Link: https:/…",
       "url": "https://x.com/lookonchain/status/2138514577059185005",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138483474764042482",
-      "timestamp_utc": "2026-12-31T03:52:46Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP ...",
-      "summary": "Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance. https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "url": "https://x.com/lookonchain/status/2138483474764042482",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },

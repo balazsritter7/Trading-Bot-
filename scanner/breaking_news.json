@@ -1,7 +1,24 @@
 {
-  "updated_at": "2027-01-01T02:01:03Z",
+  "updated_at": "2027-01-01T02:16:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11857",
+      "timestamp_utc": "2027-01-01T02:09:31Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whales are accumulating $ETH!",
+      "summary_hu": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex . https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C…",
+      "raw_text": "Whales are accumulating $ETH! 0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago. 0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago. 0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago. 0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex . https://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A https://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C0ea0ED375F7 https://arkm.com/explorer/address/0x478523B75b23f43f82220ED2AC08ba6473d7d2EE https://arkm.com/explorer/address/0x52369383370dE687641c149155397Fa01a8A6e67",
+      "tickers": [
+        "ETH",
+        "COIN",
+        "BNB"
+      ],
+      "url": "https://t.me/lookonchainchannel/11857",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798768368048TNIOIR",
       "timestamp_utc": "2027-01-01T01:52:48Z",
@@ -402,19 +419,6 @@
       ],
       "url": "https://whale-alert.io/transaction/bitcoin/c3148681370b14f3bf5d78b21b75e7e758cd884c5d8f08b0d35917e66a81d830",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117882955905792965",
-      "timestamp_utc": "2026-12-31T21:05:59Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the Unite…",
-      "summary_hu": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role…",
-      "raw_text": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
-      "tickers": [],
-      "url": "https://truthsocial.com/@realDonaldTrump/117882955905792965",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
