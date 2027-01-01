@@ -1907,6 +1907,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T16:15:38Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T16:30:29Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -3526,6 +3531,11 @@
       "reason": "COOLDOWN",
       "symbol": "VVV",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "VVV",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3568,25 +3578,25 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T16:15:38Z",
+    "at_utc": "2027-01-01T16:30:29Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-01T16:00:00Z",
         "daily_trend": "UP",
         "direction": "LONG",
-        "entry": 38.871,
+        "entry": 39.335,
         "grade": "PASS",
         "h4_trend": "UP",
         "in_mid_range": false,
         "regime": "ALIGNED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 37.7496,
+        "stop": 38.1016,
         "symbol": "VVV",
-        "timestamp_utc": "2027-01-01T16:15:38Z",
-        "tp1": 41.1137,
-        "tp2": 42.2351
+        "timestamp_utc": "2027-01-01T16:30:29Z",
+        "tp1": 41.8019,
+        "tp2": 43.0353
       }
     ],
     "taken": []
@@ -3598,5 +3608,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T16:15:38Z"
+  "updated_at_utc": "2027-01-01T16:30:29Z"
 }
