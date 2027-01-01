@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:31:06Z",
+  "updated_at": "2027-01-01T16:46:07Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2139033252317085951",
+      "timestamp_utc": "2027-01-01T16:17:23Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ULTRA-LUXURY REAL ESTATE MARKET IN THE US IS THRIVING DESPITE A DROP IN GENERAL HOME SALES.",
+      "summary": "ULTRA-LUXURY REAL ESTATE MARKET IN THE US IS THRIVING DESPITE A DROP IN GENERAL HOME SALES.",
+      "url": "https://x.com/FirstSquawk/status/2139033252317085951",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2139032241351348422",
       "timestamp_utc": "2027-01-01T16:13:22Z",
@@ -211,19 +224,6 @@
       "title": "IRAN DENIES SENDING WEAPONS TO CUBA FOLLOWING U.S. CLAIM: \"ABSOLUTELY A LIE.\"",
       "summary": "IRAN DENIES SENDING WEAPONS TO CUBA FOLLOWING U.S. CLAIM: \"ABSOLUTELY A LIE.\"",
       "url": "https://x.com/FirstSquawk/status/2139011606784942460",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139011581656891643",
-      "timestamp_utc": "2027-01-01T14:51:16Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KY...",
-      "summary": "FURTHER FOUR PEOPLE WERE INJURED, AND RESCUE WORKERS SAVED A FURTHER 72 PEOPLE, OF WHICH 22 WERE CHILDREN SAID UKRAINE'S STATE EMERGENCY SERVICE IN KYIV.",
-      "url": "https://x.com/FirstSquawk/status/2139011581656891643",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
