@@ -1927,6 +1927,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T17:15:30Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-01T17:30:18Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -3576,6 +3581,16 @@
       "reason": "COOLDOWN",
       "symbol": "PUMP",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "VVV",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "PUMP",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -3618,7 +3633,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T17:15:30Z",
+    "at_utc": "2027-01-01T17:30:18Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -3634,7 +3649,7 @@
         "status": "SKIPPED",
         "stop": 37.9206,
         "symbol": "VVV",
-        "timestamp_utc": "2027-01-01T17:15:30Z",
+        "timestamp_utc": "2027-01-01T17:30:18Z",
         "tp1": 41.6209,
         "tp2": 42.8543
       },
@@ -3652,7 +3667,7 @@
         "status": "SKIPPED",
         "stop": 0.00374282,
         "symbol": "PUMP",
-        "timestamp_utc": "2027-01-01T17:15:30Z",
+        "timestamp_utc": "2027-01-01T17:30:18Z",
         "tp1": 0.00410636,
         "tp2": 0.00422754
       }
@@ -3666,5 +3681,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T17:15:30Z"
+  "updated_at_utc": "2027-01-01T17:30:18Z"
 }
