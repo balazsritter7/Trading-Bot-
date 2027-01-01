@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T03:15:56Z",
+  "updated_at": "2027-01-01T03:30:51Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-2138836779163918776",
+      "timestamp_utc": "2027-01-01T03:16:41Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.",
+      "summary_hu": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
+      "raw_text": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
+      "tickers": [
+        "UNI"
+      ],
+      "url": "https://x.com/lookonchain/status/2138836779163918776",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11861",
       "timestamp_utc": "2027-01-01T02:59:07Z",
@@ -397,22 +412,6 @@
       "title_hu": "Makró: Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
       "summary_hu": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
       "raw_text": "Hyperliquid Strategies Inc Files 8K - Unregistered Equity Sales >PURR",
-      "tickers": [
-        "HYPE",
-        "PURR"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798751610276HSIF8EIDAP",
-      "timestamp_utc": "2026-12-31T21:13:30Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
-      "summary_hu": "Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
-      "raw_text": "Hyperliquid Strategies Inc Files 8K - Entry Into Definitive Agreement >PURR",
       "tickers": [
         "HYPE",
         "PURR"
