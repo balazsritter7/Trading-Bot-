@@ -2072,6 +2072,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T00:15:22Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T00:30:41Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4149,6 +4154,21 @@
       "reason": "COOLDOWN",
       "symbol": "HYPE",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "HYPE",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4191,8 +4211,44 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T00:15:22Z",
+    "at_utc": "2027-01-02T00:30:41Z",
     "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-02T00:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 57.577,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 58.6189,
+        "symbol": "SOL",
+        "timestamp_utc": "2027-01-02T00:30:41Z",
+        "tp1": 55.4933,
+        "tp2": 54.4514
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-02T00:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 0.11793,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 0.122666,
+        "symbol": "ENA",
+        "timestamp_utc": "2027-01-02T00:30:41Z",
+        "tp1": 0.108459,
+        "tp2": 0.103723
+      },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-01T23:00:00Z",
@@ -4207,7 +4263,7 @@
         "status": "SKIPPED",
         "stop": 71.428,
         "symbol": "HYPE",
-        "timestamp_utc": "2027-01-02T00:15:22Z",
+        "timestamp_utc": "2027-01-02T00:30:41Z",
         "tp1": 67.1379,
         "tp2": 65.7079
       }
@@ -4221,5 +4277,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T00:15:22Z"
+  "updated_at_utc": "2027-01-02T00:30:41Z"
 }

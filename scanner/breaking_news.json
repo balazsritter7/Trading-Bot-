@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T00:15:59Z",
+  "updated_at": "2027-01-02T00:31:15Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798849765726ISCVCWAE",
+      "timestamp_utc": "2027-01-02T00:29:25Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
+      "summary_hu": "IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
+      "raw_text": "IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798849428978USIDAMTR",
+      "timestamp_utc": "2027-01-02T00:23:48Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UAE SAYS IT DETECTED A MISSILE THREAT",
+      "summary_hu": "UAE SAYS IT DETECTED A MISSILE THREAT",
+      "raw_text": "UAE SAYS IT DETECTED A MISSILE THREAT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17028",
+      "timestamp_utc": "2027-01-02T00:17:42Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Bitcoin falls under $47,000 as US, Israel and Iran resume war.",
+      "summary_hu": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 Bitcoin falls under $47,000 as US, Israel and Iran resume war. $350,000,000 liquidated from the crypto market in the past 3 hours. @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 Bitcoin falls under $47,000 as US, Israel and Iran resume war. $350,000,000 liquidated from the crypto market in the past 3 hours. @WatcherGuru",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://t.me/WatcherGuru/17028",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7279",
       "timestamp_utc": "2027-01-02T00:12:17Z",
@@ -358,47 +403,6 @@
       "title_hu": "Makró: ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
       "summary_hu": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
       "raw_text": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845199499IAACAOS",
-      "timestamp_utc": "2027-01-01T23:13:19Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
-      "summary_hu": "ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
-      "raw_text": "ISRAEL AIRPORTS AUTHORITY: CIVIL AVIATION OPERATIONS SUSPENDED",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845107910JUAISHRIISUOR",
-      "timestamp_utc": "2027-01-01T23:11:47Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
-      "summary_hu": "JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
-      "raw_text": "JOINT US AND ISRAELI STRIKES HAVE RESUMED IN IRAN -SENIOR US OFFICIAL",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845091175IAISTMSR",
-      "timestamp_utc": "2027-01-01T23:11:31Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
-      "summary_hu": "ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
-      "raw_text": "ISRAEL'S AIRSPACE IS SHUT, TRANSPORT MINISTER SAYS",
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
