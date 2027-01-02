@@ -1,7 +1,65 @@
 {
-  "updated_at": "2027-01-02T02:31:09Z",
+  "updated_at": "2027-01-02T02:46:15Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798857794843QAPTRISPAJ",
+      "timestamp_utc": "2027-01-02T02:43:14Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
+      "summary_hu": "QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
+      "raw_text": "QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798857698512TSNRLFNWIN",
+      "timestamp_utc": "2027-01-02T02:41:38Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
+      "summary_hu": "TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
+      "raw_text": "TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798857143054UWMIFaSTW",
+      "timestamp_utc": "2027-01-02T02:32:23Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
+      "summary_hu": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
+      "raw_text": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798857099481SAIWOPDIAS",
+      "timestamp_utc": "2027-01-02T02:31:39Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
+      "summary_hu": "SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
+      "raw_text": "SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798856938575UMDIHOOUFDAGMOABMOAIIUBIR",
       "timestamp_utc": "2027-01-02T02:28:58Z",
@@ -349,64 +407,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853660725KSICIMA",
-      "timestamp_utc": "2027-01-02T01:34:20Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
-      "summary_hu": "KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
-      "raw_text": "KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853634814SAIWODIHAB",
-      "timestamp_utc": "2027-01-02T01:33:54Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
-      "summary_hu": "SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
-      "raw_text": "SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853596269UIDNTAFK",
-      "timestamp_utc": "2027-01-02T01:33:16Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
-      "summary_hu": "US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
-      "raw_text": "US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853568840UEIQISFAPIQARAADTSUFNR",
-      "timestamp_utc": "2027-01-02T01:32:48Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
-      "summary_hu": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
-      "raw_text": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
