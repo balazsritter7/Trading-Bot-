@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T00:45:59Z",
+  "updated_at": "2027-01-02T00:49:19Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11869",
+      "timestamp_utc": "2027-01-02T00:46:47Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M).",
+      "summary_hu": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M). He has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000. https://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs",
+      "raw_text": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M). He has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000. https://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://t.me/lookonchainchannel/11869",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798850510084NEHITM",
       "timestamp_utc": "2027-01-02T00:41:50Z",
@@ -383,21 +398,6 @@
       "title_hu": "Makró: TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
       "summary_hu": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
       "raw_text": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845668577IMIMLFITTTOTSOIR",
-      "timestamp_utc": "2027-01-01T23:21:08Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
-      "summary_hu": "ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
-      "raw_text": "ISRAELI MILITARY: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARD THE TERRITORY OF THE STATE OF ISRAEL.",
       "tickers": [
         "USO"
       ],

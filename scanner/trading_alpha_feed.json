@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:46:07Z",
+  "updated_at": "2027-01-02T00:49:20Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -83,6 +83,19 @@
       "url": "https://x.com/lookonchain/status/2139161439764115501",
       "source_type": "x",
       "source_label": "X @lookonchain"
+    },
+    {
+      "id": "x-DeItaone-2139160270090174705",
+      "timestamp_utc": "2027-01-02T00:42:06Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "*IRAN LAUNCHES ANOTHER WAVE OF MISSILE ATTACK AT ISRAEL",
+      "summary": "*IRAN LAUNCHES ANOTHER WAVE OF MISSILE ATTACK AT ISRAEL",
+      "url": "https://x.com/DeItaone/status/2139160270090174705",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-DeItaone-2139159436170072363",
@@ -172,19 +185,6 @@
       "title": "ISRAELI MILITARY OFFICIAL SAYS ISRAEL PREPARED FOR A PROLONGED, MULTIFRONT OPERATION",
       "summary": "ISRAELI MILITARY OFFICIAL SAYS ISRAEL PREPARED FOR A PROLONGED, MULTIFRONT OPERATION",
       "url": "https://x.com/DeItaone/status/2139157231707033911",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139157071396266382",
-      "timestamp_utc": "2027-01-02T00:29:24Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRANIAN SUPREME LEADER WAS AMONG THOSE TARGETED IN ATTACKS ON IRAN, FATE UNKOWN -SOURCES FAMILIAR WITH THE MATTER",
-      "summary": "IRANIAN SUPREME LEADER WAS AMONG THOSE TARGETED IN ATTACKS ON IRAN, FATE UNKOWN -SOURCES FAMILIAR WITH THE MATTER",
-      "url": "https://x.com/DeItaone/status/2139157071396266382",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
