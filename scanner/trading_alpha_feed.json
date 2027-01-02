@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:01:00Z",
+  "updated_at": "2027-01-02T08:16:12Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139273759869866038",
+      "timestamp_utc": "2027-01-02T08:13:04Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SEVERAL PEOPLE KILLED AND WOUNDED IN SECOND ATTACK IN IRAQ'S KARBALA PROVINCE, IRAQI SECURITY MEDIA CELL SAYS",
+      "summary": "SEVERAL PEOPLE KILLED AND WOUNDED IN SECOND ATTACK IN IRAQ'S KARBALA PROVINCE, IRAQI SECURITY MEDIA CELL SAYS",
+      "url": "https://x.com/FirstSquawk/status/2139273759869866038",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139272899454451960",
+      "timestamp_utc": "2027-01-02T08:09:39Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US HALTS HORMUZ TRANSIT SUPPORT AS IRAN CONFLICT FLARES AGAIN",
+      "summary": "US HALTS HORMUZ TRANSIT SUPPORT AS IRAN CONFLICT FLARES AGAIN",
+      "url": "https://x.com/FirstSquawk/status/2139272899454451960",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139272173932134400",
+      "timestamp_utc": "2027-01-02T08:06:46Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAQ SAYS ERBIL AIRPORT WAS TARGETED, INA REPORTS",
+      "summary": "IRAQ SAYS ERBIL AIRPORT WAS TARGETED, INA REPORTS",
+      "url": "https://x.com/FirstSquawk/status/2139272173932134400",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139271407414694340",
+      "timestamp_utc": "2027-01-02T08:03:43Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SOUTH KOREA TO CONSIDER GASOLINE PRICE CAP IF OIL PRICES SURGE, GOVERNMENT SAYS",
+      "summary": "SOUTH KOREA TO CONSIDER GASOLINE PRICE CAP IF OIL PRICES SURGE, GOVERNMENT SAYS",
+      "url": "https://x.com/FirstSquawk/status/2139271407414694340",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139271130125074653",
+      "timestamp_utc": "2027-01-02T08:02:37Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "RENEWED ATTACKS ON IRAN PUT FRESH UPWARD PRESSURE ON GLOBAL OIL PRICES Renewed US and Israeli airstrikes on Iran have intensified concerns over global...",
+      "summary": "RENEWED ATTACKS ON IRAN PUT FRESH UPWARD PRESSURE ON GLOBAL OIL PRICES Renewed US and Israeli airstrikes on Iran have intensified concerns over global oil supplies, pushing crude prices higher amid fears of further disruptions to energy infrastructure in the Middle East. West Texas Intermediate (WTI) crude futures surged nearly 8% in weekend trading, while Brent crude had already climbed 7.1% to $90.33 per barrel on the last trading day of 2026. Market analysts warned that B…",
+      "url": "https://x.com/FirstSquawk/status/2139271130125074653",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-JavierBlas-2139270192689741832",
+      "timestamp_utc": "2027-01-02T07:58:54Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "Iran says oil tankers are prohibited from berthing at any terminal in the Persian Gulf and the Sea of Oman from 5pm Tehran time (1.30pm GMT) today, Ja...",
+      "summary": "Iran says oil tankers are prohibited from berthing at any terminal in the Persian Gulf and the Sea of Oman from 5pm Tehran time (1.30pm GMT) today, Jan 2. \"Any oil terminal that violates this prohibition will be a legitimate target for us,\" the Iranian military said.",
+      "url": "https://x.com/JavierBlas/status/2139270192689741832",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
+    {
       "id": "x-FirstSquawk-2139269346270810335",
       "timestamp_utc": "2027-01-02T07:55:32Z",
       "author": "First Squawk",
@@ -81,71 +159,6 @@
       "title": "KUWAITI ARMY SAYS ITS AIR DEFENCES ARE CURRENTLY INTERCEPTING HOSTILE MISSILE ATTACKS LAUNCHED BY IRAN",
       "summary": "KUWAITI ARMY SAYS ITS AIR DEFENCES ARE CURRENTLY INTERCEPTING HOSTILE MISSILE ATTACKS LAUNCHED BY IRAN",
       "url": "https://x.com/FirstSquawk/status/2139269346270810335",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139269106352427517",
-      "timestamp_utc": "2027-01-02T07:54:35Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SIRENS SOUNDED ACROSS KUWAIT, STATE MEDIA REPORTS",
-      "summary": "SIRENS SOUNDED ACROSS KUWAIT, STATE MEDIA REPORTS",
-      "url": "https://x.com/FirstSquawk/status/2139269106352427517",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139268348638872027",
-      "timestamp_utc": "2027-01-02T07:51:34Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHARJ",
-      "summary": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHARJ",
-      "url": "https://x.com/FirstSquawk/status/2139268348638872027",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139268198973440247",
-      "timestamp_utc": "2027-01-02T07:50:58Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI CIVIL DEFENCE SAYS DANGER HAS PASSED IN RIYADH",
-      "summary": "SAUDI CIVIL DEFENCE SAYS DANGER HAS PASSED IN RIYADH",
-      "url": "https://x.com/FirstSquawk/status/2139268198973440247",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139267045346935288",
-      "timestamp_utc": "2027-01-02T07:46:23Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IAEA, CITING IRAN'S INRA, SAYS NO RISE IN OFF-SITE RADIATION LEVELS HAS BEEN REPORTED",
-      "summary": "IAEA, CITING IRAN'S INRA, SAYS NO RISE IN OFF-SITE RADIATION LEVELS HAS BEEN REPORTED",
-      "url": "https://x.com/FirstSquawk/status/2139267045346935288",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139266730509893747",
-      "timestamp_utc": "2027-01-02T07:45:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IAEA SAYS IRAN'S INRA INFORMED IT FORDOW NUCLEAR FACILITY WAS HIT BY AERIAL AND MISSILE ATTACKS EARLY FRIDAY LOCAL TIME",
-      "summary": "IAEA SAYS IRAN'S INRA INFORMED IT FORDOW NUCLEAR FACILITY WAS HIT BY AERIAL AND MISSILE ATTACKS EARLY FRIDAY LOCAL TIME",
-      "url": "https://x.com/FirstSquawk/status/2139266730509893747",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -577,19 +590,6 @@
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-NickTimiraos-2138351388040294757",
-      "timestamp_utc": "2026-12-30T19:07:54Z",
-      "author": "Nick Timiraos",
-      "handle": "NickTimiraos",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeti...",
-      "summary": "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observed that acknowledging relevant developments in the postmeeting statement could help clarify the rationale for the policy action.” Nick Timiraos: Six months in, Kevin Warsh is caught between the Fed he wants and the Fed he has. He wants a Fed that makes better decisions because it says less and doesn't tie its…",
-      "url": "https://x.com/NickTimiraos/status/2138351388040294757",
-      "source_type": "x",
-      "source_label": "X @NickTimiraos"
     }
   ]
 }

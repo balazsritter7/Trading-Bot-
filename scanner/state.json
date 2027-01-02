@@ -5036,7 +5036,7 @@
         ],
         "timestamp_utc": "2027-01-02T08:00:22Z"
       },
-      "status": "sent"
+      "status": "duplicate_filtered"
     }
   ],
   "flash_crash_alerts": {
@@ -5061,11 +5061,11 @@
     "held": 0,
     "last_error": null,
     "parked": 0,
-    "sent": 1
+    "sent": 0
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -1.277,
+    "btc_vs_sma20_pct": -1.101,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5074,19 +5074,17 @@
       "held": 0,
       "last_error": null,
       "parked": 0,
-      "sent": 1
+      "sent": 0
     },
-    "errors": [
-      "SHOP: no bars"
-    ],
+    "errors": [],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
-    "held": [],
-    "measure_ok": true,
-    "sent": [
+    "held": [
       "ENA"
     ],
+    "measure_ok": true,
+    "sent": [],
     "signal_count": 1,
     "spikes": [
       {
@@ -5126,8 +5124,20 @@
       }
     ],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
     "top10": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.451,
+        "symbol": "kSHIB",
+        "vol_ratio": 5.97
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.092,
+        "symbol": "ARB",
+        "vol_ratio": 3.989
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -7.586,
@@ -5142,6 +5152,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.29,
+        "symbol": "PYTH",
+        "vol_ratio": 3.382
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -0.413,
         "symbol": "SUI",
         "vol_ratio": 2.799
@@ -5151,6 +5167,12 @@
         "bar_return_pct": -0.877,
         "symbol": "UNI",
         "vol_ratio": 2.662
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.297,
+        "symbol": "AVAX",
+        "vol_ratio": 2.519
       },
       {
         "asset_class": "crypto",
@@ -5163,33 +5185,21 @@
         "bar_return_pct": -0.956,
         "symbol": "AERO",
         "vol_ratio": 2.461
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -2.395,
-        "symbol": "ENA",
-        "vol_ratio": 2.39
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.306,
-        "symbol": "STX",
-        "vol_ratio": 2.006
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.681,
-        "symbol": "PENDLE",
-        "vol_ratio": 1.808
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.259,
-        "symbol": "kPEPE",
-        "vol_ratio": 1.8
       }
     ],
     "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.451,
+        "symbol": "kSHIB",
+        "vol_ratio": 5.97
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.092,
+        "symbol": "ARB",
+        "vol_ratio": 3.989
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -7.586,
@@ -5204,21 +5214,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.413,
-        "symbol": "SUI",
-        "vol_ratio": 2.799
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.877,
-        "symbol": "UNI",
-        "vol_ratio": 2.662
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.882,
-        "symbol": "MON",
-        "vol_ratio": 2.514
+        "bar_return_pct": 0.29,
+        "symbol": "PYTH",
+        "vol_ratio": 3.382
       }
     ],
     "triggered": [
@@ -5229,9 +5227,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T08:00:22Z",
+  "last_scan_utc": "2027-01-02T08:15:39Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T08:00:22Z",
+    "checked_at_utc": "2027-01-02T08:15:39Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

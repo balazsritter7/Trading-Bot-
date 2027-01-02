@@ -1,7 +1,65 @@
 {
-  "updated_at": "2027-01-02T08:00:59Z",
+  "updated_at": "2027-01-02T08:16:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798877706107SDMADIADTBMLFITTRRR",
+      "timestamp_utc": "2027-01-02T08:15:06Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
+      "summary_hu": "SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
+      "raw_text": "SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798877681636SAITIMTR",
+      "timestamp_utc": "2027-01-02T08:14:41Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
+      "summary_hu": "SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
+      "raw_text": "SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798877650179UEITSCIOFA",
+      "timestamp_utc": "2027-01-02T08:14:10Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US Embassy in Saudi Capital Is on Fire, AP Says",
+      "summary_hu": "US Embassy in Saudi Capital Is on Fire, AP Says",
+      "raw_text": "US Embassy in Saudi Capital Is on Fire, AP Says",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798877459145QSIAHIAW",
+      "timestamp_utc": "2027-01-02T08:10:59Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
+      "summary_hu": "Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
+      "raw_text": "Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798876603092ISUEIBTWDI",
       "timestamp_utc": "2027-01-02T07:56:43Z",
@@ -359,67 +417,6 @@
       "raw_text": "OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
       "tickers": [
         "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2139240348052504705",
-      "timestamp_utc": "2027-01-02T06:00:19Z",
-      "source_handle": "@ONEchain_game",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: ONE Corp. CEO Henry Chang's New Year message to employees: \"To Transform or to be transformed, that's the question.\"",
-      "summary_hu": "ONE Corp. CEO Henry Chang's New Year message to employees: \"To Transform or to be transformed, that's the question.\" The goal for 2027 is to turn action on AI and blockchain into concrete results, with more active M&A and a shift to an AI-native company. Article (Korean): https://www.inews24.com/view/9994335",
-      "raw_text": "ONE Corp. CEO Henry Chang's New Year message to employees: \"To Transform or to be transformed, that's the question.\" The goal for 2027 is to turn action on AI and blockchain into concrete results, with more active M&A and a shift to an AI-native company. Article (Korean): https://www.inews24.com/view/9994335",
-      "tickers": [
-        "CROSS",
-        "ONE"
-      ],
-      "url": "https://x.com/ONEchain_game/status/2139240348052504705",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798868895188SAI2IMTK",
-      "timestamp_utc": "2027-01-02T05:48:15Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA INTERCEPTS 2 IRANIAN MISSILES TARGERTING KHARJ:SPA",
-      "summary_hu": "SAUDI ARABIA INTERCEPTS 2 IRANIAN MISSILES TARGERTING KHARJ:SPA",
-      "raw_text": "SAUDI ARABIA INTERCEPTS 2 IRANIAN MISSILES TARGERTING KHARJ:SPA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798868891972SAITIBMHTAKSNAR",
-      "timestamp_utc": "2027-01-02T05:48:11Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA INTERCEPTS TWO IRANIAN BALLISTIC MISSILES HEADED TOWARDS AL KHARJ - STATE NEWS AGENCY",
-      "summary_hu": "SAUDI ARABIA INTERCEPTS TWO IRANIAN BALLISTIC MISSILES HEADED TOWARDS AL KHARJ - STATE NEWS AGENCY",
-      "raw_text": "SAUDI ARABIA INTERCEPTS TWO IRANIAN BALLISTIC MISSILES HEADED TOWARDS AL KHARJ - STATE NEWS AGENCY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798867953797U1rCatAcfNsR",
-      "timestamp_utc": "2027-01-02T05:32:33Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US Curbs China's Access to AI Chips After Nvidia Scandal",
-      "summary_hu": "US Curbs China's Access to AI Chips After Nvidia Scandal",
-      "raw_text": "US Curbs China's Access to AI Chips After Nvidia Scandal",
-      "tickers": [
-        "NVDA"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
