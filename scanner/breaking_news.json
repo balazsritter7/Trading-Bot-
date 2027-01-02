@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:16:05Z",
+  "updated_at": "2027-01-02T10:31:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798885211832SIOTRIHDTBTSOIAIAOICR",
+      "timestamp_utc": "2027-01-02T10:20:11Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
+      "summary_hu": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
+      "raw_text": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798880084646AVIOAGCHBITICQRLAMICPSR",
       "timestamp_utc": "2027-01-02T08:54:44Z",
@@ -402,21 +417,6 @@
       "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
       "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
       "raw_text": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798871383556SSFTAFB",
-      "timestamp_utc": "2027-01-02T06:29:43Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
-      "summary_hu": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
-      "raw_text": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
       "tickers": [
         "USO"
       ],

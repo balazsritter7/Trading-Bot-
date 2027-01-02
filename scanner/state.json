@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.732,
+    "btc_vs_sma20_pct": -0.236,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5132,6 +5132,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.25,
+        "symbol": "ONDO",
+        "vol_ratio": 1.73
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -0.779,
         "symbol": "USELESS",
         "vol_ratio": 1.727
@@ -5141,12 +5147,6 @@
         "bar_return_pct": 0.128,
         "symbol": "BNB",
         "vol_ratio": 1.596
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.15,
-        "symbol": "ASTER",
-        "vol_ratio": 1.533
       }
     ],
     "top5": [
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T10:15:30Z",
+  "last_scan_utc": "2027-01-02T10:30:33Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T10:15:30Z",
+    "checked_at_utc": "2027-01-02T10:30:33Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
