@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T19:01:00Z",
+  "updated_at": "2027-01-02T19:16:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798916822397WIPTLMSoITRVtCtJTUL",
+      "timestamp_utc": "2027-01-02T19:07:02Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: WHITEHOUSE: Icymi President Trump Launches Massive Strikes on Irans Terror Regime Vows to Crush the Jihadists Targeting US Leaders",
+      "summary_hu": "WHITEHOUSE: Icymi President Trump Launches Massive Strikes on Irans Terror Regime Vows to Crush the Jihadists Targeting US Leaders",
+      "raw_text": "WHITEHOUSE: Icymi President Trump Launches Massive Strikes on Irans Terror Regime Vows to Crush the Jihadists Targeting US Leaders",
+      "tickers": [
+        "USO"
+      ],
+      "url": "https://whitehouse.gov/releases/2027/01/icymi-president-trump-launches-massive-strikes-on-irans-terror-regime-vows-to-crush-the-jihadists-targeting-u-s-leaders",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7284",
       "timestamp_utc": "2027-01-02T18:07:15Z",
@@ -394,22 +409,6 @@
       "raw_text": "IRAN'S IRGC SAYS IT LAUNCHED ATTACK TOWARDS PETROCHEMICAL INFRASTRUCTURE IN UAE, SAUDI ARABIA - STATE MEDIA",
       "tickers": [
         "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798896153269AHSINC",
-      "timestamp_utc": "2027-01-02T13:22:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Araghchi Says Strait of Hormuz Is Now Closed",
-      "summary_hu": "Araghchi Says Strait of Hormuz Is Now Closed",
-      "raw_text": "Araghchi Says Strait of Hormuz Is Now Closed",
-      "tickers": [
-        "USO",
-        "OIL"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:01:02Z",
+  "updated_at": "2027-01-02T19:16:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139436132525830451",
+      "timestamp_utc": "2027-01-02T18:58:17Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL PM EISENKOT DOES NOT ADDRESS TRUMP CLAIM OF KHAMENEI DEATH Israeli Prime Minister **Gadi Eisenkot** did not address whether Iran’s leader **Mo...",
+      "summary": "ISRAEL PM EISENKOT DOES NOT ADDRESS TRUMP CLAIM OF KHAMENEI DEATH Israeli Prime Minister **Gadi Eisenkot** did not address whether Iran’s leader **Mojtaba Khamenei** was killed in a public statement after Trump posted the claim online. Eisenkot discussed joint U.S.-Israeli attacks on Iran aimed at **\"thwarting the Iranian nuclear endeavor.\"** He described Khamenei as having a **\"very hard line\"** but did not confirm or deny the death assertion. Regime change was not a goal o…",
+      "url": "https://x.com/DeItaone/status/2139436132525830451",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139434982779003022",
       "timestamp_utc": "2027-01-02T18:53:43Z",
       "author": "Walter Bloomberg",
@@ -133,19 +146,6 @@
       "title": "ISRAELI MILITARY: LAUNCHED ANOTHER WAVE OF STRIKES TOWARDS MILITARY TARGETS BELONGING TO IRAN ACROSS IRAN",
       "summary": "ISRAELI MILITARY: LAUNCHED ANOTHER WAVE OF STRIKES TOWARDS MILITARY TARGETS BELONGING TO IRAN ACROSS IRAN",
       "url": "https://x.com/DeItaone/status/2139429216647327765",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139428866347123051",
-      "timestamp_utc": "2027-01-02T18:29:25Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
-      "summary": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
-      "url": "https://x.com/DeItaone/status/2139428866347123051",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
