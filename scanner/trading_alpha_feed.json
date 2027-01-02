@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:16:07Z",
+  "updated_at": "2027-01-02T01:31:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139172142189265096",
+      "timestamp_utc": "2027-01-02T01:29:17Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TO HOLD PRESS CONFERENCE ON IRAN STRIKES Trump announced a press conference at Mar-a-Lago on Saturday, January 2, at 9 AM ET. Defense Secretary ...",
+      "summary": "TRUMP TO HOLD PRESS CONFERENCE ON IRAN STRIKES Trump announced a press conference at Mar-a-Lago on Saturday, January 2, at 9 AM ET. Defense Secretary Pete Hegseth, CIA Director John Ratcliffe and other US officials will join Trump to discuss the military operation against Iran.",
+      "url": "https://x.com/DeItaone/status/2139172142189265096",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-lookonchain-2139169372765933756",
+      "timestamp_utc": "2027-01-02T01:18:16Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago. Over the past week, this whale has accumulated a...",
+      "summary": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago. Over the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M). https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
+      "url": "https://x.com/lookonchain/status/2139169372765933756",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-lookonchain-2139168027593895956",
       "timestamp_utc": "2027-01-02T01:12:56Z",
@@ -172,19 +198,6 @@
       "title": "HEGSETH: ON THE PRESIDENT’S ORDERS, U.S. MILITARY FORCES EXECUTED PRECISION MISSILE, AERIAL, AND DRONE STRIKES AGAINST IRAN’S ISLAMIC REVOLUTIONARY ...",
       "summary": "HEGSETH: ON THE PRESIDENT’S ORDERS, U.S. MILITARY FORCES EXECUTED PRECISION MISSILE, AERIAL, AND DRONE STRIKES AGAINST IRAN’S ISLAMIC REVOLUTIONARY GUARD CORPS",
       "url": "https://x.com/DeItaone/status/2139159150710202722",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139158704134254644",
-      "timestamp_utc": "2027-01-02T00:35:53Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
-      "summary": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
-      "url": "https://x.com/DeItaone/status/2139158704134254644",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -497,19 +510,6 @@
       "title": "Garrett (@GarrettBullish) is buying #gold! He withdrew 100 $PAXG ($355K) from #Binance an hour ago. https://arkm.com/explorer/address/0x4F83BEe69D2058...",
       "summary": "Garrett (@GarrettBullish) is buying #gold! He withdrew 100 $PAXG ($355K) from #Binance an hour ago. https://arkm.com/explorer/address/0x4F83BEe69D205836024A1A0b5c9738854649C2a3",
       "url": "https://x.com/lookonchain/status/2138862102374990011",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138836779163918776",
-      "timestamp_utc": "2027-01-01T03:16:40Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C...",
-      "summary": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
-      "url": "https://x.com/lookonchain/status/2138836779163918776",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },
