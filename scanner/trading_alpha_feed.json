@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:46:03Z",
+  "updated_at": "2027-01-02T18:01:13Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,110 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139420919730712890",
+      "timestamp_utc": "2027-01-02T17:57:50Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL ANNOUNCES DEATH OF IRAN’S SUPREME LEADER Israeli Prime Minister Gadi Eisenkot informed President Trump in a phone call that Iranian Supreme Le...",
+      "summary": "ISRAEL ANNOUNCES DEATH OF IRAN’S SUPREME LEADER Israeli Prime Minister Gadi Eisenkot informed President Trump in a phone call that Iranian Supreme Leader Mojtaba Khamenei was killed in the renewed military campaign, according to the Israeli prime minister’s office.",
+      "url": "https://x.com/DeItaone/status/2139420919730712890",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139419841350009190",
+      "timestamp_utc": "2027-01-02T17:53:33Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP WARNS IRAN: TONIGHT IS GOING TO BE BRUTAL",
+      "summary": "TRUMP WARNS IRAN: TONIGHT IS GOING TO BE BRUTAL",
+      "url": "https://x.com/DeItaone/status/2139419841350009190",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139419808949252208",
+      "timestamp_utc": "2027-01-02T17:53:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Iraq closes airspace to all inbound, departing and transiting flights for 72 hours as a precautionary measure - State News Agency",
+      "summary": "Iraq closes airspace to all inbound, departing and transiting flights for 72 hours as a precautionary measure - State News Agency",
+      "url": "https://x.com/FirstSquawk/status/2139419808949252208",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139419749734092997",
+      "timestamp_utc": "2027-01-02T17:53:11Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Trump: Ayatollah Mojtaba Khamenei is dead Israeli PM: Spoke to Trump, who told him Khamenei was killed during opening air strike Israel's Eisenkot con...",
+      "summary": "Trump: Ayatollah Mojtaba Khamenei is dead Israeli PM: Spoke to Trump, who told him Khamenei was killed during opening air strike Israel's Eisenkot confirms Iran's leader Mojtaba Khamenei dead - Statement",
+      "url": "https://x.com/FirstSquawk/status/2139419749734092997",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139419661263667533",
+      "timestamp_utc": "2027-01-02T17:52:50Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Trump: Numerous of the highest ranking generals are dead",
+      "summary": "Trump: Numerous of the highest ranking generals are dead",
+      "url": "https://x.com/FirstSquawk/status/2139419661263667533",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139419609224855554",
+      "timestamp_utc": "2027-01-02T17:52:37Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Israeli Military Spokesman: Israel struck Nantanz enrichment facility in Iran",
+      "summary": "Israeli Military Spokesman: Israel struck Nantanz enrichment facility in Iran",
+      "url": "https://x.com/FirstSquawk/status/2139419609224855554",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139419554979942857",
+      "timestamp_utc": "2027-01-02T17:52:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Israel's FM: We don't know yet if Iran's Supreme Leader Khamene! is dead",
+      "summary": "Israel's FM: We don't know yet if Iran's Supreme Leader Khamene! is dead",
+      "url": "https://x.com/FirstSquawk/status/2139419554979942857",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139419324758597784",
+      "timestamp_utc": "2027-01-02T17:51:30Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes target...",
+      "summary": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes targeting military facilities in Cyprus and Saudi Arabia. The IRGC also claimed significant US military casualties in Saudi Arabia and vowed to continue retaliatory operations. The claims and reported casualties have not been independently verified.",
+      "url": "https://x.com/DeItaone/status/2139419324758597784",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139417933990539560",
       "timestamp_utc": "2027-01-02T17:45:58Z",
       "author": "Walter Bloomberg",
@@ -124,19 +228,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-DeItaone-2139416411105792341",
-      "timestamp_utc": "2027-01-02T17:39:55Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI PM, DEFENSE MINISTER TO HOLD NEWS CONFERENCE AT 1830 GMT",
-      "summary": "ISRAELI PM, DEFENSE MINISTER TO HOLD NEWS CONFERENCE AT 1830 GMT",
-      "url": "https://x.com/DeItaone/status/2139416411105792341",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-RohOnChain-2139416170830979186",
       "timestamp_utc": "2027-01-02T17:38:58Z",
       "author": "RohOnChain",
@@ -148,32 +239,6 @@
       "url": "https://x.com/RohOnChain/status/2139416170830979186",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-DeItaone-2139415341448974817",
-      "timestamp_utc": "2027-01-02T17:35:40Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP ANNOUNCES DEATH OF IRAN’S SUPREME LEADER MOJTABA KHAMENEI President Trump announced that Iranian Supreme Leader Mojtaba Khamenei has been kille...",
-      "summary": "TRUMP ANNOUNCES DEATH OF IRAN’S SUPREME LEADER MOJTABA KHAMENEI President Trump announced that Iranian Supreme Leader Mojtaba Khamenei has been killed, alongside several senior Iranian military commanders. Trump described his death as the “biggest, and most important, moment of the war.” The announcement has not yet been independently verified or confirmed by Iranian authorities.",
-      "url": "https://x.com/DeItaone/status/2139415341448974817",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139412552316506164",
-      "timestamp_utc": "2027-01-02T17:24:35Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL FM SAYS WON'T INTERFERE IN US POLITICS, WE WANT TO WORK WITH THE DEMOCRATS",
-      "summary": "ISRAEL FM SAYS WON'T INTERFERE IN US POLITICS, WE WANT TO WORK WITH THE DEMOCRATS",
-      "url": "https://x.com/DeItaone/status/2139412552316506164",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139411132347765133",
@@ -189,32 +254,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139411085715538267",
-      "timestamp_utc": "2027-01-02T17:18:45Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Saudi Arabia summons Iranian ambassador to the Kingdom - Saudi Foreign Ministry",
-      "summary": "Saudi Arabia summons Iranian ambassador to the Kingdom - Saudi Foreign Ministry",
-      "url": "https://x.com/FirstSquawk/status/2139411085715538267",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139411038886154523",
-      "timestamp_utc": "2027-01-02T17:18:34Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume Monday during daytime, permitted around the clock on T...",
-      "summary": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume Monday during daytime, permitted around the clock on Tuesday, up to 4 flights per hour",
-      "url": "https://x.com/FirstSquawk/status/2139411038886154523",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2139410140852011196",
       "timestamp_utc": "2027-01-02T17:15:00Z",
       "author": "The Kobeissi Letter",
@@ -226,45 +265,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139410140852011196",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2139404884642550196",
-      "timestamp_utc": "2027-01-02T16:54:07Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Iraq suspends all loading and unloading operations at southern ports as temporary precautionary measure - State News Agency",
-      "summary": "Iraq suspends all loading and unloading operations at southern ports as temporary precautionary measure - State News Agency",
-      "url": "https://x.com/FirstSquawk/status/2139404884642550196",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139404830674444487",
-      "timestamp_utc": "2027-01-02T16:53:54Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume on Monday during daytime and up to 4 flights an hour",
-      "summary": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume on Monday during daytime and up to 4 flights an hour",
-      "url": "https://x.com/FirstSquawk/status/2139404830674444487",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139404781416521904",
-      "timestamp_utc": "2027-01-02T16:53:42Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Anthropic CEO Amodei: Very glad to see that the AI Overwatch Act, the Chip Security Act and the MATCH Act are now law - New laws should make anyone wo...",
-      "summary": "Anthropic CEO Amodei: Very glad to see that the AI Overwatch Act, the Chip Security Act and the MATCH Act are now law - New laws should make anyone worried about competition with China more comfortable",
-      "url": "https://x.com/FirstSquawk/status/2139404781416521904",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2139395136039612551",

@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T17:46:02Z",
+  "updated_at": "2027-01-02T18:01:12Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798912236245UACCoCTEOTO",
+      "timestamp_utc": "2027-01-02T17:50:36Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US AI Chip Curbs on China Take Effect Over Trump Objections",
+      "summary_hu": "US AI Chip Curbs on China Take Effect Over Trump Objections",
+      "raw_text": "US AI Chip Curbs on China Take Effect Over Trump Objections",
+      "tickers": [
+        "QQQ"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798911949233ICATAIDATFF7HAPMSNAR",
+      "timestamp_utc": "2027-01-02T17:45:49Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAQ CLOSES AIRSPACE TO ALL INBOUND, DEPARTING AND TRANSITING FLIGHTS FOR 72 HOURS AS PRECAUTIONARY MEASURE - STATE NEWS AGENCY",
+      "summary_hu": "IRAQ CLOSES AIRSPACE TO ALL INBOUND, DEPARTING AND TRANSITING FLIGHTS FOR 72 HOURS AS PRECAUTIONARY MEASURE - STATE NEWS AGENCY",
+      "raw_text": "IRAQ CLOSES AIRSPACE TO ALL INBOUND, DEPARTING AND TRANSITING FLIGHTS FOR 72 HOURS AS PRECAUTIONARY MEASURE - STATE NEWS AGENCY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-whale_alert_io-106820",
       "timestamp_utc": "2027-01-02T17:35:42Z",
@@ -385,34 +415,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798891653881SADFIAK1P",
-      "timestamp_utc": "2027-01-02T12:07:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
-      "summary_hu": "SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
-      "raw_text": "SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7282",
-      "timestamp_utc": "2027-01-02T11:50:25Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS",
-      "summary_hu": "INTEL: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS His death is not confirmed. Iran has told regional leaders that he survived, The Guardian reports. Tehran has not publicly shown proof. The Israeli strike flattened a compound in the city of Mashhad early Saturday local time. A senior Israeli official said there were \"strong indications\" Khamenei was inside. A senior US o…",
-      "raw_text": "INTEL: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS His death is not confirmed. Iran has told regional leaders that he survived, The Guardian reports. Tehran has not publicly shown proof. The Israeli strike flattened a compound in the city of Mashhad early Saturday local time. A senior Israeli official said there were \"strong indications\" Khamenei was inside. A senior US official put the condition plainly: \"If he was in that building, he's dead.\" President Trump told The New York Times the chance was \"50-50, maybe 70-30\" that Khamenei and Revolutionary Guards chief Ahmad Vahidi were killed. The strike targeted what was believed to be a meeting between them. Trump expects to know within 24 to 48 hours. Khamenei has not appeared in public since succeeding his father this year. His father was killed in an Israeli strike on the war's first day. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139328461575455037",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
     }
   ]
 }
