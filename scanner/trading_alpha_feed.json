@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:46:18Z",
+  "updated_at": "2027-01-02T16:01:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139390514797703498",
+      "timestamp_utc": "2027-01-02T15:57:01Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Israel assesses Iran fighting will last at least a week - Two Senior Israeli Officials",
+      "summary": "Israel assesses Iran fighting will last at least a week - Two Senior Israeli Officials",
+      "url": "https://x.com/FirstSquawk/status/2139390514797703498",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139389936881254880",
+      "timestamp_utc": "2027-01-02T15:54:43Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "French President Macron: I have ordered an air defence warship to sail to the Cyprus area to contribute defensively to the protection of Cyprus and Eu...",
+      "summary": "French President Macron: I have ordered an air defence warship to sail to the Cyprus area to contribute defensively to the protection of Cyprus and Europe",
+      "url": "https://x.com/FirstSquawk/status/2139389936881254880",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139387995895824597",
+      "timestamp_utc": "2027-01-02T15:47:00Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "White House Press Secretary Waltz: Trump has said the deal with Iran is off",
+      "summary": "White House Press Secretary Waltz: Trump has said the deal with Iran is off",
+      "url": "https://x.com/FirstSquawk/status/2139387995895824597",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139387936877498551",
+      "timestamp_utc": "2027-01-02T15:46:46Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
+      "summary": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
+      "url": "https://x.com/DeItaone/status/2139387936877498551",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139387670312735037",
+      "timestamp_utc": "2027-01-02T15:45:43Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Iran's IRGC Navy: Six were oil tankers and two were liquefied gas carriers - Tasnim",
+      "summary": "Iran's IRGC Navy: Six were oil tankers and two were liquefied gas carriers - Tasnim",
+      "url": "https://x.com/FirstSquawk/status/2139387670312735037",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-DeItaone-2139387274211242470",
       "timestamp_utc": "2027-01-02T15:44:08Z",
       "author": "Walter Bloomberg",
@@ -124,19 +189,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139386924121137226",
-      "timestamp_utc": "2027-01-02T15:42:45Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "White House Press Secretary Waltz on Iran's Khamenei: Israel confirmed targeting him - Don't have anything to confirm",
-      "summary": "White House Press Secretary Waltz on Iran's Khamenei: Israel confirmed targeting him - Don't have anything to confirm",
-      "url": "https://x.com/FirstSquawk/status/2139386924121137226",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2139384713915801831",
       "timestamp_utc": "2027-01-02T15:33:58Z",
       "author": "Walter Bloomberg",
@@ -163,17 +215,17 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2139381796114747630",
-      "timestamp_utc": "2027-01-02T15:22:22Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons - Iran leadership is intent to rebuild nuclear weapon faci...",
-      "summary": "CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons - Iran leadership is intent to rebuild nuclear weapon facilities",
-      "url": "https://x.com/FirstSquawk/status/2139381796114747630",
+      "id": "x-JavierBlas-2139381927312265607",
+      "timestamp_utc": "2027-01-02T15:22:53Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "Brent crude oil is now trading above $100 a barrel in 24/7 crypto exchange, up nearly 12% from last close.",
+      "summary": "Brent crude oil is now trading above $100 a barrel in 24/7 crypto exchange, up nearly 12% from last close. Javier Blas: In crypto exchanges where 24/7 oil contracts change hands, proxies for Brent and WTI are up >8% (approaching $98 and $89, respectively). Although imperfect and illiquid, they are a price indicator of where the mainstream oil market would be trading right now if it was open. Link: https://x.com/JavierBlas/status/2139275451227050419",
+      "url": "https://x.com/JavierBlas/status/2139381927312265607",
       "source_type": "x",
-      "source_label": "X @FirstSquawk"
+      "source_label": "X @JavierBlas"
     },
     {
       "id": "x-DeItaone-2139381311886532974",
@@ -189,17 +241,17 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2139379834602336458",
-      "timestamp_utc": "2027-01-02T15:14:34Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Joint Chiefs of Staff Chairman Caine: Plan was more than 350 missions and sorties striking more than 1,000 targets with nearly 1,000 munitions Joint C...",
-      "summary": "Joint Chiefs of Staff Chairman Caine: Plan was more than 350 missions and sorties striking more than 1,000 targets with nearly 1,000 munitions Joint Chiefs of Staff Chairman Caine: US military targeting Iran's ability to generate nuclear, chemical, biological weapons",
-      "url": "https://x.com/FirstSquawk/status/2139379834602336458",
+      "id": "x-lookonchain-2139380390322397216",
+      "timestamp_utc": "2027-01-02T15:16:47Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "This guy made $1.58M by longing #oil in less than a day! 20 hours ago, he opened a long on 162,000 $CL ($13.2M) at $81.48, then closed 33,680 $CL ($3....",
+      "summary": "This guy made $1.58M by longing #oil in less than a day! 20 hours ago, he opened a long on 162,000 $CL ($13.2M) at $81.48, then closed 33,680 $CL ($3.06M) at $90.91, making $317.6K in profit. He still holds a 128,320 $CL ($11.72M) long, with $1.26M in unrealized profit. Wallet: 0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+      "url": "https://x.com/lookonchain/status/2139380390322397216",
       "source_type": "x",
-      "source_label": "X @FirstSquawk"
+      "source_label": "X @lookonchain"
     },
     {
       "id": "x-KobeissiLetter-2139379818428780546",
@@ -213,32 +265,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139379818428780546",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2139379263367516382",
-      "timestamp_utc": "2027-01-02T15:12:18Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Joint Chiefs of Staff Chairman Caine: Second wave of strikes included long-range missiles against targets across Iran",
-      "summary": "Joint Chiefs of Staff Chairman Caine: Second wave of strikes included long-range missiles against targets across Iran",
-      "url": "https://x.com/FirstSquawk/status/2139379263367516382",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-DeItaone-2139379103828484558",
-      "timestamp_utc": "2027-01-02T15:11:40Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TOP US GENERAL CAINE: US DRONES REMAIN OVER IRAN NOW",
-      "summary": "TOP US GENERAL CAINE: US DRONES REMAIN OVER IRAN NOW",
-      "url": "https://x.com/DeItaone/status/2139379103828484558",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-lookonchain-2139372410239635554",
@@ -425,7 +451,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "db",
+      "author": "Tier10k",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -451,7 +477,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "db",
+      "author": "Tier10k",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -477,12 +503,12 @@
     {
       "id": "x-glassnode-2139007427840471105",
       "timestamp_utc": "2027-01-01T14:34:46Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, th…",
-      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B. https://t.co/0ffbc9Veig",
+      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $...",
+      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B.",
       "url": "https://x.com/glassnode/status/2139007427840471105",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -490,41 +516,15 @@
     {
       "id": "x-glassnode-2138973469874458931",
       "timestamp_utc": "2027-01-01T12:19:50Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
-      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
+      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the ...",
+      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago.",
       "url": "https://x.com/glassnode/status/2138973469874458931",
       "source_type": "x",
       "source_label": "X @glassnode"
-    },
-    {
-      "id": "x-JavierBlas-2138922389425520792",
-      "timestamp_utc": "2027-01-01T08:56:51Z",
-      "author": "Javier Blas",
-      "handle": "JavierBlas",
-      "category": "nyersanyag",
-      "category_hu": "Nyersanyag",
-      "title": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran. “Nothing imminent, b...",
-      "summary": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran. “Nothing imminent, but Iran is misbehaving,” Trump told reporters Thursday as he attended a New Year’s Eve celebration.",
-      "url": "https://x.com/JavierBlas/status/2138922389425520792",
-      "source_type": "x",
-      "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-lookonchain-2138920698903200077",
-      "timestamp_utc": "2027-01-01T08:50:08Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨 https://arkm.com/explorer/addr...",
-      "summary": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨 https://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436 https://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
-      "url": "https://x.com/lookonchain/status/2138920698903200077",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
     },
     {
       "id": "x-HyperliquidX-2138862718635647271",
@@ -533,8 +533,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"
@@ -581,12 +581,12 @@
     {
       "id": "x-glassnode-2138613637875167647",
       "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is…",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see. https://t.co/pgYGJUbmIY",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"

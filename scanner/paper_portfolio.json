@@ -2397,6 +2397,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T15:45:42Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T16:00:24Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4663,6 +4668,12 @@
       "reason": "FAIL",
       "symbol": "ETH",
       "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "HYPE",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4705,25 +4716,25 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T15:45:42Z",
+    "at_utc": "2027-01-02T16:00:24Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-02T15:00:00Z",
         "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 1476.6,
+        "direction": "LONG",
+        "entry": 69.352,
         "grade": "FAIL",
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
         "skip_reason": "FAIL",
         "status": "SKIPPED",
-        "stop": 1498.27,
-        "symbol": "ETH",
-        "timestamp_utc": "2027-01-02T15:45:42Z",
-        "tp1": 1433.25,
-        "tp2": 1411.57
+        "stop": 68.0192,
+        "symbol": "HYPE",
+        "timestamp_utc": "2027-01-02T16:00:24Z",
+        "tp1": 72.0175,
+        "tp2": 73.3503
       }
     ],
     "taken": []
@@ -4735,5 +4746,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T15:45:42Z"
+  "updated_at_utc": "2027-01-02T16:00:24Z"
 }

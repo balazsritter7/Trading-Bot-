@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T15:46:17Z",
+  "updated_at": "2027-01-02T16:01:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798905118797WFSPTADMAiRtIT",
+      "timestamp_utc": "2027-01-02T15:51:58Z",
+      "source_handle": "WHITEHOUSE",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WHITEHOUSE: Fact Sheet President Trump Authorizes Decisive Military Action in Response to Iranian Threats",
+      "summary_hu": "WHITEHOUSE: Fact Sheet President Trump Authorizes Decisive Military Action in Response to Iranian Threats",
+      "raw_text": "WHITEHOUSE: Fact Sheet President Trump Authorizes Decisive Military Action in Response to Iranian Threats",
+      "tickers": [
+        "USO"
+      ],
+      "url": "https://whitehouse.gov/briefings-statements/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798904788000WTHSDWIIOR",
+      "timestamp_utc": "2027-01-02T15:46:28Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
+      "summary_hu": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
+      "raw_text": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11877",
       "timestamp_utc": "2027-01-02T15:16:57Z",
@@ -384,36 +414,6 @@
       "title_hu": "Makró: IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
       "summary_hu": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
       "raw_text": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798878568229IMSSITMKAIFTRR",
-      "timestamp_utc": "2027-01-02T08:29:28Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
-      "summary_hu": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
-      "raw_text": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798878043265SPCIICMPSMAIR",
-      "timestamp_utc": "2027-01-02T08:20:43Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
-      "summary_hu": "SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
-      "raw_text": "SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
       "tickers": [
         "USO"
       ],
