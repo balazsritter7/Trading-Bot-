@@ -2472,6 +2472,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T19:30:38Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T19:45:31Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4802,7 +4807,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T19:30:38Z",
+    "at_utc": "2027-01-02T19:45:31Z",
     "skipped": [],
     "taken": []
   },
@@ -4814,5 +4819,5 @@
   "starting_equity_usd": 10000.0,
   "stop_cooldowns": [],
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T19:30:38Z"
+  "updated_at_utc": "2027-01-02T19:45:31Z"
 }

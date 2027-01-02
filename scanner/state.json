@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.54,
+    "btc_vs_sma20_pct": -0.451,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5200,6 +5200,12 @@
     "top10": [
       {
         "asset_class": "crypto",
+        "bar_return_pct": -0.444,
+        "symbol": "JUP",
+        "vol_ratio": 4.389
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 1.108,
         "symbol": "WLD",
         "vol_ratio": 4.127
@@ -5215,12 +5221,6 @@
         "bar_return_pct": 0.0,
         "symbol": "kPEPE",
         "vol_ratio": 3.088
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.26,
-        "symbol": "JUP",
-        "vol_ratio": 2.953
       },
       {
         "asset_class": "crypto",
@@ -5236,30 +5236,36 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.162,
+        "symbol": "DOGE",
+        "vol_ratio": 2.142
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.243,
         "symbol": "KAS",
         "vol_ratio": 2.117
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.079,
+        "symbol": "ONDO",
+        "vol_ratio": 2.084
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.351,
         "symbol": "PONS",
         "vol_ratio": 1.979
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.667,
-        "symbol": "XMR",
-        "vol_ratio": 1.95
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.185,
-        "symbol": "DOGE",
-        "vol_ratio": 1.838
       }
     ],
     "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.444,
+        "symbol": "JUP",
+        "vol_ratio": 4.389
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": 1.108,
@@ -5280,12 +5286,6 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.26,
-        "symbol": "JUP",
-        "vol_ratio": 2.953
-      },
-      {
-        "asset_class": "crypto",
         "bar_return_pct": 0.133,
         "symbol": "DOT",
         "vol_ratio": 2.314
@@ -5297,9 +5297,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T19:30:38Z",
+  "last_scan_utc": "2027-01-02T19:45:31Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T19:30:38Z",
+    "checked_at_utc": "2027-01-02T19:45:31Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
