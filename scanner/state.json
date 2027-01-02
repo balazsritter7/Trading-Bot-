@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-ON",
-    "btc_vs_sma20_pct": 0.237,
+    "btc_vs_sma20_pct": 0.305,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5212,6 +5212,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 3.184,
+        "symbol": "WLD",
+        "vol_ratio": 3.185
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 1.112,
         "symbol": "VVV",
         "vol_ratio": 2.382
@@ -5221,6 +5227,12 @@
         "bar_return_pct": 2.458,
         "symbol": "PYTH",
         "vol_ratio": 2.229
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.431,
+        "symbol": "DOT",
+        "vol_ratio": 2.14
       },
       {
         "asset_class": "crypto",
@@ -5242,21 +5254,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.466,
-        "symbol": "JUP",
-        "vol_ratio": 1.563
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 2.678,
-        "symbol": "GRASS",
-        "vol_ratio": 1.533
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 2.941,
-        "symbol": "PUMP",
-        "vol_ratio": 1.481
+        "bar_return_pct": 0.589,
+        "symbol": "BCH",
+        "vol_ratio": 1.678
       }
     ],
     "top5": [
@@ -5274,6 +5274,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 3.184,
+        "symbol": "WLD",
+        "vol_ratio": 3.185
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 1.112,
         "symbol": "VVV",
         "vol_ratio": 2.382
@@ -5283,12 +5289,6 @@
         "bar_return_pct": 2.458,
         "symbol": "PYTH",
         "vol_ratio": 2.229
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 2.035,
-        "symbol": "UNI",
-        "vol_ratio": 1.979
       }
     ],
     "triggered": [],
@@ -5297,9 +5297,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T18:15:35Z",
+  "last_scan_utc": "2027-01-02T18:30:24Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T18:15:35Z",
+    "checked_at_utc": "2027-01-02T18:30:24Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

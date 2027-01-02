@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:16:09Z",
+  "updated_at": "2027-01-02T18:30:59Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139426824572534986",
+      "timestamp_utc": "2027-01-02T18:21:18Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "FIVE US EMBASSIES TARGETED IN IRANIAN RETALIATORY STRIKES Five US diplomatic missions across Bahrain, Qatar, Saudi Arabia, Iraq and Kuwait were report...",
+      "summary": "FIVE US EMBASSIES TARGETED IN IRANIAN RETALIATORY STRIKES Five US diplomatic missions across Bahrain, Qatar, Saudi Arabia, Iraq and Kuwait were reportedly targeted by Iran, NBC News reports. The White House confirmed that at least three embassies were struck, reporting no American casualties. The US State Department said it would continue reassessing diplomatic security measures across the region.",
+      "url": "https://x.com/DeItaone/status/2139426824572534986",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139425295148974518",
+      "timestamp_utc": "2027-01-02T18:15:13Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN WAR UNLIKELY TO END QUICKLY, OXFORD ANALYTICA WARNS Geopolitical risk firm Oxford Analytica says renewed US-Israeli strikes are too extensive to ...",
+      "summary": "IRAN WAR UNLIKELY TO END QUICKLY, OXFORD ANALYTICA WARNS Geopolitical risk firm Oxford Analytica says renewed US-Israeli strikes are too extensive to suggest an imminent exit strategy. The firm expects Iranian retaliation to continue over “weeks and months, not days,” affecting energy prices and prolonging regional uncertainty. Oxford Analytica also considers regime collapse or forcing Tehran into negotiating concessions “extremely unlikely to succeed.”",
+      "url": "https://x.com/DeItaone/status/2139425295148974518",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2139422755032277003",
       "timestamp_utc": "2027-01-02T18:05:08Z",
@@ -198,32 +224,6 @@
       "title": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes target...",
       "summary": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes targeting military facilities in Cyprus and Saudi Arabia. The IRGC also claimed significant US military casualties in Saudi Arabia and vowed to continue retaliatory operations. The claims and reported casualties have not been independently verified.",
       "url": "https://x.com/DeItaone/status/2139419324758597784",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139417933990539560",
-      "timestamp_utc": "2027-01-02T17:45:58Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL'S EISENKOT CONFIRMS IRAN'S LEADER MOJTABA KHAMENEI DEAD - STATEMENT",
-      "summary": "ISRAEL'S EISENKOT CONFIRMS IRAN'S LEADER MOJTABA KHAMENEI DEAD - STATEMENT",
-      "url": "https://x.com/DeItaone/status/2139417933990539560",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139417842399191154",
-      "timestamp_utc": "2027-01-02T17:45:36Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be th...",
-      "summary": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be the new baseline/floor, and we’ll aim for 160+.” The remarks appear to reference oil prices, although Ghalibaf did not explicitly identify a commodity or pricing benchmark.",
-      "url": "https://x.com/DeItaone/status/2139417842399191154",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
