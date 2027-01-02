@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T07:46:15Z",
+  "updated_at": "2027-01-02T08:00:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798876603092ISUEIBTWDI",
+      "timestamp_utc": "2027-01-02T07:56:43Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
+      "summary_hu": "IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
+      "raw_text": "IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798876576292UEIBCUFDAOSMIMR",
+      "timestamp_utc": "2027-01-02T07:56:16Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
+      "summary_hu": "US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
+      "raw_text": "US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-whale_alert_io-106819",
+      "timestamp_utc": "2027-01-02T07:48:59Z",
+      "source_handle": "@whale_alert",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds",
+      "summary_hu": "📉 📉 📉 Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds Read Analysis",
+      "raw_text": "📉 📉 📉 Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds Read Analysis",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://whale-alert.io/stories/87900283020a7a/Alby-shuts-down-systems-after-hackers-breach-Bitcoin-wallet-service-and-users-report-missing-funds",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798875877711USHTSAICR",
       "timestamp_utc": "2027-01-02T07:44:37Z",
@@ -375,52 +420,6 @@
       "raw_text": "US Curbs China's Access to AI Chips After Nvidia Scandal",
       "tickers": [
         "NVDA"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798867815558INCFNOWWNLNTTDVVRIOTDWVWWSTLPOTOVIMR",
-      "timestamp_utc": "2027-01-02T05:30:15Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFE…",
-      "summary_hu": "IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFENDING VESSELS.” - IRANIAN MEDIA",
-      "raw_text": "IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFENDING VESSELS.” - IRANIAN MEDIA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798866290071IIACWTI",
-      "timestamp_utc": "2027-01-02T05:04:50Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
-      "summary_hu": "IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
-      "raw_text": "IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798866198108IAOTTVTOCBT",
-      "timestamp_utc": "2027-01-02T05:03:18Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
-      "summary_hu": "IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
-      "raw_text": "IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
-      "tickers": [
-        "USO",
-        "OIL"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
