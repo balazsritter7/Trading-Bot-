@@ -5010,7 +5010,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.793,
+    "btc_vs_sma20_pct": -0.842,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 63,
@@ -5077,21 +5077,21 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 2.745,
+        "symbol": "MON",
+        "vol_ratio": 1.62
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.227,
         "symbol": "ADA",
         "vol_ratio": 1.538
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.951,
-        "symbol": "ENA",
-        "vol_ratio": 1.368
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.118,
-        "symbol": "XMR",
-        "vol_ratio": 1.317
+        "bar_return_pct": 0.265,
+        "symbol": "ASTER",
+        "vol_ratio": 1.451
       }
     ],
     "top5": [
@@ -5132,9 +5132,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T07:15:21Z",
+  "last_scan_utc": "2027-01-02T07:30:31Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T07:15:21Z",
+    "checked_at_utc": "2027-01-02T07:30:31Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:20:14Z",
+  "updated_at": "2027-01-02T07:31:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139260917972173151",
+      "timestamp_utc": "2027-01-02T07:22:03Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "QATAR URGES IMMEDIATE DE-ESCALATION AND A RETURN TO DIPLOMACY",
+      "summary": "QATAR URGES IMMEDIATE DE-ESCALATION AND A RETURN TO DIPLOMACY",
+      "url": "https://x.com/FirstSquawk/status/2139260917972173151",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139260642506989722",
+      "timestamp_utc": "2027-01-02T07:20:57Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "LEBANON'S PRESIDENT AOUN CALLS ON LEBANESE NOT TO LET THEIR COUNTRY BE DRAWN INTO FALLOUT FROM CURRENT CONFRONTATION",
+      "summary": "LEBANON'S PRESIDENT AOUN CALLS ON LEBANESE NOT TO LET THEIR COUNTRY BE DRAWN INTO FALLOUT FROM CURRENT CONFRONTATION",
+      "url": "https://x.com/FirstSquawk/status/2139260642506989722",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139259142011507157",
       "timestamp_utc": "2027-01-02T07:14:59Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "IRAQ SHUTS ITS AIRSPACE TO ALL FLIGHTS FOR 24 HOURS, CIVIL AVIATION AUTHORITY ANNOUNCES",
       "summary": "IRAQ SHUTS ITS AIRSPACE TO ALL FLIGHTS FOR 24 HOURS, CIVIL AVIATION AUTHORITY ANNOUNCES",
       "url": "https://x.com/FirstSquawk/status/2139257503313731817",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139256198402806102",
-      "timestamp_utc": "2027-01-02T07:03:17Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SYRIA SUSPENDS FLIGHTS TO AND FROM DAMASCUS FOR 24 HOURS, SANA REPORTS",
-      "summary": "SYRIA SUSPENDS FLIGHTS TO AND FROM DAMASCUS FOR 24 HOURS, SANA REPORTS",
-      "url": "https://x.com/FirstSquawk/status/2139256198402806102",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139255402743423190",
-      "timestamp_utc": "2027-01-02T07:00:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "QATAR'S INTERIOR MINISTRY SAYS DRONE ATTACK ON FACILITY IN WADI ABA SALEEL LOGISTICS AREA CAUSED MATERIAL DAMAGE, WITH NO INJURIES REPORTED",
-      "summary": "QATAR'S INTERIOR MINISTRY SAYS DRONE ATTACK ON FACILITY IN WADI ABA SALEEL LOGISTICS AREA CAUSED MATERIAL DAMAGE, WITH NO INJURIES REPORTED",
-      "url": "https://x.com/FirstSquawk/status/2139255402743423190",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
