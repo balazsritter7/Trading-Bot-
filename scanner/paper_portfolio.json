@@ -2442,6 +2442,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T18:00:23Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T18:15:35Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4736,6 +4741,7 @@
     "daily_dd_limit_pct": 5.0,
     "daily_stop_pct": -2.0,
     "fee_pct_per_side": 0.055,
+    "max_same_dir_crypto": 3,
     "max_total_notional_multiplier": 2.0,
     "min_trading_days": 4,
     "name": "HyroTrader Two-Step",
@@ -4771,7 +4777,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T18:00:23Z",
+    "at_utc": "2027-01-02T18:15:35Z",
     "skipped": [],
     "taken": []
   },
@@ -4783,5 +4789,5 @@
   "starting_equity_usd": 10000.0,
   "stop_cooldowns": [],
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T18:00:23Z"
+  "updated_at_utc": "2027-01-02T18:15:35Z"
 }

@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-02T18:01:12Z",
+  "updated_at": "2027-01-02T18:16:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7284",
+      "timestamp_utc": "2027-01-02T18:07:15Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL STRIKES THE UNDERGROUND NUCLEAR HALLS WHERE IRAN DID MOST OF ITS URANIUM ENRICHMENT",
+      "summary_hu": "INTEL: ISRAEL STRIKES THE UNDERGROUND NUCLEAR HALLS WHERE IRAN DID MOST OF ITS URANIUM ENRICHMENT The halls are at the Natanz nuclear site, and the account of the strike comes from Israel's military. It says Iran did most of its enrichment there for more than 20 years, in defiance of international decisions, and built up many tons of enriched uranium. Enrichment is the process that makes uranium usable as nuclear fu…",
+      "raw_text": "INTEL: ISRAEL STRIKES THE UNDERGROUND NUCLEAR HALLS WHERE IRAN DID MOST OF ITS URANIUM ENRICHMENT The halls are at the Natanz nuclear site, and the account of the strike comes from Israel's military. It says Iran did most of its enrichment there for more than 20 years, in defiance of international decisions, and built up many tons of enriched uranium. Enrichment is the process that makes uranium usable as nuclear fuel or, at high levels, in a bomb. Israel's army also says Natanz was one of more than 300 targets it hit in Iran. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139423292679225523",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798912236245UACCoCTEOTO",
       "timestamp_utc": "2027-01-02T17:50:36Z",
@@ -397,21 +410,6 @@
       "tickers": [
         "USO",
         "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798892441744UTCOATRTTVWSBTUPCSITABR",
-      "timestamp_utc": "2027-01-02T12:20:41Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
-      "summary_hu": "UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
-      "raw_text": "UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
-      "tickers": [
-        "USO"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."

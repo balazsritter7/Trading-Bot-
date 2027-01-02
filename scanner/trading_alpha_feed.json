@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:01:13Z",
+  "updated_at": "2027-01-02T18:16:09Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139422755032277003",
+      "timestamp_utc": "2027-01-02T18:05:08Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN’S TOP SECURITY OFFICIAL VOWS SEVERE RETALIATION AGAINST US Iranian Supreme National Security Council Secretary Mohsen Rezaei warned of a severe ...",
+      "summary": "IRAN’S TOP SECURITY OFFICIAL VOWS SEVERE RETALIATION AGAINST US Iranian Supreme National Security Council Secretary Mohsen Rezaei warned of a severe response to renewed US-Israeli military strikes. Rezaei accused Trump of breaking his promises to end wars and claimed the US military would be unable to deliver on the president’s threats.",
+      "url": "https://x.com/DeItaone/status/2139422755032277003",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2139420960931615231",
+      "timestamp_utc": "2027-01-02T17:58:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Iran’s Speaker of the Parliament Ghalibaf says $130/barrel oil prices will be the “new baseline” and says Iran will “aim for $160+.”",
+      "summary": "BREAKING: Iran’s Speaker of the Parliament Ghalibaf says $130/barrel oil prices will be the “new baseline” and says Iran will “aim for $160+.”",
+      "url": "https://x.com/KobeissiLetter/status/2139420960931615231",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139420919730712890",
       "timestamp_utc": "2027-01-02T17:57:50Z",
@@ -198,19 +224,6 @@
       "title": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be th...",
       "summary": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be the new baseline/floor, and we’ll aim for 160+.” The remarks appear to reference oil prices, although Ghalibaf did not explicitly identify a commodity or pricing benchmark.",
       "url": "https://x.com/DeItaone/status/2139417842399191154",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139417651156013249",
-      "timestamp_utc": "2027-01-02T17:44:51Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI PM SAYS SPOKE TO TRUMP WHO TOLD HIM KHAMENI WAS KILLED DURING OPENING AIR STRIKE",
-      "summary": "ISRAELI PM SAYS SPOKE TO TRUMP WHO TOLD HIM KHAMENI WAS KILLED DURING OPENING AIR STRIKE",
-      "url": "https://x.com/DeItaone/status/2139417651156013249",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -382,19 +395,6 @@
       "url": "https://x.com/JavierBlas/status/2139270192689741832",
       "source_type": "x",
       "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-KobeissiLetter-2139211832812347796",
-      "timestamp_utc": "2027-01-02T04:07:00Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices...",
-      "summary": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices to surge above $95/barrel at the open on Sunday.",
-      "url": "https://x.com/KobeissiLetter/status/2139211832812347796",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-lookonchain-2139169372765933756",
