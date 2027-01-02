@@ -1,7 +1,91 @@
 {
-  "updated_at": "2027-01-01T23:46:00Z",
+  "updated_at": "2027-01-02T00:00:56Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798847918125ISCRTUIAHB",
+      "timestamp_utc": "2027-01-01T23:58:38Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
+      "summary_hu": "Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
+      "raw_text": "Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798847833108UTIINMSN",
+      "timestamp_utc": "2027-01-01T23:57:13Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
+      "summary_hu": "US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
+      "raw_text": "US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798847808459UEIUASNTTTUDTTAACR",
+      "timestamp_utc": "2027-01-01T23:56:48Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
+      "summary_hu": "US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
+      "raw_text": "US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7277",
+      "timestamp_utc": "2027-01-01T23:55:22Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: HUNDREDS OF US AND ISRAELI WARPLANES ARE HITTING IRAN IN AN ASSAULT THAT WILL LAST DAYS, US OFFICIAL SAYS",
+      "summary_hu": "INTEL: HUNDREDS OF US AND ISRAELI WARPLANES ARE HITTING IRAN IN AN ASSAULT THAT WILL LAST DAYS, US OFFICIAL SAYS The official told Fox News reporter Jennifer Griffin that B-1 bombers left US bases many hours earlier carrying large payloads. The official called the assault a \"large scale resumption of Operation Epic Fury\" and said it will last \"not hours, but days.\" Trump has confirmed US missile, air and drone attac…",
+      "raw_text": "INTEL: HUNDREDS OF US AND ISRAELI WARPLANES ARE HITTING IRAN IN AN ASSAULT THAT WILL LAST DAYS, US OFFICIAL SAYS The official told Fox News reporter Jennifer Griffin that B-1 bombers left US bases many hours earlier carrying large payloads. The official called the assault a \"large scale resumption of Operation Epic Fury\" and said it will last \"not hours, but days.\" Trump has confirmed US missile, air and drone attacks. Axios reports that he ordered them despite opposition from several of his aides. Iran's state television says its armed forces have started firing back. Israel's military reported missiles coming from Iran and said its air defenses were working to stop them. Trump warned that the US will destroy Iran's energy industry and other key infrastructure if Iran attacks energy sites in the region. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139148510171660772",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798847596690BBFSMFUBHAF",
+      "timestamp_utc": "2027-01-01T23:53:16Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
+      "summary_hu": "B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
+      "raw_text": "B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798847368485EHIICBAJ",
+      "timestamp_utc": "2027-01-01T23:49:28Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
+      "summary_hu": "EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
+      "raw_text": "EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798846710268HDWABLTEWIIENWIHSJR",
       "timestamp_utc": "2027-01-01T23:38:30Z",
@@ -318,88 +402,6 @@
       "summary_hu": "ISRAELI MILITARY: SIRENS WERE SOUNDED ALL THROUGHOUT ISRAEL",
       "raw_text": "ISRAELI MILITARY: SIRENS WERE SOUNDED ALL THROUGHOUT ISRAEL",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798844424147IPOMBLTI",
-      "timestamp_utc": "2027-01-01T23:00:24Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
-      "summary_hu": "IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
-      "raw_text": "IDF: POSSIBILITY OF MISSILES BEING LAUNCHED TOWARDS ISRAEL",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798844328042SAGOITA",
-      "timestamp_utc": "2027-01-01T22:58:48Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SIRENS ARE GOING OFF IN TEL AVIV",
-      "summary_hu": "SIRENS ARE GOING OFF IN TEL AVIV",
-      "raw_text": "SIRENS ARE GOING OFF IN TEL AVIV",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7274",
-      "timestamp_utc": "2027-01-01T22:56:47Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Ballistic missiles reportedly launched from Iran, target unknown",
-      "summary_hu": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown CONFIRMED - IRGC launching missiles from bases in Kermanshah and Hamadan towards Israel Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
-      "raw_text": "INTEL: Ballistic missiles reportedly launched from Iran, target unknown CONFIRMED - IRGC launching missiles from bases in Kermanshah and Hamadan towards Israel Updates: - SIRENS ACROSS ALL OF ISRAEL - Air defenses activated in Kuwait Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139133765762851165",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7273",
-      "timestamp_utc": "2027-01-01T22:47:34Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS",
-      "summary_hu": "INTEL: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER Twitter | News",
-      "raw_text": "INTEL: U.S. AND ISRAEL LAUNCH MAJOR STRIKES AGAINST IRAN | PER AXIOS Explosions were heard in Tehran, Karaj, Fardis, Eslamshahr, Malard, Bidgneh, and Shahriar. STRIKE ON MASHHAD IRAN WAS ASSASSINATION ATTEMPT BY ISRAEL OF A SENIOR IRANIAN LEADER Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139131447768195160",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798843500700UILFSOITAROXR",
-      "timestamp_utc": "2027-01-01T22:45:00Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
-      "summary_hu": "US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
-      "raw_text": "US, ISRAEL LAUNCHED FRESH STRIKES ON IRANIAN TARGETS -AXIOS REPORTER ON X",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798843341384IADAAEHITEOTCTMNAR",
-      "timestamp_utc": "2027-01-01T22:42:21Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
-      "summary_hu": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
-      "raw_text": "IRANIAN AIR DEFENCES ACTIVATED AFTER EXPLOSIONS HEARD IN THE EAST OF THE CAPITAL TEHRAN - MEHR NEWS AGENCY",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:46:01Z",
+  "updated_at": "2027-01-02T00:00:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139148536251920483",
+      "timestamp_utc": "2027-01-01T23:55:29Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "*B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
+      "summary": "*B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
+      "url": "https://x.com/DeItaone/status/2139148536251920483",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-JavierBlas-2139148274678317131",
+      "timestamp_utc": "2027-01-01T23:54:26Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "Well, that was a full 23 hours of quiet 2027. (Based on Greenwich Mean Time)",
+      "summary": "Well, that was a full 23 hours of quiet 2027. (Based on Greenwich Mean Time)",
+      "url": "https://x.com/JavierBlas/status/2139148274678317131",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
+    {
+      "id": "x-DeItaone-2139147231680737640",
+      "timestamp_utc": "2027-01-01T23:50:18Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "*EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
+      "summary": "*EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
+      "url": "https://x.com/DeItaone/status/2139147231680737640",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139147053653467526",
+      "timestamp_utc": "2027-01-01T23:49:35Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "THE JOINT US-ISRAEL OPERATION INVOLVES MULTIPLE TARGETS ACROSS DIFFERENT CITIES IN IRAN, AND COULD LAST FOR DAYS, PERSON FAMILIAR TELLS REUTERS",
+      "summary": "THE JOINT US-ISRAEL OPERATION INVOLVES MULTIPLE TARGETS ACROSS DIFFERENT CITIES IN IRAN, AND COULD LAST FOR DAYS, PERSON FAMILIAR TELLS REUTERS",
+      "url": "https://x.com/DeItaone/status/2139147053653467526",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139146214709113096",
+      "timestamp_utc": "2027-01-01T23:46:15Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP AND SAUDI CROWN PRINCE SPOKE ON THE PHONE EARLIER ON FRIDAY - SOURCE FAMILIAR WITH THE CONVERSATION",
+      "summary": "TRUMP AND SAUDI CROWN PRINCE SPOKE ON THE PHONE EARLIER ON FRIDAY - SOURCE FAMILIAR WITH THE CONVERSATION",
+      "url": "https://x.com/DeItaone/status/2139146214709113096",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-JavierBlas-2139145835619422632",
       "timestamp_utc": "2027-01-01T23:44:45Z",
       "author": "Javier Blas",
@@ -107,58 +172,6 @@
       "title": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
       "summary": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
       "url": "https://x.com/DeItaone/status/2139144570248011845",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139143968088826308",
-      "timestamp_utc": "2027-01-01T23:37:20Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "*EXPLOSIONS HEARD IN ISRAEL'S TEL AVIV",
-      "summary": "*EXPLOSIONS HEARD IN ISRAEL'S TEL AVIV",
-      "url": "https://x.com/DeItaone/status/2139143968088826308",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139143889181442130",
-      "timestamp_utc": "2027-01-01T23:37:01Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN AUTHORITIES DENY REPORT THAT PETROCHEMICALS PLANT IN SANANDAJ TARGETED - STATE BROADCASTER IRIB",
-      "summary": "IRAN AUTHORITIES DENY REPORT THAT PETROCHEMICALS PLANT IN SANANDAJ TARGETED - STATE BROADCASTER IRIB",
-      "url": "https://x.com/DeItaone/status/2139143889181442130",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139143257779265651",
-      "timestamp_utc": "2027-01-01T23:34:30Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IDF: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARDS ISRAEL",
-      "summary": "IDF: IDENTIFIED MISSILES LAUNCHED FROM IRAN TOWARDS ISRAEL",
-      "url": "https://x.com/DeItaone/status/2139143257779265651",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139141549053096182",
-      "timestamp_utc": "2027-01-01T23:27:43Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP CONFIRMS NEW STRIKES ON IRAN, THREATENS ENERGY INFRASTRUCTURE Trump confirmed a large-scale US military operation against Iran, citing alleged n...",
-      "summary": "TRUMP CONFIRMS NEW STRIKES ON IRAN, THREATENS ENERGY INFRASTRUCTURE Trump confirmed a large-scale US military operation against Iran, citing alleged nuclear, security and global shipping threats. He warned that Iran’s energy infrastructure and other economic assets would be destroyed if Tehran attacks regional energy facilities. Trump also urged Congress to review recently declassified intelligence supporting his decision and reiterated that Iran would never be allowed to ac…",
-      "url": "https://x.com/DeItaone/status/2139141549053096182",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -577,19 +590,6 @@
       "url": "https://x.com/NickTimiraos/status/2138351388040294757",
       "source_type": "x",
       "source_label": "X @NickTimiraos"
-    },
-    {
-      "id": "x-coinglass_com-2138309741935751676",
-      "timestamp_utc": "2026-12-30T16:22:25Z",
-      "author": "CoinGlass",
-      "handle": "coinglass_com",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "magma-finance:native Shorts got REKT",
-      "summary": "magma-finance:native Shorts got REKT",
-      "url": "https://x.com/coinglass_com/status/2138309741935751676",
-      "source_type": "x",
-      "source_label": "X @coinglass_com"
     }
   ]
 }

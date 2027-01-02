@@ -435,12 +435,12 @@
   "created_at_utc": "2026-12-27T16:40:00Z",
   "daily_risk": {
     "blocked_today_count": 0,
-    "daily_pnl_pct": -0.050688,
-    "daily_pnl_usd": -5.169268,
+    "daily_pnl_pct": 0.0,
+    "daily_pnl_usd": 0.0,
     "daily_stop_pct": -2.0,
     "daily_stop_triggered": false,
-    "day_start_equity": 10198.248996919141,
-    "day_utc": "2027-01-01"
+    "day_start_equity": 10193.079728671866,
+    "day_utc": "2027-01-02"
   },
   "equity_history": [
     {
@@ -2062,6 +2062,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-01T23:45:24Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T00:00:19Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4128,6 +4133,12 @@
       "reason": "COOLDOWN",
       "symbol": "TAO",
       "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "HYPE",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4170,43 +4181,25 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-01T23:45:24Z",
+    "at_utc": "2027-01-02T00:00:19Z",
     "skipped": [
       {
         "asset_class": "crypto",
-        "bar_time_utc": "2027-01-01T22:00:00Z",
-        "daily_trend": "UP",
+        "bar_time_utc": "2027-01-01T23:00:00Z",
+        "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 0.00354,
+        "entry": 69.998,
         "grade": "FAIL",
         "h4_trend": "UP",
-        "in_mid_range": false,
-        "regime": "COUNTER_TREND",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 0.00371025,
-        "symbol": "PUMP",
-        "timestamp_utc": "2027-01-01T23:45:24Z",
-        "tp1": 0.0031995,
-        "tp2": 0.00302925
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-01T22:00:00Z",
-        "daily_trend": "DOWN",
-        "direction": "SHORT",
-        "entry": 143.83,
-        "grade": "FAIL",
-        "h4_trend": "DOWN",
         "in_mid_range": true,
-        "regime": "ALIGNED",
-        "skip_reason": "COOLDOWN",
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
         "status": "SKIPPED",
-        "stop": 147.72,
-        "symbol": "TAO",
-        "timestamp_utc": "2027-01-01T23:45:24Z",
-        "tp1": 136.049,
-        "tp2": 132.159
+        "stop": 71.428,
+        "symbol": "HYPE",
+        "timestamp_utc": "2027-01-02T00:00:19Z",
+        "tp1": 67.1379,
+        "tp2": 65.7079
       }
     ],
     "taken": []
@@ -4218,5 +4211,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-01T23:45:24Z"
+  "updated_at_utc": "2027-01-02T00:00:19Z"
 }
