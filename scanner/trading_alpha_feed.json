@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:00:56Z",
+  "updated_at": "2027-01-02T01:16:07Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-lookonchain-2139168027593895956",
+      "timestamp_utc": "2027-01-02T01:12:56Z",
+      "author": "Lookonchain",
+      "handle": "lookonchain",
+      "category": "kripto",
+      "category_hu": "Kripto",
+      "title": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperl...",
+      "summary": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
+      "url": "https://x.com/lookonchain/status/2139168027593895956",
+      "source_type": "x",
+      "source_label": "X @lookonchain"
+    },
     {
       "id": "x-DeItaone-2139162604807324051",
       "timestamp_utc": "2027-01-02T00:51:23Z",
@@ -497,19 +510,6 @@
       "title": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C...",
       "summary": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks. https://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
       "url": "https://x.com/lookonchain/status/2138836779163918776",
-      "source_type": "x",
-      "source_label": "X @lookonchain"
-    },
-    {
-      "id": "x-lookonchain-2138832295394246689",
-      "timestamp_utc": "2027-01-01T02:58:51Z",
-      "author": "Lookonchain",
-      "handle": "lookonchain",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours. https://arkm.co...",
-      "summary": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours. https://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F https://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95 https://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4 https://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650 https://arkm.com/explorer/address/0x…",
-      "url": "https://x.com/lookonchain/status/2138832295394246689",
       "source_type": "x",
       "source_label": "X @lookonchain"
     },

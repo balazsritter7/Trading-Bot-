@@ -1,7 +1,66 @@
 {
-  "updated_at": "2027-01-02T01:00:55Z",
+  "updated_at": "2027-01-02T01:16:06Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798852488200USDASNTTSADTRODAMTBIAHR",
+      "timestamp_utc": "2027-01-02T01:14:48Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
+      "summary_hu": "US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
+      "raw_text": "US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-lookonchainchannel-11871",
+      "timestamp_utc": "2027-01-02T01:12:57Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.",
+      "summary_hu": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
+      "raw_text": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
+      "tickers": [
+        "BTC",
+        "HYPE"
+      ],
+      "url": "https://t.me/lookonchainchannel/11871",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798851765637UIDNTAFB",
+      "timestamp_utc": "2027-01-02T01:02:45Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
+      "summary_hu": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
+      "raw_text": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798851652831ISIDNSWBPFRO",
+      "timestamp_utc": "2027-01-02T01:00:52Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
+      "summary_hu": "IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
+      "raw_text": "IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798851188777ISPMFSCRIAOFOISIIOSSR",
       "timestamp_utc": "2027-01-02T00:53:08Z",
@@ -343,64 +402,6 @@
       "summary_hu": "B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
       "raw_text": "B1 BOMBERS FLEW SECRET MISSION FROM US BASES HOURS AGO: FOX",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798847368485EHIICBAJ",
-      "timestamp_utc": "2027-01-01T23:49:28Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
-      "summary_hu": "EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
-      "raw_text": "EXPLOSIONS HEARD IN IRAQ'S CAPITAL BAGHDAD: AL JAZEERA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798846710268HDWABLTEWIIENWIHSJR",
-      "timestamp_utc": "2027-01-01T23:38:30Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
-      "summary_hu": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
-      "raw_text": "HOUSE DEMOCRATS WILL ADVANCE BINDING LEGISLATION TO END WAR IN IRAN EARLY NEXT WEEK -INCOMING HOUSE SPEAKER JEFFRIES",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7276",
-      "timestamp_utc": "2027-01-01T23:37:12Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS",
-      "summary_hu": "INTEL: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS The missiles came after the U.S. and Israel launched major new strikes on Iran on Friday, their first in more than three months. Iran's state broadcaster said the country was hitting American and Israeli targets in the region. Israel's military said its air defenses were working to intercept the missiles and told people under si…",
-      "raw_text": "INTEL: IRAN FIRES BALLISTIC MISSILES AT ISRAEL, EXPLOSIONS HEARD IN TEL AVIV | PER AXIOS The missiles came after the U.S. and Israel launched major new strikes on Iran on Friday, their first in more than three months. Iran's state broadcaster said the country was hitting American and Israeli targets in the region. Israel's military said its air defenses were working to intercept the missiles and told people under sirens to stay in shelters. Early reports suggest the launches at Tel Aviv were isolated ones rather than a large wave. Israel has closed its airspace and halted all commercial flights. It has also shut schools and most workplaces, with the limits currently set to last until Sunday evening. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139143938447442002",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798846307270IHTSILAPOTJUOAIPFWTAPTRR",
-      "timestamp_utc": "2027-01-01T23:31:47Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
-      "summary_hu": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
-      "raw_text": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
