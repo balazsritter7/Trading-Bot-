@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:01:02Z",
+  "updated_at": "2027-01-02T17:15:55Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139408971471687841",
+      "timestamp_utc": "2027-01-02T17:10:21Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S TOP JOINT MILITARY COMMAND: UPON ORDER BY SUPREME LEADER, SUCCESSIVE ATTACKS AGAINST 'DESPERATE' ENEMY MUST CONTINUE, AND THERE MUST BE NO CESS...",
+      "summary": "IRAN'S TOP JOINT MILITARY COMMAND: UPON ORDER BY SUPREME LEADER, SUCCESSIVE ATTACKS AGAINST 'DESPERATE' ENEMY MUST CONTINUE, AND THERE MUST BE NO CESSATION OF FIRE",
+      "url": "https://x.com/DeItaone/status/2139408971471687841",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139408392036761815",
+      "timestamp_utc": "2027-01-02T17:08:03Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ODDS OF THREE FED RATE HIKES IN 2027 SURGE TO 63% Prediction markets are pricing in a significantly more hawkish Fed, with the odds of exactly three r...",
+      "summary": "ODDS OF THREE FED RATE HIKES IN 2027 SURGE TO 63% Prediction markets are pricing in a significantly more hawkish Fed, with the odds of exactly three rate hikes in 2027 surging from 23% on December 31 to 63%. 🔸 Exactly 3 hikes — 63% 🔸 Exactly 2 hikes — 31% 🔸 Exactly 1 hike — 11% Markets are rapidly repricing expectations toward more aggressive monetary tightening.",
+      "url": "https://x.com/DeItaone/status/2139408392036761815",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-FirstSquawk-2139404884642550196",
       "timestamp_utc": "2027-01-02T16:54:07Z",
       "author": "First Squawk",
@@ -109,6 +135,19 @@
       "url": "https://x.com/FirstSquawk/status/2139404781416521904",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139404134214201661",
+      "timestamp_utc": "2027-01-02T16:51:08Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL TRANSPORTATION MINISTER SAYS ISRAELI AIRSPACE TO OPEN GRADUALLY, PASSENGER FLIGHTS TO RESUME ON MONDAY DURING DAYTIME AND UP TO 4 FLIGHTS AN HO...",
+      "summary": "ISRAEL TRANSPORTATION MINISTER SAYS ISRAELI AIRSPACE TO OPEN GRADUALLY, PASSENGER FLIGHTS TO RESUME ON MONDAY DURING DAYTIME AND UP TO 4 FLIGHTS AN HOUR",
+      "url": "https://x.com/DeItaone/status/2139404134214201661",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-DeItaone-2139401318527561857",
@@ -198,45 +237,6 @@
       "title": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
       "summary": "WALTZ: TRUMP HAS SAID DEAL WITH IRAN IS OFF",
       "url": "https://x.com/DeItaone/status/2139387936877498551",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139387274211242470",
-      "timestamp_utc": "2027-01-02T15:44:08Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "GERMANY'S MERZ ON X: I AM DEEPLY CONCERNED ABOUT THE DANGEROUS ESCALATION IN THE MIDDLE EAST",
-      "summary": "GERMANY'S MERZ ON X: I AM DEEPLY CONCERNED ABOUT THE DANGEROUS ESCALATION IN THE MIDDLE EAST",
-      "url": "https://x.com/DeItaone/status/2139387274211242470",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139387229923619087",
-      "timestamp_utc": "2027-01-02T15:43:58Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S IRGC NAVY SAYS IT TARGETED EIGHT VESSELS IN GULF AND SEA OF OMAN OVER THE PAST HOUR - IRAN'S TASNIM",
-      "summary": "IRAN'S IRGC NAVY SAYS IT TARGETED EIGHT VESSELS IN GULF AND SEA OF OMAN OVER THE PAST HOUR - IRAN'S TASNIM",
-      "url": "https://x.com/DeItaone/status/2139387229923619087",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139384713915801831",
-      "timestamp_utc": "2027-01-02T15:33:58Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: ISRAEL CONFIRMED TARGETING HIM WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: DON'T HAVE ...",
-      "summary": "WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: ISRAEL CONFIRMED TARGETING HIM WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: DON'T HAVE ANYTHING TO CONFIRM",
-      "url": "https://x.com/DeItaone/status/2139384713915801831",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
