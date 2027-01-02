@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:31:02Z",
+  "updated_at": "2027-01-02T05:46:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139233517758538009",
+      "timestamp_utc": "2027-01-02T05:33:10Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CBS NEWS REPORTS US STRUCK IRAN'S FARSI ISLAND WITH GBU-43 MOAB BOMB",
+      "summary": "CBS NEWS REPORTS US STRUCK IRAN'S FARSI ISLAND WITH GBU-43 MOAB BOMB",
+      "url": "https://x.com/FirstSquawk/status/2139233517758538009",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139233018506322238",
+      "timestamp_utc": "2027-01-02T05:31:11Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRGC NAVY SAYS IT WILL STRIKE LOADING POINTS OF VIOLATING VESSELS INSTEAD OF TRACKING THEM DOWN",
+      "summary": "IRGC NAVY SAYS IT WILL STRIKE LOADING POINTS OF VIOLATING VESSELS INSTEAD OF TRACKING THEM DOWN",
+      "url": "https://x.com/FirstSquawk/status/2139233018506322238",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139231985222701247",
       "timestamp_utc": "2027-01-02T05:27:04Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "AT LEAST 10 KILLED, 10 WOUNDED IN STRIKES ON IRAQ'S POPULAR MOBILISATION FORCES At least 10 people were killed and another 10 wounded in strikes targe...",
       "summary": "AT LEAST 10 KILLED, 10 WOUNDED IN STRIKES ON IRAQ'S POPULAR MOBILISATION FORCES At least 10 people were killed and another 10 wounded in strikes targeting Iraq's Popular Mobilisation Forces (PMF) early Saturday, January 2, according to the group. The PMF, an umbrella organisation of armed factions that forms part of Iraq's state security apparatus, said one of the attacks targeted its Chief of Staff headquarters in Baghdad's Green Zone. However, it did not identify who was r…",
       "url": "https://x.com/FirstSquawk/status/2139230682526445658",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139230031109083198",
-      "timestamp_utc": "2027-01-02T05:19:19Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN REPORTEDLY EXPLORED WEAPONISING FENTANYL AFTER FEBRUARY US-ISRAELI STRIKES US President Donald Trump has accused Iran of attempting to develop a ...",
-      "summary": "IRAN REPORTEDLY EXPLORED WEAPONISING FENTANYL AFTER FEBRUARY US-ISRAELI STRIKES US President Donald Trump has accused Iran of attempting to develop a weapon using aerosolised fentanyl that could be dispersed over large population centres. However, two people familiar with US intelligence reporting said Iran's alleged efforts began only after the US and Israel launched airstrikes against the country on February 28. One source said Iran had not succeeded in developing the capa…",
-      "url": "https://x.com/FirstSquawk/status/2139230031109083198",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139227827765682525",
-      "timestamp_utc": "2027-01-02T05:10:33Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S SUPREME NATIONAL SECURITY COUNCIL SECRETARY REZAEI VOWS IN MESSAGE TO NATION THAT ENEMY WILL FACE A BLOW UNLIKE ANY IN HISTORY",
-      "summary": "IRAN'S SUPREME NATIONAL SECURITY COUNCIL SECRETARY REZAEI VOWS IN MESSAGE TO NATION THAT ENEMY WILL FACE A BLOW UNLIKE ANY IN HISTORY",
-      "url": "https://x.com/FirstSquawk/status/2139227827765682525",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -373,7 +373,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "db",
+      "author": "Tier10k",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -399,7 +399,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "db",
+      "author": "Tier10k",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -494,8 +494,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"

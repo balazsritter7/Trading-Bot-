@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:31:00Z",
+  "updated_at": "2027-01-02T05:46:04Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798867953797U1rCatAcfNsR",
+      "timestamp_utc": "2027-01-02T05:32:33Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US Curbs China's Access to AI Chips After Nvidia Scandal",
+      "summary_hu": "US Curbs China's Access to AI Chips After Nvidia Scandal",
+      "raw_text": "US Curbs China's Access to AI Chips After Nvidia Scandal",
+      "tickers": [
+        "NVDA"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798867815558INCFNOWWNLNTTDVVRIOTDWVWWSTLPOTOVIMR",
       "timestamp_utc": "2027-01-02T05:30:15Z",
@@ -403,21 +418,6 @@
       "title_hu": "Makró: US EMBASSY IN SAUDI ARABIA: ALL U.S. EMBASSY AND CONSULATE PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
       "summary_hu": "US EMBASSY IN SAUDI ARABIA: ALL U.S. EMBASSY AND CONSULATE PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
       "raw_text": "US EMBASSY IN SAUDI ARABIA: ALL U.S. EMBASSY AND CONSULATE PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798859384672AIsUIaFns",
-      "timestamp_utc": "2027-01-02T03:09:44Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Iran says US, Israel attacked Fordo nuclear site",
-      "summary_hu": "ALERT Iran says US, Israel attacked Fordo nuclear site",
-      "raw_text": "ALERT Iran says US, Israel attacked Fordo nuclear site",
       "tickers": [
         "USO"
       ],
