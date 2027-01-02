@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:01:00Z",
+  "updated_at": "2027-01-02T16:16:07Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -83,6 +83,19 @@
       "url": "https://x.com/FirstSquawk/status/2139390514797703498",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-DeItaone-2139390365899604107",
+      "timestamp_utc": "2027-01-02T15:56:25Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL ASSESSES IRAN FIGHTING WILL LAST AT LEAST A WEEK, TWO SENIOR ISRAELI OFFICIALS SAY",
+      "summary": "ISRAEL ASSESSES IRAN FIGHTING WILL LAST AT LEAST A WEEK, TWO SENIOR ISRAELI OFFICIALS SAY",
+      "url": "https://x.com/DeItaone/status/2139390365899604107",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139389936881254880",
@@ -226,19 +239,6 @@
       "url": "https://x.com/JavierBlas/status/2139381927312265607",
       "source_type": "x",
       "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-DeItaone-2139381311886532974",
-      "timestamp_utc": "2027-01-02T15:20:27Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "CIA DIRECTOR RATCLIFFE: IRAN LEADERSHIP IS INTENT TO REBUILD NUCLEAR WEAPON FACILITIES",
-      "summary": "CIA DIRECTOR RATCLIFFE: IRAN LEADERSHIP IS INTENT TO REBUILD NUCLEAR WEAPON FACILITIES",
-      "url": "https://x.com/DeItaone/status/2139381311886532974",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-lookonchain-2139380390322397216",

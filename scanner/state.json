@@ -5146,7 +5146,7 @@
         ],
         "timestamp_utc": "2027-01-02T16:00:24Z"
       },
-      "status": "sent"
+      "status": "duplicate_filtered"
     }
   ],
   "flash_crash_alerts": {
@@ -5171,11 +5171,11 @@
     "held": 0,
     "last_error": null,
     "parked": 0,
-    "sent": 1
+    "sent": 0
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.951,
+    "btc_vs_sma20_pct": -0.88,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5184,17 +5184,17 @@
       "held": 0,
       "last_error": null,
       "parked": 0,
-      "sent": 1
+      "sent": 0
     },
     "errors": [],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
-    "held": [],
-    "measure_ok": true,
-    "sent": [
+    "held": [
       "HYPE"
     ],
+    "measure_ok": true,
+    "sent": [],
     "signal_count": 1,
     "spikes": [
       {
@@ -5236,6 +5236,12 @@
     "stocks_evaluated": 0,
     "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
     "top10": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 14.904,
+        "symbol": "RESOLV",
+        "vol_ratio": 24.374
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -0.13,
@@ -5289,15 +5295,15 @@
         "bar_return_pct": 0.475,
         "symbol": "LTC",
         "vol_ratio": 3.75
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.364,
-        "symbol": "UNI",
-        "vol_ratio": 3.59
       }
     ],
     "top5": [
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 14.904,
+        "symbol": "RESOLV",
+        "vol_ratio": 24.374
+      },
       {
         "asset_class": "crypto",
         "bar_return_pct": -0.13,
@@ -5321,12 +5327,6 @@
         "bar_return_pct": -0.31,
         "symbol": "SUI",
         "vol_ratio": 5.773
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.493,
-        "symbol": "PENDLE",
-        "vol_ratio": 5.172
       }
     ],
     "triggered": [
@@ -5337,9 +5337,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T16:00:24Z",
+  "last_scan_utc": "2027-01-02T16:15:31Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T16:00:24Z",
+    "checked_at_utc": "2027-01-02T16:15:31Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

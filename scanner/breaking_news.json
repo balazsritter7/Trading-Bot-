@@ -1,7 +1,35 @@
 {
-  "updated_at": "2027-01-02T16:01:00Z",
+  "updated_at": "2027-01-02T16:16:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798905898497CIlcepwaUaIla",
+      "timestamp_utc": "2027-01-02T16:04:58Z",
+      "source_handle": "COINDESK",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: COINDESK: Iran's largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "summary_hu": "COINDESK: Iran's largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "raw_text": "COINDESK: Iran's largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "tickers": [],
+      "url": "https://coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-2139392261733625994",
+      "timestamp_utc": "2027-01-02T16:03:58Z",
+      "source_handle": "@Chain_GPT",
+      "category": "hack",
+      "severity": "high",
+      "title_hu": "Hack: Bridged with Relay even once? That token approval can still be live, even after you disconnected the wallet.",
+      "summary_hu": "Bridged with Relay even once? That token approval can still be live, even after you disconnected the wallet. Relay was hacked for about $10.9M on Jan. 1. Approval checker Revoke says no approvals were exploited and no user wallet was drained. It still recommends revoking unused ones now. Revoke charges no fee for individual revocations, but each one still pays the network fee. https://app.chaingpt.org/ai-web3-news/5…",
+      "raw_text": "Bridged with Relay even once? That token approval can still be live, even after you disconnected the wallet. Relay was hacked for about $10.9M on Jan. 1. Approval checker Revoke says no approvals were exploited and no user wallet was drained. It still recommends revoking unused ones now. Revoke charges no fee for individual revocations, but each one still pays the network fee. https://app.chaingpt.org/ai-web3-news/54733/revokecash-warns-users-to-revoke-relay-approvals-after-109m-hack",
+      "tickers": [
+        "CGPT"
+      ],
+      "url": "https://x.com/Chain_GPT/status/2139392261733625994",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798905118797WFSPTADMAiRtIT",
       "timestamp_utc": "2027-01-02T15:51:58Z",
@@ -383,37 +411,6 @@
       "title_hu": "Makró: ALL QATARENERGY PORT OPS SUSPENDED",
       "summary_hu": "ALL QATARENERGY PORT OPS SUSPENDED",
       "raw_text": "ALL QATARENERGY PORT OPS SUSPENDED",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798878923744OSPTSTLTIWAITTTTDAOTITGTSTRR",
-      "timestamp_utc": "2027-01-02T08:35:23Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
-      "summary_hu": "OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
-      "raw_text": "OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798878846348IO2ACWOSII",
-      "timestamp_utc": "2027-01-02T08:34:06Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
-      "summary_hu": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
-      "raw_text": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
       "tickers": [
         "USO"
       ],
