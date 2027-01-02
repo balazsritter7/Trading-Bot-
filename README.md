@@ -95,7 +95,7 @@ python3 -m pytest tests/test_trade_setups.py
 ```
 
 ## Daily + 4H regime filter, daily loss stop, and learning journal
-Each spike candidate is graded `PASS` / `WAIT` / `FAIL` from completed Daily and 4H structure (`scanner/regime_filter.py`). Paper entries default to `PASS` only. A hard UTC-day loss stop (`daily_stop_pct = -2.0`) blocks new paper entries after the scanner book is down 2% from the UTC-day start equity; open positions still follow SL/TP. `scanner/trade_journal.py` logs taken and skipped setups and scores skipped ideas with later candles only. All three layers are 0-token.
+Each spike candidate is graded `PASS` / `WAIT` / `FAIL` from completed Daily and 4H structure (`scanner/regime_filter.py`). Paper entries default to `PASS` only. A hard UTC-day loss stop (`daily_stop_pct = -2.0`) blocks new paper entries after the scanner book is down 2% from the UTC-day start equity; open positions still follow SL/TP. After a stop-loss, the same symbol stays blocked for 4 hours (`SCANNER_STOP_COOLDOWN_HOURS`, any side by default via `SCANNER_STOP_COOLDOWN_ANY_SIDE`). Skipped re-entries are journaled as `cooldown_after_stop`. Target hits do not start this cooldown. `scanner/trade_journal.py` logs taken and skipped setups and scores skipped ideas with later candles only. All of these layers are 0-token.
 
 ## HyroTrader Two-Step paper profile
 The scanner paper book defaults to HyroTrader Two-Step (Bybit USDT Perpetual) sizing: `0.5%` risk per trade, `0.055%` taker fee per side, `-2.0%` internal UTC daily stop, and a `2.0×` starting-balance notional cap. `scanner/paper_portfolio.json` stores a deterministic `hyrotrader_readiness` block for the March 2027 challenge dry-run.

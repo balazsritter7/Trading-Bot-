@@ -232,6 +232,15 @@ type PaperPortfolioJson = {
   daily_risk?: DailyRiskJson;
   hyrotrader_readiness?: Record<string, unknown>;
   kill_switch_active?: boolean;
+  stop_cooldowns?: Array<{
+    symbol?: string;
+    side?: string;
+    stopped_at_utc?: string;
+    until_utc?: string;
+    remaining_minutes?: number;
+    skip_reason?: string;
+    skip_detail?: string;
+  }>;
 };
 
 type VmasterStateJson = {
@@ -1232,6 +1241,7 @@ function paperSummary(book: PaperPortfolioJson | null): DeskPayload["scanner"]["
       pendingSignals: 0,
       closedTrades: 0,
       updatedAtUtc: null,
+      stopCooldowns: [],
     };
   }
   const equity = Number(book.equity_usd);
@@ -1248,7 +1258,27 @@ function paperSummary(book: PaperPortfolioJson | null): DeskPayload["scanner"]["
     pendingSignals: book.pending_signals?.length ?? 0,
     closedTrades: book.closed_trades?.length ?? 0,
     updatedAtUtc: book.updated_at_utc ?? null,
+    stopCooldowns: paperStopCooldowns(book),
   };
+}
+
+function paperStopCooldowns(book: PaperPortfolioJson): DeskPayload["scanner"]["paper"]["stopCooldowns"] {
+  return (book.stop_cooldowns ?? []).flatMap((row) => {
+    const symbol = String(row.symbol ?? "").trim();
+    if (!symbol) return [];
+    const remaining = Number(row.remaining_minutes);
+    return [
+      {
+        symbol,
+        side: row.side ? String(row.side) : null,
+        stoppedAtUtc: row.stopped_at_utc ?? null,
+        untilUtc: row.until_utc ?? null,
+        remainingMinutes: Number.isFinite(remaining) ? remaining : null,
+        skipReason: row.skip_reason || "cooldown_after_stop",
+        skipDetail: row.skip_detail ?? null,
+      },
+    ];
+  });
 }
 
 function buildStrategyScorecards(input: {

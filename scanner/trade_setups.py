@@ -20,10 +20,16 @@ from typing import Callable, Dict, Iterable, List, Optional, Tuple
 
 import requests
 
+try:
+    import stop_cooldown as stop_cd
+except ImportError:
+    from scanner import stop_cooldown as stop_cd
+
 BASE_DIR = Path(__file__).resolve().parent
 STATE_PATH = BASE_DIR / "state.json"
 NEWS_PATH = BASE_DIR / "breaking_news.json"
 SETUPS_PATH = BASE_DIR / "trade_setups.json"
+PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
 
 HL_INFO_URL = "https://api.hyperliquid.xyz/info"
 YAHOO_CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
@@ -669,6 +675,8 @@ def empty_book(now: Optional[datetime] = None) -> dict:
         "setup_ttl_hours": SETUP_TTL_HOURS,
         "summary": summarize([]),
         "setups": [],
+        "skipped": [],
+        "stop_cooldowns": [],
         "errors": [],
     }
 
@@ -682,6 +690,7 @@ def run_engine(
     fetch_prices: bool = True,
     http_get: Optional[HttpGet] = None,
     http_post: Optional[HttpPost] = None,
+    paper_closed_trades: Optional[List[dict]] = None,
 ) -> dict:
     now = now or utc_now()
     errors: List[str] = []
@@ -723,6 +732,11 @@ def run_engine(
     taken = open_symbols(updated)
     existing_ids = {row.get("id") for row in updated}
     created: List[dict] = []
+    skipped: List[dict] = []
+    latest_stops = stop_cd.merge_latest_stops(
+        stop_cd.latest_stops_from_setups(updated),
+        stop_cd.latest_stops_from_closed_trades(paper_closed_trades or []),
+    )
     # Catalyst candidates first so they win the per-symbol slot.
     pending = []
     for spike in spikes:
@@ -740,6 +754,30 @@ def run_engine(
             continue
         if setup["id"] in existing_ids:
             continue
+        cooldown = stop_cd.cooldown_for_symbol(symbol, now, latest_stops, side=setup.get("direction"))
+        if cooldown:
+            skipped.append(
+                {
+                    "timestamp_utc": iso(now),
+                    "symbol": symbol,
+                    "direction": setup.get("direction"),
+                    "asset_class": setup.get("asset_class"),
+                    "grade": setup.get("grade"),
+                    "entry": setup.get("entry"),
+                    "stop": setup.get("stop_loss"),
+                    "tp1": setup.get("tp1"),
+                    "tp2": setup.get("tp2"),
+                    "bar_time_utc": setup.get("bar_time_utc"),
+                    "status": "SKIPPED",
+                    "skip_reason": stop_cd.SKIP_REASON,
+                    "skip_detail": cooldown["skip_detail"],
+                    "cooldown_remaining_minutes": cooldown["remaining_minutes"],
+                    "cooldown_until_utc": cooldown["until_utc"],
+                    "stopped_at_utc": cooldown["stopped_at_utc"],
+                    "paper_trading_only": True,
+                }
+            )
+            continue
         price = prices.get(symbol, finite(setup.get("current_price")))
         setup = update_setup_lifecycle(setup, price, now)
         created.append(setup)
@@ -755,6 +793,8 @@ def run_engine(
         "setup_ttl_hours": SETUP_TTL_HOURS,
         "summary": summarize(combined),
         "setups": combined,
+        "skipped": skipped,
+        "stop_cooldowns": stop_cd.active_cooldowns(now, latest_stops),
         "errors": errors[:20],
     }
     return book
@@ -766,6 +806,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--no-live-prices", action="store_true", help="Use scanner state prices only")
     parser.add_argument("--state", default=str(STATE_PATH))
     parser.add_argument("--news", default=str(NEWS_PATH))
+    parser.add_argument("--portfolio", default=str(PORTFOLIO_PATH))
     parser.add_argument("--out", default=str(SETUPS_PATH))
     return parser.parse_args(argv)
 
@@ -777,18 +818,22 @@ def main(argv: Optional[List[str]] = None) -> int:
         state = load_json(Path(args.state), {})
         news = load_json(Path(args.news), {})
         previous = load_json(Path(args.out), {})
+        portfolio = load_json(Path(args.portfolio), {})
         if not isinstance(state, dict):
             state = {}
         if not isinstance(news, dict):
             news = {}
         if not isinstance(previous, dict):
             previous = {}
+        if not isinstance(portfolio, dict):
+            portfolio = {}
         book = run_engine(
             state=state,
             news=news,
             previous=previous,
             now=now,
             fetch_prices=not args.no_live_prices,
+            paper_closed_trades=list(portfolio.get("closed_trades") or []),
         )
         summary = book["summary"]
         print(

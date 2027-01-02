@@ -17,6 +17,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Set
 
+try:
+    import stop_cooldown as stop_cd
+except ImportError:
+    from scanner import stop_cooldown as stop_cd
+
 BASE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BASE_DIR.parent
 PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
@@ -98,6 +103,7 @@ def new_portfolio(now: Optional[datetime] = None) -> dict:
         "equity_history": [{"timestamp_utc": ts, "equity_usd": STARTING_EQUITY_USD, "event": "init"}],
         "daily_risk": empty_daily_risk(now, STARTING_EQUITY_USD),
         "last_cycle": {"taken": [], "skipped": []},
+        "stop_cooldowns": [],
         "hyrotrader_profile": hyrotrader_profile(),
         "hyrotrader_readiness": empty_hyrotrader_readiness(STARTING_EQUITY_USD),
         "kill_switch_active": False,
@@ -203,6 +209,7 @@ def load_portfolio(path: Optional[Path] = None, now: Optional[datetime] = None, 
     data.setdefault("events", [])
     data.setdefault("closed_trades", [])
     data.setdefault("last_cycle", {"taken": [], "skipped": []})
+    data.setdefault("stop_cooldowns", [])
     data.setdefault("hyrotrader_profile", hyrotrader_profile())
     data.setdefault("kill_switch_active", False)
     data["paper_trading_only"] = True
@@ -331,6 +338,20 @@ def queue_signal(portfolio: dict, spike: dict, now: datetime) -> dict:
     return portfolio
 
 
+def latest_stop_map(portfolio: dict) -> Dict[str, dict]:
+    return stop_cd.latest_stops_from_closed_trades(portfolio.get("closed_trades") or [])
+
+
+def refresh_stop_cooldowns(portfolio: dict, now: datetime) -> List[dict]:
+    rows = stop_cd.active_cooldowns(now, latest_stop_map(portfolio))
+    portfolio["stop_cooldowns"] = rows
+    return rows
+
+
+def stop_cooldown_block(portfolio: dict, symbol: object, side: object, now: datetime) -> Optional[dict]:
+    return stop_cd.cooldown_for_symbol(str(symbol or ""), now, latest_stop_map(portfolio), side=str(side or "") or None)
+
+
 def enter_signal_now(
     portfolio: dict,
     spike: dict,
@@ -342,6 +363,21 @@ def enter_signal_now(
         portfolio["last_skip_reason"] = "KILL_SWITCH"
         portfolio.setdefault("events", []).append(
             {"type": "signal_skipped", "symbol": spike.get("symbol"), "reason": "KILL_SWITCH"}
+        )
+        return False
+    direction = str(spike.get("direction") or "")
+    side = "LONG" if direction in {"UP", "LONG"} else "SHORT"
+    cooldown = stop_cooldown_block(portfolio, spike.get("symbol"), side, now)
+    if cooldown:
+        portfolio["last_skip_reason"] = stop_cd.SKIP_REASON
+        portfolio.setdefault("events", []).append(
+            {
+                "type": "signal_skipped",
+                "symbol": spike.get("symbol"),
+                "reason": stop_cd.SKIP_REASON,
+                "remaining_minutes": cooldown["remaining_minutes"],
+                "skip_detail": cooldown["skip_detail"],
+            }
         )
         return False
     planned_entry = executable_signal_px(spike, bar)
@@ -418,6 +454,19 @@ def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: date
             still.append(signal)
             portfolio.setdefault("events", []).append(
                 {"type": "signal_skipped", "symbol": signal["symbol"], "reason": "KILL_SWITCH"}
+            )
+            continue
+        cooldown = stop_cooldown_block(portfolio, signal.get("symbol"), signal.get("side"), now)
+        if cooldown:
+            still.append(signal)
+            portfolio.setdefault("events", []).append(
+                {
+                    "type": "signal_skipped",
+                    "symbol": signal["symbol"],
+                    "reason": stop_cd.SKIP_REASON,
+                    "remaining_minutes": cooldown["remaining_minutes"],
+                    "skip_detail": cooldown["skip_detail"],
+                }
             )
             continue
         if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
@@ -718,6 +767,15 @@ def skip_record(spike: dict, reason: str, now: datetime) -> dict:
     }
 
 
+def cooldown_skip_record(spike: dict, cooldown: dict, now: datetime) -> dict:
+    row = skip_record(spike, stop_cd.SKIP_REASON, now)
+    row["cooldown_remaining_minutes"] = cooldown.get("remaining_minutes")
+    row["skip_detail"] = cooldown.get("skip_detail")
+    row["cooldown_until_utc"] = cooldown.get("until_utc")
+    row["stopped_at_utc"] = cooldown.get("stopped_at_utc")
+    return row
+
+
 def bars_from_rows(rows: List[dict], bars_by_sym: Optional[Dict[str, List[dict]]] = None) -> Dict[str, dict]:
     bars: Dict[str, dict] = {}
     for symbol, series in (bars_by_sym or {}).items():
@@ -756,6 +814,7 @@ def run_execute_cycle(
     portfolio["kill_switch_active"] = killed
     # Score positions opened on earlier cycles only. New fills wait until the next bar.
     evaluate_open_positions(portfolio, bars_by_symbol, now)
+    refresh_stop_cooldowns(portfolio, now)
     equity = mark_to_market(portfolio, bars_by_symbol)
     risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
     if not risk.get("daily_stop_triggered") and not killed:
@@ -805,6 +864,20 @@ def run_execute_cycle(
                 {"type": "signal_skipped", "symbol": symbol, "reason": "DAILY_STOP"}
             )
             continue
+        side = "LONG" if str(spike.get("direction") or "") in {"UP", "LONG"} else "SHORT"
+        cooldown = stop_cooldown_block(portfolio, symbol, side, now)
+        if cooldown:
+            skipped.append(cooldown_skip_record(spike, cooldown, now))
+            portfolio.setdefault("events", []).append(
+                {
+                    "type": "signal_skipped",
+                    "symbol": symbol,
+                    "reason": stop_cd.SKIP_REASON,
+                    "remaining_minutes": cooldown["remaining_minutes"],
+                    "skip_detail": cooldown["skip_detail"],
+                }
+            )
+            continue
         if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
             skipped.append(skip_record(spike, "MAX_POSITIONS", now))
             portfolio.setdefault("events", []).append(
@@ -827,6 +900,7 @@ def run_execute_cycle(
             skipped.append(skip_record(spike, reason, now))
     equity = mark_to_market(portfolio, bars_by_symbol)
     update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
+    refresh_stop_cooldowns(portfolio, now)
     portfolio["hyrotrader_profile"] = hyrotrader_profile()
     portfolio["hyrotrader_readiness"] = compute_hyrotrader_readiness(portfolio)
     portfolio["kill_switch_active"] = killed
