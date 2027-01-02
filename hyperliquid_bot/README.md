@@ -13,6 +13,11 @@ Production paper/shadow trading bot (with optional Hyperliquid Testnet mirroring
 - **Portfolio:** Long Top 3 (+60%, +20% each) / Short Bottom 3 (-40%, -13.33% each)
 - **Regime Filter:** Active only when `BTC completed 1d close > SMA20` (otherwise 100% Cash)
 - **Risk Sizing:** `VT35 / 1.00x` leverage, daily `R1` rebalance (hard gross leverage cap `3.0x`)
+- **Inverse-vol weights:** Top 3 / Bottom 3 keep the 60/40 budget, but names are weighted by inverse 20-day vol. High-vol / memecoin perps (`FARTCOIN`, `kPEPE`, `SPX`, `kBONK`, `WIF`, `ZEC`) are capped at `10%` base weight and `12%` after leverage.
+- **Turnover buffer:** same-side partial rebalances are skipped when the notional drift is below `3%` of equity or `$150` (`HL_REBALANCE_DEADBAND_FRAC`, `HL_MIN_TRADE_NOTIONAL_USD`). Opens, flips, flatten-to-cash, and stop exits still trade.
+- **Rank hysteresis:** an existing long/short is kept while it remains inside Top/Bottom `K+2`, so a one-rank wobble does not force a full rotation.
+- **Per-position stop:** checked on every run; flatten if the adverse move is `<= -6%` or `>= 2.5 × ATR14`.
+- **Drawdown brake:** peak-to-trough DD `<= -4.0%` halves target gross; `<= -6.5%` goes to cash. After a cash brake, RISK-ON recovery resumes at half size until DD is better than `-3%`. The BTC `<= SMA20` cash filter stays in force.
 - **Macro throttle:** if the shared 4-quadrant model reports total Risk-Off probability `>= 60%`, target gross exposure is scaled by `0.75×`. The 60/40 RS long-short book stays intact. The snapshot is stored in `portfolio.json` as `last_macro_regime`.
 - **Paper Execution Realism:** Live HL L2 top-of-book bid/ask + `1.5 bps` extra slippage + `3.5 bps` HL taker fee + exact hourly funding settlement from `/info fundingHistory`.
 

@@ -16,6 +16,9 @@ Calibrated Live Strategy (26-coin Risk-Adjusted RS Long/Short):
   - Weights:  Long Top 3 (+60% -> +20% each) | Short Bottom 3 (-40% -> -13.33% each)
   - Regime:   Active ONLY when BTC completed 1d close > SMA20 (else 100% Cash)
   - Sizing:   VT35 / 1.00x leverage (calibrated R1 daily rebalance; hard cap 3.0x gross)
+              Inverse-vol weights with a tighter cap on high-vol / memecoin perps.
+  - Turnover: Rebalance deadband (3% of equity or $150) plus rank hysteresis (keep K if still in K+2).
+  - Risk:     Per-position stop (-6% or 2.5x ATR14); DD brake halves gross at -4% and goes CASH at -6.5%.
   - Costs:    Live HL L2 top-of-book bid/ask + 1.5 bps extra slippage + 3.5 bps HL taker fee
               + exact real Hyperliquid hourly funding accrual via /info fundingHistory.
 """
@@ -65,7 +68,35 @@ LONG_WEIGHT = 0.60
 SHORT_WEIGHT = 0.40
 HL_TAKER_FEE = 0.00035           # 3.5 bps HL perp taker fee
 EXTRA_SLIPPAGE_BPS = 1.5         # Conservative extra slippage beyond live top-of-book
-MIN_TRADE_NOTIONAL_USD = 25.0    # Ignore tiny dust adjustments unless flattening to 0
+
+
+def _env_float(name: str, default: float) -> float:
+    raw = os.environ.get(name)
+    if raw is None or str(raw).strip() == "":
+        return float(default)
+    try:
+        return float(raw)
+    except (TypeError, ValueError):
+        return float(default)
+
+
+# Turnover controls (override with HL_* env vars).
+REBALANCE_DEADBAND_FRAC = _env_float("HL_REBALANCE_DEADBAND_FRAC", 0.03)
+MIN_TRADE_NOTIONAL_USD = _env_float("HL_MIN_TRADE_NOTIONAL_USD", 150.0)
+RANK_HYSTERESIS = int(_env_float("HL_RANK_HYSTERESIS", 2))
+
+# HyroTrader-safe drawdown / stop controls.
+DD_BRAKE_HALF_PCT = _env_float("HL_DD_BRAKE_HALF_PCT", -4.0)
+DD_BRAKE_CASH_PCT = _env_float("HL_DD_BRAKE_CASH_PCT", -6.5)
+DD_BRAKE_RECOVER_PCT = _env_float("HL_DD_BRAKE_RECOVER_PCT", -3.0)
+POSITION_STOP_PCT = _env_float("HL_POSITION_STOP_PCT", -6.0)
+POSITION_STOP_ATR_MULT = _env_float("HL_POSITION_STOP_ATR_MULT", 2.5)
+MAX_ABS_WEIGHT = _env_float("HL_MAX_ABS_WEIGHT", 0.20)
+MAX_ABS_WEIGHT_HIGH_VOL = _env_float("HL_MAX_ABS_WEIGHT_HIGH_VOL", 0.10)
+MAX_FINAL_WEIGHT = _env_float("HL_MAX_FINAL_WEIGHT", 0.28)
+MAX_FINAL_WEIGHT_HIGH_VOL = _env_float("HL_MAX_FINAL_WEIGHT_HIGH_VOL", 0.12)
+ATR_PERIOD = 14
+HIGH_VOL_COINS = frozenset({"FARTCOIN", "kPEPE", "SPX", "kBONK", "WIF", "ZEC"})
 
 
 class HyperliquidInfoClient:
@@ -132,7 +163,7 @@ class HyperliquidInfoClient:
         spread_bps = ((best_ask - best_bid) / mid * 10000.0) if mid > 0 else 0.0
         return best_bid, best_ask, spread_bps
 
-    def get_completed_daily_candles(self, coin: str, days_back: int = 230) -> Dict[str, float]:
+    def get_completed_daily_ohlc(self, coin: str, days_back: int = 230) -> Dict[str, dict]:
         now_ms = int(time.time() * 1000)
         start_ms = now_ms - days_back * 86400 * 1000
         candles = self.post({
@@ -143,8 +174,17 @@ class HyperliquidInfoClient:
         for c in candles:
             if int(c["T"]) < now_ms:
                 dt = datetime.fromtimestamp(int(c["t"]) / 1000.0, tz=timezone.utc).strftime("%Y-%m-%d")
-                completed[dt] = float(c["c"])
+                completed[dt] = {
+                    "o": float(c["o"]),
+                    "h": float(c["h"]),
+                    "l": float(c["l"]),
+                    "c": float(c["c"]),
+                }
         return completed
+
+    def get_completed_daily_candles(self, coin: str, days_back: int = 230) -> Dict[str, float]:
+        ohlc = self.get_completed_daily_ohlc(coin, days_back=days_back)
+        return {dt: float(bar["c"]) for dt, bar in ohlc.items()}
 
     def get_funding_history(self, coin: str, start_ms: int, end_ms: int) -> List[dict]:
         rows = []
@@ -186,18 +226,283 @@ class TestnetExecutor:
         return self.exchange.market_open(coin, is_buy, sz, slippage=0.01)
 
 
+def current_book_sides(positions: Optional[Dict[str, dict]]) -> Tuple[List[str], List[str]]:
+    longs: List[str] = []
+    shorts: List[str] = []
+    for coin, pos in (positions or {}).items():
+        qty = float((pos or {}).get("qty") or 0.0)
+        if qty > 1e-12:
+            longs.append(coin)
+        elif qty < -1e-12:
+            shorts.append(coin)
+    return longs, shorts
+
+
+def select_long_short_books(
+    ranked_scores: List[Tuple[str, float]],
+    current_positions: Optional[Dict[str, dict]] = None,
+    top_k: int = TOP_K,
+    hysteresis: int = RANK_HYSTERESIS,
+) -> Tuple[List[str], List[str]]:
+    """Keep incumbent longs/shorts while they remain inside K+hysteresis ranks."""
+    ranked = [coin for coin, _ in ranked_scores]
+    n = len(ranked)
+    if n < 2 * top_k:
+        return [], []
+    rank = {coin: i + 1 for i, coin in enumerate(ranked)}
+    held_longs, held_shorts = current_book_sides(current_positions)
+    band = max(0, int(hysteresis))
+
+    longs: List[str] = []
+    for coin in sorted(held_longs, key=lambda c: rank.get(c, n + 1)):
+        if coin in rank and rank[coin] <= top_k + band and coin not in longs:
+            longs.append(coin)
+        if len(longs) >= top_k:
+            break
+    for coin in ranked:
+        if len(longs) >= top_k:
+            break
+        if coin not in longs and coin not in held_shorts:
+            longs.append(coin)
+    longs = longs[:top_k]
+
+    shorts: List[str] = []
+    worst_keep = n - (top_k + band) + 1
+    for coin in sorted(held_shorts, key=lambda c: rank.get(c, 0), reverse=True):
+        if coin in rank and rank[coin] >= worst_keep and coin not in longs and coin not in shorts:
+            shorts.append(coin)
+        if len(shorts) >= top_k:
+            break
+    for coin in reversed(ranked):
+        if len(shorts) >= top_k:
+            break
+        if coin not in shorts and coin not in longs:
+            shorts.append(coin)
+    return longs, shorts[:top_k]
+
+
+def _coin_vol(vol_by_coin: Dict[str, float], coin: str) -> float:
+    return max(float(vol_by_coin.get(coin, 0.50) or 0.50), 0.05)
+
+
+def inverse_vol_capped_weights(
+    longs: List[str],
+    shorts: List[str],
+    vol_by_coin: Dict[str, float],
+) -> Dict[str, float]:
+    """Split 60/40 by inverse vol, then cap high-vol names and redistribute leftover."""
+
+    def _book(coins: List[str], budget: float, sign: float) -> Dict[str, float]:
+        if not coins or budget <= 0:
+            return {}
+        inv = {coin: 1.0 / _coin_vol(vol_by_coin, coin) for coin in coins}
+        total = sum(inv.values())
+        weights = {coin: (inv[coin] / total) * budget for coin in coins}
+        for _ in range(len(coins) + 2):
+            overflow = 0.0
+            free: List[str] = []
+            for coin in coins:
+                cap = MAX_ABS_WEIGHT_HIGH_VOL if coin in HIGH_VOL_COINS else MAX_ABS_WEIGHT
+                if weights[coin] > cap + 1e-12:
+                    overflow += weights[coin] - cap
+                    weights[coin] = cap
+                elif weights[coin] < cap - 1e-12:
+                    free.append(coin)
+            if overflow <= 1e-12 or not free:
+                break
+            free_inv = sum(inv[coin] for coin in free)
+            if free_inv <= 1e-12:
+                break
+            for coin in free:
+                weights[coin] += overflow * inv[coin] / free_inv
+        return {coin: sign * weights[coin] for coin in coins}
+
+    out = {}
+    out.update(_book(longs, LONG_WEIGHT, 1.0))
+    out.update(_book(shorts, SHORT_WEIGHT, -1.0))
+    return out
+
+
+def clip_final_target_weights(weights: Dict[str, float]) -> Dict[str, float]:
+    clipped = {}
+    for coin, weight in (weights or {}).items():
+        cap = MAX_FINAL_WEIGHT_HIGH_VOL if coin in HIGH_VOL_COINS else MAX_FINAL_WEIGHT
+        clipped[coin] = float(max(-cap, min(cap, float(weight))))
+    return {coin: wt for coin, wt in clipped.items() if abs(wt) > 1e-6}
+
+
+def compute_atr14(ohlc: Dict[str, dict], period: int = ATR_PERIOD) -> Optional[float]:
+    dates = sorted(ohlc or {})
+    if len(dates) < period + 1:
+        return None
+    trs: List[float] = []
+    prev_close: Optional[float] = None
+    for dt in dates:
+        bar = ohlc[dt]
+        high = float(bar["h"])
+        low = float(bar["l"])
+        close = float(bar["c"])
+        if prev_close is None:
+            tr = high - low
+        else:
+            tr = max(high - low, abs(high - prev_close), abs(low - prev_close))
+        trs.append(tr)
+        prev_close = close
+    window = trs[-period:]
+    if not window:
+        return None
+    return float(sum(window) / len(window))
+
+
+def position_pnl_pct(qty: float, entry: float, mark: float) -> float:
+    if abs(qty) < 1e-12 or entry <= 0 or mark <= 0:
+        return 0.0
+    if qty > 0:
+        return (mark / entry - 1.0) * 100.0
+    return ((entry - mark) / entry) * 100.0
+
+
+def position_stop_hit(qty: float, entry: float, mark: float, atr: Optional[float] = None) -> bool:
+    pnl_pct = position_pnl_pct(qty, entry, mark)
+    if pnl_pct <= POSITION_STOP_PCT:
+        return True
+    if atr is None or atr <= 0 or entry <= 0 or mark <= 0:
+        return False
+    stop_dist = POSITION_STOP_ATR_MULT * float(atr)
+    if qty > 0:
+        return mark <= entry - stop_dist
+    if qty < 0:
+        return mark >= entry + stop_dist
+    return False
+
+
+def stopped_position_coins(
+    state: dict,
+    meta_ctxs: Dict[str, dict],
+    atr_by_coin: Optional[Dict[str, float]] = None,
+) -> List[str]:
+    stopped = []
+    atr_by_coin = atr_by_coin or {}
+    for coin, pos in (state.get("positions") or {}).items():
+        if coin not in meta_ctxs:
+            continue
+        qty = float(pos.get("qty") or 0.0)
+        entry = float(pos.get("avg_entry_px") or 0.0)
+        mark = float(meta_ctxs[coin]["markPx"])
+        atr = atr_by_coin.get(coin)
+        if position_stop_hit(qty, entry, mark, atr):
+            stopped.append(coin)
+    return stopped
+
+
+def portfolio_drawdown_pct(equity: float, peak: float) -> float:
+    if peak <= 0:
+        return 0.0
+    return round(((equity / peak) - 1.0) * 100.0, 4)
+
+
+def resolve_dd_brake_mode(dd_pct: float, prev_mode: Optional[str], regime_on: bool) -> str:
+    prev = (prev_mode or "normal").strip().lower()
+    if dd_pct <= DD_BRAKE_CASH_PCT:
+        # Stay defensive on the breach; resume half-size only after regime recovers.
+        if prev == "cash" and regime_on:
+            return "half"
+        return "cash"
+    if prev == "cash":
+        if not regime_on:
+            return "cash"
+        return "half" if dd_pct <= DD_BRAKE_RECOVER_PCT else "normal"
+    if dd_pct <= DD_BRAKE_HALF_PCT:
+        return "half"
+    if prev == "half" and dd_pct <= DD_BRAKE_RECOVER_PCT:
+        return "half"
+    return "normal"
+
+
+def apply_drawdown_brake(sig: dict, state: dict) -> dict:
+    out = dict(sig)
+    equity = float(state.get("equity_usd") or 0.0)
+    peak = float(state.get("peak_equity_usd") or equity or 0.0)
+    dd_pct = portfolio_drawdown_pct(equity, peak)
+    prev_mode = ((state.get("dd_brake") or {}).get("mode")) or "normal"
+    mode = resolve_dd_brake_mode(dd_pct, prev_mode, bool(sig.get("regime_on")))
+    out["dd_pct"] = dd_pct
+    out["dd_brake_mode"] = mode
+    weights = dict(sig.get("target_weights") or {})
+    if mode == "cash":
+        weights = {}
+        out["effective_scale"] = 0.0
+        out["target_gross_x"] = 0.0
+        out["target_net_x"] = 0.0
+        if sig.get("regime_on"):
+            out["regime_label"] = "RISK-OFF / CASH (DD BRAKE)"
+    elif mode == "half":
+        weights = {coin: float(weight) * 0.5 for coin, weight in weights.items()}
+        out["effective_scale"] = float(sig.get("effective_scale") or 0.0) * 0.5
+        out["target_gross_x"] = float(sig.get("target_gross_x") or 0.0) * 0.5
+        out["target_net_x"] = float(sig.get("target_net_x") or 0.0) * 0.5
+    out["target_weights"] = clip_final_target_weights(weights)
+    if out["target_weights"]:
+        out["target_gross_x"] = float(sum(abs(w) for w in out["target_weights"].values()))
+        out["target_net_x"] = float(sum(out["target_weights"].values()))
+    return out
+
+
+def apply_position_stops(sig: dict, stopped: List[str]) -> dict:
+    if not stopped:
+        return sig
+    out = dict(sig)
+    weights = dict(sig.get("target_weights") or {})
+    for coin in stopped:
+        weights.pop(coin, None)
+    out["target_weights"] = weights
+    out["stopped_coins"] = list(stopped)
+    out["target_gross_x"] = float(sum(abs(w) for w in weights.values()))
+    out["target_net_x"] = float(sum(weights.values()))
+    return out
+
+
+def apply_live_risk_overlays(
+    sig: dict,
+    state: dict,
+    meta_ctxs: Dict[str, dict],
+) -> dict:
+    atr_by_coin = dict(sig.get("atr14_by_coin") or {})
+    stopped = stopped_position_coins(state, meta_ctxs, atr_by_coin)
+    out = apply_position_stops(sig, stopped)
+    out = apply_drawdown_brake(out, state)
+    # Stops still flatten even if the brake later rebuilds weights.
+    if stopped:
+        out = apply_position_stops(out, stopped)
+    return out
+
+
+def _load_closes_and_ohlc(client, coin: str) -> Tuple[Dict[str, float], Optional[Dict[str, dict]]]:
+    if hasattr(client, "get_completed_daily_ohlc"):
+        try:
+            ohlc = client.get_completed_daily_ohlc(coin, days_back=230)
+            closes = {dt: float(bar["c"]) for dt, bar in (ohlc or {}).items()}
+            return closes, ohlc
+        except Exception:
+            pass
+    closes = client.get_completed_daily_candles(coin, days_back=230)
+    return closes, None
+
+
 def compute_signals_and_macro(
     client: HyperliquidInfoClient,
     meta_ctxs: Dict[str, dict],
     vt: float,
     lev: float,
+    current_positions: Optional[Dict[str, dict]] = None,
 ) -> dict:
     coins = [c for c in UNIVERSE if c in meta_ctxs]
     closes_by_coin: Dict[str, Dict[str, float]] = {}
+    ohlc_by_coin: Dict[str, Dict[str, dict]] = {}
     skipped: List[Tuple[str, str]] = []
     for coin in coins:
         try:
-            cmap = client.get_completed_daily_candles(coin, days_back=230)
+            cmap, ohlc = _load_closes_and_ohlc(client, coin)
         except Exception as exc:
             skipped.append((coin, f"candle fetch failed: {exc}"))
             print(f"[WARN] Skipping {coin}: candle fetch failed ({exc})")
@@ -209,6 +514,8 @@ def compute_signals_and_macro(
             time.sleep(0.05)
             continue
         closes_by_coin[coin] = cmap
+        if ohlc:
+            ohlc_by_coin[coin] = ohlc
         time.sleep(0.05)
 
     if "BTC" not in closes_by_coin:
@@ -234,11 +541,11 @@ def compute_signals_and_macro(
     finite_ret = np.isfinite(ret)
     ret[finite_ret] = np.clip(ret[finite_ret], -0.95, 3.0)
 
-    def base_weights_at(t_signal: int) -> Tuple[np.ndarray, Dict[str, float]]:
-        w = np.zeros(N, dtype=np.float64)
-        scores = {}
+    def scores_and_vol_at(t_signal: int) -> Tuple[Dict[str, float], Dict[str, float]]:
+        scores: Dict[str, float] = {}
+        vols: Dict[str, float] = {}
         if t_signal < 20:
-            return w, scores
+            return scores, vols
         c1 = close[t_signal]
         c0 = close[t_signal - 14]
         seg_ret = ret[t_signal - 19 : t_signal + 1]
@@ -255,15 +562,22 @@ def compute_signals_and_macro(
             ):
                 r14 = c1[j] / c0[j] - 1.0
                 scores[coin] = float(r14 / vol20[j])
+                vols[coin] = float(vol20[j])
+        return scores, vols
+
+    def base_weights_at(
+        t_signal: int,
+        incumbents: Optional[Dict[str, dict]] = None,
+    ) -> Tuple[np.ndarray, Dict[str, float]]:
+        w = np.zeros(N, dtype=np.float64)
+        scores, vols = scores_and_vol_at(t_signal)
         if len(scores) >= 2 * TOP_K:
             ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
-            longs = [c for c, _ in ranked[:TOP_K]]
-            shorts = [c for c, _ in ranked[-TOP_K:] if c not in longs]
+            longs, shorts = select_long_short_books(ranked, incumbents)
             if longs and shorts:
-                for c in longs:
-                    w[scored_coins.index(c)] += LONG_WEIGHT / len(longs)
-                for c in shorts:
-                    w[scored_coins.index(c)] -= SHORT_WEIGHT / len(shorts)
+                raw = inverse_vol_capped_weights(longs, shorts, vols)
+                for coin, weight in raw.items():
+                    w[scored_coins.index(coin)] = float(weight)
         return w, scores
 
     g_base = np.zeros(T, dtype=np.float64)
@@ -275,7 +589,13 @@ def compute_signals_and_macro(
 
     port_vol20 = max(0.08, float(np.std(g_base[T - 20 : T]) * math.sqrt(365.0)))
     last_completed_date = dates[-1]
-    w_base, scores = base_weights_at(T - 1)
+    w_base, scores = base_weights_at(T - 1, incumbents=current_positions)
+    _, live_vols = scores_and_vol_at(T - 1)
+    atr14_by_coin = {}
+    for coin, ohlc in ohlc_by_coin.items():
+        atr = compute_atr14(ohlc)
+        if atr is not None:
+            atr14_by_coin[coin] = atr
 
     btc_idx = scored_coins.index("BTC")
     btc_close = float(close[-1, btc_idx])
@@ -291,11 +611,13 @@ def compute_signals_and_macro(
         scale = min(scale, MAX_GROSS_LEV / ge_base)
 
     w_target_arr = scale * w_base
-    target_weights = {
+    target_weights = clip_final_target_weights({
         scored_coins[j]: float(w_target_arr[j])
         for j in range(N)
         if abs(w_target_arr[j]) > 1e-6
-    }
+    })
+    target_gross_x = float(sum(abs(w) for w in target_weights.values()))
+    target_net_x = float(sum(target_weights.values()))
 
     above_sma20 = 0
     above_sma50 = 0
@@ -325,10 +647,12 @@ def compute_signals_and_macro(
         "port_vol20_ann": port_vol20,
         "vt_mult": vt_mult,
         "effective_scale": scale,
-        "target_gross_x": float(np.sum(np.abs(w_target_arr))),
-        "target_net_x": float(np.sum(w_target_arr)),
+        "target_gross_x": target_gross_x,
+        "target_net_x": target_net_x,
         "target_weights": target_weights,
         "ranked_scores": ranked_scores,
+        "vol20_by_coin": live_vols,
+        "atr14_by_coin": atr14_by_coin,
         "universe": list(UNIVERSE),
         "scored_coins": scored_coins,
         "skipped_coins": skipped,
@@ -391,7 +715,15 @@ def init_portfolio(start_capital: float, vt: float, lev: float, testnet: bool) -
             "taker_fee_bps": HL_TAKER_FEE * 10000.0,
             "extra_slippage_bps": EXTRA_SLIPPAGE_BPS,
             "allocation_scale_ref": ALLOCATION_SCALE,
+            "rebalance_deadband_frac": REBALANCE_DEADBAND_FRAC,
+            "min_trade_notional_usd": MIN_TRADE_NOTIONAL_USD,
+            "rank_hysteresis": RANK_HYSTERESIS,
+            "dd_brake_half_pct": DD_BRAKE_HALF_PCT,
+            "dd_brake_cash_pct": DD_BRAKE_CASH_PCT,
+            "position_stop_pct": POSITION_STOP_PCT,
+            "position_stop_atr_mult": POSITION_STOP_ATR_MULT,
         },
+        "dd_brake": {"mode": "normal", "dd_pct": 0.0},
     }
 
 
@@ -530,31 +862,63 @@ def round_qty(qty: float, sz_decimals: int) -> float:
     return round(qty, sz_decimals)
 
 
+def should_skip_partial_rebalance(
+    cur_qty: float,
+    tgt_qty: float,
+    delta_notional: float,
+    equity: float,
+) -> bool:
+    """Skip tiny same-side resizes; always allow opens, flips, and full exits."""
+    flattening = abs(tgt_qty) < 1e-12
+    opening = abs(cur_qty) < 1e-12 and abs(tgt_qty) > 0
+    flipping = cur_qty * tgt_qty < 0
+    if flattening or opening or flipping:
+        return False
+    if delta_notional + 1e-9 < MIN_TRADE_NOTIONAL_USD:
+        return True
+    if equity > 0 and (delta_notional / equity) + 1e-12 < REBALANCE_DEADBAND_FRAC:
+        return True
+    return False
+
+
 def build_proposed_orders(
     state: dict,
     target_weights: Dict[str, float],
     meta_ctxs: Dict[str, dict],
     equity: float,
+    stopped_coins: Optional[List[str]] = None,
 ) -> List[dict]:
     coins_involved = sorted(set(state["positions"].keys()) | set(target_weights.keys()))
+    stopped = set(stopped_coins or [])
     orders = []
     for coin in coins_involved:
+        if coin not in meta_ctxs:
+            continue
         cur_qty = float(state["positions"].get(coin, {}).get("qty", 0.0))
         mark = meta_ctxs[coin]["markPx"]
         sz_dec = meta_ctxs[coin]["szDecimals"]
-        tgt_w = float(target_weights.get(coin, 0.0))
+        tgt_w = 0.0 if coin in stopped else float(target_weights.get(coin, 0.0))
         tgt_qty = 0.0 if abs(tgt_w) < 1e-9 else round_qty((tgt_w * equity) / mark, sz_dec)
         delta_qty = round_qty(tgt_qty - cur_qty, sz_dec)
         delta_ntl = abs(delta_qty) * mark
 
         if abs(delta_qty) < 10 ** (-sz_dec):
             continue
-        if abs(tgt_qty) > 0 and delta_ntl < MIN_TRADE_NOTIONAL_USD:
+        if should_skip_partial_rebalance(cur_qty, tgt_qty, delta_ntl, equity):
+            continue
+        if abs(tgt_qty) > 0 and abs(cur_qty) < 1e-12 and delta_ntl < MIN_TRADE_NOTIONAL_USD:
             continue
 
-        reason = "FLATTEN_RISK_OFF" if tgt_w == 0.0 and not target_weights else (
-            "CLOSE_ROTATION" if tgt_w == 0.0 else ("OPEN" if cur_qty == 0.0 else "REBALANCE")
-        )
+        if coin in stopped:
+            reason = "STOP_LOSS"
+        elif tgt_w == 0.0 and not target_weights:
+            reason = "FLATTEN_RISK_OFF"
+        elif tgt_w == 0.0:
+            reason = "CLOSE_ROTATION"
+        elif cur_qty == 0.0:
+            reason = "OPEN"
+        else:
+            reason = "REBALANCE"
         orders.append({
             "coin": coin,
             "cur_qty": cur_qty,
@@ -687,8 +1051,12 @@ def print_macro_and_signals(sig: dict) -> None:
     print(
         f"Sizing:       VT={sig['vt_target']*100:.0f}% | BaseLev={sig['base_lev']:.2f}x | "
         f"VT_Mult={sig['vt_mult']:.2f}x | Effective Scale={sig['effective_scale']:.2f}x | "
-        f"Target Gross={sig['target_gross_x']:.2f}x | Net={sig['target_net_x']:+.2f}x"
+        f"Target Gross={sig['target_gross_x']:.2f}x | Net={sig['target_net_x']:+.2f}x | "
+        f"DD brake={sig.get('dd_brake_mode', 'n/a')} ({float(sig.get('dd_pct') or 0.0):+.2f}%)"
     )
+    stopped = sig.get("stopped_coins") or []
+    if stopped:
+        print(f"Stops:        {', '.join(stopped)}")
     macro4 = sig.get("macro_regime") or {}
     if macro4:
         print(
@@ -717,6 +1085,8 @@ def print_macro_and_signals(sig: dict) -> None:
     if sig["target_weights"]:
         w_line = ", ".join(f"{c}: {w*100:+.1f}%" for c, w in sig["target_weights"].items())
         print(f"  TARGET WEIGHTS:  {w_line}")
+    elif sig.get("dd_brake_mode") == "cash":
+        print("  TARGET WEIGHTS:  100% CASH (DD BRAKE)")
     else:
         print("  TARGET WEIGHTS:  100% CASH (Regime RISK-OFF)")
 
@@ -796,16 +1166,22 @@ def main() -> int:
 
     client = HyperliquidInfoClient()
     meta_ctxs = client.get_meta_and_ctxs(extra_coins=list(state.get("positions") or {}))
-    sig = compute_signals_and_macro(client, meta_ctxs, vt=args.vt, lev=args.lev)
-    sig = apply_macro_throttle(sig, compute_macro_regime(include_history=False))
+    sig_base = compute_signals_and_macro(
+        client, meta_ctxs, vt=args.vt, lev=args.lev, current_positions=state.get("positions")
+    )
+    sig_base = apply_macro_throttle(sig_base, compute_macro_regime(include_history=False))
+    eq_preview, _, _ = mark_portfolio(state, meta_ctxs)
+    sig = apply_live_risk_overlays(sig_base, state, meta_ctxs)
     print_macro_and_signals(sig)
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rebal_date = sig["last_completed_date_utc"]
 
     if args.mode == "dry-run":
-        eq, _, _ = mark_portfolio(state, meta_ctxs)
-        orders = build_proposed_orders(state, sig["target_weights"], meta_ctxs, eq)
+        eq = eq_preview
+        orders = build_proposed_orders(
+            state, sig["target_weights"], meta_ctxs, eq, stopped_coins=sig.get("stopped_coins")
+        )
         print("\n--- DRY-RUN PROPOSED ORDERS (State NOT modified) ---")
         if not orders:
             print("  No orders needed (portfolio matches target).")
@@ -820,21 +1196,40 @@ def main() -> int:
 
     funding_delta, hours_accrued = accrue_real_funding(client, state, meta_ctxs)
     eq_before, gross_x, net_x = mark_portfolio(state, meta_ctxs)
+    sig = apply_live_risk_overlays(sig_base, state, meta_ctxs)
     state["last_run_utc"] = now_iso
     state["last_regime"] = sig["regime_label"]
     state["last_macro_regime"] = snapshot_for_state(sig.get("macro_regime"))
+    state["dd_brake"] = {
+        "mode": sig.get("dd_brake_mode") or "normal",
+        "dd_pct": round(float(sig.get("dd_pct") or 0.0), 4),
+        "updated_at_utc": now_iso,
+    }
+    if sig.get("stopped_coins"):
+        state["last_stopped_coins"] = list(sig.get("stopped_coins") or [])
 
     already_rebalanced = (state.get("last_rebalance_date_utc") == rebal_date) and not args.force
     executed_rows = []
     fees_delta = 0.0
+    emergency_flatten = bool(sig.get("stopped_coins")) or (
+        sig.get("dd_brake_mode") == "cash" and bool(state.get("positions"))
+    )
 
-    if already_rebalanced:
+    if already_rebalanced and not emergency_flatten:
         print(f"\n[IDEMPOTENT SKIP] Already rebalanced for completed UTC bar {rebal_date} (use --force to override).")
         print(f"  Marked to live HL prices | Funding accrued: ${funding_delta:+.4f} ({hours_accrued}h) | Equity: ${eq_before:,.2f}")
         save_portfolio(args.state_dir, state)
         return 0
 
-    orders = build_proposed_orders(state, sig["target_weights"], meta_ctxs, eq_before)
+    orders = build_proposed_orders(
+        state,
+        sig["target_weights"],
+        meta_ctxs,
+        eq_before,
+        stopped_coins=sig.get("stopped_coins"),
+    )
+    if already_rebalanced and emergency_flatten:
+        orders = [o for o in orders if o["reason"] in {"STOP_LOSS", "FLATTEN_RISK_OFF", "CLOSE_ROTATION"} or abs(float(o["tgt_qty"])) < 1e-12]
     testnet_exec = TestnetExecutor(testnet_key) if use_testnet else None
 
     print(f"\n--- EXECUTING PAPER REBALANCE FOR UTC BAR {rebal_date} ---")
