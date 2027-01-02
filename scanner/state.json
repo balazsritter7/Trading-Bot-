@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.177,
+    "btc_vs_sma20_pct": -0.54,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5218,6 +5218,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": -1.26,
+        "symbol": "JUP",
+        "vol_ratio": 2.953
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.133,
         "symbol": "DOT",
         "vol_ratio": 2.314
@@ -5248,15 +5254,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.551,
-        "symbol": "kSHIB",
-        "vol_ratio": 1.811
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.344,
-        "symbol": "SUI",
-        "vol_ratio": 1.803
+        "bar_return_pct": -0.185,
+        "symbol": "DOGE",
+        "vol_ratio": 1.838
       }
     ],
     "top5": [
@@ -5280,15 +5280,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.133,
-        "symbol": "DOT",
-        "vol_ratio": 2.314
+        "bar_return_pct": -1.26,
+        "symbol": "JUP",
+        "vol_ratio": 2.953
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -3.365,
-        "symbol": "DASH",
-        "vol_ratio": 2.161
+        "bar_return_pct": 0.133,
+        "symbol": "DOT",
+        "vol_ratio": 2.314
       }
     ],
     "triggered": [],
@@ -5297,9 +5297,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T19:15:26Z",
+  "last_scan_utc": "2027-01-02T19:30:38Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T19:15:26Z",
+    "checked_at_utc": "2027-01-02T19:30:38Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
