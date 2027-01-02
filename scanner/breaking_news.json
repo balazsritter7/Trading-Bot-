@@ -1,7 +1,67 @@
 {
-  "updated_at": "2027-01-02T06:16:13Z",
+  "updated_at": "2027-01-02T06:30:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798871383556SSFTAFB",
+      "timestamp_utc": "2027-01-02T06:29:43Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
+      "summary_hu": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
+      "raw_text": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798871295370USHLNIYT",
+      "timestamp_utc": "2027-01-02T06:28:15Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
+      "summary_hu": "US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
+      "raw_text": "US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798870785916UDCCDRSIOTDDMWMJSR",
+      "timestamp_utc": "2027-01-02T06:19:45Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
+      "summary_hu": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
+      "raw_text": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798870669151UDCCDRAON2IHBADOCWWFDOCAR",
+      "timestamp_utc": "2027-01-02T06:17:49Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
+      "summary_hu": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
+      "raw_text": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798870545631U2AsiismlfIrrtrR",
       "timestamp_utc": "2027-01-02T06:15:45Z",
@@ -359,66 +419,6 @@
       "title_hu": "Makró: Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
       "summary_hu": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
       "raw_text": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861713631JSDW7MLFI",
-      "timestamp_utc": "2027-01-02T03:48:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
-      "summary_hu": "JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
-      "raw_text": "JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861274593BSIIIAAR",
-      "timestamp_utc": "2027-01-02T03:41:14Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
-      "summary_hu": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
-      "raw_text": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861213677BSIIIAA",
-      "timestamp_utc": "2027-01-02T03:40:13Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
-      "summary_hu": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
-      "raw_text": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861144033IRGSTAIDMUAMBAQABSR",
-      "timestamp_utc": "2027-01-02T03:39:04Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
-      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
-      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
       "tickers": [
         "USO"
       ],

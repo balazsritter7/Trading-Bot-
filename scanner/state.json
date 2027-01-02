@@ -5010,7 +5010,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.751,
+    "btc_vs_sma20_pct": -0.867,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 63,
@@ -5073,9 +5073,9 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.359,
+        "bar_return_pct": 0.509,
         "symbol": "ORDI",
-        "vol_ratio": 405.212
+        "vol_ratio": 408.235
       },
       {
         "asset_class": "crypto",
@@ -5109,6 +5109,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.15,
+        "symbol": "PAXG",
+        "vol_ratio": 2.021
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -1.123,
         "symbol": "DOT",
         "vol_ratio": 1.935
@@ -5124,20 +5130,14 @@
         "bar_return_pct": -0.19,
         "symbol": "USELESS",
         "vol_ratio": 1.773
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.263,
-        "symbol": "TRUMP",
-        "vol_ratio": 1.765
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.359,
+        "bar_return_pct": 0.509,
         "symbol": "ORDI",
-        "vol_ratio": 405.212
+        "vol_ratio": 408.235
       },
       {
         "asset_class": "crypto",
@@ -5172,9 +5172,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T06:15:27Z",
+  "last_scan_utc": "2027-01-02T06:30:25Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T06:15:27Z",
+    "checked_at_utc": "2027-01-02T06:30:25Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
