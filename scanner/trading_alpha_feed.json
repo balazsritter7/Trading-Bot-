@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:01:14Z",
+  "updated_at": "2027-01-02T02:16:06Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139180931986358298",
+      "timestamp_utc": "2027-01-02T02:04:12Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN’S FORMER NUCLEAR NEGOTIATOR REPORTEDLY KILLED IN US-ISRAELI STRIKE Iranian state broadcaster Press TV reports that Saeed Jalili and his family w...",
+      "summary": "IRAN’S FORMER NUCLEAR NEGOTIATOR REPORTEDLY KILLED IN US-ISRAELI STRIKE Iranian state broadcaster Press TV reports that Saeed Jalili and his family were killed in a joint US-Israeli attack. Jalili served as a senior adviser to Iran’s Supreme Leader and was a former nuclear negotiator.",
+      "url": "https://x.com/DeItaone/status/2139180931986358298",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-DeItaone-2139178514368885122",
       "timestamp_utc": "2027-01-02T01:54:36Z",
@@ -148,19 +161,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139172507852656770",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139172142189265096",
-      "timestamp_utc": "2027-01-02T01:29:17Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP TO HOLD PRESS CONFERENCE ON IRAN STRIKES Trump announced a press conference at Mar-a-Lago on Saturday, January 2, at 9 AM ET. Defense Secretary ...",
-      "summary": "TRUMP TO HOLD PRESS CONFERENCE ON IRAN STRIKES Trump announced a press conference at Mar-a-Lago on Saturday, January 2, at 9 AM ET. Defense Secretary Pete Hegseth, CIA Director John Ratcliffe and other US officials will join Trump to discuss the military operation against Iran.",
-      "url": "https://x.com/DeItaone/status/2139172142189265096",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-lookonchain-2139169372765933756",

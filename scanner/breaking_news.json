@@ -1,7 +1,61 @@
 {
-  "updated_at": "2027-01-02T02:01:13Z",
+  "updated_at": "2027-01-02T02:16:05Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798856072002UEIJDAUGEATFMTSIPPOXR",
+      "timestamp_utc": "2027-01-02T02:14:32Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
+      "summary_hu": "US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
+      "raw_text": "US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-solidintel-7280",
+      "timestamp_utc": "2027-01-02T02:12:21Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION",
+      "summary_hu": "INTEL: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION The army calls it Operation Fajr, meaning \"Dawn.\" It says the drones are a response to renewed US and Israeli attacks on several Iranian cities. So far this is Iran's own account in a military statement carried by Iranian media. It is not confirmation that any US base has been hit. The army says it will keep fighting at…",
+      "raw_text": "INTEL: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION The army calls it Operation Fajr, meaning \"Dawn.\" It says the drones are a response to renewed US and Israeli attacks on several Iranian cities. So far this is Iran's own account in a military statement carried by Iranian media. It is not confirmation that any US base has been hit. The army says it will keep fighting at full strength until the threat is gone and the attackers are punished. It vowed to teach the US and Israel an \"unforgettable lesson.\" Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139182982745231847",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798855732415UEIJPHBITSOCASIPIR",
+      "timestamp_utc": "2027-01-02T02:08:52Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
+      "summary_hu": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
+      "raw_text": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798855401711SHPJKISPT",
+      "timestamp_utc": "2027-01-02T02:03:21Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
+      "summary_hu": "SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
+      "raw_text": "SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798854954429TTFBBRTBUAIIN",
       "timestamp_utc": "2027-01-02T01:55:54Z",
@@ -354,66 +408,6 @@
       "summary_hu": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
       "raw_text": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798851652831ISIDNSWBPFRO",
-      "timestamp_utc": "2027-01-02T01:00:52Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
-      "summary_hu": "IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
-      "raw_text": "IRAN SAYS IT DID NOT SEEK WAR BUT PREPARED FOR RENEWED ONE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798851188777ISPMFSCRIAOFOISIIOSSR",
-      "timestamp_utc": "2027-01-02T00:53:08Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
-      "summary_hu": "IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
-      "raw_text": "IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798851131758FTUUBBIICC",
-      "timestamp_utc": "2027-01-02T00:52:11Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
-      "summary_hu": "FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
-      "raw_text": "FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798851027087UBBCLPTISC",
-      "timestamp_utc": "2027-01-02T00:50:27Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
-      "summary_hu": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
-      "raw_text": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
