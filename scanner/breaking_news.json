@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:34:29Z",
+  "updated_at": "2027-01-02T14:46:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11876",
+      "timestamp_utc": "2027-01-02T14:45:09Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "medium",
+      "title_hu": "Bálna: Whale 0x9cc1 went long on 295,510 $CL ($26.8M) at an entry price of $91.28 over the past 4 hours, becoming the largest $CL long holder.",
+      "summary_hu": "Whale 0x9cc1 went long on 295,510 $CL ($26.8M) at an entry price of $91.28 over the past 4 hours, becoming the largest $CL long holder. Liq. price: $76.93. https://hypurrscan.io/address/0x9cc10bd3c7e2486c0ae4623e4f7cc3ff143fac56#perps",
+      "raw_text": "Whale 0x9cc1 went long on 295,510 $CL ($26.8M) at an entry price of $91.28 over the past 4 hours, becoming the largest $CL long holder. Liq. price: $76.93. https://hypurrscan.io/address/0x9cc10bd3c7e2486c0ae4623e4f7cc3ff143fac56#perps",
+      "tickers": [
+        "CL"
+      ],
+      "url": "https://t.me/lookonchainchannel/11876",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17034",
       "timestamp_utc": "2027-01-02T14:30:21Z",
@@ -405,21 +420,6 @@
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-whale_alert_io-106819",
-      "timestamp_utc": "2027-01-02T07:48:59Z",
-      "source_handle": "@whale_alert",
-      "category": "hack",
-      "severity": "high",
-      "title_hu": "Hack: Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds",
-      "summary_hu": "📉 📉 📉 Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds Read Analysis",
-      "raw_text": "📉 📉 📉 Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds Read Analysis",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://whale-alert.io/stories/87900283020a7a/Alby-shuts-down-systems-after-hackers-breach-Bitcoin-wallet-service-and-users-report-missing-funds",
-      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
     }
   ]
 }
