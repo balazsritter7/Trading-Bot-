@@ -4,6 +4,9 @@ import type {
   BacktestLedgerEntry,
   BacktestLedgerFeed,
   BacktestShiftedWindow,
+  DriftCheckFeed,
+  DriftStatus,
+  DriftStrategy,
   EventRadarEvent,
   EventRadarExposure,
   EventRadarFeed,
@@ -143,7 +146,7 @@ export function normalizeNightWatch(raw: unknown, killSwitchActive = false): Nig
 }
 
 export function emptyBacktestLedger(): BacktestLedgerFeed {
-  return { available: false, updatedAtUtc: null, entries: [] };
+  return { available: false, updatedAtUtc: null, entries: [], totalTrials: null, adjustedTStatHurdle: null };
 }
 
 const OVERFIT_GATE_LABELS_HU: Record<string, string> = {
@@ -153,6 +156,8 @@ const OVERFIT_GATE_LABELS_HU: Record<string, string> = {
   deflated_sharpe: "deflált Sharpe",
   locked_oos: "zárolt OOS",
   stress_2x_costs: "2× költségstressz",
+  "3x_cost_stress": "3× költségstressz",
+  stress_3x_costs: "3× költségstressz",
   drop_top_5_trades: "top 5 ügylet nélkül",
   delayed_entry_1bar: "1 gyertyás késleltetés",
   shifted_start_date: "eltolt kezdődátum",
@@ -250,10 +255,79 @@ export function normalizeBacktestLedger(raw: unknown): BacktestLedgerFeed {
         ];
       })
     : [];
+  const summary = row.summary && typeof row.summary === "object" ? (row.summary as Record<string, unknown>) : {};
   return {
     available: true,
     updatedAtUtc: str(row.updated_at_utc),
     entries: entries.slice().reverse(),
+    totalTrials: num(row.totalTrials ?? row.total_trials ?? summary.totalTrials),
+    adjustedTStatHurdle: num(row.adjustedTStatHurdle ?? row.adjusted_t_stat_hurdle ?? summary.adjustedTStatHurdle),
+  };
+}
+
+function asDriftStatus(value: unknown): DriftStatus | null {
+  return value === "OK" || value === "WATCH" || value === "RETIRE" ? value : null;
+}
+
+const DRIFT_IDS = ["scanner", "hyperliquid", "vmaster"] as const;
+
+export function emptyDriftCheck(): DriftCheckFeed {
+  return { available: false, updatedAtUtc: null, overallStatus: null, strategies: [] };
+}
+
+export function driftStatusLabelHu(status: DriftStatus | null, sampleLabel: string | null): string {
+  if (sampleLabel === "Kevés minta" && (status === "OK" || status === null)) return "KEVÉS MINTA";
+  if (status === "RETIRE") return "RETIRE";
+  if (status === "WATCH") return "WATCH";
+  if (status === "OK") return "OK";
+  return "NINCS ADAT";
+}
+
+export function driftStripText(feed: DriftCheckFeed): string {
+  if (!feed.available || feed.strategies.length === 0) {
+    return "Stratégia Drift-figyelő: még nincs mentett ellenőrzés.";
+  }
+  return feed.strategies
+    .map((row) => `${row.name}: ${driftStatusLabelHu(row.status, row.sampleLabel)}`)
+    .join(" · ");
+}
+
+export function normalizeDriftCheck(raw: unknown): DriftCheckFeed {
+  if (!raw || typeof raw !== "object") return emptyDriftCheck();
+  const row = raw as Record<string, unknown>;
+  const bag =
+    row.strategies && typeof row.strategies === "object" && !Array.isArray(row.strategies)
+      ? (row.strategies as Record<string, unknown>)
+      : {};
+  const list = Array.isArray(row.strategyList) ? row.strategyList : [];
+  const strategies: DriftStrategy[] = [];
+  for (const id of DRIFT_IDS) {
+    const fromBag = bag[id] && typeof bag[id] === "object" ? (bag[id] as Record<string, unknown>) : null;
+    const fromList = list.find((item) => item && typeof item === "object" && (item as { id?: string }).id === id) as
+      | Record<string, unknown>
+      | undefined;
+    const src = fromBag ?? fromList;
+    if (!src) continue;
+    const metrics = src.metrics && typeof src.metrics === "object" ? (src.metrics as Record<string, unknown>) : {};
+    const status = asDriftStatus(src.status) ?? "OK";
+    strategies.push({
+      id,
+      name: str(src.name) ?? id,
+      status,
+      sampleLabel: str(src.sampleLabel) ?? str(src.sample_label),
+      reasonHu: str(src.reasonHu) ?? str(src.reason_hu) ?? "",
+      equityUsd: num(metrics.equityUsd ?? metrics.equity_usd),
+      drawdownPct: num(metrics.drawdownPct ?? metrics.drawdown_pct),
+      closedTrades: num(metrics.closedTrades ?? metrics.closed_trades),
+      profitFactor: num(metrics.profitFactor ?? metrics.profit_factor),
+      expectancyUsd: num(metrics.expectancyUsd ?? metrics.expectancy_usd),
+    });
+  }
+  return {
+    available: true,
+    updatedAtUtc: str(row.updatedAtUtc) ?? str(row.updated_at_utc),
+    overallStatus: asDriftStatus(row.overallStatus ?? row.overall_status),
+    strategies,
   };
 }
 

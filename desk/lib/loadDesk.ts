@@ -20,9 +20,11 @@ import { buildScannerEquityCurve } from "./scannerEquity";
 import { emptyTradeSetupFeed, normalizeTradeSetups, type TradeSetupsJson } from "./tradeSetups";
 import {
   emptyBacktestLedger,
+  emptyDriftCheck,
   emptyEventRadar,
   emptyNightWatch,
   normalizeBacktestLedger,
+  normalizeDriftCheck,
   normalizeEventRadar,
   normalizeNightWatch,
 } from "./deskModules";
@@ -458,9 +460,10 @@ async function buildPayload(): Promise<DeskPayload> {
   const localEventRadar = await readRepoJson<Record<string, unknown>>("scanner/event_radar.json");
   const localNightWatch = await readRepoJson<Record<string, unknown>>("scanner/night_watch.json");
   const localBacktestLedger = await readRepoJson<Record<string, unknown>>("scanner/backtest_ledger.json");
+  const localDriftCheck = await readRepoJson<Record<string, unknown>>("scanner/drift_check.json");
   const apiFetchedAtUtc = new Date().toISOString();
 
-  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradingAlphaRaw, tradeSetups, tradeJournal, vmasterState, mids, eventRadarRaw, nightWatchRaw, backtestLedgerRaw] = await Promise.all([
+  const [portfolio, equityCsv, tradesCsv, journalCsv, scanner, paperBook, breakingNews, tradingAlphaRaw, tradeSetups, tradeJournal, vmasterState, mids, eventRadarRaw, nightWatchRaw, backtestLedgerRaw, driftCheckRaw] = await Promise.all([
     localPortfolio ? Promise.resolve(localPortfolio) : fetchJson<PortfolioJson>(`${RAW}/hyperliquid_bot/state/portfolio.json`),
     localEquity ? Promise.resolve(localEquity) : fetchText(`${RAW}/hyperliquid_bot/state/${equityFile}`),
     localTrades ? Promise.resolve(localTrades) : fetchText(`${RAW}/hyperliquid_bot/state/${tradesFile}`),
@@ -518,6 +521,9 @@ async function buildPayload(): Promise<DeskPayload> {
     localBacktestLedger
       ? Promise.resolve(localBacktestLedger)
       : fetchJson<Record<string, unknown>>(`${RAW}/scanner/backtest_ledger.json`).catch(() => null),
+    localDriftCheck
+      ? Promise.resolve(localDriftCheck)
+      : fetchJson<Record<string, unknown>>(`${RAW}/scanner/drift_check.json`).catch(() => null),
   ]);
 
   const positions: HlPosition[] = Object.entries(portfolio.positions ?? {}).map(([symbol, pos]) => {
@@ -1057,6 +1063,7 @@ async function buildPayload(): Promise<DeskPayload> {
       ? normalizeNightWatch(nightWatchRaw, Boolean(paperBook?.kill_switch_active))
       : { ...emptyNightWatch(), killSwitchActive: Boolean(paperBook?.kill_switch_active) },
     backtestLedger: backtestLedgerRaw ? normalizeBacktestLedger(backtestLedgerRaw) : emptyBacktestLedger(),
+    driftCheck: driftCheckRaw ? normalizeDriftCheck(driftCheckRaw) : emptyDriftCheck(),
     killSwitchActive: Boolean(paperBook?.kill_switch_active) || Boolean(nightWatchRaw && (nightWatchRaw as { kill_switch_active?: boolean }).kill_switch_active),
   };
 }

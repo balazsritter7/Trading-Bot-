@@ -7,14 +7,21 @@ import type { BacktestLedgerFeed } from "@/lib/types";
 const ATTACKER_GATE_COPY =
   "Három Attacker stresszteszt: top 5 ügylet eldobása, 1 gyertyával későbbi belépés, eltolt kezdődátum (10% és 20%).";
 
+function trialSummary(ledger: BacktestLedgerFeed): string {
+  const trials = ledger.totalTrials !== null ? String(ledger.totalTrials) : "—";
+  const hurdle = ledger.adjustedTStatHurdle !== null ? formatNumber(ledger.adjustedTStatHurdle, 2) : "—";
+  return `Próbák összesen: ${trials} · igazított t-stat küszöb: ${hurdle}`;
+}
+
 export function BacktestLedgerPanel({ ledger }: { ledger: BacktestLedgerFeed }) {
   if (!ledger.available || ledger.entries.length === 0) {
     return (
       <section className="panel">
         <h2>Overfit Killer / Backtest napló</h2>
+        <p className="hint">{trialSummary(ledger)}</p>
         <div className="empty-panel">
-          Még nincs kiértékelt stratégia. A 0-token harness alapértelmezett ítélete KILL, és csak a kilenc kapu teljesítése után ad PASS
-          jelvényt. {ATTACKER_GATE_COPY} A `python -m scanner.overfit_killer --demo` futtatás után itt jelennek meg a sorok.
+          Még nincs kiértékelt stratégia. A 0-token harness alapértelmezett ítélete KILL, és csak a kapuk teljesítése után ad PASS
+          jelvényt, beleértve a 3× költségstresszt és a többszörös tesztelés t-stat küszöbét. {ATTACKER_GATE_COPY} A `python -m scanner.overfit_killer --demo` futtatás után itt jelennek meg a sorok.
         </div>
       </section>
     );
@@ -24,9 +31,10 @@ export function BacktestLedgerPanel({ ledger }: { ledger: BacktestLedgerFeed }) 
     <section className="panel">
       <h2>Overfit Killer / Backtest napló</h2>
       <p className="hint">
-        Minden kipróbált verzió megmarad, a KILL ítéletekkel együtt. Az élesítés előtti kapuk: zárolt 30% OOS, 2× költségstressz, és a
-        három Attacker teszt: top 5 ügylet eldobása, 1 gyertyával későbbi belépés, eltolt kezdődátum (10% és 20%).
+        Minden kipróbált verzió megmarad, a KILL ítéletekkel együtt. Az élesítés előtti kapuk: zárolt 30% OOS, 2× és 3× költségstressz,
+        Harvey-Liu-Zhu / Bonferroni t-stat küszöb, és a három Attacker teszt: top 5 ügylet eldobása, 1 gyertyával későbbi belépés, eltolt kezdődátum (10% és 20%).
       </p>
+      <p className="hint">{trialSummary(ledger)}</p>
       <div className="watchlist">
         {ledger.entries.slice(0, 8).map((entry) => {
           const attackerLine = attackerSummaryHu(entry.attacker);

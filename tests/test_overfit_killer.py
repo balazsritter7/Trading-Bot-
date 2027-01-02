@@ -286,3 +286,70 @@ def test_ledger_records_all_three_attacker_gates():
 
 def test_delay_signals_turns_next_bar_into_t_plus_two():
     assert ok.delay_signals([0, 1, 1, 0, 0], 1) == [0, 0, 1, 1, 0]
+
+
+def test_stress_triples_costs_and_flags_3x_gate():
+    bars = ok.synthetic_trend_bars(120, drift=0.00005)
+    record = ok.evaluate_strategy(
+        bars,
+        ok.momentum_signal(3),
+        strategy_id="thin_edge_3x",
+        version="v1",
+        persist=False,
+        fee_bps=20.0,
+        slippage_bps=20.0,
+        min_trades=1,
+    )
+    assert "stress_3x" in record
+    assert record["stress_3x"]["total_return"] <= record["stress_2x"]["total_return"] + 1e-12
+    assert "stress_3x_costs" in record["gates"]
+    if record["stress_3x"]["total_return"] <= 0:
+        assert "3x_cost_stress" in record["failed_gates"]
+        assert record["verdict"] == "KILL"
+
+
+def test_hlz_hurdle_rises_with_trial_count_and_floors_at_three():
+    assert ok.adjusted_t_stat_hurdle(1) == 3.0
+    assert ok.hlz_hurdle(1) < 3.0
+    assert ok.adjusted_t_stat_hurdle(80) > ok.adjusted_t_stat_hurdle(5)
+    assert ok.adjusted_t_stat_hurdle(80) >= 3.0
+
+
+def test_ledger_counts_killed_trials_and_raises_hurdle_without_wiping(tmp_path):
+    ledger = tmp_path / "backtest_ledger.json"
+    first = ok.evaluate_strategy(
+        ok.synthetic_trend_bars(80),
+        ok.momentum_signal(),
+        strategy_id="killed_one",
+        version="v0",
+        min_trades=100,
+        ledger_path=ledger,
+    )
+    assert first["verdict"] == "KILL"
+    second = ok.evaluate_strategy(
+        ok.synthetic_trend_bars(80),
+        ok.always_long_signal,
+        strategy_id="killed_two",
+        version="v0",
+        min_trades=100,
+        ledger_path=ledger,
+    )
+    saved = json.loads(ledger.read_text(encoding="utf-8"))
+    assert saved["totalTrials"] == 2
+    assert len(saved["entries"]) == 2
+    assert saved["adjustedTStatHurdle"] >= 3.0
+    assert saved["summary"]["totalTrials"] == 2
+    assert {row["strategy_id"] for row in saved["entries"]} == {"killed_one", "killed_two"}
+    assert second["num_trials"] == 2
+    # Same strategy/version updates in place and still counts as another trial.
+    ok.evaluate_strategy(
+        ok.synthetic_trend_bars(80),
+        ok.momentum_signal(),
+        strategy_id="killed_one",
+        version="v0",
+        min_trades=100,
+        ledger_path=ledger,
+    )
+    updated = json.loads(ledger.read_text(encoding="utf-8"))
+    assert updated["totalTrials"] == 3
+    assert len(updated["entries"]) == 2

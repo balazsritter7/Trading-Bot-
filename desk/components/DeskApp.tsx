@@ -15,6 +15,7 @@ import { DailyRiskBanner, HyrotraderReadinessCard, TradeJournalPanel } from "@/c
 import { NightWatchBanner } from "@/components/NightWatchBanner";
 import { EventRadarCard } from "@/components/EventRadarCard";
 import { BacktestLedgerPanel } from "@/components/BacktestLedgerPanel";
+import { DriftCheckStrip } from "@/components/DriftCheckStrip";
 import { LivePnlPill } from "@/components/LivePnlPill";
 import { StrategyCards } from "@/components/StrategyCards";
 import { nightWatchNeedsAttention } from "@/lib/deskModules";
@@ -394,6 +395,7 @@ function Overview({
     <div className="overview-stack">
       {watchAttention ? <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} /> : null}
       <StrategyCards data={data} onOpen={onOpenStrategy} />
+      <DriftCheckStrip drift={data.driftCheck} />
       {!watchAttention ? <NightWatchBanner watch={data.nightWatch} killSwitchActive={data.killSwitchActive} /> : null}
       <section className="hero-block">
         <span className="micro">Összesített PnL</span>

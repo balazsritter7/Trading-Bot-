@@ -2536,6 +2536,84 @@ td .chart-hint-label {
   margin: 0;
 }
 
+.drift-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.drift-strip.ok {
+  border-color: rgba(34, 197, 94, 0.28);
+}
+
+.drift-strip.watch {
+  border-color: rgba(234, 179, 8, 0.35);
+}
+
+.drift-strip.retire {
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.drift-strip-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.drift-strip-head strong {
+  font-size: 13px;
+}
+
+.drift-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.drift-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--silver);
+}
+
+.drift-badge strong {
+  letter-spacing: 0.04em;
+}
+
+.drift-badge.ok {
+  border-color: rgba(34, 197, 94, 0.28);
+  background: var(--green-dim);
+}
+
+.drift-badge.sample {
+  border-color: rgba(161, 161, 170, 0.35);
+}
+
+.drift-badge.watch {
+  border-color: rgba(234, 179, 8, 0.4);
+}
+
+.drift-badge.retire {
+  border-color: rgba(239, 68, 68, 0.4);
+  background: var(--red-dim);
+}
+
+.drift-badge em {
+  font-style: normal;
+  color: var(--muted);
+}
+
 .night-watch-strip {
   display: flex;
   align-items: center;

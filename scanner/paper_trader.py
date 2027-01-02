@@ -22,6 +22,11 @@ try:
 except ImportError:
     from scanner import stop_cooldown as stop_cd
 
+try:
+    import crowded_bet as crowded
+except ImportError:
+    from scanner import crowded_bet as crowded
+
 BASE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BASE_DIR.parent
 PORTFOLIO_PATH = BASE_DIR / "paper_portfolio.json"
@@ -147,6 +152,7 @@ def hyrotrader_profile() -> dict:
         "fee_pct_per_side": fee_pct_per_side(),
         "daily_stop_pct": daily_stop_pct(),
         "max_total_notional_multiplier": max_total_notional_multiplier(),
+        "max_same_dir_crypto": crowded.max_same_dir_crypto(),
         "phase1_target_pct": HYRO_PHASE1_TARGET_PCT,
         "phase2_target_pct": HYRO_PHASE2_TARGET_PCT,
         "daily_dd_limit_pct": HYRO_DAILY_DD_LIMIT_PCT,
@@ -352,11 +358,31 @@ def stop_cooldown_block(portfolio: dict, symbol: object, side: object, now: date
     return stop_cd.cooldown_for_symbol(str(symbol or ""), now, latest_stop_map(portfolio), side=str(side or "") or None)
 
 
+def crowded_skip_reason(
+    portfolio: dict,
+    symbol: object,
+    side: object,
+    asset_class: object = "crypto",
+    hl_bets: Optional[List[dict]] = None,
+) -> Optional[str]:
+    scanner_bets = crowded.scanner_open_bets(portfolio)
+    cross_hl = hl_bets if hl_bets is not None else crowded.hl_open_bets()
+    return crowded.crowded_bet_reason(
+        str(symbol or ""),
+        str(side or ""),
+        asset_class,
+        scanner_bets=scanner_bets,
+        hl_bets=cross_hl,
+        max_same_dir=crowded.max_same_dir_crypto(),
+    )
+
+
 def enter_signal_now(
     portfolio: dict,
     spike: dict,
     now: datetime,
     bar: Optional[dict] = None,
+    hl_bets: Optional[List[dict]] = None,
 ) -> bool:
     """Fill a new spike immediately at the detection-time executable price."""
     if portfolio.get("kill_switch_active") or kill_switch_active():
@@ -367,6 +393,19 @@ def enter_signal_now(
         return False
     direction = str(spike.get("direction") or "")
     side = "LONG" if direction in {"UP", "LONG"} else "SHORT"
+    crowded_reason = crowded_skip_reason(
+        portfolio,
+        spike.get("symbol"),
+        side,
+        spike.get("asset_class") or "crypto",
+        hl_bets=hl_bets,
+    )
+    if crowded_reason:
+        portfolio["last_skip_reason"] = crowded_reason
+        portfolio.setdefault("events", []).append(
+            {"type": "signal_skipped", "symbol": spike.get("symbol"), "reason": crowded_reason}
+        )
+        return False
     cooldown = stop_cooldown_block(portfolio, spike.get("symbol"), side, now)
     if cooldown:
         portfolio["last_skip_reason"] = stop_cd.SKIP_REASON
@@ -431,7 +470,12 @@ def _executable_hit(side: str, planned: float, bar: dict) -> bool:
     return high >= planned
 
 
-def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: datetime) -> dict:
+def try_fill_pending(
+    portfolio: dict,
+    bars_by_symbol: Dict[str, dict],
+    now: datetime,
+    hl_bets: Optional[List[dict]] = None,
+) -> dict:
     still = []
     blocked = bool(portfolio.get("kill_switch_active")) or kill_switch_active()
     for signal in portfolio.get("pending_signals") or []:
@@ -467,6 +511,19 @@ def try_fill_pending(portfolio: dict, bars_by_symbol: Dict[str, dict], now: date
                     "remaining_minutes": cooldown["remaining_minutes"],
                     "skip_detail": cooldown["skip_detail"],
                 }
+            )
+            continue
+        crowded_reason = crowded_skip_reason(
+            portfolio,
+            signal.get("symbol"),
+            signal.get("side"),
+            signal.get("asset_class") or "crypto",
+            hl_bets=hl_bets,
+        )
+        if crowded_reason:
+            still.append(signal)
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": signal["symbol"], "reason": crowded_reason}
             )
             continue
         if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
@@ -804,6 +861,7 @@ def run_execute_cycle(
     skip_reasons: Optional[Dict[str, str]] = None,
     allowed: Optional[Iterable[str]] = None,
     stop_pct: Optional[float] = None,
+    hl_path: Optional[Path] = None,
 ) -> dict:
     """Update the independent $10k paper book. Never places a live order."""
     now = now or utc_now()
@@ -812,25 +870,38 @@ def run_execute_cycle(
     allowed_set = allowed_grades() if allowed is None else {str(item).upper() for item in allowed}
     killed = kill_switch_active(path)
     portfolio["kill_switch_active"] = killed
+    hl_bets = crowded.hl_open_bets(hl_path)
     # Score positions opened on earlier cycles only. New fills wait until the next bar.
     evaluate_open_positions(portfolio, bars_by_symbol, now)
     refresh_stop_cooldowns(portfolio, now)
     equity = mark_to_market(portfolio, bars_by_symbol)
     risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
     if not risk.get("daily_stop_triggered") and not killed:
-        try_fill_pending(portfolio, bars_by_symbol, now)
+        try_fill_pending(portfolio, bars_by_symbol, now, hl_bets=hl_bets)
         equity = mark_to_market(portfolio, bars_by_symbol)
         risk = update_daily_risk(portfolio, now, equity, stop_pct=stop_pct)
     elif killed:
         # Keep pending limits queued; do not open them while KILL is active.
-        try_fill_pending(portfolio, bars_by_symbol, now)
+        try_fill_pending(portfolio, bars_by_symbol, now, hl_bets=hl_bets)
     open_symbols = {pos.get("symbol") for pos in portfolio.get("open_positions") or []}
     pending_symbols = {sig.get("symbol") for sig in portfolio.get("pending_signals") or []}
     taken: List[dict] = []
     skipped: List[dict] = []
     for spike in spikes:
         symbol = spike.get("symbol")
-        if not symbol or symbol in open_symbols or symbol in pending_symbols:
+        if not symbol or symbol in pending_symbols:
+            continue
+        side_preview = "LONG" if str(spike.get("direction") or "") in {"UP", "LONG"} else "SHORT"
+        if symbol in open_symbols:
+            open_pos = next(
+                (pos for pos in portfolio.get("open_positions") or [] if pos.get("symbol") == symbol),
+                None,
+            )
+            if open_pos and crowded.normalize_side(open_pos.get("side")) == side_preview:
+                skipped.append(skip_record(spike, crowded.REASON_SAME_SYMBOL, now))
+                portfolio.setdefault("events", []).append(
+                    {"type": "signal_skipped", "symbol": symbol, "reason": crowded.REASON_SAME_SYMBOL}
+                )
             continue
         if executable_signal_px(spike, bars_by_symbol.get(symbol)) is None:
             continue
@@ -878,13 +949,26 @@ def run_execute_cycle(
                 }
             )
             continue
+        crowded_reason = crowded_skip_reason(
+            portfolio,
+            symbol,
+            side,
+            spike.get("asset_class") or "crypto",
+            hl_bets=hl_bets,
+        )
+        if crowded_reason:
+            skipped.append(skip_record(spike, crowded_reason, now))
+            portfolio.setdefault("events", []).append(
+                {"type": "signal_skipped", "symbol": symbol, "reason": crowded_reason}
+            )
+            continue
         if len(portfolio.get("open_positions") or []) >= MAX_OPEN_POSITIONS:
             skipped.append(skip_record(spike, "MAX_POSITIONS", now))
             portfolio.setdefault("events", []).append(
                 {"type": "signal_skipped", "symbol": symbol, "reason": "MAX_POSITIONS"}
             )
             continue
-        if enter_signal_now(portfolio, spike, now, bars_by_symbol.get(symbol)):
+        if enter_signal_now(portfolio, spike, now, bars_by_symbol.get(symbol), hl_bets=hl_bets):
             open_symbols.add(symbol)
             taken.append(
                 {

@@ -25,6 +25,11 @@ try:
 except ImportError:
     from scanner import stop_cooldown as stop_cd
 
+try:
+    import crowded_bet as crowded
+except ImportError:
+    from scanner import crowded_bet as crowded
+
 BASE_DIR = Path(__file__).resolve().parent
 STATE_PATH = BASE_DIR / "state.json"
 NEWS_PATH = BASE_DIR / "breaking_news.json"
@@ -691,6 +696,9 @@ def run_engine(
     http_get: Optional[HttpGet] = None,
     http_post: Optional[HttpPost] = None,
     paper_closed_trades: Optional[List[dict]] = None,
+    paper_portfolio: Optional[dict] = None,
+    hl_portfolio: Optional[dict] = None,
+    hl_path: Optional[Path] = None,
 ) -> dict:
     now = now or utc_now()
     errors: List[str] = []
@@ -737,6 +745,8 @@ def run_engine(
         stop_cd.latest_stops_from_setups(updated),
         stop_cd.latest_stops_from_closed_trades(paper_closed_trades or []),
     )
+    scanner_bets = crowded.scanner_open_bets(paper_portfolio)
+    hl_bets = crowded.hl_open_bets(hl_path, hl_portfolio)
     # Catalyst candidates first so they win the per-symbol slot.
     pending = []
     for spike in spikes:
@@ -774,6 +784,36 @@ def run_engine(
                     "cooldown_remaining_minutes": cooldown["remaining_minutes"],
                     "cooldown_until_utc": cooldown["until_utc"],
                     "stopped_at_utc": cooldown["stopped_at_utc"],
+                    "paper_trading_only": True,
+                }
+            )
+            continue
+        extra_bets = crowded.setup_open_bets(updated + created)
+        crowded_reason = crowded.crowded_bet_reason(
+            symbol,
+            setup.get("direction"),
+            setup.get("asset_class") or "crypto",
+            scanner_bets=scanner_bets,
+            hl_bets=hl_bets,
+            extra_bets=extra_bets,
+            max_same_dir=crowded.max_same_dir_crypto(),
+            count_extra_for_cap=True,
+        )
+        if crowded_reason:
+            skipped.append(
+                {
+                    "timestamp_utc": iso(now),
+                    "symbol": symbol,
+                    "direction": setup.get("direction"),
+                    "asset_class": setup.get("asset_class"),
+                    "grade": setup.get("grade"),
+                    "entry": setup.get("entry"),
+                    "stop": setup.get("stop_loss"),
+                    "tp1": setup.get("tp1"),
+                    "tp2": setup.get("tp2"),
+                    "bar_time_utc": setup.get("bar_time_utc"),
+                    "status": "SKIPPED",
+                    "skip_reason": crowded_reason,
                     "paper_trading_only": True,
                 }
             )
@@ -834,6 +874,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             now=now,
             fetch_prices=not args.no_live_prices,
             paper_closed_trades=list(portfolio.get("closed_trades") or []),
+            paper_portfolio=portfolio,
         )
         summary = book["summary"]
         print(
