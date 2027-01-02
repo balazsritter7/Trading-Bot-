@@ -1,7 +1,108 @@
 {
-  "updated_at": "2027-01-02T00:31:15Z",
+  "updated_at": "2027-01-02T00:45:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798850510084NEHITM",
+      "timestamp_utc": "2027-01-02T00:41:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
+      "summary_hu": "NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
+      "raw_text": "NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798850449137HSAI",
+      "timestamp_utc": "2027-01-02T00:40:49Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Hegseth Says Strikes Against IRGC Under Way",
+      "summary_hu": "Hegseth Says Strikes Against IRGC Under Way",
+      "raw_text": "Hegseth Says Strikes Against IRGC Under Way",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798850286057ISPMFHIGZH",
+      "timestamp_utc": "2027-01-02T00:38:06Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
+      "summary_hu": "IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
+      "raw_text": "IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798850104287JSCRTMTEIAJSTR",
+      "timestamp_utc": "2027-01-02T00:35:04Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
+      "summary_hu": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
+      "raw_text": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798850031058EHIWTNN",
+      "timestamp_utc": "2027-01-02T00:33:51Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
+      "summary_hu": "EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
+      "raw_text": "EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798849989340JSDWMIIA",
+      "timestamp_utc": "2027-01-02T00:33:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
+      "summary_hu": "JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
+      "raw_text": "JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798849955291USTILIGN",
+      "timestamp_utc": "2027-01-02T00:32:35Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
+      "summary_hu": "US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
+      "raw_text": "US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798849765726ISCVCWAE",
       "timestamp_utc": "2027-01-02T00:29:25Z",
@@ -259,6 +360,21 @@
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     },
     {
+      "id": "tree-1798845880089IACUJNN",
+      "timestamp_utc": "2027-01-01T23:24:40Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
+      "summary_hu": "IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
+      "raw_text": "IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
       "id": "tree-1798845670333TIPAC",
       "timestamp_utc": "2027-01-01T23:21:10Z",
       "source_handle": "Bloomberg",
@@ -285,125 +401,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845511109TOIIIIAWSOFARETEAOEOIIAEWBSOR",
-      "timestamp_utc": "2027-01-01T23:18:31Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERA…",
-      "summary_hu": "TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED",
-      "raw_text": "TRUMP ON IRAN: IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845480598TSIWWAFNW",
-      "timestamp_utc": "2027-01-01T23:18:00Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
-      "summary_hu": "TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
-      "raw_text": "TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845479790TOIIHAADTA",
-      "timestamp_utc": "2027-01-01T23:17:59Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
-      "summary_hu": "TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
-      "raw_text": "TRUMP ON IRAN: I HAD AN ABSOLUTE DUTY TO ACT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845447009TOITEUSSIROIIAMAADAR",
-      "timestamp_utc": "2027-01-01T23:17:27Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
-      "summary_hu": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
-      "raw_text": "TRUMP ON IRAN: THIS EVENING, UNITED STATES STRUCK ISLAMIC REPUBLIC OF IRAN IN A MISSILE, AERIAL, AND DRONE ATTACK",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845444269TUSIIMADA",
-      "timestamp_utc": "2027-01-01T23:17:24Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
-      "summary_hu": "TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
-      "raw_text": "TRUMP: US STRUCK IRAN IN MISSILE, AERIAL, DRONE ATTACK",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117889134011222781",
-      "timestamp_utc": "2027-01-01T23:17:09Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone att…",
-      "summary_hu": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and…",
-      "raw_text": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran's favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama's JCPOA or, as it is termed by some, The United States…",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "https://truthsocial.com/@realDonaldTrump/117889134011222781",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845421126CNISDAISNAR",
-      "timestamp_utc": "2027-01-01T23:17:01Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
-      "summary_hu": "CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
-      "raw_text": "CORRECTED-IRAQ (NOT IRAN) SHUTS DOWN AIRSPACE - IRAQI STATE NEWS AGENCY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845290503IMAPOTCIWDTSAAOTCFFATEAR",
-      "timestamp_utc": "2027-01-01T23:14:50Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
-      "summary_hu": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
-      "raw_text": "ISRAELI MILITARY: AS PART OF THE CHANGES, IT WAS DECIDED TO SHIFT ALL AREAS OF THE COUNTRY FROM FULL ACTIVITY TO ESSENTIAL ACTIVITY",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

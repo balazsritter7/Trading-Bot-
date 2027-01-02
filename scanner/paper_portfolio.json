@@ -2077,6 +2077,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T00:30:41Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T00:45:21Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4169,6 +4174,26 @@
       "reason": "COOLDOWN",
       "symbol": "HYPE",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "XRP",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "HYPE",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4211,61 +4236,79 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T00:30:41Z",
+    "at_utc": "2027-01-02T00:45:21Z",
     "skipped": [
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-02T00:00:00Z",
         "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 57.577,
+        "entry": 57.4,
         "grade": "FAIL",
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 58.6189,
+        "stop": 58.4419,
         "symbol": "SOL",
-        "timestamp_utc": "2027-01-02T00:30:41Z",
-        "tp1": 55.4933,
-        "tp2": 54.4514
+        "timestamp_utc": "2027-01-02T00:45:21Z",
+        "tp1": 55.3163,
+        "tp2": 54.2744
       },
       {
         "asset_class": "crypto",
         "bar_time_utc": "2027-01-02T00:00:00Z",
         "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 0.11793,
+        "entry": 0.11796,
         "grade": "FAIL",
         "h4_trend": "RANGE",
         "in_mid_range": true,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 0.122666,
+        "stop": 0.122718,
         "symbol": "ENA",
-        "timestamp_utc": "2027-01-02T00:30:41Z",
-        "tp1": 0.108459,
-        "tp2": 0.103723
+        "timestamp_utc": "2027-01-02T00:45:21Z",
+        "tp1": 0.108444,
+        "tp2": 0.103685
       },
       {
         "asset_class": "crypto",
-        "bar_time_utc": "2027-01-01T23:00:00Z",
+        "bar_time_utc": "2027-01-02T00:00:00Z",
+        "daily_trend": "DOWN",
+        "direction": "SHORT",
+        "entry": 0.71759,
+        "grade": "PASS",
+        "h4_trend": "DOWN",
+        "in_mid_range": false,
+        "regime": "ALIGNED",
+        "skip_reason": "COOLDOWN",
+        "status": "SKIPPED",
+        "stop": 0.727946,
+        "symbol": "XRP",
+        "timestamp_utc": "2027-01-02T00:45:21Z",
+        "tp1": 0.696877,
+        "tp2": 0.686521
+      },
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-02T00:00:00Z",
         "daily_trend": "RANGE",
         "direction": "SHORT",
-        "entry": 69.998,
+        "entry": 68.869,
         "grade": "FAIL",
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "MIXED",
         "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
-        "stop": 71.428,
+        "stop": 70.361,
         "symbol": "HYPE",
-        "timestamp_utc": "2027-01-02T00:30:41Z",
-        "tp1": 67.1379,
-        "tp2": 65.7079
+        "timestamp_utc": "2027-01-02T00:45:21Z",
+        "tp1": 65.8851,
+        "tp2": 64.3931
       }
     ],
     "taken": []
@@ -4277,5 +4320,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T00:30:41Z"
+  "updated_at_utc": "2027-01-02T00:45:21Z"
 }
