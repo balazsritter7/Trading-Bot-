@@ -2102,6 +2102,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T01:30:22Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T01:45:37Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4299,6 +4304,27 @@
       "reason": "COOLDOWN",
       "symbol": "VVV",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "SOL",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ENA",
+      "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "XRP",
+      "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "VVV",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4341,7 +4367,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T01:30:22Z",
+    "at_utc": "2027-01-02T01:45:37Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -4357,7 +4383,7 @@
         "status": "SKIPPED",
         "stop": 58.5259,
         "symbol": "SOL",
-        "timestamp_utc": "2027-01-02T01:30:22Z",
+        "timestamp_utc": "2027-01-02T01:45:37Z",
         "tp1": 55.4003,
         "tp2": 54.3584
       },
@@ -4375,7 +4401,7 @@
         "status": "SKIPPED",
         "stop": 0.123608,
         "symbol": "ENA",
-        "timestamp_utc": "2027-01-02T01:30:22Z",
+        "timestamp_utc": "2027-01-02T01:45:37Z",
         "tp1": 0.109334,
         "tp2": 0.104575
       },
@@ -4393,7 +4419,7 @@
         "status": "SKIPPED",
         "stop": 0.728276,
         "symbol": "XRP",
-        "timestamp_utc": "2027-01-02T01:30:22Z",
+        "timestamp_utc": "2027-01-02T01:45:37Z",
         "tp1": 0.697207,
         "tp2": 0.686851
       },
@@ -4407,11 +4433,11 @@
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "COUNTER_TREND",
-        "skip_reason": "COOLDOWN",
+        "skip_reason": "FAIL",
         "status": "SKIPPED",
         "stop": 37.3475,
         "symbol": "VVV",
-        "timestamp_utc": "2027-01-02T01:30:22Z",
+        "timestamp_utc": "2027-01-02T01:45:37Z",
         "tp1": 32.087,
         "tp2": 30.3335
       }
@@ -4425,5 +4451,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T01:30:22Z"
+  "updated_at_utc": "2027-01-02T01:45:37Z"
 }

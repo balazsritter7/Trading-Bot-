@@ -1,7 +1,170 @@
 {
-  "updated_at": "2027-01-02T01:31:00Z",
+  "updated_at": "2027-01-02T01:46:11Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798854267527IASIBLDOAUBITRISTR",
+      "timestamp_utc": "2027-01-02T01:44:27Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
+      "summary_hu": "IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
+      "raw_text": "IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854234940SDMIADFBMLFITAKR",
+      "timestamp_utc": "2027-01-02T01:43:54Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
+      "summary_hu": "SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
+      "raw_text": "SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854166301IMSIIMLFIFTSTR",
+      "timestamp_utc": "2027-01-02T01:42:46Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
+      "summary_hu": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
+      "raw_text": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854014597UCCWItRIW",
+      "timestamp_utc": "2027-01-02T01:40:14Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
+      "summary_hu": "U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
+      "raw_text": "U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853722499SASDHPIHAB",
+      "timestamp_utc": "2027-01-02T01:35:22Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
+      "summary_hu": "SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
+      "raw_text": "SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853660725KSICIMA",
+      "timestamp_utc": "2027-01-02T01:34:20Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
+      "summary_hu": "KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
+      "raw_text": "KUWAIT SAYS IT'S CONFRONTING IRAN MISSILE ATTACK",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853634814SAIWODIHAB",
+      "timestamp_utc": "2027-01-02T01:33:54Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
+      "summary_hu": "SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
+      "raw_text": "SAUDI ARABIA ISSUES WARNING OF DANGER IN HAFAR AL BATIN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853596269UIDNTAFK",
+      "timestamp_utc": "2027-01-02T01:33:16Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
+      "summary_hu": "US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
+      "raw_text": "US ISSUES 'DO NOT TRAVEL' ADVISORY FOR KUWAIT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853568840UEIQISFAPIQARAADTSUFNR",
+      "timestamp_utc": "2027-01-02T01:32:48Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
+      "summary_hu": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
+      "raw_text": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853505837UDMoABoIW",
+      "timestamp_utc": "2027-01-02T01:31:45Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
+      "summary_hu": "U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
+      "raw_text": "U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798853432056SSIKK",
+      "timestamp_utc": "2027-01-02T01:30:32Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SIRENS SOUND IN KUWAIT: KUNA",
+      "summary_hu": "SIRENS SOUND IN KUWAIT: KUNA",
+      "raw_text": "SIRENS SOUND IN KUWAIT: KUNA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-117889632457081462",
       "timestamp_utc": "2027-01-02T01:23:55Z",
@@ -249,163 +412,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798849765726ISCVCWAE",
-      "timestamp_utc": "2027-01-02T00:29:25Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
-      "summary_hu": "IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
-      "raw_text": "IRAN SECURITY COUNCIL VOWS CROSS-BORDER WAR AGAINST ENEMIES",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798849428978USIDAMTR",
-      "timestamp_utc": "2027-01-02T00:23:48Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UAE SAYS IT DETECTED A MISSILE THREAT",
-      "summary_hu": "UAE SAYS IT DETECTED A MISSILE THREAT",
-      "raw_text": "UAE SAYS IT DETECTED A MISSILE THREAT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-WatcherGuru-17028",
-      "timestamp_utc": "2027-01-02T00:17:42Z",
-      "source_handle": "@WatcherGuru",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Bitcoin falls under $47,000 as US, Israel and Iran resume war.",
-      "summary_hu": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 Bitcoin falls under $47,000 as US, Israel and Iran resume war. $350,000,000 liquidated from the crypto market in the past 3 hours. @WatcherGuru",
-      "raw_text": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 Bitcoin falls under $47,000 as US, Israel and Iran resume war. $350,000,000 liquidated from the crypto market in the past 3 hours. @WatcherGuru",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://t.me/WatcherGuru/17028",
-      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7279",
-      "timestamp_utc": "2027-01-02T00:12:17Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Large-scale US-Israeli strikes on Iran now expected to persist for “SEVERAL WEEKS.” | Per Fox News",
-      "summary_hu": "INTEL: Large-scale US-Israeli strikes on Iran now expected to persist for “SEVERAL WEEKS.” | Per Fox News That is a much longer timeline than first reported. A US official had told Fox News reporter Jennifer Griffin that the campaign would last \"not hours, but days.\" Five sources had also put it at 3 to 7 days. Hundreds of US and Israeli warplanes have been involved in the assault, including US B-1 bombers that flew…",
-      "raw_text": "INTEL: Large-scale US-Israeli strikes on Iran now expected to persist for “SEVERAL WEEKS.” | Per Fox News That is a much longer timeline than first reported. A US official had told Fox News reporter Jennifer Griffin that the campaign would last \"not hours, but days.\" Five sources had also put it at 3 to 7 days. Hundreds of US and Israeli warplanes have been involved in the assault, including US B-1 bombers that flew from American bases with heavy bomb loads. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139152765242736767",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7278",
-      "timestamp_utc": "2027-01-02T00:11:10Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN SAYS ITS \"CRUSHING AND DECISIVE\" RETALIATION AGAINST THE US AND ISRAEL HAS BEGUN",
-      "summary_hu": "INTEL: IRAN SAYS ITS \"CRUSHING AND DECISIVE\" RETALIATION AGAINST THE US AND ISRAEL HAS BEGUN A spokesperson for Iran's top military command announced it on state TV early Saturday and said the attackers would face \"grave consequences.\" No targets or weapons have been named so far. Sirens sounded across Israel as its military warned of possible missile launches. The US and Israel had just launched a new wave of air s…",
-      "raw_text": "INTEL: IRAN SAYS ITS \"CRUSHING AND DECISIVE\" RETALIATION AGAINST THE US AND ISRAEL HAS BEGUN A spokesperson for Iran's top military command announced it on state TV early Saturday and said the attackers would face \"grave consequences.\" No targets or weapons have been named so far. Sirens sounded across Israel as its military warned of possible missile launches. The US and Israel had just launched a new wave of air strikes, with explosions in Tehran and Mashhad. An Iranian state TV reporter said a residential area in Mashhad was hit and three buildings were on fire. Mohsen Rezaei, a top military adviser to Iran's supreme leader, had warned that any new attack would bring a stronger response. He also said it would cause an \"unprecedented global economic crisis\" and that the enemy would be to blame. Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139152485549756825",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798848376285UEWANTTTQDTROACR",
-      "timestamp_utc": "2027-01-02T00:06:16Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY WARNS AMERICANS NOT TO TRAVEL TO QATAR DUE TO RISK OF ARMED CONFLICT",
-      "summary_hu": "US EMBASSY WARNS AMERICANS NOT TO TRAVEL TO QATAR DUE TO RISK OF ARMED CONFLICT",
-      "raw_text": "US EMBASSY WARNS AMERICANS NOT TO TRAVEL TO QATAR DUE TO RISK OF ARMED CONFLICT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798848297763WHSMPJDISIHLAVETAUPOR",
-      "timestamp_utc": "2027-01-02T00:04:57Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: WHITE HOUSE'S STEPHEN MILLER: PRESIDENT JUST DECLASSIFIED INTELLIGENCE SHOWING IRAN HAS LAUNCHED A VAST EFFORT TO ASSASSINATE US PUBLIC OFFICIALS",
-      "summary_hu": "WHITE HOUSE'S STEPHEN MILLER: PRESIDENT JUST DECLASSIFIED INTELLIGENCE SHOWING IRAN HAS LAUNCHED A VAST EFFORT TO ASSASSINATE US PUBLIC OFFICIALS",
-      "raw_text": "WHITE HOUSE'S STEPHEN MILLER: PRESIDENT JUST DECLASSIFIED INTELLIGENCE SHOWING IRAN HAS LAUNCHED A VAST EFFORT TO ASSASSINATE US PUBLIC OFFICIALS",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798848093750ITJMCSIAFHBACADRTUAIAR",
-      "timestamp_utc": "2027-01-02T00:01:33Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S TOP JOINT MILITARY COMMAND SAYS IRANIAN ARMED FORCES HAVE BEGUN A 'CRUSHING AND DECISIVE' RESPONSE TO US AND ISRAEL ATTACKS",
-      "summary_hu": "IRAN'S TOP JOINT MILITARY COMMAND SAYS IRANIAN ARMED FORCES HAVE BEGUN A 'CRUSHING AND DECISIVE' RESPONSE TO US AND ISRAEL ATTACKS",
-      "raw_text": "IRAN'S TOP JOINT MILITARY COMMAND SAYS IRANIAN ARMED FORCES HAVE BEGUN A 'CRUSHING AND DECISIVE' RESPONSE TO US AND ISRAEL ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798847918125ISCRTUIAHB",
-      "timestamp_utc": "2027-01-01T23:58:38Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
-      "summary_hu": "Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
-      "raw_text": "Iran Says Its 'Crushing' Response to US, Israeli Attacks Has Begun",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798847833108UTIINMSN",
-      "timestamp_utc": "2027-01-01T23:57:13Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
-      "summary_hu": "US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
-      "raw_text": "US TARGETS INCLUDE IRAN’S NUCLEAR, MILITARY SITES: NYT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798847808459UEIUASNTTTUDTTAACR",
-      "timestamp_utc": "2027-01-01T23:56:48Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
-      "summary_hu": "US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
-      "raw_text": "US EMBASSY IN UAE: AMERICANS SHOULD NOT TRAVEL TO THE UAE DUE TO 'TERRORISM AND ARMED CONFLICT'",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

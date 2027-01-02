@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T01:32:47Z",
+  "updated_at_utc": "2027-01-02T01:49:35Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -16,15 +16,15 @@
       "h4_trend": "UP",
       "in_mid_range": true,
       "regime": "COUNTER_TREND",
-      "skip_reason": "COOLDOWN",
+      "skip_reason": "FAIL",
       "entry": 35.415,
       "stop": 37.1685,
       "tp1": 31.908,
       "tp2": 30.1545,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.293,
-      "hypothetical_r": -0.293,
+      "r_multiple": -0.262,
+      "hypothetical_r": -0.262,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -49,8 +49,8 @@
       "tp2": 0.686521,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.278,
-      "hypothetical_r": -0.278,
+      "r_multiple": -0.315,
+      "hypothetical_r": -0.315,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -75,8 +75,8 @@
       "tp2": 64.3931,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.393,
-      "hypothetical_r": -0.393,
+      "r_multiple": -0.304,
+      "hypothetical_r": -0.304,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -101,8 +101,8 @@
       "tp2": 54.4514,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.46,
-      "hypothetical_r": -0.46,
+      "r_multiple": -0.517,
+      "hypothetical_r": -0.517,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -127,8 +127,8 @@
       "tp2": 0.103723,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.566,
-      "hypothetical_r": -0.566,
+      "r_multiple": -0.304,
+      "hypothetical_r": -0.304,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -153,8 +153,8 @@
       "tp2": 65.7079,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.379,
-      "hypothetical_r": 0.379,
+      "r_multiple": 0.472,
+      "hypothetical_r": 0.472,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -179,8 +179,8 @@
       "tp2": 0.00302925,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.364,
-      "hypothetical_r": 0.364,
+      "r_multiple": 0.394,
+      "hypothetical_r": 0.394,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -205,8 +205,8 @@
       "tp2": 132.159,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.437,
-      "hypothetical_r": -0.437,
+      "r_multiple": -0.648,
+      "hypothetical_r": -0.648,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -231,8 +231,8 @@
       "tp2": 32.7213,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.902,
-      "hypothetical_r": 0.902,
+      "r_multiple": 0.938,
+      "hypothetical_r": 0.938,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -283,8 +283,8 @@
       "tp2": 933.259,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.815,
-      "hypothetical_r": 0.815,
+      "r_multiple": 0.851,
+      "hypothetical_r": 0.851,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -309,8 +309,8 @@
       "tp2": 0.202269,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.942,
-      "hypothetical_r": 0.942,
+      "r_multiple": 0.961,
+      "hypothetical_r": 0.961,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -335,8 +335,8 @@
       "tp2": 136.292,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.266,
-      "hypothetical_r": 0.266,
+      "r_multiple": 0.024,
+      "hypothetical_r": 0.024,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -413,8 +413,8 @@
       "tp2": 2.16986,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.379,
-      "hypothetical_r": 1.379,
+      "r_multiple": 1.44,
+      "hypothetical_r": 1.44,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -439,8 +439,8 @@
       "tp2": 0.00316407,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.034,
-      "hypothetical_r": 1.034,
+      "r_multiple": 1.065,
+      "hypothetical_r": 1.065,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -491,8 +491,8 @@
       "tp2": 2.34735,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.159,
-      "hypothetical_r": 0.159,
+      "r_multiple": 0.36,
+      "hypothetical_r": 0.36,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 4
@@ -2432,21 +2432,21 @@
       }
     },
     "by_skip_reason": {
-      "COOLDOWN": {
-        "count": 65,
-        "resolved": 49,
-        "wins": 22,
-        "win_rate_pct": 44.9,
-        "avg_r": 0.352,
-        "total_r": 17.261
-      },
       "FAIL": {
-        "count": 2,
+        "count": 3,
         "resolved": 2,
         "wins": 2,
         "win_rate_pct": 100.0,
         "avg_r": 2.0,
         "total_r": 4.0
+      },
+      "COOLDOWN": {
+        "count": 64,
+        "resolved": 49,
+        "wins": 22,
+        "win_rate_pct": 44.9,
+        "avg_r": 0.352,
+        "total_r": 17.261
       }
     },
     "by_regime": {

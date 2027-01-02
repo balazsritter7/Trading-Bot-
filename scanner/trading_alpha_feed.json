@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:31:01Z",
+  "updated_at": "2027-01-02T01:46:12Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-KobeissiLetter-2139172507852656770",
+      "timestamp_utc": "2027-01-02T01:30:44Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump announces a press conference at Mar-a-Lago tomorrow at 9:00 AM ET to discuss US military operations against Iran.",
+      "summary": "BREAKING: President Trump announces a press conference at Mar-a-Lago tomorrow at 9:00 AM ET to discuss US military operations against Iran.",
+      "url": "https://x.com/KobeissiLetter/status/2139172507852656770",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
     {
       "id": "x-DeItaone-2139172142189265096",
       "timestamp_utc": "2027-01-02T01:29:17Z",
@@ -304,19 +317,6 @@
       "url": "https://x.com/JavierBlas/status/2139133720380510428",
       "source_type": "x",
       "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-KobeissiLetter-2139131781957730318",
-      "timestamp_utc": "2027-01-01T22:48:54Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The US and Israel have launched a massive wave of airstrikes on Iran against multiple targets, officially resuming major combat operations. ...",
-      "summary": "BREAKING: The US and Israel have launched a massive wave of airstrikes on Iran against multiple targets, officially resuming major combat operations. The strikes came after Trump met with his national security team on Friday and less than 48 hours before the new US Congress is sworn in. Initial reports indicate as many as 50+ explosions.",
-      "url": "https://x.com/KobeissiLetter/status/2139131781957730318",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
     },
     {
       "id": "x-tier10k-2139129159532359737",
