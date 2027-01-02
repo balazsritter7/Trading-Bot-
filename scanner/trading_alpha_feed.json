@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:46:01Z",
+  "updated_at": "2027-01-02T19:01:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139434982779003022",
+      "timestamp_utc": "2027-01-02T18:53:43Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI PM: I VERY MUCH HOPE WE SEE A NEW REGIME IN IRAN",
+      "summary": "ISRAELI PM: I VERY MUCH HOPE WE SEE A NEW REGIME IN IRAN",
+      "url": "https://x.com/DeItaone/status/2139434982779003022",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139433125898023101",
+      "timestamp_utc": "2027-01-02T18:46:20Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRANIAN AIR DEFENCES ACTIVATED NEAR TEHRAN'S MEHRABAD AIRPORT - MEHR NEWS AGENCY",
+      "summary": "IRANIAN AIR DEFENCES ACTIVATED NEAR TEHRAN'S MEHRABAD AIRPORT - MEHR NEWS AGENCY",
+      "url": "https://x.com/DeItaone/status/2139433125898023101",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139432355773436044",
       "timestamp_utc": "2027-01-02T18:43:17Z",
       "author": "Walter Bloomberg",
@@ -120,32 +146,6 @@
       "title": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
       "summary": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
       "url": "https://x.com/DeItaone/status/2139428866347123051",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139426824572534986",
-      "timestamp_utc": "2027-01-02T18:21:18Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "FIVE US EMBASSIES TARGETED IN IRANIAN RETALIATORY STRIKES Five US diplomatic missions across Bahrain, Qatar, Saudi Arabia, Iraq and Kuwait were report...",
-      "summary": "FIVE US EMBASSIES TARGETED IN IRANIAN RETALIATORY STRIKES Five US diplomatic missions across Bahrain, Qatar, Saudi Arabia, Iraq and Kuwait were reportedly targeted by Iran, NBC News reports. The White House confirmed that at least three embassies were struck, reporting no American casualties. The US State Department said it would continue reassessing diplomatic security measures across the region.",
-      "url": "https://x.com/DeItaone/status/2139426824572534986",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139425295148974518",
-      "timestamp_utc": "2027-01-02T18:15:13Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN WAR UNLIKELY TO END QUICKLY, OXFORD ANALYTICA WARNS Geopolitical risk firm Oxford Analytica says renewed US-Israeli strikes are too extensive to ...",
-      "summary": "IRAN WAR UNLIKELY TO END QUICKLY, OXFORD ANALYTICA WARNS Geopolitical risk firm Oxford Analytica says renewed US-Israeli strikes are too extensive to suggest an imminent exit strategy. The firm expects Iranian retaliation to continue over “weeks and months, not days,” affecting energy prices and prolonging regional uncertainty. Oxford Analytica also considers regime collapse or forcing Tehran into negotiating concessions “extremely unlikely to succeed.”",
-      "url": "https://x.com/DeItaone/status/2139425295148974518",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
