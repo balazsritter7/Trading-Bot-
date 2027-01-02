@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T05:04:28Z",
+  "updated_at_utc": "2027-01-02T05:20:21Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,7 +10,7 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 4.1
+    "scanner_age_minutes": 4.9
   },
   "daily_pnl_pct": 0.0,
   "open_positions": 8,

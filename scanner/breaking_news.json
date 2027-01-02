@@ -1,7 +1,69 @@
 {
-  "updated_at": "2027-01-02T05:00:59Z",
+  "updated_at": "2027-01-02T05:16:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798866290071IIACWTI",
+      "timestamp_utc": "2027-01-02T05:04:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
+      "summary_hu": "IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
+      "raw_text": "IRAN: IF AGGRESSION CONTINUES, WE'LL TARGET INFRASTRUCTURE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798866198108IAOTTVTOCBT",
+      "timestamp_utc": "2027-01-02T05:03:18Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
+      "summary_hu": "IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
+      "raw_text": "IRAN: ANY OIL TERMINAL THAT VIOLATES THIS ORDER CAN BE TARGETED",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798866175100IOTBFPGPF5T",
+      "timestamp_utc": "2027-01-02T05:02:55Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
+      "summary_hu": "IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
+      "raw_text": "IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798866117162IBSTIMAAD",
+      "timestamp_utc": "2027-01-02T05:01:57Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
+      "summary_hu": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
+      "raw_text": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798865974558IIWWTIVLP",
       "timestamp_utc": "2027-01-02T04:59:34Z",
@@ -359,64 +421,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798859201282AIGsatiIKSAQU",
-      "timestamp_utc": "2027-01-02T03:06:41Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Iran Guards say attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
-      "summary_hu": "ALERT Iran Guards say attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
-      "raw_text": "ALERT Iran Guards say attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798859116297IMCCAWOSIIR",
-      "timestamp_utc": "2027-01-02T03:05:16Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY: CURRENTLY CONTINUING ADDITIONAL WAVES OF STRIKES IN IRAN",
-      "summary_hu": "ISRAELI MILITARY: CURRENTLY CONTINUING ADDITIONAL WAVES OF STRIKES IN IRAN",
-      "raw_text": "ISRAELI MILITARY: CURRENTLY CONTINUING ADDITIONAL WAVES OF STRIKES IN IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798859043753SASIRRtRtIAW",
-      "timestamp_utc": "2027-01-02T03:04:03Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Saudi Arabia Says It Reserves Right to Respond to Iran's Aggression -- WSJ",
-      "summary_hu": "Saudi Arabia Says It Reserves Right to Respond to Iran's Aggression -- WSJ",
-      "raw_text": "Saudi Arabia Says It Reserves Right to Respond to Iran's Aggression -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798858589088QAPTTSTHBER",
-      "timestamp_utc": "2027-01-02T02:56:29Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
-      "summary_hu": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
-      "raw_text": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
