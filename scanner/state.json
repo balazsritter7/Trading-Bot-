@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.916,
+    "btc_vs_sma20_pct": -0.861,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5186,7 +5186,9 @@
       "parked": 0,
       "sent": 0
     },
-    "errors": [],
+    "errors": [
+      "ADBE: no bars"
+    ],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
@@ -5196,7 +5198,7 @@
     "signal_count": 0,
     "spikes": [],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
     "top10": [
       {
         "asset_class": "crypto",
@@ -5297,9 +5299,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T17:15:23Z",
+  "last_scan_utc": "2027-01-02T17:30:21Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T17:15:23Z",
+    "checked_at_utc": "2027-01-02T17:30:21Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

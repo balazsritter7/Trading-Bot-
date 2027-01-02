@@ -1,7 +1,50 @@
 {
-  "updated_at": "2027-01-02T17:15:55Z",
+  "updated_at": "2027-01-02T17:30:56Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798910995727TNOHRGADR",
+      "timestamp_utc": "2027-01-02T17:29:55Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP: NUMEROUS OF HIGHEST RANKING GENERALS ARE DEAD",
+      "summary_hu": "TRUMP: NUMEROUS OF HIGHEST RANKING GENERALS ARE DEAD",
+      "raw_text": "TRUMP: NUMEROUS OF HIGHEST RANKING GENERALS ARE DEAD",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798910957129TAMKID",
+      "timestamp_utc": "2027-01-02T17:29:17Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP: AYATOLLAH MOJTABA KHAMENEI IS DEAD",
+      "summary_hu": "TRUMP: AYATOLLAH MOJTABA KHAMENEI IS DEAD",
+      "raw_text": "TRUMP: AYATOLLAH MOJTABA KHAMENEI IS DEAD",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-117893427611655521",
+      "timestamp_utc": "2027-01-02T17:29:04Z",
+      "source_handle": "@realDonaldTrump",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran's growing campaign…",
+      "summary_hu": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran's growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biological, and Nuclear Weapons, in all cases to target Americans and High Ranking American Officials. His death is a coloss…",
+      "raw_text": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran's growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biological, and Nuclear Weapons, in all cases to target Americans and High Ranking American Officials. His death is a colossal Military Victory, and a WIN for the World. It is, by far, the Biggest, and Most Important, Moment of the War. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "tickers": [
+        "USO"
+      ],
+      "url": "https://truthsocial.com/@realDonaldTrump/117893427611655521",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798905898497CIlcepwaUaIla",
       "timestamp_utc": "2027-01-02T16:04:58Z",
@@ -365,52 +408,6 @@
       "title_hu": "Makró: Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
       "summary_hu": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
       "raw_text": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798880084646AVIOAGCHBITICQRLAMICPSR",
-      "timestamp_utc": "2027-01-02T08:54:44Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
-      "summary_hu": "ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
-      "raw_text": "ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798880036766QPOSSR",
-      "timestamp_utc": "2027-01-02T08:53:56Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
-      "summary_hu": "QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
-      "raw_text": "QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798879991532AQPOS",
-      "timestamp_utc": "2027-01-02T08:53:11Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALL QATARENERGY PORT OPS SUSPENDED",
-      "summary_hu": "ALL QATARENERGY PORT OPS SUSPENDED",
-      "raw_text": "ALL QATARENERGY PORT OPS SUSPENDED",
       "tickers": [
         "USO"
       ],
