@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.5,
+    "btc_vs_sma20_pct": -0.316,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5076,7 +5076,9 @@
       "parked": 0,
       "sent": 0
     },
-    "errors": [],
+    "errors": [
+      "ORCL: no bars"
+    ],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
@@ -5086,7 +5088,7 @@
     "signal_count": 0,
     "spikes": [],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
     "top10": [
       {
         "asset_class": "crypto",
@@ -5111,6 +5113,12 @@
         "bar_return_pct": 1.871,
         "symbol": "GRASS",
         "vol_ratio": 2.123
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.605,
+        "symbol": "AERO",
+        "vol_ratio": 1.941
       },
       {
         "asset_class": "crypto",
@@ -5141,12 +5149,6 @@
         "bar_return_pct": 1.107,
         "symbol": "XPL",
         "vol_ratio": 1.433
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.955,
-        "symbol": "POPCAT",
-        "vol_ratio": 1.368
       }
     ],
     "top5": [
@@ -5176,9 +5178,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 3.387,
-        "symbol": "XTEN",
-        "vol_ratio": 1.713
+        "bar_return_pct": 0.605,
+        "symbol": "AERO",
+        "vol_ratio": 1.941
       }
     ],
     "triggered": [],
@@ -5187,9 +5189,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T11:15:24Z",
+  "last_scan_utc": "2027-01-02T11:30:37Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T11:15:24Z",
+    "checked_at_utc": "2027-01-02T11:30:37Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
