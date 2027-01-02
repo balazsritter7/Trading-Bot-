@@ -1,7 +1,80 @@
 {
-  "updated_at": "2027-01-02T02:46:15Z",
+  "updated_at": "2027-01-02T03:00:58Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798858589088QAPTTSTHBER",
+      "timestamp_utc": "2027-01-02T02:56:29Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
+      "summary_hu": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
+      "raw_text": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798858569292USIACOIA",
+      "timestamp_utc": "2027-01-02T02:56:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
+      "summary_hu": "US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
+      "raw_text": "US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798858310445AEhiBAj",
+      "timestamp_utc": "2027-01-02T02:51:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT Explosions heard in Bahrain: AFP journalist",
+      "summary_hu": "ALERT Explosions heard in Bahrain: AFP journalist",
+      "raw_text": "ALERT Explosions heard in Bahrain: AFP journalist",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798858172519QDMCIHAAR",
+      "timestamp_utc": "2027-01-02T02:49:32Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
+      "summary_hu": "QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
+      "raw_text": "QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798858149580QSRTHAA",
+      "timestamp_utc": "2027-01-02T02:49:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
+      "summary_hu": "QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
+      "raw_text": "QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798857794843QAPTRISPAJ",
       "timestamp_utc": "2027-01-02T02:43:14Z",
@@ -329,81 +402,6 @@
       "title_hu": "Makró: Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
       "summary_hu": "Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
       "raw_text": "Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798854267527IASIBLDOAUBITRISTR",
-      "timestamp_utc": "2027-01-02T01:44:27Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
-      "summary_hu": "IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
-      "raw_text": "IRANIAN ARMY SAYS IT BEGAN LAUNCHING DRONE OPERATION AGAINST US BASES IN THE REGION - IRANIAN STATE TV",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798854234940SDMIADFBMLFITAKR",
-      "timestamp_utc": "2027-01-02T01:43:54Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
-      "summary_hu": "SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
-      "raw_text": "SAUDI DEFENCE MINISTRY: INTERCEPTED AND DESTROYED FIVE BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARDS AL KHARJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798854166301IMSIIMLFIFTSTR",
-      "timestamp_utc": "2027-01-02T01:42:46Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
-      "summary_hu": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
-      "raw_text": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE SEVENTH TIME",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798854014597UCCWItRIW",
-      "timestamp_utc": "2027-01-02T01:40:14Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
-      "summary_hu": "U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
-      "raw_text": "U.S. Central Command Warns Iranians to Remain Indoors -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853722499SASDHPIHAB",
-      "timestamp_utc": "2027-01-02T01:35:22Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
-      "summary_hu": "SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
-      "raw_text": "SAUDI ARABIA SAYS DANGER HAS PASSED IN HAFAR AL BATIN",
       "tickers": [
         "USO"
       ],
