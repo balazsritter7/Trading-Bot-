@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:16:06Z",
+  "updated_at": "2027-01-02T02:31:10Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139183041398587411",
+      "timestamp_utc": "2027-01-02T02:12:35Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE EIGHTH TIME",
+      "summary": "ISRAELI MILITARY SAYS IT IDENTIFIED MISSILES LAUNCHED FROM IRAN FOR THE EIGHTH TIME",
+      "url": "https://x.com/DeItaone/status/2139183041398587411",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139180931986358298",
       "timestamp_utc": "2027-01-02T02:04:12Z",
       "author": "Walter Bloomberg",
@@ -133,19 +146,6 @@
       "title": "TRUMP TELLS FOX NEWS ATTACK ON IRAN NOT FINISHED BY A LONG SHOT",
       "summary": "TRUMP TELLS FOX NEWS ATTACK ON IRAN NOT FINISHED BY A LONG SHOT",
       "url": "https://x.com/DeItaone/status/2139178117403189578",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139178028441764163",
-      "timestamp_utc": "2027-01-02T01:52:40Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S FOREIGN MINISTRY CALLS UPON ALL REGIONAL AND NEIGHBORING COUNTRIES TO REFRAIN FROM PROVIDING ANY FORM OF ASSISTANCE TO US AND ISRAEL - STATEMEN...",
-      "summary": "IRAN'S FOREIGN MINISTRY CALLS UPON ALL REGIONAL AND NEIGHBORING COUNTRIES TO REFRAIN FROM PROVIDING ANY FORM OF ASSISTANCE TO US AND ISRAEL - STATEMENT",
-      "url": "https://x.com/DeItaone/status/2139178028441764163",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -295,7 +295,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -321,7 +321,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",

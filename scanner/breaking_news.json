@@ -1,7 +1,110 @@
 {
-  "updated_at": "2027-01-02T02:16:05Z",
+  "updated_at": "2027-01-02T02:31:09Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798856938575UMDIHOOUFDAGMOABMOAIIUBIR",
+      "timestamp_utc": "2027-01-02T02:28:58Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
+      "summary_hu": "US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
+      "raw_text": "US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856931601UUGMOABMOI",
+      "timestamp_utc": "2027-01-02T02:28:51Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
+      "summary_hu": "US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
+      "raw_text": "US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856807385SARRTRAATPABADMR",
+      "timestamp_utc": "2027-01-02T02:26:47Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
+      "summary_hu": "SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
+      "raw_text": "SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856748936CBst4aUufaoI",
+      "timestamp_utc": "2027-01-02T02:25:48Z",
+      "source_handle": "COINDESK",
+      "category": "macro",
+      "severity": "medium",
+      "title_hu": "Makró: COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "summary_hu": "COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "raw_text": "COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "tickers": [
+        "BTC"
+      ],
+      "url": "https://coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856570800AFehiDAj",
+      "timestamp_utc": "2027-01-02T02:22:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT Fresh explosions heard in Dubai: AFP journalists",
+      "summary_hu": "ALERT Fresh explosions heard in Dubai: AFP journalists",
+      "raw_text": "ALERT Fresh explosions heard in Dubai: AFP journalists",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856197542IAPNINMSTL",
+      "timestamp_utc": "2027-01-02T02:16:37Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
+      "summary_hu": "IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
+      "raw_text": "IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798856171999IMIEWFRNIMPANFAIR",
+      "timestamp_utc": "2027-01-02T02:16:11Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
+      "summary_hu": "ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
+      "raw_text": "ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798856072002UEIJDAUGEATFMTSIPPOXR",
       "timestamp_utc": "2027-01-02T02:14:32Z",
@@ -303,110 +406,6 @@
       "title_hu": "Makró: US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
       "summary_hu": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
       "raw_text": "US EMBASSY IN QATAR IMPLEMENTS SHELTER-IN-PLACE FOR ALL PERSONNEL IN QATAR AND RECOMMENDS ALL AMERICANS DO THE SAME UNTIL FURTHER NOTICE",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853505837UDMoABoIW",
-      "timestamp_utc": "2027-01-02T01:31:45Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
-      "summary_hu": "U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
-      "raw_text": "U.S. Drops 'Mother of All Bombs' on Iran -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798853432056SSIKK",
-      "timestamp_utc": "2027-01-02T01:30:32Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SIRENS SOUND IN KUWAIT: KUNA",
-      "summary_hu": "SIRENS SOUND IN KUWAIT: KUNA",
-      "raw_text": "SIRENS SOUND IN KUWAIT: KUNA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-117889632457081462",
-      "timestamp_utc": "2027-01-02T01:23:55Z",
-      "source_handle": "@realDonaldTrump",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of…",
-      "summary_hu": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you…",
-      "raw_text": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
-      "tickers": [
-        "USO"
-      ],
-      "url": "https://truthsocial.com/@realDonaldTrump/117889632457081462",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-2139169372765933756",
-      "timestamp_utc": "2027-01-02T01:18:17Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago.",
-      "summary_hu": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago. Over the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M). https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "raw_text": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago. Over the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M). https://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
-      "tickers": [
-        "ZEC"
-      ],
-      "url": "https://x.com/lookonchain/status/2139169372765933756",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798852488200USDASNTTSADTRODAMTBIAHR",
-      "timestamp_utc": "2027-01-02T01:14:48Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
-      "summary_hu": "US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
-      "raw_text": "US STATE DEPT: AMERICANS SHOULD NOT TRAVEL TO SAUDI ARABIA DUE TO RISK OF DRONE AND MISSILE TARGETING BY IRAN AND HOUTHIS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11871",
-      "timestamp_utc": "2027-01-02T01:12:57Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "medium",
-      "title_hu": "Bálna: The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.",
-      "summary_hu": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
-      "raw_text": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss. https://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
-      "tickers": [
-        "BTC",
-        "HYPE"
-      ],
-      "url": "https://t.me/lookonchainchannel/11871",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798851765637UIDNTAFB",
-      "timestamp_utc": "2027-01-02T01:02:45Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
-      "summary_hu": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
-      "raw_text": "US ISSUES `DO NOT TRAVEL' ADVISORY FOR BAHRAIN",
       "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
