@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.611,
+    "btc_vs_sma20_pct": -1.0,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5090,95 +5090,95 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.919,
+        "bar_return_pct": 1.827,
         "symbol": "ZRO",
-        "vol_ratio": 13.455
+        "vol_ratio": 14.865
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.146,
+        "bar_return_pct": 0.983,
         "symbol": "LTC",
-        "vol_ratio": 2.491
+        "vol_ratio": 3.387
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.955,
-        "symbol": "NEAR",
-        "vol_ratio": 2.13
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.221,
+        "bar_return_pct": -0.115,
         "symbol": "ENA",
-        "vol_ratio": 2.075
+        "vol_ratio": 2.258
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.407,
+        "bar_return_pct": 1.131,
         "symbol": "AVNT",
-        "vol_ratio": 1.838
+        "vol_ratio": 2.127
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.334,
+        "bar_return_pct": 0.489,
         "symbol": "WLD",
-        "vol_ratio": 1.821
+        "vol_ratio": 1.988
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.457,
+        "bar_return_pct": 0.239,
+        "symbol": "DASH",
+        "vol_ratio": 1.724
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.175,
         "symbol": "KAS",
-        "vol_ratio": 1.651
+        "vol_ratio": 1.683
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.059,
+        "bar_return_pct": -1.535,
+        "symbol": "PONS",
+        "vol_ratio": 1.679
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -1.662,
         "symbol": "MON",
-        "vol_ratio": 1.42
+        "vol_ratio": 1.465
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.045,
-        "symbol": "PAXG",
-        "vol_ratio": 1.353
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.137,
-        "symbol": "MINA",
-        "vol_ratio": 1.303
+        "bar_return_pct": 4.748,
+        "symbol": "BANANA",
+        "vol_ratio": 1.451
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.919,
+        "bar_return_pct": 1.827,
         "symbol": "ZRO",
-        "vol_ratio": 13.455
+        "vol_ratio": 14.865
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.146,
+        "bar_return_pct": 0.983,
         "symbol": "LTC",
-        "vol_ratio": 2.491
+        "vol_ratio": 3.387
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.955,
-        "symbol": "NEAR",
-        "vol_ratio": 2.13
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.221,
+        "bar_return_pct": -0.115,
         "symbol": "ENA",
-        "vol_ratio": 2.075
+        "vol_ratio": 2.258
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.407,
+        "bar_return_pct": 1.131,
         "symbol": "AVNT",
-        "vol_ratio": 1.838
+        "vol_ratio": 2.127
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.489,
+        "symbol": "WLD",
+        "vol_ratio": 1.988
       }
     ],
     "triggered": [],
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T13:45:26Z",
+  "last_scan_utc": "2027-01-02T14:00:24Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T13:45:26Z",
+    "checked_at_utc": "2027-01-02T14:00:24Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

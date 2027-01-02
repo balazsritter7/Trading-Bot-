@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T13:45:59Z",
+  "updated_at": "2027-01-02T14:01:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7283",
+      "timestamp_utc": "2027-01-02T13:50:55Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: OIL SKYROCKETS 13% IN WEEKEND TRADING AS US AND ISRAEL ATTACK IRAN",
+      "summary_hu": "INTEL: OIL SKYROCKETS 13% IN WEEKEND TRADING AS US AND ISRAEL ATTACK IRAN Twitter | News",
+      "raw_text": "INTEL: OIL SKYROCKETS 13% IN WEEKEND TRADING AS US AND ISRAEL ATTACK IRAN Twitter | News",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://x.com/solidintel_x/status/2139358783134433407",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17030",
       "timestamp_utc": "2027-01-02T13:41:00Z",
@@ -401,21 +416,6 @@
       "title_hu": "Makró: ALERT Iran Guards say targeted sites in Bahrain, Oman",
       "summary_hu": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
       "raw_text": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798872804735AFehiDBAj",
-      "timestamp_utc": "2027-01-02T06:53:24Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
-      "summary_hu": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
-      "raw_text": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
       "tickers": [
         "USO"
       ],

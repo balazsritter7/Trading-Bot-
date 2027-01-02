@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:45:59Z",
+  "updated_at": "2027-01-02T14:01:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139360613860008283",
+      "timestamp_utc": "2027-01-02T13:58:12Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "$USO - STRAIT OF HORMUZ SHIPPING GRINDS TO A HALT Iran’s IRGC announced that vessels will be prohibited from docking at oil terminals across the Pers...",
+      "summary": "$USO - STRAIT OF HORMUZ SHIPPING GRINDS TO A HALT Iran’s IRGC announced that vessels will be prohibited from docking at oil terminals across the Persian Gulf and Gulf of Oman, the WSJ reports. Shipping agents have instructed vessels to avoid regional ports. The restrictions extend beyond Hormuz, threatening alternative oil export routes through Sohar and Fujairah, further increasing the risk of global crude supply disruptions.",
+      "url": "https://x.com/DeItaone/status/2139360613860008283",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139358903381176401",
+      "timestamp_utc": "2027-01-02T13:51:24Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US Embassy in Jerusalem: All US Embassy personnel have been directed to shelter in place due to escalating hostilities",
+      "summary": "US Embassy in Jerusalem: All US Embassy personnel have been directed to shelter in place due to escalating hostilities",
+      "url": "https://x.com/FirstSquawk/status/2139358903381176401",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2139358255943913932",
+      "timestamp_utc": "2027-01-02T13:48:50Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Iran’s Foreign Minister Araghchi announces that Iran has closed the Strait of Hormuz. Araghchi also says Iran's Supreme Leader Mojtaba Kham...",
+      "summary": "BREAKING: Iran’s Foreign Minister Araghchi announces that Iran has closed the Strait of Hormuz. Araghchi also says Iran's Supreme Leader Mojtaba Khamenei was not killed in Friday’s strikes.",
+      "url": "https://x.com/KobeissiLetter/status/2139358255943913932",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139358027463487778",
+      "timestamp_utc": "2027-01-02T13:47:55Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN ORDERS GOVERNMENT OFFICIALS TO PREPARE FOR PROLONGED WAR Iranian First Vice President Mohammad Reza Aref instructed ministers and senior official...",
+      "summary": "IRAN ORDERS GOVERNMENT OFFICIALS TO PREPARE FOR PROLONGED WAR Iranian First Vice President Mohammad Reza Aref instructed ministers and senior officials to prepare for a prolonged conflict following renewed US-Israeli strikes, according to Iranian state media. Aref ordered government agencies to maintain essential public services without interruption and instructed ministers to submit daily operational reports.",
+      "url": "https://x.com/DeItaone/status/2139358027463487778",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-FirstSquawk-2139357906881720655",
+      "timestamp_utc": "2027-01-02T13:47:27Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US Embassy in UAE: Directing all personnel to remain in their homes",
+      "summary": "US Embassy in UAE: Directing all personnel to remain in their homes",
+      "url": "https://x.com/FirstSquawk/status/2139357906881720655",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139357209490518367",
       "timestamp_utc": "2027-01-02T13:44:40Z",
       "author": "First Squawk",
@@ -120,19 +185,6 @@
       "title": "TURKEY WARNS US-IRAN CONFLICT COULD ESCALATE INTO A WIDER REGIONAL WAR Turkey's Foreign Ministry on Saturday expressed deep concern that renewed US an...",
       "summary": "TURKEY WARNS US-IRAN CONFLICT COULD ESCALATE INTO A WIDER REGIONAL WAR Turkey's Foreign Ministry on Saturday expressed deep concern that renewed US and Israeli strikes on Iran, followed by Iranian retaliation, could trigger a much wider and more devastating regional conflict. Ankara called for an immediate ceaseFfire and urged all parties to return to diplomatic negotiations to prevent further escalation across the Middle East. The ministry said Turkey was holding consultati…",
       "url": "https://x.com/FirstSquawk/status/2139356955701579874",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139356838726709746",
-      "timestamp_utc": "2027-01-02T13:43:12Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ROMANIA DOWNS DRONE IN ITS AIRSPACE NEAR UKRAINE BORDER Romania's defence ministry said on Saturday that its forces had shot down a drone that entered...",
-      "summary": "ROMANIA DOWNS DRONE IN ITS AIRSPACE NEAR UKRAINE BORDER Romania's defence ministry said on Saturday that its forces had shot down a drone that entered the country's airspace in the southeastern county of Tulcea, near the Ukrainian border. The drone was intercepted using an air defence system operated by Romania's French-led NATO battlegroup, marking another security incident involving an unmanned aircraft near the conflict zone. Romania, a NATO member sharing a 614-kilometre…",
-      "url": "https://x.com/FirstSquawk/status/2139356838726709746",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -187,45 +239,6 @@
       "url": "https://x.com/DeItaone/status/2139352924111450442",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139352572804620519",
-      "timestamp_utc": "2027-01-02T13:26:15Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TURKISH FOREIGN MINISTRY: DEEPLY CONCERNED THAT US, ISRAELI STRIKES ON IRAN AND IRANIAN RETALIATION COULD LEAD TO MUCH WIDER, MORE DEVASTATING WAR",
-      "summary": "TURKISH FOREIGN MINISTRY: DEEPLY CONCERNED THAT US, ISRAELI STRIKES ON IRAN AND IRANIAN RETALIATION COULD LEAD TO MUCH WIDER, MORE DEVASTATING WAR",
-      "url": "https://x.com/DeItaone/status/2139352572804620519",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139352326855163955",
-      "timestamp_utc": "2027-01-02T13:25:16Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRGC CITED BY STATE MEDIA: SHOULD THERE BE ANY FURTHER AGGRESSION AGAINST THE NATION’S INDUSTRIAL AND OIL INFRASTRUCTURE, OUR RESPONSE WILL BE MANY T...",
-      "summary": "IRGC CITED BY STATE MEDIA: SHOULD THERE BE ANY FURTHER AGGRESSION AGAINST THE NATION’S INDUSTRIAL AND OIL INFRASTRUCTURE, OUR RESPONSE WILL BE MANY TIMES GREATER",
-      "url": "https://x.com/DeItaone/status/2139352326855163955",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139347995397406838",
-      "timestamp_utc": "2027-01-02T13:08:03Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Saudi Civil Defense Issues Danger Alerts In Dammam And Ras Tanura.",
-      "summary": "Saudi Civil Defense Issues Danger Alerts In Dammam And Ras Tanura.",
-      "url": "https://x.com/FirstSquawk/status/2139347995397406838",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2139285027456508210",
@@ -367,19 +380,6 @@
       "title": "BREAKING: US and Israeli strikes tonight targeted four top Iranian officials, including Parliament Speaker Mohammad Ghalibaf, per NYT. Ghalibaf has been a key figure in representing Iran in negotiations with the US.",
       "summary": "BREAKING: US and Israeli strikes tonight targeted four top Iranian officials, including Parliament Speaker Mohammad Ghalibaf, per NYT. Ghalibaf has been a key figure in representing Iran in negotiations with the US.",
       "url": "https://x.com/KobeissiLetter/status/2139159153448824999",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2139158134480412795",
-      "timestamp_utc": "2027-01-02T00:33:37Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: The Israeli military says Israel is prepared for a \"prolonged, multi-front operation\" against Iran. Israeli Prime Minister Eisenkot says the coming days will be \"challenging.\"",
-      "summary": "BREAKING: The Israeli military says Israel is prepared for a \"prolonged, multi-front operation\" against Iran. Israeli Prime Minister Eisenkot says the coming days will be \"challenging.\"",
-      "url": "https://x.com/KobeissiLetter/status/2139158134480412795",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
