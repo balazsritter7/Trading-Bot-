@@ -1,7 +1,125 @@
 {
-  "updated_at": "2027-01-02T01:46:11Z",
+  "updated_at": "2027-01-02T02:01:13Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798854954429TTFBBRTBUAIIN",
+      "timestamp_utc": "2027-01-02T01:55:54Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP TO FOX: B2 BOMBS READY TO BE USED AGAINST IRAN IF NEEDED",
+      "summary_hu": "TRUMP TO FOX: B2 BOMBS READY TO BE USED AGAINST IRAN IF NEEDED",
+      "raw_text": "TRUMP TO FOX: B2 BOMBS READY TO BE USED AGAINST IRAN IF NEEDED",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854943149USOIETLSDUO",
+      "timestamp_utc": "2027-01-02T01:55:43Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US STRIKES ON IRAN EXPECTED TO LAST SEVERAL DAYS: US OFFICIAL",
+      "summary_hu": "US STRIKES ON IRAN EXPECTED TO LAST SEVERAL DAYS: US OFFICIAL",
+      "raw_text": "US STRIKES ON IRAN EXPECTED TO LAST SEVERAL DAYS: US OFFICIAL",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854799183TTFNIHLUWHPMBIOR",
+      "timestamp_utc": "2027-01-02T01:53:19Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP TOLD FOX NEWS IT'S HIGHLY LIKELY US WILL HIT PICKAXE MOUNTAIN BEFORE IT'S OVER",
+      "summary_hu": "TRUMP TOLD FOX NEWS IT'S HIGHLY LIKELY US WILL HIT PICKAXE MOUNTAIN BEFORE IT'S OVER",
+      "raw_text": "TRUMP TOLD FOX NEWS IT'S HIGHLY LIKELY US WILL HIT PICKAXE MOUNTAIN BEFORE IT'S OVER",
+      "tickers": [],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854754678TTFNBBWUTAIBBARTGINR",
+      "timestamp_utc": "2027-01-02T01:52:34Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP TOLD FOX NEWS B1 BOMBERS WERE USED TONIGHT AGAINST IRAN, B2 BOMBERS ARE READY TO GO IF NEEDED",
+      "summary_hu": "TRUMP TOLD FOX NEWS B1 BOMBERS WERE USED TONIGHT AGAINST IRAN, B2 BOMBERS ARE READY TO GO IF NEEDED",
+      "raw_text": "TRUMP TOLD FOX NEWS B1 BOMBERS WERE USED TONIGHT AGAINST IRAN, B2 BOMBERS ARE READY TO GO IF NEEDED",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854674308TTFNIETBITTMADR",
+      "timestamp_utc": "2027-01-02T01:51:14Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
+      "summary_hu": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
+      "raw_text": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854636993TTFNAOINFBALSR",
+      "timestamp_utc": "2027-01-02T01:50:36Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Trump Tells Fox News Attack on Iran Is Not Finished, by a Long Shot",
+      "summary_hu": "Trump Tells Fox News Attack on Iran Is Not Finished, by a Long Shot",
+      "raw_text": "Trump Tells Fox News Attack on Iran Is Not Finished, by a Long Shot",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854603836IDMaDCAUaIW",
+      "timestamp_utc": "2027-01-02T01:50:03Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran Declares Missile and Drone Campaign Against U.S. and Israel -- WSJ",
+      "summary_hu": "Iran Declares Missile and Drone Campaign Against U.S. and Israel -- WSJ",
+      "raw_text": "Iran Declares Missile and Drone Campaign Against U.S. and Israel -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798854539794IOtHUNSIO",
+      "timestamp_utc": "2027-01-02T01:48:59Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
+      "summary_hu": "Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
+      "raw_text": "Iran Operation to Hit Untouched Nuclear Sites: Israel Official",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798854267527IASIBLDOAUBITRISTR",
       "timestamp_utc": "2027-01-02T01:44:27Z",
@@ -293,122 +411,6 @@
       "title_hu": "Makró: US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
       "summary_hu": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
       "raw_text": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-lookonchainchannel-11869",
-      "timestamp_utc": "2027-01-02T00:46:47Z",
-      "source_handle": "@lookonchain",
-      "category": "whale",
-      "severity": "high",
-      "title_hu": "Bálna: Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M).",
-      "summary_hu": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M). He has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000. https://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs",
-      "raw_text": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M). He has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000. https://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://t.me/lookonchainchannel/11869",
-      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798850510084NEHITM",
-      "timestamp_utc": "2027-01-02T00:41:50Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
-      "summary_hu": "NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
-      "raw_text": "NEW EXPLOSIONS HEARD IN TEHRAN: MEHR",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798850449137HSAI",
-      "timestamp_utc": "2027-01-02T00:40:49Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Hegseth Says Strikes Against IRGC Under Way",
-      "summary_hu": "Hegseth Says Strikes Against IRGC Under Way",
-      "raw_text": "Hegseth Says Strikes Against IRGC Under Way",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798850286057ISPMFHIGZH",
-      "timestamp_utc": "2027-01-02T00:38:06Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
-      "summary_hu": "IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
-      "raw_text": "IRAQ SAYS POPULAR MOBILIZATION FORCES HQ IN GREEN ZONE HIT:INA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798850104287JSCRTMTEIAJSTR",
-      "timestamp_utc": "2027-01-02T00:35:04Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
-      "summary_hu": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
-      "raw_text": "JORDAN SAYS CURRENTLY RESPONDING TO MISSILES THAT ENTERED ITS AIRSPACE - JORDANIAN STATE TV",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798850031058EHIWTNN",
-      "timestamp_utc": "2027-01-02T00:33:51Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
-      "summary_hu": "EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
-      "raw_text": "EXPLOSIONS HEARD IN WEST TEHRAN: NOUR NEWS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798849989340JSDWMIIA",
-      "timestamp_utc": "2027-01-02T00:33:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
-      "summary_hu": "JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
-      "raw_text": "JORDAN SAYS DEALING WITH MISSILE IN ITS AIRSPACE",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798849955291USTILIGN",
-      "timestamp_utc": "2027-01-02T00:32:35Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
-      "summary_hu": "US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
-      "raw_text": "US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
       "tickers": [
         "USO"
       ],

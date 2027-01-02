@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:46:12Z",
+  "updated_at": "2027-01-02T02:01:14Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139178514368885122",
+      "timestamp_utc": "2027-01-02T01:54:36Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TOLD FOX NEWS IT'S HIGHLY LIKELY US WILL HIT PICKAXE MOUNTAIN BEFORE IT'S OVER",
+      "summary": "TRUMP TOLD FOX NEWS IT'S HIGHLY LIKELY US WILL HIT PICKAXE MOUNTAIN BEFORE IT'S OVER",
+      "url": "https://x.com/DeItaone/status/2139178514368885122",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139178382973866318",
+      "timestamp_utc": "2027-01-02T01:54:05Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TOLD FOX NEWS B1 BOMBERS WERE USED TONIGHT AGAINST IRAN, B2 BOMBERS ARE READY TO GO IF NEEDED",
+      "summary": "TRUMP TOLD FOX NEWS B1 BOMBERS WERE USED TONIGHT AGAINST IRAN, B2 BOMBERS ARE READY TO GO IF NEEDED",
+      "url": "https://x.com/DeItaone/status/2139178382973866318",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139178217609044372",
+      "timestamp_utc": "2027-01-02T01:53:25Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
+      "summary": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
+      "url": "https://x.com/DeItaone/status/2139178217609044372",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139178117403189578",
+      "timestamp_utc": "2027-01-02T01:53:01Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TELLS FOX NEWS ATTACK ON IRAN NOT FINISHED BY A LONG SHOT",
+      "summary": "TRUMP TELLS FOX NEWS ATTACK ON IRAN NOT FINISHED BY A LONG SHOT",
+      "url": "https://x.com/DeItaone/status/2139178117403189578",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139178028441764163",
+      "timestamp_utc": "2027-01-02T01:52:40Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S FOREIGN MINISTRY CALLS UPON ALL REGIONAL AND NEIGHBORING COUNTRIES TO REFRAIN FROM PROVIDING ANY FORM OF ASSISTANCE TO US AND ISRAEL - STATEMEN...",
+      "summary": "IRAN'S FOREIGN MINISTRY CALLS UPON ALL REGIONAL AND NEIGHBORING COUNTRIES TO REFRAIN FROM PROVIDING ANY FORM OF ASSISTANCE TO US AND ISRAEL - STATEMENT",
+      "url": "https://x.com/DeItaone/status/2139178028441764163",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-KobeissiLetter-2139172507852656770",
       "timestamp_utc": "2027-01-02T01:30:44Z",
       "author": "The Kobeissi Letter",
@@ -124,32 +189,6 @@
       "source_label": "X @lookonchain"
     },
     {
-      "id": "x-DeItaone-2139162604807324051",
-      "timestamp_utc": "2027-01-02T00:51:23Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S IRGC SAYS IT WILL DELIVER 'CRUSHING RESPONSE' TO THE 'AGGRESSORS'",
-      "summary": "IRAN'S IRGC SAYS IT WILL DELIVER 'CRUSHING RESPONSE' TO THE 'AGGRESSORS'",
-      "url": "https://x.com/DeItaone/status/2139162604807324051",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139162517662498886",
-      "timestamp_utc": "2027-01-02T00:51:02Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US MILITARY: OPERATIONS ARE ONGOING",
-      "summary": "US MILITARY: OPERATIONS ARE ONGOING",
-      "url": "https://x.com/DeItaone/status/2139162517662498886",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-lookonchain-2139161439764115501",
       "timestamp_utc": "2027-01-02T00:46:45Z",
       "author": "Lookonchain",
@@ -163,32 +202,6 @@
       "source_label": "X @lookonchain"
     },
     {
-      "id": "x-DeItaone-2139160270090174705",
-      "timestamp_utc": "2027-01-02T00:42:06Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "*IRAN LAUNCHES ANOTHER WAVE OF MISSILE ATTACK AT ISRAEL",
-      "summary": "*IRAN LAUNCHES ANOTHER WAVE OF MISSILE ATTACK AT ISRAEL",
-      "url": "https://x.com/DeItaone/status/2139160270090174705",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139159436170072363",
-      "timestamp_utc": "2027-01-02T00:38:47Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HEGSETH CONFIRMS US STRIKES AGAINST IRAN’S IRGC US Defense Secretary Pete Hegseth confirmed military strikes targeting Iran’s Islamic Revolutionary ...",
-      "summary": "HEGSETH CONFIRMS US STRIKES AGAINST IRAN’S IRGC US Defense Secretary Pete Hegseth confirmed military strikes targeting Iran’s Islamic Revolutionary Guard Corps (IRGC) under Trump’s orders. Hegseth cited intelligence alleging assassination plots, chemical weapons threats, attacks on the Strait of Hormuz and renewed nuclear ambitions. He warned that any further threats to Americans would be met with overwhelming force.",
-      "url": "https://x.com/DeItaone/status/2139159436170072363",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2139159153448824999",
       "timestamp_utc": "2027-01-02T00:37:40Z",
       "author": "The Kobeissi Letter",
@@ -200,19 +213,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139159153448824999",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139159150710202722",
-      "timestamp_utc": "2027-01-02T00:37:39Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "HEGSETH: ON THE PRESIDENT’S ORDERS, U.S. MILITARY FORCES EXECUTED PRECISION MISSILE, AERIAL, AND DRONE STRIKES AGAINST IRAN’S ISLAMIC REVOLUTIONARY ...",
-      "summary": "HEGSETH: ON THE PRESIDENT’S ORDERS, U.S. MILITARY FORCES EXECUTED PRECISION MISSILE, AERIAL, AND DRONE STRIKES AGAINST IRAN’S ISLAMIC REVOLUTIONARY GUARD CORPS",
-      "url": "https://x.com/DeItaone/status/2139159150710202722",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2139158134480412795",

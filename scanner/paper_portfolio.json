@@ -2107,6 +2107,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T01:45:37Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T02:00:42Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4367,81 +4372,8 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T01:45:37Z",
-    "skipped": [
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T00:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 57.484,
-        "grade": "FAIL",
-        "h4_trend": "RANGE",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 58.5259,
-        "symbol": "SOL",
-        "timestamp_utc": "2027-01-02T01:45:37Z",
-        "tp1": 55.4003,
-        "tp2": 54.3584
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T00:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 0.11885,
-        "grade": "FAIL",
-        "h4_trend": "RANGE",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 0.123608,
-        "symbol": "ENA",
-        "timestamp_utc": "2027-01-02T01:45:37Z",
-        "tp1": 0.109334,
-        "tp2": 0.104575
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T00:00:00Z",
-        "daily_trend": "DOWN",
-        "direction": "SHORT",
-        "entry": 0.71792,
-        "grade": "PASS",
-        "h4_trend": "DOWN",
-        "in_mid_range": false,
-        "regime": "ALIGNED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 0.728276,
-        "symbol": "XRP",
-        "timestamp_utc": "2027-01-02T01:45:37Z",
-        "tp1": 0.697207,
-        "tp2": 0.686851
-      },
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T00:00:00Z",
-        "daily_trend": "UP",
-        "direction": "SHORT",
-        "entry": 35.594,
-        "grade": "FAIL",
-        "h4_trend": "UP",
-        "in_mid_range": true,
-        "regime": "COUNTER_TREND",
-        "skip_reason": "FAIL",
-        "status": "SKIPPED",
-        "stop": 37.3475,
-        "symbol": "VVV",
-        "timestamp_utc": "2027-01-02T01:45:37Z",
-        "tp1": 32.087,
-        "tp2": 30.3335
-      }
-    ],
+    "at_utc": "2027-01-02T02:00:42Z",
+    "skipped": [],
     "taken": []
   },
   "mode": "paper",
@@ -4451,5 +4383,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T01:45:37Z"
+  "updated_at_utc": "2027-01-02T02:00:42Z"
 }
