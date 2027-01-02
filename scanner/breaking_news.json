@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T06:30:59Z",
+  "updated_at": "2027-01-02T06:46:14Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798871883300ISTSKISOAS",
+      "timestamp_utc": "2027-01-02T06:38:03Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
+      "summary_hu": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
+      "raw_text": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798871708564IPPSAATFINISWBNMSTOPOSMR",
+      "timestamp_utc": "2027-01-02T06:35:08Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
+      "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
+      "raw_text": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798871526334IPPIRTAWBCSMR",
+      "timestamp_utc": "2027-01-02T06:32:06Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
+      "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
+      "raw_text": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798871383556SSFTAFB",
       "timestamp_utc": "2027-01-02T06:29:43Z",
@@ -374,51 +419,6 @@
       "title_hu": "Makró: ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
       "summary_hu": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
       "raw_text": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863177283IRGSTAUMIASAAKBAULBR",
-      "timestamp_utc": "2027-01-02T04:12:57Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
-      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
-      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861893653ISOABKT",
-      "timestamp_utc": "2027-01-02T03:51:33Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
-      "summary_hu": "IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
-      "raw_text": "IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798861752445JAFSIISBMLFIJSNAR",
-      "timestamp_utc": "2027-01-02T03:49:12Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
-      "summary_hu": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
-      "raw_text": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
       "tickers": [
         "USO"
       ],

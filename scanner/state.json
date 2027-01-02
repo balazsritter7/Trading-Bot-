@@ -5010,7 +5010,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.867,
+    "btc_vs_sma20_pct": -1.0,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 63,
@@ -5073,9 +5073,9 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.509,
+        "bar_return_pct": -0.33,
         "symbol": "ORDI",
-        "vol_ratio": 408.235
+        "vol_ratio": 410.146
       },
       {
         "asset_class": "crypto",
@@ -5091,15 +5091,27 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 14.074,
+        "symbol": "AVNT",
+        "vol_ratio": 5.64
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.096,
+        "symbol": "PAXG",
+        "vol_ratio": 4.031
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -3.464,
         "symbol": "ZEC",
         "vol_ratio": 2.882
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.279,
-        "symbol": "AVNT",
-        "vol_ratio": 2.355
+        "bar_return_pct": -0.068,
+        "symbol": "OP",
+        "vol_ratio": 2.423
       },
       {
         "asset_class": "crypto",
@@ -5109,35 +5121,23 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.15,
-        "symbol": "PAXG",
-        "vol_ratio": 2.021
-      },
-      {
-        "asset_class": "crypto",
         "bar_return_pct": -1.123,
         "symbol": "DOT",
         "vol_ratio": 1.935
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.835,
-        "symbol": "ADA",
-        "vol_ratio": 1.848
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.19,
-        "symbol": "USELESS",
-        "vol_ratio": 1.773
+        "bar_return_pct": 0.891,
+        "symbol": "WLFI",
+        "vol_ratio": 1.913
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.509,
+        "bar_return_pct": -0.33,
         "symbol": "ORDI",
-        "vol_ratio": 408.235
+        "vol_ratio": 410.146
       },
       {
         "asset_class": "crypto",
@@ -5153,15 +5153,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -3.464,
-        "symbol": "ZEC",
-        "vol_ratio": 2.882
+        "bar_return_pct": 14.074,
+        "symbol": "AVNT",
+        "vol_ratio": 5.64
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.279,
-        "symbol": "AVNT",
-        "vol_ratio": 2.355
+        "bar_return_pct": 0.096,
+        "symbol": "PAXG",
+        "vol_ratio": 4.031
       }
     ],
     "triggered": [
@@ -5172,9 +5172,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T06:30:25Z",
+  "last_scan_utc": "2027-01-02T06:45:26Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T06:30:25Z",
+    "checked_at_utc": "2027-01-02T06:45:26Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

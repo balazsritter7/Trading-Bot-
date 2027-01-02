@@ -2202,6 +2202,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T06:30:25Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T06:45:26Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4436,6 +4441,11 @@
       "reason": "COOLDOWN",
       "symbol": "ZEC",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "ZEC",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4478,7 +4488,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T06:30:25Z",
+    "at_utc": "2027-01-02T06:45:26Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -4494,7 +4504,7 @@
         "status": "SKIPPED",
         "stop": 938.508,
         "symbol": "ZEC",
-        "timestamp_utc": "2027-01-02T06:30:25Z",
+        "timestamp_utc": "2027-01-02T06:45:26Z",
         "tp1": 830.634,
         "tp2": 794.675
       }
@@ -4508,5 +4518,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T06:30:25Z"
+  "updated_at_utc": "2027-01-02T06:45:26Z"
 }
