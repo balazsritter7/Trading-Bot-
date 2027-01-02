@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.316,
+    "btc_vs_sma20_pct": -0.497,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5077,7 +5077,7 @@
       "sent": 0
     },
     "errors": [
-      "ORCL: no bars"
+      "ASML: no bars"
     ],
     "failed": [],
     "flash_crash_sent": [],
@@ -5110,15 +5110,21 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.501,
+        "symbol": "AERO",
+        "vol_ratio": 2.164
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 1.871,
         "symbol": "GRASS",
         "vol_ratio": 2.123
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.605,
-        "symbol": "AERO",
-        "vol_ratio": 1.941
+        "bar_return_pct": -0.107,
+        "symbol": "MET",
+        "vol_ratio": 1.879
       },
       {
         "asset_class": "crypto",
@@ -5143,12 +5149,6 @@
         "bar_return_pct": -3.72,
         "symbol": "AVNT",
         "vol_ratio": 1.488
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 1.107,
-        "symbol": "XPL",
-        "vol_ratio": 1.433
       }
     ],
     "top5": [
@@ -5172,15 +5172,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.871,
-        "symbol": "GRASS",
-        "vol_ratio": 2.123
+        "bar_return_pct": 0.501,
+        "symbol": "AERO",
+        "vol_ratio": 2.164
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.605,
-        "symbol": "AERO",
-        "vol_ratio": 1.941
+        "bar_return_pct": 1.871,
+        "symbol": "GRASS",
+        "vol_ratio": 2.123
       }
     ],
     "triggered": [],
@@ -5189,9 +5189,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T11:30:37Z",
+  "last_scan_utc": "2027-01-02T11:45:21Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T11:30:37Z",
+    "checked_at_utc": "2027-01-02T11:45:21Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
