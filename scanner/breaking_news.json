@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T03:46:03Z",
+  "updated_at": "2027-01-02T04:01:10Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798861893653ISOABKT",
+      "timestamp_utc": "2027-01-02T03:51:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
+      "summary_hu": "IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
+      "raw_text": "IRANIAN SECURITY OFFICIAL ALI BAGHERI-KANI KILLED: TASNIM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798861752445JAFSIISBMLFIJSNAR",
+      "timestamp_utc": "2027-01-02T03:49:12Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
+      "summary_hu": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
+      "raw_text": "Jordan's Armed Forces Say They Intercepted Seven Ballistic Missiles Launched from Iran, Jordanian State News Agency Says",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798861713631JSDW7MLFI",
+      "timestamp_utc": "2027-01-02T03:48:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
+      "summary_hu": "JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
+      "raw_text": "JORDAN SAYS DEALT WITH 7 MISSILES LAUNCHED FROM IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798861274593BSIIIAAR",
       "timestamp_utc": "2027-01-02T03:41:14Z",
@@ -371,51 +416,6 @@
         "USO"
       ],
       "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856931601UUGMOABMOI",
-      "timestamp_utc": "2027-01-02T02:28:51Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
-      "summary_hu": "US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
-      "raw_text": "US: USED GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856807385SARRTRAATPABADMR",
-      "timestamp_utc": "2027-01-02T02:26:47Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
-      "summary_hu": "SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
-      "raw_text": "SAUDI ARABIA RESERVES RIGHT TO RESPOND AT APPROPRIATE TIME, PLACE AFTER 'BRUTAL ATTACK' -DEFENSE MINISTRY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856748936CBst4aUufaoI",
-      "timestamp_utc": "2027-01-02T02:25:48Z",
-      "source_handle": "COINDESK",
-      "category": "macro",
-      "severity": "medium",
-      "title_hu": "Makró: COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
-      "summary_hu": "COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
-      "raw_text": "COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
-      "tickers": [
-        "BTC"
-      ],
-      "url": "https://coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
