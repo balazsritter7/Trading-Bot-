@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.745,
+    "btc_vs_sma20_pct": -0.808,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5108,6 +5108,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": -0.878,
+        "symbol": "NEAR",
+        "vol_ratio": 1.818
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.993,
         "symbol": "INIT",
         "vol_ratio": 1.749
@@ -5141,12 +5147,6 @@
         "bar_return_pct": 0.793,
         "symbol": "XTEN",
         "vol_ratio": 1.336
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.782,
-        "symbol": "AAVE",
-        "vol_ratio": 1.25
       }
     ],
     "top5": [
@@ -5170,15 +5170,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.993,
-        "symbol": "INIT",
-        "vol_ratio": 1.749
+        "bar_return_pct": -0.878,
+        "symbol": "NEAR",
+        "vol_ratio": 1.818
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.434,
-        "symbol": "PONS",
-        "vol_ratio": 1.569
+        "bar_return_pct": 0.993,
+        "symbol": "INIT",
+        "vol_ratio": 1.749
       }
     ],
     "triggered": [],
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T12:30:31Z",
+  "last_scan_utc": "2027-01-02T12:45:19Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T12:30:31Z",
+    "checked_at_utc": "2027-01-02T12:45:19Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
