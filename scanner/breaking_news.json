@@ -1,7 +1,53 @@
 {
-  "updated_at": "2027-01-02T13:16:02Z",
+  "updated_at": "2027-01-02T13:30:56Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17029",
+      "timestamp_utc": "2027-01-02T13:23:45Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: 20% of the world's oil supply is now at risk as US-Israeli war with Iran resumes, Bloomberg reports.",
+      "summary_hu": "JUST IN: 20% of the world's oil supply is now at risk as US-Israeli war with Iran resumes, Bloomberg reports. @WatcherGuru",
+      "raw_text": "JUST IN: 20% of the world's oil supply is now at risk as US-Israeli war with Iran resumes, Bloomberg reports. @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17029",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798896169923IISILATPIIUSASMR",
+      "timestamp_utc": "2027-01-02T13:22:49Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S IRGC SAYS IT LAUNCHED ATTACK TOWARDS PETROCHEMICAL INFRASTRUCTURE IN UAE, SAUDI ARABIA - STATE MEDIA",
+      "summary_hu": "IRAN'S IRGC SAYS IT LAUNCHED ATTACK TOWARDS PETROCHEMICAL INFRASTRUCTURE IN UAE, SAUDI ARABIA - STATE MEDIA",
+      "raw_text": "IRAN'S IRGC SAYS IT LAUNCHED ATTACK TOWARDS PETROCHEMICAL INFRASTRUCTURE IN UAE, SAUDI ARABIA - STATE MEDIA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798896153269AHSINC",
+      "timestamp_utc": "2027-01-02T13:22:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Araghchi Says Strait of Hormuz Is Now Closed",
+      "summary_hu": "Araghchi Says Strait of Hormuz Is Now Closed",
+      "raw_text": "Araghchi Says Strait of Hormuz Is Now Closed",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798892441744UTCOATRTTVWSBTUPCSITABR",
       "timestamp_utc": "2027-01-02T12:20:41Z",
@@ -370,51 +416,6 @@
       "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
       "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
       "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798872417031IRGSTDRASCFIOTR",
-      "timestamp_utc": "2027-01-02T06:46:57Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
-      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
-      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798872406958QSACMDNI",
-      "timestamp_utc": "2027-01-02T06:46:46Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
-      "summary_hu": "QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
-      "raw_text": "QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798872369360QSDTFILA",
-      "timestamp_utc": "2027-01-02T06:46:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
-      "summary_hu": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
-      "raw_text": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
       "tickers": [
         "USO"
       ],
