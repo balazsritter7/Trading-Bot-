@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:46:04Z",
+  "updated_at": "2027-01-02T17:01:02Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,45 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139404884642550196",
+      "timestamp_utc": "2027-01-02T16:54:07Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Iraq suspends all loading and unloading operations at southern ports as temporary precautionary measure - State News Agency",
+      "summary": "Iraq suspends all loading and unloading operations at southern ports as temporary precautionary measure - State News Agency",
+      "url": "https://x.com/FirstSquawk/status/2139404884642550196",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139404830674444487",
+      "timestamp_utc": "2027-01-02T16:53:54Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume on Monday during daytime and up to 4 flights an hour",
+      "summary": "Israel Transportation Minister: Israeli airspace to open gradually, passenger flights to resume on Monday during daytime and up to 4 flights an hour",
+      "url": "https://x.com/FirstSquawk/status/2139404830674444487",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139404781416521904",
+      "timestamp_utc": "2027-01-02T16:53:42Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Anthropic CEO Amodei: Very glad to see that the AI Overwatch Act, the Chip Security Act and the MATCH Act are now law - New laws should make anyone wo...",
+      "summary": "Anthropic CEO Amodei: Very glad to see that the AI Overwatch Act, the Chip Security Act and the MATCH Act are now law - New laws should make anyone worried about competition with China more comfortable",
+      "url": "https://x.com/FirstSquawk/status/2139404781416521904",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-DeItaone-2139401318527561857",
       "timestamp_utc": "2027-01-02T16:39:57Z",
       "author": "Walter Bloomberg",
@@ -124,19 +163,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139395818167931212",
-      "timestamp_utc": "2027-01-02T16:18:05Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UAE Defence Ministry: Air defences dealt with 21 ballistic missiles, six cruise missiles and 75 drones from Iran",
-      "summary": "UAE Defence Ministry: Air defences dealt with 21 ballistic missiles, six cruise missiles and 75 drones from Iran",
-      "url": "https://x.com/FirstSquawk/status/2139395818167931212",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2139395136039612551",
       "timestamp_utc": "2027-01-02T16:15:23Z",
       "author": "The Kobeissi Letter",
@@ -150,19 +176,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-FirstSquawk-2139390514797703498",
-      "timestamp_utc": "2027-01-02T15:57:01Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Israel assesses Iran fighting will last at least a week - Two Senior Israeli Officials",
-      "summary": "Israel assesses Iran fighting will last at least a week - Two Senior Israeli Officials",
-      "url": "https://x.com/FirstSquawk/status/2139390514797703498",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2139390365899604107",
       "timestamp_utc": "2027-01-02T15:56:25Z",
       "author": "Walter Bloomberg",
@@ -174,19 +187,6 @@
       "url": "https://x.com/DeItaone/status/2139390365899604107",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139389936881254880",
-      "timestamp_utc": "2027-01-02T15:54:43Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "French President Macron: I have ordered an air defence warship to sail to the Cyprus area to contribute defensively to the protection of Cyprus and Eu...",
-      "summary": "French President Macron: I have ordered an air defence warship to sail to the Cyprus area to contribute defensively to the protection of Cyprus and Europe",
-      "url": "https://x.com/FirstSquawk/status/2139389936881254880",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139387936877498551",

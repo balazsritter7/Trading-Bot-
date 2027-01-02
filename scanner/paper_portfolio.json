@@ -2417,6 +2417,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T16:45:28Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T17:00:26Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4746,27 +4751,8 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T16:45:28Z",
-    "skipped": [
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T15:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "LONG",
-        "entry": 69.352,
-        "grade": "FAIL",
-        "h4_trend": "RANGE",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 68.0192,
-        "symbol": "HYPE",
-        "timestamp_utc": "2027-01-02T16:45:28Z",
-        "tp1": 72.0175,
-        "tp2": 73.3503
-      }
-    ],
+    "at_utc": "2027-01-02T17:00:26Z",
+    "skipped": [],
     "taken": []
   },
   "mode": "paper",
@@ -4776,5 +4762,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T16:45:28Z"
+  "updated_at_utc": "2027-01-02T17:00:26Z"
 }
