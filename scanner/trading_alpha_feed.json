@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:30:57Z",
+  "updated_at": "2027-01-02T17:46:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,97 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139417933990539560",
+      "timestamp_utc": "2027-01-02T17:45:58Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL'S EISENKOT CONFIRMS IRAN'S LEADER MOJTABA KHAMENEI DEAD - STATEMENT",
+      "summary": "ISRAEL'S EISENKOT CONFIRMS IRAN'S LEADER MOJTABA KHAMENEI DEAD - STATEMENT",
+      "url": "https://x.com/DeItaone/status/2139417933990539560",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139417842399191154",
+      "timestamp_utc": "2027-01-02T17:45:36Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be th...",
+      "summary": "IRAN’S PARLIAMENT SPEAKER SIGNALS POTENTIAL OIL PRICE ESCALATION Iranian Parliament Speaker Mohammad Bagher Ghalibaf wrote on X that “130 will be the new baseline/floor, and we’ll aim for 160+.” The remarks appear to reference oil prices, although Ghalibaf did not explicitly identify a commodity or pricing benchmark.",
+      "url": "https://x.com/DeItaone/status/2139417842399191154",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139417651156013249",
+      "timestamp_utc": "2027-01-02T17:44:51Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI PM SAYS SPOKE TO TRUMP WHO TOLD HIM KHAMENI WAS KILLED DURING OPENING AIR STRIKE",
+      "summary": "ISRAELI PM SAYS SPOKE TO TRUMP WHO TOLD HIM KHAMENI WAS KILLED DURING OPENING AIR STRIKE",
+      "url": "https://x.com/DeItaone/status/2139417651156013249",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-KobeissiLetter-2139416688223252514",
+      "timestamp_utc": "2027-01-02T17:41:01Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: President Trump says Iran's Supreme Leader Mojtaba Khamenei was killed by US and Israeli airstrikes.",
+      "summary": "BREAKING: President Trump says Iran's Supreme Leader Mojtaba Khamenei was killed by US and Israeli airstrikes.",
+      "url": "https://x.com/KobeissiLetter/status/2139416688223252514",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-DeItaone-2139416411105792341",
+      "timestamp_utc": "2027-01-02T17:39:55Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI PM, DEFENSE MINISTER TO HOLD NEWS CONFERENCE AT 1830 GMT",
+      "summary": "ISRAELI PM, DEFENSE MINISTER TO HOLD NEWS CONFERENCE AT 1830 GMT",
+      "url": "https://x.com/DeItaone/status/2139416411105792341",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-RohOnChain-2139416170830979186",
+      "timestamp_utc": "2027-01-02T17:38:58Z",
+      "author": "RohOnChain",
+      "handle": "RohOnChain",
+      "category": "quant_ai",
+      "category_hu": "Quant / AI",
+      "title": "I'm begging you, steal this Grok Bot Trading factory if you really want a dangerous advantage over 99% of traders I built this 7-agent Grok Bot tradin...",
+      "summary": "I'm begging you, steal this Grok Bot Trading factory if you really want a dangerous advantage over 99% of traders I built this 7-agent Grok Bot trading desk for 2027 it's a 5-step system that sets you up with a team of Grok Bots that does overnight market research, backtests with real data and hands you only profitable strategies 24/7: (Just paste this tweet into your Grok Bot or tag bot & it instantly builds the same AI trading team) • STEP 1 → RESEARCH: most bots trade the…",
+      "url": "https://x.com/RohOnChain/status/2139416170830979186",
+      "source_type": "x",
+      "source_label": "X @RohOnChain"
+    },
+    {
+      "id": "x-DeItaone-2139415341448974817",
+      "timestamp_utc": "2027-01-02T17:35:40Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP ANNOUNCES DEATH OF IRAN’S SUPREME LEADER MOJTABA KHAMENEI President Trump announced that Iranian Supreme Leader Mojtaba Khamenei has been kille...",
+      "summary": "TRUMP ANNOUNCES DEATH OF IRAN’S SUPREME LEADER MOJTABA KHAMENEI President Trump announced that Iranian Supreme Leader Mojtaba Khamenei has been killed, alongside several senior Iranian military commanders. Trump described his death as the “biggest, and most important, moment of the war.” The announcement has not yet been independently verified or confirmed by Iranian authorities.",
+      "url": "https://x.com/DeItaone/status/2139415341448974817",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139412552316506164",
       "timestamp_utc": "2027-01-02T17:24:35Z",
       "author": "Walter Bloomberg",
@@ -81,19 +172,6 @@
       "title": "ISRAEL FM SAYS WON'T INTERFERE IN US POLITICS, WE WANT TO WORK WITH THE DEMOCRATS",
       "summary": "ISRAEL FM SAYS WON'T INTERFERE IN US POLITICS, WE WANT TO WORK WITH THE DEMOCRATS",
       "url": "https://x.com/DeItaone/status/2139412552316506164",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139412103924445456",
-      "timestamp_utc": "2027-01-02T17:22:48Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL'S FM: ANY ESCALATION FROM IRAN WILL RESULT IN DESTRUCTION OF IRAN'S ENERGY INFRASTRUCTURE",
-      "summary": "ISRAEL'S FM: ANY ESCALATION FROM IRAN WILL RESULT IN DESTRUCTION OF IRAN'S ENERGY INFRASTRUCTURE",
-      "url": "https://x.com/DeItaone/status/2139412103924445456",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -150,19 +228,6 @@
       "source_label": "X @KobeissiLetter"
     },
     {
-      "id": "x-DeItaone-2139408392036761815",
-      "timestamp_utc": "2027-01-02T17:08:03Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ODDS OF THREE FED RATE HIKES IN 2027 SURGE TO 63% Prediction markets are pricing in a significantly more hawkish Fed, with the odds of exactly three r...",
-      "summary": "ODDS OF THREE FED RATE HIKES IN 2027 SURGE TO 63% Prediction markets are pricing in a significantly more hawkish Fed, with the odds of exactly three rate hikes in 2027 surging from 23% on December 31 to 63%. 🔸 Exactly 3 hikes — 63% 🔸 Exactly 2 hikes — 31% 🔸 Exactly 1 hike — 11% Markets are rapidly repricing expectations toward more aggressive monetary tightening.",
-      "url": "https://x.com/DeItaone/status/2139408392036761815",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-FirstSquawk-2139404884642550196",
       "timestamp_utc": "2027-01-02T16:54:07Z",
       "author": "First Squawk",
@@ -202,32 +267,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-DeItaone-2139404134214201661",
-      "timestamp_utc": "2027-01-02T16:51:08Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL TRANSPORTATION MINISTER SAYS ISRAELI AIRSPACE TO OPEN GRADUALLY, PASSENGER FLIGHTS TO RESUME ON MONDAY DURING DAYTIME AND UP TO 4 FLIGHTS AN HO...",
-      "summary": "ISRAEL TRANSPORTATION MINISTER SAYS ISRAELI AIRSPACE TO OPEN GRADUALLY, PASSENGER FLIGHTS TO RESUME ON MONDAY DURING DAYTIME AND UP TO 4 FLIGHTS AN HOUR",
-      "url": "https://x.com/DeItaone/status/2139404134214201661",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139401318527561857",
-      "timestamp_utc": "2027-01-02T16:39:57Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ANTHROPIC CEO AMODEI: VERY GLAD TO SEE THAT THE AI OVERWATCH ACT, THE CHIP SECURITY ACT AND THE MATCH ACT ARE NOW LAW",
-      "summary": "ANTHROPIC CEO AMODEI: VERY GLAD TO SEE THAT THE AI OVERWATCH ACT, THE CHIP SECURITY ACT AND THE MATCH ACT ARE NOW LAW",
-      "url": "https://x.com/DeItaone/status/2139401318527561857",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2139395136039612551",
       "timestamp_utc": "2027-01-02T16:15:23Z",
       "author": "The Kobeissi Letter",
@@ -239,19 +278,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139395136039612551",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139390365899604107",
-      "timestamp_utc": "2027-01-02T15:56:25Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL ASSESSES IRAN FIGHTING WILL LAST AT LEAST A WEEK, TWO SENIOR ISRAELI OFFICIALS SAY",
-      "summary": "ISRAEL ASSESSES IRAN FIGHTING WILL LAST AT LEAST A WEEK, TWO SENIOR ISRAELI OFFICIALS SAY",
-      "url": "https://x.com/DeItaone/status/2139390365899604107",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-JavierBlas-2139381927312265607",
@@ -367,19 +393,6 @@
       "title": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices...",
       "summary": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices to surge above $95/barrel at the open on Sunday.",
       "url": "https://x.com/KobeissiLetter/status/2139211832812347796",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2139206690901733789",
-      "timestamp_utc": "2027-01-02T03:46:34Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: Iran's Speaker of the Parliament Ghalibaf posts on X hours after reports stated that the US and Israel targeted him in tonight's airstrikes.",
-      "summary": "BREAKING: Iran's Speaker of the Parliament Ghalibaf posts on X hours after reports stated that the US and Israel targeted him in tonight's airstrikes.",
-      "url": "https://x.com/KobeissiLetter/status/2139206690901733789",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
@@ -577,19 +590,6 @@
       "url": "https://x.com/RohOnChain/status/2138664879259308205",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-glassnode-2138613637875167647",
-      "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "Glassnode",
-      "handle": "glassnode",
-      "category": "kripto",
-      "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
-      "url": "https://x.com/glassnode/status/2138613637875167647",
-      "source_type": "x",
-      "source_label": "X @glassnode"
     }
   ]
 }

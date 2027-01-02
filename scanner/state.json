@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.861,
+    "btc_vs_sma20_pct": -0.721,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5187,7 +5187,7 @@
       "sent": 0
     },
     "errors": [
-      "ADBE: no bars"
+      "KLAC: no bars"
     ],
     "failed": [],
     "flash_crash_sent": [],
@@ -5244,6 +5244,12 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": 0.165,
+        "symbol": "2Z",
+        "vol_ratio": 2.867
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": -3.107,
         "symbol": "ZEN",
         "vol_ratio": 2.735
@@ -5253,12 +5259,6 @@
         "bar_return_pct": -0.363,
         "symbol": "KAITO",
         "vol_ratio": 2.67
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.129,
-        "symbol": "DOT",
-        "vol_ratio": 2.537
       }
     ],
     "top5": [
@@ -5299,9 +5299,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T17:30:21Z",
+  "last_scan_utc": "2027-01-02T17:45:28Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T17:30:21Z",
+    "checked_at_utc": "2027-01-02T17:45:28Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

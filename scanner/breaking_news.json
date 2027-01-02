@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:30:56Z",
+  "updated_at": "2027-01-02T17:46:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-whale_alert_io-106820",
+      "timestamp_utc": "2027-01-02T17:35:42Z",
+      "source_handle": "@whale_alert",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: 93,296 $ETH (139,140,351 USD) transferred from unknown wallet to unknown new wallet",
+      "summary_hu": "🚨 🚨 🚨 🚨 🚨 🚨 93,296 $ETH (139,140,351 USD) transferred from unknown wallet to unknown new wallet Details",
+      "raw_text": "🚨 🚨 🚨 🚨 🚨 🚨 93,296 $ETH (139,140,351 USD) transferred from unknown wallet to unknown new wallet Details",
+      "tickers": [
+        "ETH"
+      ],
+      "url": "https://whale-alert.io/transaction/ethereum/0x3b02d2eb12c85c348b39f1bf450b2d800072fd01342e75d363ce6ef809ad28be",
+      "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798910995727TNOHRGADR",
       "timestamp_utc": "2027-01-02T17:29:55Z",
@@ -398,21 +413,6 @@
       "tickers": [],
       "url": "https://x.com/solidintel_x/status/2139328461575455037",
       "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798885211832SIOTRIHDTBTSOIAIAOICR",
-      "timestamp_utc": "2027-01-02T10:20:11Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
-      "summary_hu": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
-      "raw_text": "Iran Has Decided to Broaden Its Attacks If Attacks on Iran Continue, Senior Official Tells Reuters",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
