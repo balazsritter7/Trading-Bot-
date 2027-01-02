@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:01:11Z",
+  "updated_at": "2027-01-02T04:16:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139214229072957513",
+      "timestamp_utc": "2027-01-02T04:16:31Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "QATAR WARNS THE PUBLIC OF A SECURITY THREAT IN A PUBLIC ALERT",
+      "summary": "QATAR WARNS THE PUBLIC OF A SECURITY THREAT IN A PUBLIC ALERT",
+      "url": "https://x.com/FirstSquawk/status/2139214229072957513",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139213568088346805",
+      "timestamp_utc": "2027-01-02T04:13:53Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S REVOLUTIONARY GUARDS CLAIM STRIKES ON US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
+      "summary": "IRAN'S REVOLUTIONARY GUARDS CLAIM STRIKES ON US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
+      "url": "https://x.com/FirstSquawk/status/2139213568088346805",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2139211832812347796",
+      "timestamp_utc": "2027-01-02T04:07:00Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices...",
+      "summary": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran. Markets are now implying US oil prices to surge above $95/barrel at the open on Sunday.",
+      "url": "https://x.com/KobeissiLetter/status/2139211832812347796",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
+      "id": "x-FirstSquawk-2139211262173274299",
+      "timestamp_utc": "2027-01-02T04:04:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S TASNIM REPORTS DEPUTY SECRETARY OF SUPREME NATIONAL SECURITY COUNCIL KILLED IN US-ISRAELI ATTACKS, WITH NO OFFICIAL CONFIRMATION YET",
+      "summary": "IRAN'S TASNIM REPORTS DEPUTY SECRETARY OF SUPREME NATIONAL SECURITY COUNCIL KILLED IN US-ISRAELI ATTACKS, WITH NO OFFICIAL CONFIRMATION YET",
+      "url": "https://x.com/FirstSquawk/status/2139211262173274299",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139209114459033987",
       "timestamp_utc": "2027-01-02T03:56:12Z",
       "author": "First Squawk",
@@ -111,32 +163,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139207335138808260",
-      "timestamp_utc": "2027-01-02T03:49:07Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S PARLIAMENT SPEAKER QALIBAF: We will inflict devastating blows on the criminal enemies and their allies in the region and beyond, and we will av...",
-      "summary": "IRAN'S PARLIAMENT SPEAKER QALIBAF: We will inflict devastating blows on the criminal enemies and their allies in the region and beyond, and we will avenge the innocent blood of our brothers; The Iranian nation stands united and resolute and will bury its enemies. Sit back and watch how we defend our homeland to our last breath.",
-      "url": "https://x.com/FirstSquawk/status/2139207335138808260",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139206997153300631",
-      "timestamp_utc": "2027-01-02T03:47:47Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "QALIBAF SAYS ON X THAT THE IRANIAN NATION STANDS UNITED AND STEADFAST AND WILL BURY ITS ENEMIES",
-      "summary": "QALIBAF SAYS ON X THAT THE IRANIAN NATION STANDS UNITED AND STEADFAST AND WILL BURY ITS ENEMIES",
-      "url": "https://x.com/FirstSquawk/status/2139206997153300631",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2139206690901733789",
       "timestamp_utc": "2027-01-02T03:46:34Z",
       "author": "The Kobeissi Letter",
@@ -148,19 +174,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139206690901733789",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2139206333232787612",
-      "timestamp_utc": "2027-01-02T03:45:09Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S PARLIAMENT SPEAKER QALIBAF VOWS DEVASTATING BLOWS ON 'CRIMINAL ENEMIES' AND THEIR ALLIES IN REGION AND BEYOND",
-      "summary": "IRAN'S PARLIAMENT SPEAKER QALIBAF VOWS DEVASTATING BLOWS ON 'CRIMINAL ENEMIES' AND THEIR ALLIES IN REGION AND BEYOND",
-      "url": "https://x.com/FirstSquawk/status/2139206333232787612",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139200441816678770",
@@ -358,22 +371,9 @@
       "source_label": "X @JavierBlas"
     },
     {
-      "id": "x-KobeissiLetter-2139141282429816913",
-      "timestamp_utc": "2027-01-01T23:26:39Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump releases a statement after the US and Israel resume major combat operations in Iran.",
-      "summary": "BREAKING: President Trump releases a statement after the US and Israel resume major combat operations in Iran.",
-      "url": "https://x.com/KobeissiLetter/status/2139141282429816913",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -399,7 +399,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -494,8 +494,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"

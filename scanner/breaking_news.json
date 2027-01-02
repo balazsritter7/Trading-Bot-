@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T04:01:10Z",
+  "updated_at": "2027-01-02T04:16:02Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798863339753AUsh2oI3pIRC",
+      "timestamp_utc": "2027-01-02T04:15:39Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
+      "summary_hu": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
+      "raw_text": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798863177283IRGSTAUMIASAAKBAULBR",
+      "timestamp_utc": "2027-01-02T04:12:57Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
+      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
+      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED US MILITARY INFRASTRUCTURE AT SAUDI ARABIA'S AL KHARJ BASE AND UAE'S LIWA BASE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798861893653ISOABKT",
       "timestamp_utc": "2027-01-02T03:51:33Z",
@@ -382,36 +412,6 @@
       "title_hu": "Makró: U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
       "summary_hu": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
       "raw_text": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798857099481SAIWOPDIAS",
-      "timestamp_utc": "2027-01-02T02:31:39Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
-      "summary_hu": "SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
-      "raw_text": "SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN AL SULAYYIL",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856938575UMDIHOOUFDAGMOABMOAIIUBIR",
-      "timestamp_utc": "2027-01-02T02:28:58Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
-      "summary_hu": "US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
-      "raw_text": "US MILITARY: DURING INITIAL HOUR OF OPERATION, U.S. FORCES DROPPED A GBU-43 MASSIVE ORDNANCE AIR BLAST MUNITION ON AN IRANIAN ISLAND USED BY IRGC",
       "tickers": [
         "USO"
       ],
