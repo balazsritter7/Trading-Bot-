@@ -5010,7 +5010,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -1.051,
+    "btc_vs_sma20_pct": -1.089,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 63,
@@ -5021,7 +5021,9 @@
       "parked": 0,
       "sent": 0
     },
-    "errors": [],
+    "errors": [
+      "NVDA: no bars"
+    ],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
@@ -5031,7 +5033,7 @@
     "signal_count": 0,
     "spikes": [],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
     "top10": [
       {
         "asset_class": "crypto",
@@ -5059,9 +5061,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.565,
+        "bar_return_pct": -1.789,
         "symbol": "ENA",
-        "vol_ratio": 2.101
+        "vol_ratio": 2.237
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.004,
+        "symbol": "SUI",
+        "vol_ratio": 2.097
       },
       {
         "asset_class": "crypto",
@@ -5071,15 +5079,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 2.249,
+        "bar_return_pct": 1.929,
         "symbol": "MON",
-        "vol_ratio": 1.835
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.258,
-        "symbol": "SUI",
-        "vol_ratio": 1.79
+        "vol_ratio": 1.918
       },
       {
         "asset_class": "crypto",
@@ -5121,9 +5123,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.565,
+        "bar_return_pct": -1.789,
         "symbol": "ENA",
-        "vol_ratio": 2.101
+        "vol_ratio": 2.237
       }
     ],
     "triggered": [],
@@ -5132,9 +5134,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T07:38:45Z",
+  "last_scan_utc": "2027-01-02T07:45:28Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T07:38:45Z",
+    "checked_at_utc": "2027-01-02T07:45:28Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

@@ -1,7 +1,38 @@
 {
-  "updated_at": "2027-01-02T07:39:22Z",
+  "updated_at": "2027-01-02T07:46:15Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798875877711USHTSAICR",
+      "timestamp_utc": "2027-01-02T07:44:37Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US Halts Hormuz Transit Support as Iran Conflict Reignites",
+      "summary_hu": "US Halts Hormuz Transit Support as Iran Conflict Reignites",
+      "raw_text": "US Halts Hormuz Transit Support as Iran Conflict Reignites",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798875860449IOBIBITFNFWSTAAMAETMLTR",
+      "timestamp_utc": "2027-01-02T07:44:20Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
+      "summary_hu": "IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
+      "raw_text": "IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798875310300ITISOIMA",
       "timestamp_utc": "2027-01-02T07:35:10Z",
@@ -390,37 +421,6 @@
       "tickers": [
         "USO",
         "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798866175100IOTBFPGPF5T",
-      "timestamp_utc": "2027-01-02T05:02:55Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
-      "summary_hu": "IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
-      "raw_text": "IRAN: OIL TANKERS BANNED FROM PERSIAN GULF PORTS FROM 5PM TODAY",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798866117162IBSTIMAAD",
-      "timestamp_utc": "2027-01-02T05:01:57Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
-      "summary_hu": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
-      "raw_text": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
-      "tickers": [
-        "USO"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
