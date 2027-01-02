@@ -1,7 +1,49 @@
 {
-  "updated_at": "2027-01-02T15:16:07Z",
+  "updated_at": "2027-01-02T15:30:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-lookonchainchannel-11877",
+      "timestamp_utc": "2027-01-02T15:16:57Z",
+      "source_handle": "@lookonchain",
+      "category": "whale",
+      "severity": "high",
+      "title_hu": "Bálna: This guy made $1.58M by longing #oil in less than a day!",
+      "summary_hu": "This guy made $1.58M by longing #oil in less than a day! 20 hours ago, he opened a long on 162,000 $CL ($13.2M) at $81.48, then closed 33,680 $CL ($3.06M) at $90.91, making $317.6K in profit. He still holds a 128,320 $CL ($11.72M) long, with $1.26M in unrealized profit. Wallet: 0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+      "raw_text": "This guy made $1.58M by longing #oil in less than a day! 20 hours ago, he opened a long on 162,000 $CL ($13.2M) at $81.48, then closed 33,680 $CL ($3.06M) at $90.91, making $317.6K in profit. He still holds a 128,320 $CL ($11.72M) long, with $1.26M in unrealized profit. Wallet: 0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+      "tickers": [
+        "CL",
+        "OIL"
+      ],
+      "url": "https://t.me/lookonchainchannel/11877",
+      "volume_reaction_note": "0-token figyelő · Telegram @lookonchain. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798903013811BTbcacso2",
+      "timestamp_utc": "2027-01-02T15:16:53Z",
+      "source_handle": "BLEEPINGCOMPUTER",
+      "category": "hack",
+      "severity": "medium",
+      "title_hu": "Hack: BLEEPINGCOMPUTER: The biggest cybersecurity and cyberattack stories of 2026",
+      "summary_hu": "BLEEPINGCOMPUTER: The biggest cybersecurity and cyberattack stories of 2026",
+      "raw_text": "BLEEPINGCOMPUTER: The biggest cybersecurity and cyberattack stories of 2026",
+      "tickers": [],
+      "url": "https://bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17037",
+      "timestamp_utc": "2027-01-02T15:15:18Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: President Donald Trump says the US has the \"greatest economy in history.\"",
+      "summary_hu": "JUST IN: 🇺🇸 President Donald Trump says the US has the \"greatest economy in history.\" \"Nobody has ever seen anything like it.\" @WatcherGuru",
+      "raw_text": "JUST IN: 🇺🇸 President Donald Trump says the US has the \"greatest economy in history.\" \"Nobody has ever seen anything like it.\" @WatcherGuru",
+      "tickers": [],
+      "url": "https://t.me/WatcherGuru/17037",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798902763405CUSMT1TIIR",
       "timestamp_utc": "2027-01-02T15:12:43Z",
@@ -375,49 +417,6 @@
       "tickers": [
         "USO"
       ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798877706107SDMADIADTBMLFITTRRR",
-      "timestamp_utc": "2027-01-02T08:15:06Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
-      "summary_hu": "SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
-      "raw_text": "SAUDI DEFENSE MINISTRY: AIR DEFENSES INTERCEPTED AND DESTROYED TWO BALLISTIC MISSILES LAUNCHED FROM IRAN TOWARD THE RIYADH REGION",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798877681636SAITIMTR",
-      "timestamp_utc": "2027-01-02T08:14:41Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
-      "summary_hu": "SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
-      "raw_text": "SAUDI ARABIA INTERCEPTS TWO IRANIAN MISSILE TOWARDS RIYADH",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798877650179UEITSCIOFA",
-      "timestamp_utc": "2027-01-02T08:14:10Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US Embassy in Saudi Capital Is on Fire, AP Says",
-      "summary_hu": "US Embassy in Saudi Capital Is on Fire, AP Says",
-      "raw_text": "US Embassy in Saudi Capital Is on Fire, AP Says",
-      "tickers": [],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

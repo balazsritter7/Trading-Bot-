@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:16:08Z",
+  "updated_at": "2027-01-02T15:30:58Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-FirstSquawk-2139381796114747630",
+      "timestamp_utc": "2027-01-02T15:22:22Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons - Iran leadership is intent to rebuild nuclear weapon faci...",
+      "summary": "CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons - Iran leadership is intent to rebuild nuclear weapon facilities",
+      "url": "https://x.com/FirstSquawk/status/2139381796114747630",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
     {
       "id": "x-FirstSquawk-2139379834602336458",
       "timestamp_utc": "2027-01-02T15:14:34Z",
@@ -226,19 +239,6 @@
       "url": "https://x.com/DeItaone/status/2139375705976705366",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139374907079413875",
-      "timestamp_utc": "2027-01-02T14:55:00Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Rubio: Iran rejected diplomacy",
-      "summary": "Rubio: Iran rejected diplomacy",
-      "url": "https://x.com/FirstSquawk/status/2139374907079413875",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2139372410239635554",
@@ -425,7 +425,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -451,7 +451,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -477,12 +477,12 @@
     {
       "id": "x-glassnode-2139007427840471105",
       "timestamp_utc": "2027-01-01T14:34:46Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $...",
-      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B.",
+      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, th…",
+      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B. https://t.co/0ffbc9Veig",
       "url": "https://x.com/glassnode/status/2139007427840471105",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -490,12 +490,12 @@
     {
       "id": "x-glassnode-2138973469874458931",
       "timestamp_utc": "2027-01-01T12:19:50Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the ...",
-      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago.",
+      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
+      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
       "url": "https://x.com/glassnode/status/2138973469874458931",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -533,8 +533,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"
@@ -581,12 +581,12 @@
     {
       "id": "x-glassnode-2138613637875167647",
       "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "Glassnode",
+      "author": "glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is…",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see. https://t.co/pgYGJUbmIY",
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
