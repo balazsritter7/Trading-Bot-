@@ -1,7 +1,82 @@
 {
-  "updated_at": "2027-01-02T04:16:02Z",
+  "updated_at": "2027-01-02T04:31:21Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798863856784SASDHPIAKD",
+      "timestamp_utc": "2027-01-02T04:24:16Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
+      "summary_hu": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
+      "raw_text": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798863817483QSCTIAA",
+      "timestamp_utc": "2027-01-02T04:23:37Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
+      "summary_hu": "QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
+      "raw_text": "QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798863789052SCDSDHPIDR",
+      "timestamp_utc": "2027-01-02T04:23:09Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
+      "summary_hu": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
+      "raw_text": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798863710971ITERTSWSA",
+      "timestamp_utc": "2027-01-02T04:21:50Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
+      "summary_hu": "IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
+      "raw_text": "IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798863540403SAIAOPDIAK",
+      "timestamp_utc": "2027-01-02T04:19:00Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
+      "summary_hu": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
+      "raw_text": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798863339753AUsh2oI3pIRC",
       "timestamp_utc": "2027-01-02T04:15:39Z",
@@ -339,79 +414,6 @@
       "title_hu": "Makró: ALERT Explosions heard in Bahrain: AFP journalist",
       "summary_hu": "ALERT Explosions heard in Bahrain: AFP journalist",
       "raw_text": "ALERT Explosions heard in Bahrain: AFP journalist",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798858172519QDMCIHAAR",
-      "timestamp_utc": "2027-01-02T02:49:32Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
-      "summary_hu": "QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
-      "raw_text": "QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798858149580QSRTHAA",
-      "timestamp_utc": "2027-01-02T02:49:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
-      "summary_hu": "QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
-      "raw_text": "QATAR SAYS RESPONDING TO HOSTILE AERIAL ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798857794843QAPTRISPAJ",
-      "timestamp_utc": "2027-01-02T02:43:14Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
-      "summary_hu": "QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
-      "raw_text": "QATAR ASKS PEOPLE TO REMAIN IN SAFE PLACES: AL JAZEERA",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798857698512TSNRLFNWIN",
-      "timestamp_utc": "2027-01-02T02:41:38Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
-      "summary_hu": "TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
-      "raw_text": "TRUMP SAYS 'NOT REALLY LOOKING FOR NEGOTIATIONS' WITH IRAN: NYT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798857143054UWMIFaSTW",
-      "timestamp_utc": "2027-01-02T02:32:23Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
-      "summary_hu": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
-      "raw_text": "U.A.E. Warns Missiles Incoming For a Second Time -- WSJ",
       "tickers": [
         "USO"
       ],
