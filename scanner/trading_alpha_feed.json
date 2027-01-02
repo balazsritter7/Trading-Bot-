@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:16:12Z",
+  "updated_at": "2027-01-02T08:31:08Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,84 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139278258906833059",
+      "timestamp_utc": "2027-01-02T08:30:57Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
+      "summary": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
+      "url": "https://x.com/FirstSquawk/status/2139278258906833059",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139278049216770093",
+      "timestamp_utc": "2027-01-02T08:30:07Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI GOVERNMENT TO CONVENE AT 11:30 A.M. FOR SECURITY BRIEFING, PM SAYS",
+      "summary": "ISRAELI GOVERNMENT TO CONVENE AT 11:30 A.M. FOR SECURITY BRIEFING, PM SAYS",
+      "url": "https://x.com/FirstSquawk/status/2139278049216770093",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139277899249443301",
+      "timestamp_utc": "2027-01-02T08:29:31Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY SPOKESMAN SAYS ISRAEL HAS SPOTTED IRANIAN EFFORTS IN RECENT MONTHS TO DEVELOP NON-CONVENTIONAL WEAPONS",
+      "summary": "ISRAELI MILITARY SPOKESMAN SAYS ISRAEL HAS SPOTTED IRANIAN EFFORTS IN RECENT MONTHS TO DEVELOP NON-CONVENTIONAL WEAPONS",
+      "url": "https://x.com/FirstSquawk/status/2139277899249443301",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139277763270054391",
+      "timestamp_utc": "2027-01-02T08:28:59Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI PM TO CONVENE SECURITY SITUATION ASSESSMENT AT 10:30 A.M.",
+      "summary": "ISRAELI PM TO CONVENE SECURITY SITUATION ASSESSMENT AT 10:30 A.M.",
+      "url": "https://x.com/FirstSquawk/status/2139277763270054391",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139277520193339563",
+      "timestamp_utc": "2027-01-02T08:28:01Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BAHRAIN ISSUES ALERT OVER POTENTIAL THREAT",
+      "summary": "BAHRAIN ISSUES ALERT OVER POTENTIAL THREAT",
+      "url": "https://x.com/FirstSquawk/status/2139277520193339563",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-JavierBlas-2139275451227050419",
+      "timestamp_utc": "2027-01-02T08:19:48Z",
+      "author": "Javier Blas",
+      "handle": "JavierBlas",
+      "category": "nyersanyag",
+      "category_hu": "Nyersanyag",
+      "title": "In crypto exchanges where 24/7 oil contracts change hands, proxies for Brent and WTI are up >8% (approaching $98 and $89, respectively). Although impe...",
+      "summary": "In crypto exchanges where 24/7 oil contracts change hands, proxies for Brent and WTI are up >8% (approaching $98 and $89, respectively). Although imperfect and illiquid, they are a price indicator of where the mainstream oil market would be trading right now if it was open.",
+      "url": "https://x.com/JavierBlas/status/2139275451227050419",
+      "source_type": "x",
+      "source_label": "X @JavierBlas"
+    },
+    {
       "id": "x-FirstSquawk-2139273759869866038",
       "timestamp_utc": "2027-01-02T08:13:04Z",
       "author": "First Squawk",
@@ -81,58 +159,6 @@
       "title": "SEVERAL PEOPLE KILLED AND WOUNDED IN SECOND ATTACK IN IRAQ'S KARBALA PROVINCE, IRAQI SECURITY MEDIA CELL SAYS",
       "summary": "SEVERAL PEOPLE KILLED AND WOUNDED IN SECOND ATTACK IN IRAQ'S KARBALA PROVINCE, IRAQI SECURITY MEDIA CELL SAYS",
       "url": "https://x.com/FirstSquawk/status/2139273759869866038",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139272899454451960",
-      "timestamp_utc": "2027-01-02T08:09:39Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US HALTS HORMUZ TRANSIT SUPPORT AS IRAN CONFLICT FLARES AGAIN",
-      "summary": "US HALTS HORMUZ TRANSIT SUPPORT AS IRAN CONFLICT FLARES AGAIN",
-      "url": "https://x.com/FirstSquawk/status/2139272899454451960",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139272173932134400",
-      "timestamp_utc": "2027-01-02T08:06:46Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAQ SAYS ERBIL AIRPORT WAS TARGETED, INA REPORTS",
-      "summary": "IRAQ SAYS ERBIL AIRPORT WAS TARGETED, INA REPORTS",
-      "url": "https://x.com/FirstSquawk/status/2139272173932134400",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139271407414694340",
-      "timestamp_utc": "2027-01-02T08:03:43Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SOUTH KOREA TO CONSIDER GASOLINE PRICE CAP IF OIL PRICES SURGE, GOVERNMENT SAYS",
-      "summary": "SOUTH KOREA TO CONSIDER GASOLINE PRICE CAP IF OIL PRICES SURGE, GOVERNMENT SAYS",
-      "url": "https://x.com/FirstSquawk/status/2139271407414694340",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139271130125074653",
-      "timestamp_utc": "2027-01-02T08:02:37Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "RENEWED ATTACKS ON IRAN PUT FRESH UPWARD PRESSURE ON GLOBAL OIL PRICES Renewed US and Israeli airstrikes on Iran have intensified concerns over global...",
-      "summary": "RENEWED ATTACKS ON IRAN PUT FRESH UPWARD PRESSURE ON GLOBAL OIL PRICES Renewed US and Israeli airstrikes on Iran have intensified concerns over global oil supplies, pushing crude prices higher amid fears of further disruptions to energy infrastructure in the Middle East. West Texas Intermediate (WTI) crude futures surged nearly 8% in weekend trading, while Brent crude had already climbed 7.1% to $90.33 per barrel on the last trading day of 2026. Market analysts warned that B…",
-      "url": "https://x.com/FirstSquawk/status/2139271130125074653",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -148,19 +174,6 @@
       "url": "https://x.com/JavierBlas/status/2139270192689741832",
       "source_type": "x",
       "source_label": "X @JavierBlas"
-    },
-    {
-      "id": "x-FirstSquawk-2139269346270810335",
-      "timestamp_utc": "2027-01-02T07:55:32Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "KUWAITI ARMY SAYS ITS AIR DEFENCES ARE CURRENTLY INTERCEPTING HOSTILE MISSILE ATTACKS LAUNCHED BY IRAN",
-      "summary": "KUWAITI ARMY SAYS ITS AIR DEFENCES ARE CURRENTLY INTERCEPTING HOSTILE MISSILE ATTACKS LAUNCHED BY IRAN",
-      "url": "https://x.com/FirstSquawk/status/2139269346270810335",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-KobeissiLetter-2139211832812347796",
@@ -551,19 +564,6 @@
       "url": "https://x.com/RohOnChain/status/2138694841488015521",
       "source_type": "x",
       "source_label": "X @RohOnChain"
-    },
-    {
-      "id": "x-JavierBlas-2138665589837082865",
-      "timestamp_utc": "2026-12-31T15:56:25Z",
-      "author": "Javier Blas",
-      "handle": "JavierBlas",
-      "category": "nyersanyag",
-      "category_hu": "Nyersanyag",
-      "title": "U.S. President Donald Trump announces a 15% tariff on imports of refined copper from Jan 2027 (raising to 30% from Jan 2028) to “address the national...",
-      "summary": "U.S. President Donald Trump announces a 15% tariff on imports of refined copper from Jan 2027 (raising to 30% from Jan 2028) to “address the national security threat posed by refined copper imports into the United States” https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-      "url": "https://x.com/JavierBlas/status/2138665589837082865",
-      "source_type": "x",
-      "source_label": "X @JavierBlas"
     },
     {
       "id": "x-RohOnChain-2138664879259308205",

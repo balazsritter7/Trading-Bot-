@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T08:16:11Z",
+  "updated_at": "2027-01-02T08:31:08Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798878568229IMSSITMKAIFTRR",
+      "timestamp_utc": "2027-01-02T08:29:28Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
+      "summary_hu": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
+      "raw_text": "ISRAELI MILITARY SPOKESPERSON SAYS ISRAEL TARGETED MOJTABA KHAMENEI AND IS 'FOLLOWING THE RESULTS'",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798878043265SPCIICMPSMAIR",
+      "timestamp_utc": "2027-01-02T08:20:43Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
+      "summary_hu": "SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
+      "raw_text": "SHAZAND PETROCHEMICAL COMPLEX IN IRAN’S CENTRAL MARKAZI PROVINCE STRUCK MOMENTS AGO - IRNA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798877706107SDMADIADTBMLFITTRRR",
       "timestamp_utc": "2027-01-02T08:15:06Z",
@@ -385,36 +415,6 @@
       "title_hu": "Makró: Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
       "summary_hu": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
       "raw_text": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798869891212DAPFOSSIOSNACSSR",
-      "timestamp_utc": "2027-01-02T06:04:51Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
-      "summary_hu": "DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
-      "raw_text": "DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798869858084OSSSBHBFSO",
-      "timestamp_utc": "2027-01-02T06:04:18Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
-      "summary_hu": "OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
-      "raw_text": "OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
       "tickers": [
         "USO"
       ],

@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -1.101,
+    "btc_vs_sma20_pct": -0.966,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5128,15 +5128,33 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.451,
+        "bar_return_pct": 0.243,
         "symbol": "kSHIB",
-        "vol_ratio": 5.97
+        "vol_ratio": 6.335
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.092,
+        "bar_return_pct": 0.188,
+        "symbol": "PYTH",
+        "vol_ratio": 5.02
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.208,
         "symbol": "ARB",
-        "vol_ratio": 3.989
+        "vol_ratio": 4.388
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.192,
+        "symbol": "CAKE",
+        "vol_ratio": 4.367
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.38,
+        "symbol": "AVAX",
+        "vol_ratio": 3.74
       },
       {
         "asset_class": "crypto",
@@ -5152,9 +5170,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.29,
-        "symbol": "PYTH",
-        "vol_ratio": 3.382
+        "bar_return_pct": -0.129,
+        "symbol": "STX",
+        "vol_ratio": 2.82
       },
       {
         "asset_class": "crypto",
@@ -5164,59 +5182,41 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.877,
-        "symbol": "UNI",
-        "vol_ratio": 2.662
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.297,
-        "symbol": "AVAX",
-        "vol_ratio": 2.519
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.882,
-        "symbol": "MON",
-        "vol_ratio": 2.514
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.956,
-        "symbol": "AERO",
-        "vol_ratio": 2.461
+        "bar_return_pct": 0.193,
+        "symbol": "DOGE",
+        "vol_ratio": 2.714
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.451,
+        "bar_return_pct": 0.243,
         "symbol": "kSHIB",
-        "vol_ratio": 5.97
+        "vol_ratio": 6.335
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.092,
-        "symbol": "ARB",
-        "vol_ratio": 3.989
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -7.586,
-        "symbol": "AVNT",
-        "vol_ratio": 3.737
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.932,
-        "symbol": "INJ",
-        "vol_ratio": 3.504
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.29,
+        "bar_return_pct": 0.188,
         "symbol": "PYTH",
-        "vol_ratio": 3.382
+        "vol_ratio": 5.02
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.208,
+        "symbol": "ARB",
+        "vol_ratio": 4.388
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.192,
+        "symbol": "CAKE",
+        "vol_ratio": 4.367
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.38,
+        "symbol": "AVAX",
+        "vol_ratio": 3.74
       }
     ],
     "triggered": [
@@ -5227,9 +5227,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T08:15:39Z",
+  "last_scan_utc": "2027-01-02T08:30:31Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T08:15:39Z",
+    "checked_at_utc": "2027-01-02T08:30:31Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
