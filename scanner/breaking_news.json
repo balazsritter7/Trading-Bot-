@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:16:03Z",
+  "updated_at": "2027-01-02T03:30:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798860135043UEIOAUEPHBDTSIPDTEHR",
+      "timestamp_utc": "2027-01-02T03:22:15Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
+      "summary_hu": "US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
+      "raw_text": "US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798859587172IRGSTAUPISAKKBR",
       "timestamp_utc": "2027-01-02T03:13:07Z",
@@ -392,21 +407,6 @@
       "summary_hu": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
       "raw_text": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798855401711SHPJKISPT",
-      "timestamp_utc": "2027-01-02T02:03:21Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
-      "summary_hu": "SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
-      "raw_text": "SENIOR HARDLINE POLITICIAN JALILI KILLED IN STRIKES: PRESS TV",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
