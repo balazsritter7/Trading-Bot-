@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T12:16:16Z",
+  "updated_at": "2027-01-02T12:31:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798892441744UTCOATRTTVWSBTUPCSITABR",
+      "timestamp_utc": "2027-01-02T12:20:41Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
+      "summary_hu": "UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
+      "raw_text": "UKMTO: THE CAPTAIN OF A TANKER REPORTED THAT THE VESSEL WAS STRUCK BY TWO UNKNOWN PROJECTILES, CAUSING SMOKE IN THE ACCOMMODATION BLOCK",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798891653881SADFIAK1P",
       "timestamp_utc": "2027-01-02T12:07:33Z",
@@ -400,21 +415,6 @@
       "title_hu": "Makró: QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
       "summary_hu": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
       "raw_text": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798871883300ISTSKISOAS",
-      "timestamp_utc": "2027-01-02T06:38:03Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
-      "summary_hu": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
-      "raw_text": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
       "tickers": [
         "USO"
       ],
