@@ -3,8 +3,9 @@
 
 Signal on bar t executes on bar t+1 (open by default). The newest 30% of bars
 stay locked as out-of-sample. Default verdict is KILL; a strategy must earn
-PASS through nine luck gates, including three Attacker stress tests. Every
-evaluated version is persisted, including KILL. No LLM / AI API calls.
+PASS through the luck gates, including 2×/3× cost stress, a multiple-testing
+t-stat hurdle, and three Attacker stress tests. Every evaluated version is
+persisted, including KILL. No LLM / AI API calls.
 """
 from __future__ import annotations
 
@@ -312,6 +313,44 @@ def metrics_from_returns(
     }
 
 
+def hlz_hurdle(num_trials: int, alpha: float = 0.05) -> float:
+    """Two-sided Bonferroni t-stat hurdle in the Harvey-Liu-Zhu spirit."""
+    trials = max(int(num_trials), 1)
+    tail = min(max(alpha / (2.0 * trials), 1e-15), 0.5)
+    return float(NormalDist().inv_cdf(1.0 - tail))
+
+
+def adjusted_t_stat_hurdle(num_trials: int, floor: float = DEFAULT_T_STAT) -> float:
+    return max(float(floor), hlz_hurdle(num_trials))
+
+
+def ledger_trial_count(ledger: Optional[dict]) -> int:
+    if not isinstance(ledger, dict):
+        return 0
+    entries = [row for row in (ledger.get("entries") or []) if isinstance(row, dict)]
+    stored = ledger.get("totalTrials", ledger.get("total_trials", 0))
+    try:
+        stored_n = int(stored)
+    except (TypeError, ValueError):
+        stored_n = 0
+    return max(stored_n, len(entries), 0)
+
+
+def summarize_ledger(ledger: dict) -> dict:
+    trials = ledger_trial_count(ledger)
+    hurdle = round(adjusted_t_stat_hurdle(max(trials, 1)), 6)
+    ledger["totalTrials"] = trials
+    ledger["adjustedTStatHurdle"] = hurdle
+    ledger["total_trials"] = trials
+    ledger["adjusted_t_stat_hurdle"] = hurdle
+    ledger["summary"] = {
+        "totalTrials": trials,
+        "adjustedTStatHurdle": hurdle,
+        "entry_count": len([row for row in (ledger.get("entries") or []) if isinstance(row, dict)]),
+    }
+    return ledger
+
+
 def deflated_sharpe(sharpe: float, n_obs: int, num_trials: int, returns: Optional[Sequence[float]] = None) -> dict:
     """Bailey & López de Prado deflated Sharpe penalty for multiple trials."""
     trials = max(int(num_trials), 1)
@@ -487,6 +526,7 @@ def evaluate_gates(
     min_trades: int = DEFAULT_MIN_TRADES,
     t_stat_min: float = DEFAULT_T_STAT,
     repro_drift_max: float = DEFAULT_REPRO_DRIFT,
+    stress_3x: Optional[dict] = None,
 ) -> dict:
     failed: List[str] = []
     gates = {
@@ -521,6 +561,11 @@ def evaluate_gates(
             "total_return": stress.get("total_return"),
             "sharpe": stress.get("sharpe"),
         },
+        "stress_3x_costs": {
+            "passed": float((stress_3x or {}).get("total_return") or 0.0) > 0,
+            "total_return": (stress_3x or {}).get("total_return"),
+            "sharpe": (stress_3x or {}).get("sharpe"),
+        },
     }
     attacker = attacker or {}
     drop_gate = attacker.get("drop_top_5_trades") if isinstance(attacker.get("drop_top_5_trades"), dict) else {}
@@ -551,6 +596,7 @@ def evaluate_gates(
         "deflated_sharpe": "deflated_sharpe",
         "locked_oos_positive": "locked_oos",
         "stress_2x_costs": "stress_2x_costs",
+        "stress_3x_costs": "3x_cost_stress",
         "drop_top_5_trades": "drop_top_5_trades",
         "delayed_entry_1bar": "delayed_entry_1bar",
         "shifted_start_date": "shifted_start_date",
@@ -613,7 +659,20 @@ def evaluate_strategy(
         in_sample = simulate(is_bars, is_signals, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill, cost_mult=1.0)
         locked = simulate(oos_bars, oos_signals, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill, cost_mult=1.0)
         stress = simulate(oos_bars, oos_signals, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill, cost_mult=2.0)
-        return {"full": full, "in_sample": in_sample, "locked_oos": locked, "stress_2x": stress}
+        stress_3x = simulate(oos_bars, oos_signals, fee_bps=fee_bps, slippage_bps=slippage_bps, fill=fill, cost_mult=3.0)
+        return {
+            "full": full,
+            "in_sample": in_sample,
+            "locked_oos": locked,
+            "stress_2x": stress,
+            "stress_3x": stress_3x,
+        }
+
+    path = ledger_path or LEDGER_PATH
+    prior_ledger = load_json(path, empty_ledger(now)) if (persist or ledger_path is not None) else empty_ledger(now)
+    prior_trials = ledger_trial_count(prior_ledger if isinstance(prior_ledger, dict) else {})
+    trials = max(int(num_trials), prior_trials + 1)
+    hurdle = adjusted_t_stat_hurdle(trials, floor=t_stat_min)
 
     first = _run()
     second = _run()
@@ -626,7 +685,7 @@ def evaluate_strategy(
     dsr = deflated_sharpe(
         float(first["full"]["sharpe"]),
         int(first["full"].get("n_bar_returns") or 0),
-        num_trials,
+        trials,
         None,
     )
     attacker = run_attacker_tests(
@@ -645,7 +704,8 @@ def evaluate_strategy(
         dsr,
         attacker,
         min_trades=min_trades,
-        t_stat_min=t_stat_min,
+        t_stat_min=hurdle,
+        stress_3x=first["stress_3x"],
     )
     record = {
         "evaluated_at_utc": iso(now),
@@ -654,7 +714,10 @@ def evaluate_strategy(
         "verdict": judged["verdict"],
         "failed_gates": judged["failed_gates"],
         "gates": judged["gates"],
-        "num_trials": int(num_trials),
+        "num_trials": int(trials),
+        "totalTrials": int(trials),
+        "adjustedTStatHurdle": round(hurdle, 6),
+        "t_stat_hurdle": round(hurdle, 6),
         "min_trades": int(min_trades),
         "fee_bps": float(fee_bps),
         "slippage_bps": float(slippage_bps),
@@ -668,6 +731,7 @@ def evaluate_strategy(
         "in_sample": public_metrics(first["in_sample"]),
         "locked_oos": public_metrics(first["locked_oos"]),
         "stress_2x": public_metrics(first["stress_2x"]),
+        "stress_3x": public_metrics(first["stress_3x"]),
         "reproducibility": repro,
         "deflated_sharpe": dsr,
         "attacker": attacker,
@@ -675,7 +739,7 @@ def evaluate_strategy(
         "zero_token": True,
     }
     if persist:
-        append_ledger(record, ledger_path or LEDGER_PATH, now=now)
+        append_ledger(record, path, now=now)
     return record
 
 
@@ -686,6 +750,8 @@ def empty_ledger(now: Optional[datetime] = None) -> dict:
         "paper_trading_only": True,
         "source": "0-token Overfit Killer harness",
         "entries": [],
+        "totalTrials": 0,
+        "adjustedTStatHurdle": round(adjusted_t_stat_hurdle(1), 6),
     }
 
 
@@ -695,11 +761,23 @@ def append_ledger(record: dict, path: Path, now: Optional[datetime] = None) -> d
     if not isinstance(ledger, dict):
         ledger = empty_ledger(now)
     entries = [row for row in (ledger.get("entries") or []) if isinstance(row, dict)]
-    entries.append(record)
-    ledger["entries"] = entries[-200:]
+    key = (str(record.get("strategy_id") or ""), str(record.get("version") or ""))
+    replaced = False
+    if key[0]:
+        for idx, row in enumerate(entries):
+            if (str(row.get("strategy_id") or ""), str(row.get("version") or "")) == key:
+                entries[idx] = record
+                replaced = True
+                break
+    if not replaced:
+        entries.append(record)
+    prior = ledger_trial_count(ledger)
+    ledger["entries"] = entries
     ledger["updated_at_utc"] = iso(now)
     ledger["paper_trading_only"] = True
     ledger["source"] = "0-token Overfit Killer harness"
+    ledger["totalTrials"] = prior + 1
+    summarize_ledger(ledger)
     dump_json(path, ledger)
     return ledger
 

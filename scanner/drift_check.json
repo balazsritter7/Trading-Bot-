@@ -1,0 +1,147 @@
+{
+  "updatedAtUtc": "2027-01-02T17:56:52Z",
+  "updated_at_utc": "2027-01-02T17:56:52Z",
+  "paper_trading_only": true,
+  "zero_token": true,
+  "source": "0-token Strategy Drift Check",
+  "overallStatus": "WATCH",
+  "overall_status": "WATCH",
+  "strategies": {
+    "scanner": {
+      "id": "scanner",
+      "name": "Volume Spike Scanner papírkönyv",
+      "status": "OK",
+      "sampleLabel": null,
+      "sample_label": null,
+      "reasonHu": "A stratégia a HyroTrader limiteken belül van.",
+      "reason_hu": "A stratégia a HyroTrader limiteken belül van.",
+      "metrics": {
+        "equityUsd": 10193.079729,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": 1.9308,
+        "closedTrades": 14,
+        "profitFactor": 1.5895,
+        "expectancyUsd": 14.973079,
+        "rollingWindow": 14,
+        "openPositions": 0,
+        "source": "scanner/paper_portfolio.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0
+      }
+    },
+    "hyperliquid": {
+      "id": "hyperliquid",
+      "name": "Hyperliquid RS Long/Short",
+      "status": "WATCH",
+      "sampleLabel": null,
+      "sample_label": null,
+      "reasonHu": "A gördülő profitfaktor 0.91 1,0 alatt van 20 lezárt ügylet után.",
+      "reason_hu": "A gördülő profitfaktor 0.91 1,0 alatt van 20 lezárt ügylet után.",
+      "metrics": {
+        "equityUsd": 9875.3064,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": -1.2469,
+        "closedTrades": 20,
+        "profitFactor": 0.9119,
+        "expectancyUsd": -4.099105,
+        "rollingWindow": 20,
+        "openPositions": 0,
+        "source": "hyperliquid_bot/state/portfolio.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0
+      }
+    },
+    "vmaster": {
+      "id": "vmaster",
+      "name": "V-Master Turbo",
+      "status": "OK",
+      "sampleLabel": "Kevés minta",
+      "sample_label": "Kevés minta",
+      "reasonHu": "Kevés minta: csak 0 lezárt ügylet van (minimum 10). A stratégia nem kerül RETIRE ítéletre a kis minta miatt.",
+      "reason_hu": "Kevés minta: csak 0 lezárt ügylet van (minimum 10). A stratégia nem kerül RETIRE ítéletre a kis minta miatt.",
+      "metrics": {
+        "equityUsd": 10047.25,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": 0.4725,
+        "closedTrades": 0,
+        "profitFactor": null,
+        "expectancyUsd": null,
+        "rollingWindow": 0,
+        "openPositions": 2,
+        "source": "vmaster/state.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0,
+        "journalRows": 2
+      }
+    }
+  },
+  "strategyList": [
+    {
+      "id": "scanner",
+      "name": "Volume Spike Scanner papírkönyv",
+      "status": "OK",
+      "sampleLabel": null,
+      "sample_label": null,
+      "reasonHu": "A stratégia a HyroTrader limiteken belül van.",
+      "reason_hu": "A stratégia a HyroTrader limiteken belül van.",
+      "metrics": {
+        "equityUsd": 10193.079729,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": 1.9308,
+        "closedTrades": 14,
+        "profitFactor": 1.5895,
+        "expectancyUsd": 14.973079,
+        "rollingWindow": 14,
+        "openPositions": 0,
+        "source": "scanner/paper_portfolio.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0
+      }
+    },
+    {
+      "id": "hyperliquid",
+      "name": "Hyperliquid RS Long/Short",
+      "status": "WATCH",
+      "sampleLabel": null,
+      "sample_label": null,
+      "reasonHu": "A gördülő profitfaktor 0.91 1,0 alatt van 20 lezárt ügylet után.",
+      "reason_hu": "A gördülő profitfaktor 0.91 1,0 alatt van 20 lezárt ügylet után.",
+      "metrics": {
+        "equityUsd": 9875.3064,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": -1.2469,
+        "closedTrades": 20,
+        "profitFactor": 0.9119,
+        "expectancyUsd": -4.099105,
+        "rollingWindow": 20,
+        "openPositions": 0,
+        "source": "hyperliquid_bot/state/portfolio.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0
+      }
+    },
+    {
+      "id": "vmaster",
+      "name": "V-Master Turbo",
+      "status": "OK",
+      "sampleLabel": "Kevés minta",
+      "sample_label": "Kevés minta",
+      "reasonHu": "Kevés minta: csak 0 lezárt ügylet van (minimum 10). A stratégia nem kerül RETIRE ítéletre a kis minta miatt.",
+      "reason_hu": "Kevés minta: csak 0 lezárt ügylet van (minimum 10). A stratégia nem kerül RETIRE ítéletre a kis minta miatt.",
+      "metrics": {
+        "equityUsd": 10047.25,
+        "startingEquityUsd": 10000.0,
+        "drawdownPct": 0.4725,
+        "closedTrades": 0,
+        "profitFactor": null,
+        "expectancyUsd": null,
+        "rollingWindow": 0,
+        "openPositions": 2,
+        "source": "vmaster/state.json",
+        "hyroDailyDdLimitPct": 5.0,
+        "hyroStaticDdLimitPct": 10.0,
+        "journalRows": 2
+      }
+    }
+  ]
+}

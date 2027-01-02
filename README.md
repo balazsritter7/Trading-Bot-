@@ -51,7 +51,7 @@ Scheduled runs start only after this workflow is on the default branch (`main`).
 | --- | --- | --- |
 | `.github/workflows/vmaster-daily.yml` | Mon–Fri `14:45` | `python vmaster/vmaster_bot.py --mode execute` |
 | `.github/workflows/hyperliquid-daily.yml` | Daily `00:10` | `python hyperliquid_bot/hl_rs_bot.py --mode execute` |
-| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` then `python scanner/event_radar.py` then `python scanner/night_watch.py` |
+| `.github/workflows/volume-scanner.yml` | Every 15 minutes | `python scanner/volume_scanner.py --execute` then `python scanner/breaking_news_fetcher.py` then `python scanner/trade_setups.py` then `python scanner/trade_journal.py` then `python scanner/event_radar.py` then `python scanner/night_watch.py` then `python scanner/drift_check.py` |
 | `.github/workflows/breaking-news.yml` | Every 10 minutes | `python scanner/breaking_news_fetcher.py --skip-alpha` then `python scanner/trading_alpha_fetcher.py` |
 
 If paper or scanner state files change, each workflow commits them back with `[skip ci]`.
@@ -100,6 +100,8 @@ Each spike candidate is graded `PASS` / `WAIT` / `FAIL` from completed Daily and
 ## HyroTrader Two-Step paper profile
 The scanner paper book defaults to HyroTrader Two-Step (Bybit USDT Perpetual) sizing: `0.5%` risk per trade, `0.055%` taker fee per side, `-2.0%` internal UTC daily stop, and a `2.0×` starting-balance notional cap. `scanner/paper_portfolio.json` stores a deterministic `hyrotrader_readiness` block for the March 2027 challenge dry-run.
 
+Before a new Scanner paper fill or `ACTIVE` setup, `scanner/crowded_bet.py` skips a duplicate same-direction symbol already open on the Scanner book or Hyperliquid RS (`crowded_bet_same_symbol`) and caps concurrent same-direction crypto positions (`SCANNER_MAX_SAME_DIR_CRYPTO`, default `3`, skip reason `crowded_bet_direction_cap`). Missing Hyperliquid state is ignored. Skips are written to `scanner/trade_journal.json`.
+
 ```bash
 python3 scanner/trade_journal.py --dry-run
 python3 -m pytest tests/test_regime_filter.py tests/test_daily_stop.py tests/test_trade_journal.py
@@ -109,7 +111,8 @@ python3 -m pytest tests/test_regime_filter.py tests/test_daily_stop.py tests/tes
 These layers are 0-token: no LLM or AI API calls.
 
 - `scanner/event_radar.py` writes `scanner/event_radar.json` with the verified 2027 FOMC / CPI / NFP calendar (public BLS fetch with a built-in fallback). Unconfirmed dates are marked `unconfirmed: true`. The radar matches the next 7 days against open scanner, Hyperliquid, and V-Master positions and emits a read-only `HOLD` / `TRIM` / `PAUSE_NEW_ENTRIES` plan.
-- `scanner/overfit_killer.py` is a causal next-bar backtester with a locked 70/30 split, 2× cost stress, and nine luck gates, including three Attacker stress tests (`drop_top_5_trades`, `delayed_entry_1bar`, `shifted_start_date`). Default verdict is `KILL`. CLI: `python -m scanner.overfit_killer --demo`.
+- `scanner/overfit_killer.py` is a causal next-bar backtester with a locked 70/30 split, 2× and 3× cost stress, a Harvey-Liu-Zhu / Bonferroni t-stat hurdle from `totalTrials`, and Attacker stress tests (`drop_top_5_trades`, `delayed_entry_1bar`, `shifted_start_date`). Default verdict is `KILL`. The ledger keeps every evaluated run, including KILL, and exposes `totalTrials` plus `adjustedTStatHurdle`. CLI: `python -m scanner.overfit_killer --demo`.
+- `scanner/drift_check.py` writes `scanner/drift_check.json` with `OK` / `WATCH` / `RETIRE` for the three paper strategies. Fewer than 10 closed trades stays `OK` and is labeled `Kevés minta`.
 - A hard `KILL` file at the repo root or `scanner/KILL`, or `TRADING_BOT_KILL=1`, blocks new paper entries while SL/TP management continues. Skipped signals are journaled as `KILL_SWITCH`.
 - `scanner/night_watch.py` writes `scanner/night_watch.json` with `OK` / `WARNING` / `CRITICAL` status. It never opens a position. A `CRITICAL` alert pings `N8N_ERROR_WEBHOOK_URL` when that secret is set.
 
@@ -117,7 +120,8 @@ These layers are 0-token: no LLM or AI API calls.
 python3 scanner/event_radar.py --dry-run --no-fetch
 python3 scanner/night_watch.py --dry-run --no-probe
 python3 -m scanner.overfit_killer --demo
-python3 -m pytest tests/test_event_radar.py tests/test_overfit_killer.py tests/test_night_watch.py tests/test_kill_switch.py
+python3 scanner/drift_check.py --dry-run
+python3 -m pytest tests/test_event_radar.py tests/test_overfit_killer.py tests/test_night_watch.py tests/test_kill_switch.py tests/test_crowded_bet.py tests/test_drift_check.py
 ```
 
 ## Local Quick Start

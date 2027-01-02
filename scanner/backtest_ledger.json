@@ -2,5 +2,14 @@
   "updated_at_utc": "2026-12-30T19:11:58Z",
   "paper_trading_only": true,
   "source": "0-token Overfit Killer harness",
-  "entries": []
+  "entries": [],
+  "totalTrials": 0,
+  "adjustedTStatHurdle": 3.0,
+  "total_trials": 0,
+  "adjusted_t_stat_hurdle": 3.0,
+  "summary": {
+    "totalTrials": 0,
+    "adjustedTStatHurdle": 3.0,
+    "entry_count": 0
+  }
 }

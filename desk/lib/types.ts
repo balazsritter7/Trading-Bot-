@@ -349,6 +349,7 @@ export type DeskPayload = {
   eventRadar: EventRadarFeed;
   nightWatch: NightWatchFeed;
   backtestLedger: BacktestLedgerFeed;
+  driftCheck: DriftCheckFeed;
   killSwitchActive: boolean;
 };
 
@@ -643,6 +644,30 @@ export type BacktestLedgerFeed = {
   available: boolean;
   updatedAtUtc: string | null;
   entries: BacktestLedgerEntry[];
+  totalTrials: number | null;
+  adjustedTStatHurdle: number | null;
+};
+
+export type DriftStatus = "OK" | "WATCH" | "RETIRE";
+
+export type DriftStrategy = {
+  id: "scanner" | "hyperliquid" | "vmaster";
+  name: string;
+  status: DriftStatus;
+  sampleLabel: string | null;
+  reasonHu: string;
+  equityUsd: number | null;
+  drawdownPct: number | null;
+  closedTrades: number | null;
+  profitFactor: number | null;
+  expectancyUsd: number | null;
+};
+
+export type DriftCheckFeed = {
+  available: boolean;
+  updatedAtUtc: string | null;
+  overallStatus: DriftStatus | null;
+  strategies: DriftStrategy[];
 };
 
 export type TradeJournalFeed = {
