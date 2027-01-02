@@ -1,7 +1,97 @@
 {
-  "updated_at": "2027-01-02T03:30:59Z",
+  "updated_at": "2027-01-02T03:46:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798861274593BSIIIAAR",
+      "timestamp_utc": "2027-01-02T03:41:14Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
+      "summary_hu": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
+      "raw_text": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798861213677BSIIIAA",
+      "timestamp_utc": "2027-01-02T03:40:13Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
+      "summary_hu": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
+      "raw_text": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AERIAL ATTACKS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798861144033IRGSTAIDMUAMBAQABSR",
+      "timestamp_utc": "2027-01-02T03:39:04Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
+      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
+      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798860969476QSADNCAD",
+      "timestamp_utc": "2027-01-02T03:36:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
+      "summary_hu": "QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
+      "raw_text": "QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798860780835NOIRoOEFUSW",
+      "timestamp_utc": "2027-01-02T03:33:00Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
+      "summary_hu": "New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
+      "raw_text": "New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798860714872UPCIATDA",
+      "timestamp_utc": "2027-01-02T03:31:54Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
+      "summary_hu": "UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
+      "raw_text": "UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798860135043UEIOAUEPHBDTSIPDTEHR",
       "timestamp_utc": "2027-01-02T03:22:15Z",
@@ -326,88 +416,6 @@
         "BTC"
       ],
       "url": "https://coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856570800AFehiDAj",
-      "timestamp_utc": "2027-01-02T02:22:50Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Fresh explosions heard in Dubai: AFP journalists",
-      "summary_hu": "ALERT Fresh explosions heard in Dubai: AFP journalists",
-      "raw_text": "ALERT Fresh explosions heard in Dubai: AFP journalists",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856197542IAPNINMSTL",
-      "timestamp_utc": "2027-01-02T02:16:37Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
-      "summary_hu": "IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
-      "raw_text": "IDF ASKS PEOPLE NEAR IRAN NUCLEAR, MILITARY SITES TO LEAVE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856171999IMIEWFRNIMPANFAIR",
-      "timestamp_utc": "2027-01-02T02:16:11Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
-      "summary_hu": "ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
-      "raw_text": "ISRAELI MILITARY ISSUES EVACUATION WARNING FOR RESIDENTS NEAR INDUSTRIAL MILITARY PLANTS AND NUCLEAR FACILITIES ACROSS IRAN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798856072002UEIJDAUGEATFMTSIPPOXR",
-      "timestamp_utc": "2027-01-02T02:14:32Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
-      "summary_hu": "US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
-      "raw_text": "US EMBASSY IN JERUSALEM DIRECTS ALL US GOVERNMENT EMPLOYEES AND THEIR FAMILY MEMBERS TO SHELTER IN PLACE -POST ON X",
-      "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tg-solidintel-7280",
-      "timestamp_utc": "2027-01-02T02:12:21Z",
-      "source_handle": "@solidintel",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION",
-      "summary_hu": "INTEL: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION The army calls it Operation Fajr, meaning \"Dawn.\" It says the drones are a response to renewed US and Israeli attacks on several Iranian cities. So far this is Iran's own account in a military statement carried by Iranian media. It is not confirmation that any US base has been hit. The army says it will keep fighting at…",
-      "raw_text": "INTEL: IRAN'S ARMY SAYS IT HAS LAUNCHED A LARGE-SCALE DRONE ATTACK ON US BASES ACROSS THE REGION The army calls it Operation Fajr, meaning \"Dawn.\" It says the drones are a response to renewed US and Israeli attacks on several Iranian cities. So far this is Iran's own account in a military statement carried by Iranian media. It is not confirmation that any US base has been hit. The army says it will keep fighting at full strength until the threat is gone and the attackers are punished. It vowed to teach the US and Israel an \"unforgettable lesson.\" Twitter | News",
-      "tickers": [],
-      "url": "https://x.com/solidintel_x/status/2139182982745231847",
-      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798855732415UEIJPHBITSOCASIPIR",
-      "timestamp_utc": "2027-01-02T02:08:52Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
-      "summary_hu": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
-      "raw_text": "US EMBASSY IN JORDAN: PERSONNEL HAVE BEEN INSTRUCTED TO SEEK OVERHEAD COVER AND SHELTER IN PLACE IMMEDIATELY",
-      "tickers": [],
-      "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]

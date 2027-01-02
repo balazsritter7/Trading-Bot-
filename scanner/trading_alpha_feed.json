@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:31:00Z",
+  "updated_at": "2027-01-02T03:46:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139206333232787612",
+      "timestamp_utc": "2027-01-02T03:45:09Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S PARLIAMENT SPEAKER QALIBAF VOWS DEVASTATING BLOWS ON 'CRIMINAL ENEMIES' AND THEIR ALLIES IN REGION AND BEYOND",
+      "summary": "IRAN'S PARLIAMENT SPEAKER QALIBAF VOWS DEVASTATING BLOWS ON 'CRIMINAL ENEMIES' AND THEIR ALLIES IN REGION AND BEYOND",
+      "url": "https://x.com/FirstSquawk/status/2139206333232787612",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139205539154505749",
+      "timestamp_utc": "2027-01-02T03:41:59Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
+      "summary": "BAHRAIN SAYS IT INTERCEPTED IRANIAN AIR ATTACKS",
+      "url": "https://x.com/FirstSquawk/status/2139205539154505749",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139204978061496456",
+      "timestamp_utc": "2027-01-02T03:39:45Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S REVOLUTIONARY GUARDS CLAIM ATTACKS ON ISRAEL'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE",
+      "summary": "IRAN'S REVOLUTIONARY GUARDS CLAIM ATTACKS ON ISRAEL'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE",
+      "url": "https://x.com/FirstSquawk/status/2139204978061496456",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139204689921200573",
+      "timestamp_utc": "2027-01-02T03:38:37Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "DUBAI AIRPORTS SAYS UAE TEMPORARILY AND PARTIALLY CLOSES ITS AIRSPACE",
+      "summary": "DUBAI AIRPORTS SAYS UAE TEMPORARILY AND PARTIALLY CLOSES ITS AIRSPACE",
+      "url": "https://x.com/FirstSquawk/status/2139204689921200573",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139204658682036638",
+      "timestamp_utc": "2027-01-02T03:38:29Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "QATAR SAYS NO DAMAGE WAS CAUSED BY THE ATTACKS",
+      "summary": "QATAR SAYS NO DAMAGE WAS CAUSED BY THE ATTACKS",
+      "url": "https://x.com/FirstSquawk/status/2139204658682036638",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139201540309274947",
       "timestamp_utc": "2027-01-02T03:26:06Z",
       "author": "First Squawk",
@@ -81,32 +146,6 @@
       "title": "IRAN'S MEHR NEWS AGENCY REPORTS AIR DEFENCES WERE BRIEFLY REACTIVATED IN TEHRAN",
       "summary": "IRAN'S MEHR NEWS AGENCY REPORTS AIR DEFENCES WERE BRIEFLY REACTIVATED IN TEHRAN",
       "url": "https://x.com/FirstSquawk/status/2139201540309274947",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139201387493982447",
-      "timestamp_utc": "2027-01-02T03:25:29Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "EXPLOSION HEARD IN TEHRAN, IRAN'S MEHR NEWS AGENCY REPORTS",
-      "summary": "EXPLOSION HEARD IN TEHRAN, IRAN'S MEHR NEWS AGENCY REPORTS",
-      "url": "https://x.com/FirstSquawk/status/2139201387493982447",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139201200478363752",
-      "timestamp_utc": "2027-01-02T03:24:45Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US EMBASSY IN OMAN ORDERS ALL PERSONNEL TO SHELTER IN PLACE AMID ESCALATING HOSTILITIES",
-      "summary": "US EMBASSY IN OMAN ORDERS ALL PERSONNEL TO SHELTER IN PLACE AMID ESCALATING HOSTILITIES",
-      "url": "https://x.com/FirstSquawk/status/2139201200478363752",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -124,19 +163,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-FirstSquawk-2139200386150109481",
-      "timestamp_utc": "2027-01-02T03:21:31Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI FOREIGN MINISTRY SAYS ATTACKS ON THE KINGDOM CAME DESPITE ITS RECENT EFFORTS TO AVOID A RETURN TO ESCALATION",
-      "summary": "SAUDI FOREIGN MINISTRY SAYS ATTACKS ON THE KINGDOM CAME DESPITE ITS RECENT EFFORTS TO AVOID A RETURN TO ESCALATION",
-      "url": "https://x.com/FirstSquawk/status/2139200386150109481",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-KobeissiLetter-2139200335382286549",
       "timestamp_utc": "2027-01-02T03:21:19Z",
       "author": "The Kobeissi Letter",
@@ -148,32 +174,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139200335382286549",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-FirstSquawk-2139200228918251986",
-      "timestamp_utc": "2027-01-02T03:20:53Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI FOREIGN MINISTRY CONDEMNS IRANIAN ATTACKS ON AL-KHARJ IN THE KINGDOM",
-      "summary": "SAUDI FOREIGN MINISTRY CONDEMNS IRANIAN ATTACKS ON AL-KHARJ IN THE KINGDOM",
-      "url": "https://x.com/FirstSquawk/status/2139200228918251986",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139198554497569239",
-      "timestamp_utc": "2027-01-02T03:14:14Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN'S REVOLUTIONARY GUARDS CLAIM THEY STRUCK A U.S. POSITION AT SAUDI ARABIA'S KING KHALID BASE",
-      "summary": "IRAN'S REVOLUTIONARY GUARDS CLAIM THEY STRUCK A U.S. POSITION AT SAUDI ARABIA'S KING KHALID BASE",
-      "url": "https://x.com/FirstSquawk/status/2139198554497569239",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139196608281456848",
@@ -425,12 +425,12 @@
     {
       "id": "x-glassnode-2139007427840471105",
       "timestamp_utc": "2027-01-01T14:34:46Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, th…",
-      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B. https://t.co/0ffbc9Veig",
+      "title": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $...",
+      "summary": "Bitcoin ETFs ended 2026 as net sellers for the first time. By October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year. In 2024 and 2025, they were net buyers, taking in $54B.",
       "url": "https://x.com/glassnode/status/2139007427840471105",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -438,12 +438,12 @@
     {
       "id": "x-glassnode-2138973469874458931",
       "timestamp_utc": "2027-01-01T12:19:50Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
-      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago. https://t.co/mCMFL3kauR",
+      "title": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the ...",
+      "summary": "bitcoin:native just closed its second red year in a row. For the first time ever, a red year was not followed by a green one. It enters 2027 near the same price as five years ago.",
       "url": "https://x.com/glassnode/status/2138973469874458931",
       "source_type": "x",
       "source_label": "X @glassnode"
@@ -568,12 +568,12 @@
     {
       "id": "x-glassnode-2138613637875167647",
       "timestamp_utc": "2026-12-31T12:29:59Z",
-      "author": "glassnode",
+      "author": "Glassnode",
       "handle": "glassnode",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is…",
-      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see. https://t.co/pgYGJUbmIY",
+      "title": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two ...",
+      "summary": "Bitcoin relative strength is back. bitcoin:native lagged stocks for most of this quarter. Over the last two days, it rose while the S&P 500 fell. Two sessions isn't much but strength like this at the top of the range is what bulls want to see.",
       "url": "https://x.com/glassnode/status/2138613637875167647",
       "source_type": "x",
       "source_label": "X @glassnode"
