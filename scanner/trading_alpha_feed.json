@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:31:01Z",
+  "updated_at": "2027-01-02T16:46:04Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,19 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139401318527561857",
+      "timestamp_utc": "2027-01-02T16:39:57Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ANTHROPIC CEO AMODEI: VERY GLAD TO SEE THAT THE AI OVERWATCH ACT, THE CHIP SECURITY ACT AND THE MATCH ACT ARE NOW LAW",
+      "summary": "ANTHROPIC CEO AMODEI: VERY GLAD TO SEE THAT THE AI OVERWATCH ACT, THE CHIP SECURITY ACT AND THE MATCH ACT ARE NOW LAW",
+      "url": "https://x.com/DeItaone/status/2139401318527561857",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-FirstSquawk-2139397024063865259",
       "timestamp_utc": "2027-01-02T16:22:53Z",
@@ -224,19 +237,6 @@
       "title": "WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: ISRAEL CONFIRMED TARGETING HIM WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: DON'T HAVE ...",
       "summary": "WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: ISRAEL CONFIRMED TARGETING HIM WHITE HOUSE PRESS SECRETARY WALTZ ON IRAN'S KHAMENEI: DON'T HAVE ANYTHING TO CONFIRM",
       "url": "https://x.com/DeItaone/status/2139384713915801831",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139383715453080022",
-      "timestamp_utc": "2027-01-02T15:30:00Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "MACRON: ORDERED AIR DEFENSE FRIGATE TO HEAD TO CYPRUS AREA MACRON: AIR DEFENSE FRIGATE TO HELP PROTECT CYPRUS AND EUROPE",
-      "summary": "MACRON: ORDERED AIR DEFENSE FRIGATE TO HEAD TO CYPRUS AREA MACRON: AIR DEFENSE FRIGATE TO HELP PROTECT CYPRUS AND EUROPE",
-      "url": "https://x.com/DeItaone/status/2139383715453080022",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
