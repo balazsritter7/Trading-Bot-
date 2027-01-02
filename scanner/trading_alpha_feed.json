@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:30:59Z",
+  "updated_at": "2027-01-02T18:46:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139432355773436044",
+      "timestamp_utc": "2027-01-02T18:43:17Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S KHOUZESTAN STEEL COMPANY, A MAJOR PRODUCER, ATTACKED - TASNIM NEWS AGENCY",
+      "summary": "IRAN'S KHOUZESTAN STEEL COMPANY, A MAJOR PRODUCER, ATTACKED - TASNIM NEWS AGENCY",
+      "url": "https://x.com/DeItaone/status/2139432355773436044",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139431311949394144",
+      "timestamp_utc": "2027-01-02T18:39:08Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI PM WARNS HEZBOLLAH NOT TO INTERVENE OR 'PAY A HEAVY PRICE'",
+      "summary": "ISRAELI PM WARNS HEZBOLLAH NOT TO INTERVENE OR 'PAY A HEAVY PRICE'",
+      "url": "https://x.com/DeItaone/status/2139431311949394144",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139429216647327765",
+      "timestamp_utc": "2027-01-02T18:30:48Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAELI MILITARY: LAUNCHED ANOTHER WAVE OF STRIKES TOWARDS MILITARY TARGETS BELONGING TO IRAN ACROSS IRAN",
+      "summary": "ISRAELI MILITARY: LAUNCHED ANOTHER WAVE OF STRIKES TOWARDS MILITARY TARGETS BELONGING TO IRAN ACROSS IRAN",
+      "url": "https://x.com/DeItaone/status/2139429216647327765",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139428866347123051",
+      "timestamp_utc": "2027-01-02T18:29:25Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
+      "summary": "SAUDI DEFENCE MINISTRY SAYS IRANIAN ATTACK TARGETED KAYAN PETROCHEMICALS COMPANY IN JUBAIL - STATE NEWS AGENCY",
+      "url": "https://x.com/DeItaone/status/2139428866347123051",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-DeItaone-2139426824572534986",
       "timestamp_utc": "2027-01-02T18:21:18Z",
       "author": "Walter Bloomberg",
@@ -98,19 +150,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2139422755032277003",
-      "timestamp_utc": "2027-01-02T18:05:08Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRAN’S TOP SECURITY OFFICIAL VOWS SEVERE RETALIATION AGAINST US Iranian Supreme National Security Council Secretary Mohsen Rezaei warned of a severe ...",
-      "summary": "IRAN’S TOP SECURITY OFFICIAL VOWS SEVERE RETALIATION AGAINST US Iranian Supreme National Security Council Secretary Mohsen Rezaei warned of a severe response to renewed US-Israeli military strikes. Rezaei accused Trump of breaking his promises to end wars and claimed the US military would be unable to deliver on the president’s threats.",
-      "url": "https://x.com/DeItaone/status/2139422755032277003",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2139420960931615231",
       "timestamp_utc": "2027-01-02T17:58:00Z",
       "author": "The Kobeissi Letter",
@@ -122,32 +161,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139420960931615231",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139420919730712890",
-      "timestamp_utc": "2027-01-02T17:57:50Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAEL ANNOUNCES DEATH OF IRAN’S SUPREME LEADER Israeli Prime Minister Gadi Eisenkot informed President Trump in a phone call that Iranian Supreme Le...",
-      "summary": "ISRAEL ANNOUNCES DEATH OF IRAN’S SUPREME LEADER Israeli Prime Minister Gadi Eisenkot informed President Trump in a phone call that Iranian Supreme Leader Mojtaba Khamenei was killed in the renewed military campaign, according to the Israeli prime minister’s office.",
-      "url": "https://x.com/DeItaone/status/2139420919730712890",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139419841350009190",
-      "timestamp_utc": "2027-01-02T17:53:33Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP WARNS IRAN: TONIGHT IS GOING TO BE BRUTAL",
-      "summary": "TRUMP WARNS IRAN: TONIGHT IS GOING TO BE BRUTAL",
-      "url": "https://x.com/DeItaone/status/2139419841350009190",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139419808949252208",
@@ -213,19 +226,6 @@
       "url": "https://x.com/FirstSquawk/status/2139419554979942857",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-DeItaone-2139419324758597784",
-      "timestamp_utc": "2027-01-02T17:51:30Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes target...",
-      "summary": "IRGC CLAIMS ATTACK ON US DESTROYER USS PAUL HAMILTON Iran’s IRGC claims it launched an attack against the USS Paul Hamilton, alongside strikes targeting military facilities in Cyprus and Saudi Arabia. The IRGC also claimed significant US military casualties in Saudi Arabia and vowed to continue retaliatory operations. The claims and reported casualties have not been independently verified.",
-      "url": "https://x.com/DeItaone/status/2139419324758597784",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-KobeissiLetter-2139416688223252514",
