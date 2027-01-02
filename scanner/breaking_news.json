@@ -1,7 +1,97 @@
 {
-  "updated_at": "2027-01-02T06:46:14Z",
+  "updated_at": "2027-01-02T07:00:57Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798873131399AIGstsiBO",
+      "timestamp_utc": "2027-01-02T06:58:51Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT Iran Guards say targeted sites in Bahrain, Oman",
+      "summary_hu": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
+      "raw_text": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798872804735AFehiDBAj",
+      "timestamp_utc": "2027-01-02T06:53:24Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
+      "summary_hu": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
+      "raw_text": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798872577593IRGSTDCASIOUNFFIBTR",
+      "timestamp_utc": "2027-01-02T06:49:37Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
+      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
+      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798872417031IRGSTDRASCFIOTR",
+      "timestamp_utc": "2027-01-02T06:46:57Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
+      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
+      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED RADAR AND SATELLITE COMMUNICATIONS FACILITIES IN OMAN - TASNIM",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798872406958QSACMDNI",
+      "timestamp_utc": "2027-01-02T06:46:46Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
+      "summary_hu": "QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
+      "raw_text": "QATAR SAYS ATTACK CAUSED MATERIAL DAMAGE, NO INJURIES",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798872369360QSDTFILA",
+      "timestamp_utc": "2027-01-02T06:46:09Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
+      "summary_hu": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
+      "raw_text": "QATAR SAYS DRONE TARGETED FACILITY IN LOGISTICS AREA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798871883300ISTSKISOAS",
       "timestamp_utc": "2027-01-02T06:38:03Z",
@@ -329,96 +419,6 @@
       "title_hu": "Makró: KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
       "summary_hu": "KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
       "raw_text": "KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863856784SASDHPIAKD",
-      "timestamp_utc": "2027-01-02T04:24:16Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
-      "summary_hu": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
-      "raw_text": "SAUDI ARABIA SAYS DANGER HAS PASSED IN AL KHOBAR, DAMMAM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863817483QSCTIAA",
-      "timestamp_utc": "2027-01-02T04:23:37Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
-      "summary_hu": "QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
-      "raw_text": "QATAR SAYS CONTINUE TO INTERCEPT AIR ATTACKS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863789052SCDSDHPIDR",
-      "timestamp_utc": "2027-01-02T04:23:09Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
-      "summary_hu": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
-      "raw_text": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN DAMMAM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863710971ITERTSWSA",
-      "timestamp_utc": "2027-01-02T04:21:50Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
-      "summary_hu": "IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
-      "raw_text": "IRAN TO EXERCISE RIGHT TO SELF-DEFENSE WITH STRENGTH: ARAGHCHI",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863540403SAIAOPDIAK",
-      "timestamp_utc": "2027-01-02T04:19:00Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
-      "summary_hu": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
-      "raw_text": "SAUDI ARABIA ISSUES ALERT OF POTENTIAL DANGER IN AL KHOBAR",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798863339753AUsh2oI3pIRC",
-      "timestamp_utc": "2027-01-02T04:15:39Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
-      "summary_hu": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
-      "raw_text": "ALERT US-Israeli strikes hit 27 of Iran's 31 provinces: Iranian Red Crescent",
       "tickers": [
         "USO"
       ],
