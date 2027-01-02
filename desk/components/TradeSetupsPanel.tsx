@@ -3,9 +3,11 @@
 import { useMemo, useState } from "react";
 import { formatBudapestShort, formatNumber, formatPct, formatPctPlain, formatRatio, formatUsdCompact, pnlClass } from "@/lib/format";
 import { newsLinkLabel } from "@/lib/news";
+import { setupPnlBadgeLabel, setupPnlView } from "@/lib/pnl";
 import { badgeLabelHu, filterTradeSetups, statusLabelHu } from "@/lib/tradeSetups";
 import type { TradeSetup, TradeSetupFeed, TradeSetupFilter } from "@/lib/types";
 import { GradePills } from "@/components/GradePills";
+import { LivePnlPill } from "@/components/LivePnlPill";
 
 const FILTERS: { id: TradeSetupFilter; label: string }[] = [
   { id: "all", label: "Összes" },
@@ -45,7 +47,9 @@ function Level({
 }
 
 function SetupCard({ setup, onOpen }: { setup: TradeSetup; onOpen?: (id: string) => void }) {
-  const liveR = setup.status === "ACTIVE" ? setup.unrealizedR : setup.realizedR;
+  const pnl = setupPnlView(setup);
+  const liveR = pnl.r;
+  const showPnl = setup.status === "ACTIVE" || setup.status === "TP1_HIT" || setup.status === "TP2_HIT" || setup.status === "STOPPED" || setup.status === "EXPIRED";
   return (
     <article
       className={`setup-card position-hit ${setup.kind === "catalyst" ? "catalyst" : ""}`}
@@ -72,6 +76,7 @@ function SetupCard({ setup, onOpen }: { setup: TradeSetup; onOpen?: (id: string)
           {setup.barReturnPct !== null ? ` · ${formatPct(setup.barReturnPct)}` : ""}
         </div>
       </div>
+      {showPnl ? <LivePnlPill view={pnl} label={setupPnlBadgeLabel(setup)} /> : null}
       <p className="hint">
         {setup.kind === "catalyst" ? "Hír-katalizátor + volumen-kiugrás" : "Csak volumen-kiugrás, egyező hír nélkül"}
         {setup.updatedAtUtc ? ` · ${formatBudapestShort(setup.updatedAtUtc)}` : ""}
@@ -111,10 +116,10 @@ function SetupCard({ setup, onOpen }: { setup: TradeSetup; onOpen?: (id: string)
           Spike záró: <strong className="tabular">{setup.spikeClose !== null ? formatUsdCompact(setup.spikeClose) : "—"}</strong>
         </span>
         <span>
-          Most: <strong className="tabular">{setup.currentPrice !== null ? formatUsdCompact(setup.currentPrice) : "—"}</strong>
+          Aktuális ár: <strong className="tabular">{setup.currentPrice !== null ? formatUsdCompact(setup.currentPrice) : "—"}</strong>
         </span>
         <span className={pnlClass(liveR)}>
-          {setup.status === "ACTIVE" ? "Élő R" : "R"}:{" "}
+          {setup.status === "ACTIVE" || setup.status === "TP1_HIT" ? "Élő R" : "R"}:{" "}
           <strong className="tabular">{liveR !== null ? formatNumber(liveR, 2) : "—"}</strong>
         </span>
       </div>

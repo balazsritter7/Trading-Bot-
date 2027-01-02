@@ -1,5 +1,6 @@
 import { hlRoundTripAt, reconstructHlRoundTrips } from "./hlRoundTrip";
 import { currentEntryFill } from "./positionEntry";
+import { directionalMovePct, setupPnlView } from "./pnl";
 import { buildScannerMoverChartModel, buildScannerSpikeChartModel } from "./scannerChart";
 import { statusLabelHu } from "./tradeSetups";
 import type { DeskPayload, Side, TradeSetup } from "./types";
@@ -40,6 +41,7 @@ export type TradeChartModel = {
   valueUsd: number | null;
   pnlUsd: number | null;
   pnlPct: number | null;
+  pnlR: number | null;
   stopPx: number | null;
   tp1Px: number | null;
   tp2Px: number | null;
@@ -62,9 +64,7 @@ export { hlRoundTripAt, reconstructHlRoundTrips };
 export type { HlRoundTrip } from "./hlRoundTrip";
 
 function pnlPctFromPrices(side: "LONG" | "SHORT", entry: number | null, exit: number | null): number | null {
-  if (entry === null || exit === null || entry === 0) return null;
-  const raw = ((exit - entry) / entry) * 100;
-  return side === "SHORT" ? -raw : raw;
+  return directionalMovePct(side, entry, exit);
 }
 
 function rrLabel(entry: number | null, stop: number | null, tp1: number | null, tp2: number | null): string | null {
@@ -123,6 +123,7 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       valueUsd: pos && !closed ? Math.abs(pos.valueUsd) : null,
       pnlUsd,
       pnlPct,
+      pnlR: null,
       stopPx: null,
       tp1Px: null,
       tp2Px: null,
@@ -178,6 +179,7 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       valueUsd: pos?.marketValueUsd ?? order?.notional ?? null,
       pnlUsd: pos?.unrealizedPnlUsd ?? null,
       pnlPct: pos?.unrealizedPnlPct ?? pnlPctFromPrices(side, entryPx, currentPx),
+      pnlR: null,
       stopPx: null,
       tp1Px: null,
       tp2Px: null,
@@ -222,6 +224,7 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
         valueUsd: null,
         pnlUsd: trade?.pnlUsd ?? null,
         pnlPct: trade?.pnlPct ?? pnlPctFromPrices(side, trade?.entryPx ?? null, trade?.exitPx ?? null),
+        pnlR: null,
         stopPx: trade?.stopPx ?? null,
         tp1Px: trade?.targetPx ?? null,
         tp2Px: null,
@@ -271,6 +274,7 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
       valueUsd: pos?.marketValueUsd ?? null,
       pnlUsd: pos?.unrealizedPnlUsd ?? null,
       pnlPct: pos?.unrealizedPnlPct ?? null,
+      pnlR: null,
       stopPx: pos?.stopPx ?? null,
       tp1Px: pos?.targetPx ?? null,
       tp2Px: null,
@@ -299,7 +303,8 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
   const pending = setup?.status === "WAITING_ENTRY";
   const entryPx = setup?.fillPrice ?? setup?.entry ?? null;
   const exitPx = setup ? setupExitPx(setup) : null;
-  const currentPx = closed ? (exitPx ?? setup?.currentPrice ?? null) : (setup?.currentPrice ?? null);
+  const currentPx = setup?.currentPrice ?? (closed ? exitPx : null);
+  const setupPnl = setup ? setupPnlView(setup) : null;
   return {
     strategy: "setup",
     strategyName: "Hír + volumen setup",
@@ -315,8 +320,9 @@ export function buildTradeChartModel(data: DeskPayload, selection: ChartSelectio
     exitAtUtc: closed ? (setup?.closedAtUtc ?? setup?.updatedAtUtc ?? null) : null,
     qty: 0,
     valueUsd: null,
-    pnlUsd: null,
-    pnlPct: pnlPctFromPrices(side, entryPx, currentPx),
+    pnlUsd: setupPnl?.usd ?? null,
+    pnlPct: setupPnl?.pct ?? (setup ? null : pnlPctFromPrices(side, entryPx, currentPx)),
+    pnlR: setupPnl?.r ?? null,
     stopPx: setup?.stopLoss ?? null,
     tp1Px: setup?.tp1 ?? null,
     tp2Px: setup?.tp2 ?? null,

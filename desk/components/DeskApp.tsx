@@ -15,6 +15,7 @@ import { DailyRiskBanner, HyrotraderReadinessCard, TradeJournalPanel } from "@/c
 import { NightWatchBanner } from "@/components/NightWatchBanner";
 import { EventRadarCard } from "@/components/EventRadarCard";
 import { BacktestLedgerPanel } from "@/components/BacktestLedgerPanel";
+import { LivePnlPill } from "@/components/LivePnlPill";
 import { StrategyCards } from "@/components/StrategyCards";
 import { nightWatchNeedsAttention } from "@/lib/deskModules";
 import {
@@ -1154,16 +1155,11 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
                 <strong>{item.symbol}</strong>
                 <span className={item.side === "SHORT" ? "side-short" : "side-long"}>{item.side}</span>
               </div>
+              <LivePnlPill pct={item.unrealizedPnlPct} label="Élő PnL" />
               <div className="level-grid">
                 <div>
-                  <span className="micro">Élő ár</span>
+                  <span className="micro">Aktuális ár</span>
                   <strong className="tabular">{item.markPx !== null ? formatNumber(item.markPx, item.markPx < 1 ? 5 : 3) : "—"}</strong>
-                </div>
-                <div>
-                  <span className="micro">Nyitott %</span>
-                  <strong className={`tabular ${item.unrealizedPnlPct !== null ? pnlClass(item.unrealizedPnlPct) : ""}`}>
-                    {item.unrealizedPnlPct !== null ? formatPct(item.unrealizedPnlPct) : "—"}
-                  </strong>
                 </div>
                 <div>
                   <span className="micro">Állapot</span>
@@ -1181,7 +1177,7 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
                 <th>Oldal</th>
                 <th className="num">Mark</th>
                 <th className="num">Ellen 1ó</th>
-                <th className="num">Nyitott %</th>
+                <th className="num">Élő PnL</th>
                 <th className="num">Vol. arány</th>
                 <th>Állapot</th>
               </tr>
@@ -1193,8 +1189,8 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
                   <td>{item.side}</td>
                   <td className="num">{item.markPx !== null ? formatNumber(item.markPx, item.markPx < 1 ? 5 : 3) : "—"}</td>
                   <td className="num">{item.adverse1hPct !== null ? formatPctPlain(item.adverse1hPct) : "—"}</td>
-                  <td className={`num ${item.unrealizedPnlPct !== null ? pnlClass(item.unrealizedPnlPct) : ""}`}>
-                    {item.unrealizedPnlPct !== null ? formatPct(item.unrealizedPnlPct) : "—"}
+                  <td className="num">
+                    <LivePnlPill pct={item.unrealizedPnlPct} label="Élő PnL" />
                   </td>
                   <td className="num">{item.volRatio !== null ? formatRatio(item.volRatio) : "—"}</td>
                   <td>{item.status}</td>
@@ -1210,7 +1206,9 @@ function PositionHealthPanel({ health }: { health: PositionHealth | null }) {
 }
 
 function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen: (symbol: string) => void }) {
-  const maxPnl = Math.max(...positions.map((pos) => Math.abs(pos.unrealizedPnlPct)), 1);
+  if (positions.length === 0) {
+    return <div className="empty-panel">Nincs nyitott Hyperliquid pozíció.</div>;
+  }
   return (
     <>
     <div className="card-stack mobile-only">
@@ -1220,18 +1218,15 @@ function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen
             <strong>{pos.symbol}</strong>
             <span className={pos.side === "Long" ? "side-long" : "side-short"}>{pos.side === "Long" ? "LONG" : "SHORT"}</span>
           </div>
-          <div className="level-grid">
+          <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
+          <div className="level-grid two">
             <div>
               <span className="micro">Belépő</span>
               <strong className="tabular">{formatUsdCompact(pos.avgEntryPx)}</strong>
             </div>
             <div>
-              <span className="micro">Élő ár</span>
+              <span className="micro">Aktuális ár</span>
               <strong className="tabular">{formatUsdCompact(pos.livePx)}</strong>
-            </div>
-            <div>
-              <span className="micro">Nyitott eredmény</span>
-              <strong className={`tabular ${pnlClass(pos.unrealizedPnlPct)}`}>{formatPct(pos.unrealizedPnlPct)}</strong>
             </div>
           </div>
           <p className="hint">Érték {formatUsd(pos.valueUsd)} · mennyiség {formatQty(pos.qty)}</p>
@@ -1247,10 +1242,9 @@ function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen
             <th>Irány</th>
             <th className="num">Mennyiség</th>
             <th className="num">Belépő</th>
-            <th className="num">Élő ár</th>
+            <th className="num">Aktuális ár</th>
             <th className="num">Érték $</th>
-            <th className="num">Nyitott eredmény $</th>
-            <th className="num">Nyitott eredmény %</th>
+            <th className="num">Élő PnL</th>
           </tr>
         </thead>
         <tbody>
@@ -1279,20 +1273,8 @@ function PositionsTable({ positions, onOpen }: { positions: HlPosition[]; onOpen
               <td className="num">{formatUsdCompact(pos.avgEntryPx)}</td>
               <td className="num">{formatUsdCompact(pos.livePx)}</td>
               <td className="num">{formatUsd(pos.valueUsd)}</td>
-              <td className={`num ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</td>
-              <td className={`num ${pnlClass(pos.unrealizedPnlPct)}`}>
-                <span className="pnl-bar">
-                  <span className="pnl-track">
-                    <span
-                      className="pnl-fill"
-                      style={{
-                        width: `${Math.min(100, (Math.abs(pos.unrealizedPnlPct) / maxPnl) * 100)}%`,
-                        background: pos.unrealizedPnlPct >= 0 ? "var(--green-bright)" : "var(--red)",
-                      }}
-                    />
-                  </span>
-                  {formatPct(pos.unrealizedPnlPct)}
-                </span>
+              <td className="num">
+                <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
               </td>
             </tr>
           ))}
@@ -1316,18 +1298,15 @@ function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[];
             <strong>{pos.symbol}</strong>
             <span className={pos.side === "Short" ? "side-short" : "side-long"}>{pos.side === "Short" ? "SHORT" : "LONG"}</span>
           </div>
-          <div className="level-grid">
+          <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
+          <div className="level-grid two">
             <div>
               <span className="micro">Belépő</span>
               <strong className="tabular">{formatUsd(pos.avgEntryPx)}</strong>
             </div>
             <div>
-              <span className="micro">Ár</span>
+              <span className="micro">Aktuális ár</span>
               <strong className="tabular">{formatUsd(pos.livePx)}</strong>
-            </div>
-            <div>
-              <span className="micro">Eredmény</span>
-              <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
             </div>
           </div>
           <ChartHint />
@@ -1342,9 +1321,9 @@ function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[];
             <th>Irány</th>
             <th className="num">Mennyiség</th>
             <th className="num">Belépő</th>
-            <th className="num">Ár</th>
+            <th className="num">Aktuális ár</th>
             <th className="num">Érték $</th>
-            <th className="num">Eredmény $</th>
+            <th className="num">Élő PnL</th>
           </tr>
         </thead>
         <tbody>
@@ -1373,7 +1352,9 @@ function VmasterPositions({ positions, onOpen }: { positions: VmasterPosition[];
               <td className="num">{formatUsd(pos.avgEntryPx)}</td>
               <td className="num">{formatUsd(pos.livePx)}</td>
               <td className="num">{formatUsd(pos.marketValueUsd)}</td>
-              <td className={`num ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</td>
+              <td className="num">
+                <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
+              </td>
             </tr>
           ))}
         </tbody>
@@ -1394,31 +1375,75 @@ function ScannerPositions({
     return <div className="empty-panel">Nincs nyitott szkenner papírpozíció.</div>;
   }
   return (
-    <div className="card-stack">
+    <>
+    <div className="card-stack mobile-only">
       {positions.map((pos) => (
         <button className="data-card position-hit" type="button" key={pos.symbol} onClick={() => onOpen(pos.symbol)}>
           <div className="signal-card-head">
             <strong>{pos.symbol}</strong>
             <span className={pos.side === "Short" ? "side-short" : "side-long"}>{pos.side === "Short" ? "SHORT" : "LONG"}</span>
           </div>
-          <div className="level-grid">
+          <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
+          <div className="level-grid two">
             <div>
               <span className="micro">Belépő</span>
               <strong className="tabular">{formatUsdCompact(pos.entryPx)}</strong>
             </div>
             <div>
-              <span className="micro">Ár</span>
+              <span className="micro">Aktuális ár</span>
               <strong className="tabular">{formatUsdCompact(pos.currentPx)}</strong>
-            </div>
-            <div>
-              <span className="micro">Eredmény</span>
-              <strong className={`tabular ${pnlClass(pos.unrealizedPnlUsd)}`}>{formatUsd(pos.unrealizedPnlUsd)}</strong>
             </div>
           </div>
           <ChartHint />
         </button>
       ))}
     </div>
+    <div className="table-wrap desktop-only">
+      <table>
+        <thead>
+          <tr>
+            <th>Szimbólum</th>
+            <th>Irány</th>
+            <th className="num">Mennyiség</th>
+            <th className="num">Belépő</th>
+            <th className="num">Aktuális ár</th>
+            <th className="num">Élő PnL</th>
+          </tr>
+        </thead>
+        <tbody>
+          {positions.map((pos) => (
+            <tr
+              key={pos.symbol}
+              className="position-hit"
+              tabIndex={0}
+              onClick={() => onOpen(pos.symbol)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  onOpen(pos.symbol);
+                }
+              }}
+            >
+              <td>
+                {pos.symbol} <ChartHint />
+              </td>
+              <td>
+                <span className={pos.side === "Short" ? "side-short" : "side-long"}>
+                  {pos.side === "Short" ? "SHORT" : "LONG"}
+                </span>
+              </td>
+              <td className="num">{formatQty(pos.qty)}</td>
+              <td className="num">{formatUsdCompact(pos.entryPx)}</td>
+              <td className="num">{formatUsdCompact(pos.currentPx)}</td>
+              <td className="num">
+                <LivePnlPill usd={pos.unrealizedPnlUsd} pct={pos.unrealizedPnlPct} />
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    </>
   );
 }
 

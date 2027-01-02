@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { LivePnlPill } from "@/components/LivePnlPill";
 import { TradeChart } from "@/components/TradeChart";
 import {
   candleWindow,
@@ -13,11 +14,9 @@ import {
 } from "@/lib/candles";
 import {
   formatBudapest,
-  formatPct,
   formatQty,
   formatUsd,
   formatUsdCompact,
-  pnlClass,
 } from "@/lib/format";
 import type { TradeChartModel } from "@/lib/tradeChart";
 
@@ -91,17 +90,18 @@ export function PositionDetail({
     return () => controller.abort();
   }, [detail.assetClass, detail.entryAtUtc, detail.exitAtUtc, detail.symbol, interval]);
 
-  const priceNow = detail.exitPx ?? detail.currentPx;
+  const liveOpen = detail.exitPx === null || detail.status === "ACTIVE" || detail.status === "TP1_HIT" || detail.status === "OPEN";
+  const priceNow = liveOpen ? (detail.currentPx ?? detail.exitPx) : (detail.exitPx ?? detail.currentPx);
   const levels = useMemo(
     () =>
       [
         ["Belépő", detail.entryPx],
-        [detail.exitPx !== null ? "Kilépő" : "Aktuális ár", priceNow],
+        [liveOpen ? "Aktuális ár" : "Kilépő", priceNow],
         [detail.stopLabel ?? "SL", detail.stopPx],
         [detail.tp1Label ?? "TP1", detail.tp1Px],
         [detail.tp2Label ?? "TP2", detail.tp2Px],
       ] as const,
-    [detail.entryPx, detail.exitPx, detail.stopPx, detail.tp1Px, detail.tp2Px, detail.stopLabel, detail.tp1Label, detail.tp2Label, priceNow],
+    [detail.entryPx, detail.stopPx, detail.tp1Px, detail.tp2Px, detail.stopLabel, detail.tp1Label, detail.tp2Label, liveOpen, priceNow],
   );
 
   return (
@@ -126,6 +126,25 @@ export function PositionDetail({
           </button>
         </div>
 
+        <div className="chart-live-pnl">
+          <div>
+            <span className="micro">Belépő</span>
+            <strong className="tabular">{formatUsdCompact(detail.entryPx)}</strong>
+          </div>
+          <div>
+            <span className="micro">{liveOpen ? "Aktuális ár" : "Kilépő"}</span>
+            <strong className="tabular">{formatUsdCompact(priceNow)}</strong>
+          </div>
+          <LivePnlPill
+            usd={detail.pnlUsd}
+            pct={detail.pnlPct}
+            r={detail.pnlR}
+            label={liveOpen ? "Élő PnL" : "PnL"}
+            riskNote={detail.strategy === "setup" && detail.pnlUsd !== null ? "(0,5% risk)" : null}
+            live={liveOpen}
+          />
+        </div>
+
         <div className="chart-summary">
           <span className="status-chip">{detail.strategyName}</span>
           <span className={`dir-badge ${detail.side === "LONG" ? "up" : "down"}`}>{detail.side}</span>
@@ -133,18 +152,13 @@ export function PositionDetail({
           <span className="tabular">Belépő {formatUsdCompact(detail.entryPx)}</span>
           <span className="tabular">{formatBudapest(detail.entryAtUtc)}</span>
           <span className="tabular">
-            {detail.exitPx !== null ? "Kilépő" : "Most"} {formatUsdCompact(priceNow)}
+            {liveOpen ? "Aktuális ár" : "Kilépő"} {formatUsdCompact(priceNow)}
           </span>
           {detail.exitAtUtc ? <span className="tabular">{formatBudapest(detail.exitAtUtc)}</span> : null}
           {detail.stopPx !== null ? <span className="tabular">{detail.stopLabel ?? "SL"} {formatUsdCompact(detail.stopPx)}</span> : null}
           {detail.tp1Px !== null ? <span className="tabular">{detail.tp1Label ?? "TP1"} {formatUsdCompact(detail.tp1Px)}</span> : null}
           {detail.tp2Px !== null ? <span className="tabular">{detail.tp2Label ?? "TP2"} {formatUsdCompact(detail.tp2Px)}</span> : null}
           {detail.rrLabel ? <span className="tabular">RR {detail.rrLabel}</span> : null}
-          <span className={`tabular ${pnlClass(detail.pnlUsd ?? detail.pnlPct)}`}>
-            {detail.pnlUsd !== null ? formatUsd(detail.pnlUsd) : ""}
-            {detail.pnlUsd !== null && detail.pnlPct !== null ? " · " : ""}
-            {detail.pnlPct !== null ? formatPct(detail.pnlPct) : detail.pnlUsd === null ? "PnL —" : ""}
-          </span>
         </div>
 
         <div className="chart-toolbar">
@@ -189,7 +203,7 @@ export function PositionDetail({
             <strong className="tabular">{formatUsdCompact(detail.entryPx)}</strong>
           </div>
           <div>
-            <span className="micro">{detail.exitPx !== null ? "Kilépési ár" : "Aktuális ár"}</span>
+            <span className="micro">{liveOpen ? "Aktuális ár" : "Kilépési ár"}</span>
             <strong className="tabular">{formatUsdCompact(priceNow)}</strong>
           </div>
           <div>
@@ -205,8 +219,15 @@ export function PositionDetail({
             <strong className="tabular">{formatUsd(detail.valueUsd)}</strong>
           </div>
           <div>
-            <span className="micro">Eredmény</span>
-            <strong className={`tabular ${pnlClass(detail.pnlUsd)}`}>{formatUsd(detail.pnlUsd)}</strong>
+            <span className="micro">{liveOpen ? "Élő PnL" : "PnL"}</span>
+            <LivePnlPill
+              usd={detail.pnlUsd}
+              pct={detail.pnlPct}
+              r={detail.pnlR}
+              label={liveOpen ? "Élő PnL" : "PnL"}
+              riskNote={detail.strategy === "setup" && detail.pnlUsd !== null ? "(0,5% risk)" : null}
+              live={liveOpen}
+            />
           </div>
         </div>
         <h3>Végrehajtások</h3>
