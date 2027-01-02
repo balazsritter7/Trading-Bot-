@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.748,
+    "btc_vs_sma20_pct": -0.983,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5090,95 +5090,95 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.045,
-        "symbol": "ETC",
-        "vol_ratio": 7.149
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.313,
-        "symbol": "kSHIB",
-        "vol_ratio": 6.425
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.941,
-        "symbol": "PYTH",
-        "vol_ratio": 5.995
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 5.97,
-        "symbol": "INIT",
-        "vol_ratio": 5.413
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.681,
-        "symbol": "ARB",
-        "vol_ratio": 5.096
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.822,
-        "symbol": "RENDER",
-        "vol_ratio": 4.938
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.185,
-        "symbol": "CAKE",
-        "vol_ratio": 4.844
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.681,
+        "bar_return_pct": -0.754,
         "symbol": "KAS",
-        "vol_ratio": 4.806
+        "vol_ratio": 4.944
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.435,
+        "bar_return_pct": 0.014,
+        "symbol": "CAKE",
+        "vol_ratio": 4.218
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.474,
         "symbol": "STX",
-        "vol_ratio": 4.646
+        "vol_ratio": 3.072
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.137,
-        "symbol": "AVAX",
-        "vol_ratio": 4.448
+        "bar_return_pct": -1.323,
+        "symbol": "INIT",
+        "vol_ratio": 2.768
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.486,
+        "symbol": "AVNT",
+        "vol_ratio": 2.182
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.876,
+        "symbol": "PUMP",
+        "vol_ratio": 2.122
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -2.257,
+        "symbol": "FOGO",
+        "vol_ratio": 1.74
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.779,
+        "symbol": "USELESS",
+        "vol_ratio": 1.727
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.128,
+        "symbol": "BNB",
+        "vol_ratio": 1.596
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.15,
+        "symbol": "ASTER",
+        "vol_ratio": 1.533
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.045,
-        "symbol": "ETC",
-        "vol_ratio": 7.149
+        "bar_return_pct": -0.754,
+        "symbol": "KAS",
+        "vol_ratio": 4.944
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.313,
-        "symbol": "kSHIB",
-        "vol_ratio": 6.425
+        "bar_return_pct": 0.014,
+        "symbol": "CAKE",
+        "vol_ratio": 4.218
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.941,
-        "symbol": "PYTH",
-        "vol_ratio": 5.995
+        "bar_return_pct": -0.474,
+        "symbol": "STX",
+        "vol_ratio": 3.072
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 5.97,
+        "bar_return_pct": -1.323,
         "symbol": "INIT",
-        "vol_ratio": 5.413
+        "vol_ratio": 2.768
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.681,
-        "symbol": "ARB",
-        "vol_ratio": 5.096
+        "bar_return_pct": 0.486,
+        "symbol": "AVNT",
+        "vol_ratio": 2.182
       }
     ],
     "triggered": [],
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T09:45:24Z",
+  "last_scan_utc": "2027-01-02T10:00:23Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T09:45:24Z",
+    "checked_at_utc": "2027-01-02T10:00:23Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
