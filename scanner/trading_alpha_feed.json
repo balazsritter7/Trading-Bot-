@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:01:01Z",
+  "updated_at": "2027-01-02T09:16:03Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139288649300881641",
+      "timestamp_utc": "2027-01-02T09:12:14Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHINA'S FOREIGN MINISTRY CALLS FOR AN IMMEDIATE HALT TO MILITARY OPERATIONS",
+      "summary": "CHINA'S FOREIGN MINISTRY CALLS FOR AN IMMEDIATE HALT TO MILITARY OPERATIONS",
+      "url": "https://x.com/FirstSquawk/status/2139288649300881641",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139288467368808609",
+      "timestamp_utc": "2027-01-02T09:11:31Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "CHINA CONDEMNS AND OPPOSES U.S. AND ISRAELI STRIKES AGAINST IRAN, FOREIGN MINISTRY SAYS",
+      "summary": "CHINA CONDEMNS AND OPPOSES U.S. AND ISRAELI STRIKES AGAINST IRAN, FOREIGN MINISTRY SAYS",
+      "url": "https://x.com/FirstSquawk/status/2139288467368808609",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139286573858615321",
+      "timestamp_utc": "2027-01-02T09:03:59Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL TO RATION GAS SUPPLIES TO KEEP ESSENTIAL SERVICES RUNNING",
+      "summary": "ISRAEL TO RATION GAS SUPPLIES TO KEEP ESSENTIAL SERVICES RUNNING",
+      "url": "https://x.com/FirstSquawk/status/2139286573858615321",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139286386683572687",
+      "timestamp_utc": "2027-01-02T09:03:15Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ISRAEL TO RATION GAS SUPPLY TO KEEP ESSENTIAL SERVICES RUNNING",
+      "summary": "ISRAEL TO RATION GAS SUPPLY TO KEEP ESSENTIAL SERVICES RUNNING",
+      "url": "https://x.com/FirstSquawk/status/2139286386683572687",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139285534040343022",
       "timestamp_utc": "2027-01-02T08:59:51Z",
       "author": "First Squawk",
@@ -107,58 +159,6 @@
       "title": "ALL VESSELS, INCLUDING OIL AND GAS CARRIERS, ORDERED TO IMMEDIATELY CLEAR QATARENERGY'S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS, STATEMENT SAYS",
       "summary": "ALL VESSELS, INCLUDING OIL AND GAS CARRIERS, ORDERED TO IMMEDIATELY CLEAR QATARENERGY'S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS, STATEMENT SAYS",
       "url": "https://x.com/FirstSquawk/status/2139284819851059468",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139284723742679260",
-      "timestamp_utc": "2027-01-02T08:56:38Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "QATARENERGY SUSPENDS PORT OPERATIONS, ACCORDING TO STATEMENT",
-      "summary": "QATARENERGY SUSPENDS PORT OPERATIONS, ACCORDING TO STATEMENT",
-      "url": "https://x.com/FirstSquawk/status/2139284723742679260",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139283607898423622",
-      "timestamp_utc": "2027-01-02T08:52:12Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "UAE OFFICIAL SAYS IRAN IS MAKING A MISTAKE BY ATTACKING THE UAE AND GULF",
-      "summary": "UAE OFFICIAL SAYS IRAN IS MAKING A MISTAKE BY ATTACKING THE UAE AND GULF",
-      "url": "https://x.com/FirstSquawk/status/2139283607898423622",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139283444895277172",
-      "timestamp_utc": "2027-01-02T08:51:33Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "INDONESIAN PRESIDENT PRABOWO PLANS VISIT TO RELIANCE'S JAMNAGAR REFINERY IN INDIA, REPORTS Indonesian President Prabowo Subianto is planning to visit ...",
-      "summary": "INDONESIAN PRESIDENT PRABOWO PLANS VISIT TO RELIANCE'S JAMNAGAR REFINERY IN INDIA, REPORTS Indonesian President Prabowo Subianto is planning to visit Reliance Industries' Jamnagar refinery complex in Gujarat during his expected India visit in the second half of January, News reported on Saturday, citing people familiar with the matter. Prabowo is also expected to attend a multilateral event and hold talks with Prime Minister Narendra Modi. The proposed refinery visit could f…",
-      "url": "https://x.com/FirstSquawk/status/2139283444895277172",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139281881095127121",
-      "timestamp_utc": "2027-01-02T08:45:21Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "OMAN'S FOREIGN MINISTER SAYS THERE ARE NO MILITARY SOLUTIONS",
-      "summary": "OMAN'S FOREIGN MINISTER SAYS THERE ARE NO MILITARY SOLUTIONS",
-      "url": "https://x.com/FirstSquawk/status/2139281881095127121",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -412,7 +412,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -438,7 +438,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
