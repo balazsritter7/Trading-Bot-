@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T14:54:50Z",
+  "updated_at_utc": "2027-01-02T15:04:30Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
@@ -23,11 +23,11 @@
       "tp2": 0.100214,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.019,
-      "hypothetical_r": -0.019,
+      "r_multiple": -0.031,
+      "hypothetical_r": -0.031,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 7
+      "bars_used": 8
     },
     {
       "id": "ZEC-2027-01-02T05:00:00Z-SKIPPED",
@@ -49,11 +49,11 @@
       "tp2": 794.675,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.177,
-      "hypothetical_r": -0.177,
+      "r_multiple": -0.245,
+      "hypothetical_r": -0.245,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 9
+      "bars_used": 10
     },
     {
       "id": "VVV-2027-01-02T00:00:00Z-SKIPPED",
@@ -75,11 +75,11 @@
       "tp2": 30.1545,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.013,
-      "hypothetical_r": -0.013,
+      "r_multiple": -0.146,
+      "hypothetical_r": -0.146,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 14
+      "bars_used": 15
     },
     {
       "id": "XRP-2027-01-02T00:00:00Z-SKIPPED",
@@ -101,11 +101,11 @@
       "tp2": 0.686521,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.13,
-      "hypothetical_r": 0.13,
+      "r_multiple": 0.264,
+      "hypothetical_r": 0.264,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 14
+      "bars_used": 15
     },
     {
       "id": "HYPE-2027-01-02T00:00:00Z-SKIPPED",
@@ -127,11 +127,11 @@
       "tp2": 64.3931,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.631,
-      "hypothetical_r": 0.631,
+      "r_multiple": 0.685,
+      "hypothetical_r": 0.685,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 14
+      "bars_used": 15
     },
     {
       "id": "SOL-2027-01-02T00:00:00Z-SKIPPED",
@@ -153,11 +153,11 @@
       "tp2": 54.4514,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.46,
-      "hypothetical_r": 0.46,
+      "r_multiple": 0.505,
+      "hypothetical_r": 0.505,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 14
+      "bars_used": 15
     },
     {
       "id": "ENA-2027-01-02T00:00:00Z-SKIPPED",
@@ -179,11 +179,11 @@
       "tp2": 0.103723,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.043,
-      "hypothetical_r": 1.043,
+      "r_multiple": 1.033,
+      "hypothetical_r": 1.033,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 14
+      "bars_used": 15
     },
     {
       "id": "HYPE-2027-01-01T23:00:00Z-SKIPPED",
@@ -231,11 +231,11 @@
       "tp2": 0.00302925,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.053,
-      "hypothetical_r": 0.053,
+      "r_multiple": 0.023,
+      "hypothetical_r": 0.023,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 16
+      "bars_used": 17
     },
     {
       "id": "TAO-2027-01-01T22:00:00Z-SKIPPED",
@@ -283,11 +283,11 @@
       "tp2": 32.7213,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.224,
-      "hypothetical_r": 1.224,
+      "r_multiple": 1.071,
+      "hypothetical_r": 1.071,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 17
+      "bars_used": 18
     },
     {
       "id": "XRP-2027-01-01T21:00:00Z-SKIPPED",
@@ -361,11 +361,11 @@
       "tp2": 0.202269,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.04,
-      "hypothetical_r": -0.04,
+      "r_multiple": 0.194,
+      "hypothetical_r": 0.194,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 17
+      "bars_used": 18
     },
     {
       "id": "TAO-2027-01-01T21:00:00Z-SKIPPED",
@@ -387,11 +387,11 @@
       "tp2": 136.292,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.761,
-      "hypothetical_r": 0.761,
+      "r_multiple": 0.903,
+      "hypothetical_r": 0.903,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 17
+      "bars_used": 18
     },
     {
       "id": "BTC-2027-01-01T21:00:00Z-SKIPPED",
@@ -491,11 +491,11 @@
       "tp2": 0.00316407,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.702,
-      "hypothetical_r": 0.702,
+      "r_multiple": 0.67,
+      "hypothetical_r": 0.67,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 17
+      "bars_used": 18
     },
     {
       "id": "SOL-2027-01-01T21:00:00Z-SKIPPED",
