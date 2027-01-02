@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.497,
+    "btc_vs_sma20_pct": -0.459,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5077,7 +5077,7 @@
       "sent": 0
     },
     "errors": [
-      "ASML: no bars"
+      "ORCL: no bars"
     ],
     "failed": [],
     "flash_crash_sent": [],
@@ -5092,95 +5092,95 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.678,
-        "symbol": "CAKE",
-        "vol_ratio": 3.523
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.489,
-        "symbol": "INIT",
-        "vol_ratio": 3.085
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.274,
-        "symbol": "ONDO",
-        "vol_ratio": 2.288
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.501,
+        "bar_return_pct": 0.564,
         "symbol": "AERO",
-        "vol_ratio": 2.164
+        "vol_ratio": 2.202
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.871,
-        "symbol": "GRASS",
-        "vol_ratio": 2.123
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.107,
+        "bar_return_pct": 0.006,
         "symbol": "MET",
-        "vol_ratio": 1.879
+        "vol_ratio": 1.99
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 3.387,
-        "symbol": "XTEN",
-        "vol_ratio": 1.713
+        "bar_return_pct": -0.297,
+        "symbol": "ONDO",
+        "vol_ratio": 1.897
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.216,
-        "symbol": "TRX",
-        "vol_ratio": 1.619
+        "bar_return_pct": 0.993,
+        "symbol": "INIT",
+        "vol_ratio": 1.749
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.842,
-        "symbol": "FARTCOIN",
-        "vol_ratio": 1.572
+        "bar_return_pct": 0.434,
+        "symbol": "PONS",
+        "vol_ratio": 1.569
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -3.72,
+        "bar_return_pct": -0.26,
+        "symbol": "GRASS",
+        "vol_ratio": 1.414
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 3.033,
+        "symbol": "ALGO",
+        "vol_ratio": 1.384
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -3.269,
         "symbol": "AVNT",
-        "vol_ratio": 1.488
+        "vol_ratio": 1.353
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.793,
+        "symbol": "XTEN",
+        "vol_ratio": 1.336
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.782,
+        "symbol": "AAVE",
+        "vol_ratio": 1.25
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.678,
-        "symbol": "CAKE",
-        "vol_ratio": 3.523
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.489,
-        "symbol": "INIT",
-        "vol_ratio": 3.085
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.274,
-        "symbol": "ONDO",
-        "vol_ratio": 2.288
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.501,
+        "bar_return_pct": 0.564,
         "symbol": "AERO",
-        "vol_ratio": 2.164
+        "vol_ratio": 2.202
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 1.871,
-        "symbol": "GRASS",
-        "vol_ratio": 2.123
+        "bar_return_pct": 0.006,
+        "symbol": "MET",
+        "vol_ratio": 1.99
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.297,
+        "symbol": "ONDO",
+        "vol_ratio": 1.897
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.993,
+        "symbol": "INIT",
+        "vol_ratio": 1.749
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.434,
+        "symbol": "PONS",
+        "vol_ratio": 1.569
       }
     ],
     "triggered": [],
@@ -5189,9 +5189,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T11:45:21Z",
+  "last_scan_utc": "2027-01-02T12:00:25Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T11:45:21Z",
+    "checked_at_utc": "2027-01-02T12:00:25Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

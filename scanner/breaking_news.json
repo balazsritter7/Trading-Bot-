@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-02T11:45:55Z",
+  "updated_at": "2027-01-02T12:01:03Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-solidintel-7282",
+      "timestamp_utc": "2027-01-02T11:50:25Z",
+      "source_handle": "@solidintel",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS",
+      "summary_hu": "INTEL: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS His death is not confirmed. Iran has told regional leaders that he survived, The Guardian reports. Tehran has not publicly shown proof. The Israeli strike flattened a compound in the city of Mashhad early Saturday local time. A senior Israeli official said there were \"strong indications\" Khamenei was inside. A senior US o…",
+      "raw_text": "INTEL: ISRAEL TELLS US IT BELIEVES IT KILLED IRAN'S SUPREME LEADER MOJTABA KHAMENEI | PER AXIOS His death is not confirmed. Iran has told regional leaders that he survived, The Guardian reports. Tehran has not publicly shown proof. The Israeli strike flattened a compound in the city of Mashhad early Saturday local time. A senior Israeli official said there were \"strong indications\" Khamenei was inside. A senior US official put the condition plainly: \"If he was in that building, he's dead.\" President Trump told The New York Times the chance was \"50-50, maybe 70-30\" that Khamenei and Revolutionary Guards chief Ahmad Vahidi were killed. The strike targeted what was believed to be a meeting between them. Trump expects to know within 24 to 48 hours. Khamenei has not appeared in public since succeeding his father this year. His father was killed in an Israeli strike on the war's first day. Twitter | News",
+      "tickers": [],
+      "url": "https://x.com/solidintel_x/status/2139328461575455037",
+      "volume_reaction_note": "0-token figyelő · Telegram @solidintel. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798885211832SIOTRIHDTBTSOIAIAOICR",
       "timestamp_utc": "2027-01-02T10:20:11Z",
@@ -402,21 +415,6 @@
       "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
       "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
       "raw_text": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798871526334IPPIRTAWBCSMR",
-      "timestamp_utc": "2027-01-02T06:32:06Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
-      "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
-      "raw_text": "IRAN'S PRESIDENT PEZESHKIAN: IRAN'S RESPONSE TO AGGRESSORS WILL BE CRUSHING - STATE MEDIA",
       "tickers": [
         "USO"
       ],
