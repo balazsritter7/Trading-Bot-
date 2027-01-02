@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T15:01:11Z",
+  "updated_at": "2027-01-02T15:16:07Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798902763405CUSMT1TIIR",
+      "timestamp_utc": "2027-01-02T15:12:43Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: CAINE: US STRUCK MORE THAN 1000 TARGETS IN IRAN",
+      "summary_hu": "CAINE: US STRUCK MORE THAN 1000 TARGETS IN IRAN",
+      "raw_text": "CAINE: US STRUCK MORE THAN 1000 TARGETS IN IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17035",
+      "timestamp_utc": "2027-01-02T15:04:30Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran attacks Saudi Aramco's Ras Tanura oil refinery in Saudi Arabia.",
+      "summary_hu": "JUST IN: 🇮🇷 🇸🇦 Iran attacks Saudi Aramco's Ras Tanura oil refinery in Saudi Arabia. This is the largest oil refinery in Saudi Arabia. @WatcherGuru",
+      "raw_text": "JUST IN: 🇮🇷 🇸🇦 Iran attacks Saudi Aramco's Ras Tanura oil refinery in Saudi Arabia. This is the largest oil refinery in Saudi Arabia. @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17035",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798902174867HCOINIC",
+      "timestamp_utc": "2027-01-02T15:02:54Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Hegseth Says the Chapter of Iran Negotiations Is Closed",
+      "summary_hu": "Hegseth Says the Chapter of Iran Negotiations Is Closed",
+      "raw_text": "Hegseth Says the Chapter of Iran Negotiations Is Closed",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11876",
       "timestamp_utc": "2027-01-02T14:45:09Z",
@@ -373,51 +418,6 @@
       "summary_hu": "US Embassy in Saudi Capital Is on Fire, AP Says",
       "raw_text": "US Embassy in Saudi Capital Is on Fire, AP Says",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798877459145QSIAHIAW",
-      "timestamp_utc": "2027-01-02T08:10:59Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
-      "summary_hu": "Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
-      "raw_text": "Qatar Says Iranian Attack Hits Industrial Area -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798876603092ISUEIBTWDI",
-      "timestamp_utc": "2027-01-02T07:56:43Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
-      "summary_hu": "IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
-      "raw_text": "IRAQ SAYS US EMBASSY IN BAGHDAD TARGETED WITH DRONES: INA",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798876576292UEIBCUFDAOSMIMR",
-      "timestamp_utc": "2027-01-02T07:56:16Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
-      "summary_hu": "US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
-      "raw_text": "US EMBASSY IN BAGHDAD CAME UNDER FIVE DRONE ATTACKS ON SATURDAY MORNING - IRAQI MILITARY",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }

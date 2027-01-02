@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -1.448,
+    "btc_vs_sma20_pct": -1.374,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T15:00:21Z",
+  "last_scan_utc": "2027-01-02T15:15:33Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T15:00:21Z",
+    "checked_at_utc": "2027-01-02T15:15:33Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
