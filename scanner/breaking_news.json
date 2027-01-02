@@ -1,7 +1,67 @@
 {
-  "updated_at": "2027-01-02T06:01:03Z",
+  "updated_at": "2027-01-02T06:16:13Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798870545631U2AsiismlfIrrtrR",
+      "timestamp_utc": "2027-01-02T06:15:45Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+      "summary_hu": "UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+      "raw_text": "UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798870253150ADMOSMDRFDFOABITSAR",
+      "timestamp_utc": "2027-01-02T06:10:53Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
+      "summary_hu": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
+      "raw_text": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798869891212DAPFOSSIOSNACSSR",
+      "timestamp_utc": "2027-01-02T06:04:51Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
+      "summary_hu": "DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
+      "raw_text": "DEBRIS AND PROJECTILES FALL ON SEVERAL SITES IN OMAN - STATE NEWS AGENCY CITING SECURITY SOURCE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798869858084OSSSBHBFSO",
+      "timestamp_utc": "2027-01-02T06:04:18Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
+      "summary_hu": "OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
+      "raw_text": "OMAN SAYS SOME SITES BEEN HIT BY FALLING SHRAPNELS: ONA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-2139240348052504705",
       "timestamp_utc": "2027-01-02T06:00:19Z",
@@ -359,66 +419,6 @@
       "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
       "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
       "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY ATTACKED ISRAELI'S DEFENCE MINISTRY, UAE'S AL MINHAD BASE AND QATAR'S AL-UDEID BASE -STATEMENT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798860969476QSADNCAD",
-      "timestamp_utc": "2027-01-02T03:36:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
-      "summary_hu": "QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
-      "raw_text": "QATAR SAYS ATTACKS DID NOT CAUSE ANY DAMAGE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798860780835NOIRoOEFUSW",
-      "timestamp_utc": "2027-01-02T03:33:00Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
-      "summary_hu": "New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
-      "raw_text": "New Offensive Is Resumption of Operation Epic Fury, U.S. Says -- WSJ",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798860714872UPCIATDA",
-      "timestamp_utc": "2027-01-02T03:31:54Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
-      "summary_hu": "UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
-      "raw_text": "UAE PARTIALLY CLOSES ITS AIRSPACE TEMPORARILY: DUBAI AIRPORTS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798860135043UEIOAUEPHBDTSIPDTEHR",
-      "timestamp_utc": "2027-01-02T03:22:15Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
-      "summary_hu": "US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
-      "raw_text": "US EMBASSY IN OMAN: ALL U.S. EMBASSY PERSONNEL HAVE BEEN DIRECTED TO SHELTER IN PLACE DUE TO ESCALATING HOSTILITIES",
       "tickers": [
         "USO"
       ],
