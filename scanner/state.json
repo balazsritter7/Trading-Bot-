@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.483,
+    "btc_vs_sma20_pct": -0.43,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5076,7 +5076,9 @@
       "parked": 0,
       "sent": 0
     },
-    "errors": [],
+    "errors": [
+      "INTU: no bars"
+    ],
     "failed": [],
     "flash_crash_sent": [],
     "flash_crash_triggered": [],
@@ -5086,99 +5088,99 @@
     "signal_count": 0,
     "spikes": [],
     "stocks_evaluated": 0,
-    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 100/100 stale)",
+    "stocks_status": "skipped (market closed / stale: latest 1h bar starts 2026-12-31T20:30:00Z, older than 90 min; 99 stale, 1 missing)",
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.754,
-        "symbol": "KAS",
-        "vol_ratio": 4.944
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.014,
+        "bar_return_pct": 0.678,
         "symbol": "CAKE",
-        "vol_ratio": 4.218
+        "vol_ratio": 3.523
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.474,
-        "symbol": "STX",
-        "vol_ratio": 3.072
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.323,
+        "bar_return_pct": 0.489,
         "symbol": "INIT",
-        "vol_ratio": 2.768
+        "vol_ratio": 3.085
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.486,
-        "symbol": "AVNT",
-        "vol_ratio": 2.182
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.876,
-        "symbol": "PUMP",
-        "vol_ratio": 2.122
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.305,
+        "bar_return_pct": 0.274,
         "symbol": "ONDO",
-        "vol_ratio": 2.117
+        "vol_ratio": 2.288
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -2.257,
-        "symbol": "FOGO",
-        "vol_ratio": 1.74
+        "bar_return_pct": 1.871,
+        "symbol": "GRASS",
+        "vol_ratio": 2.123
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.779,
-        "symbol": "USELESS",
-        "vol_ratio": 1.727
+        "bar_return_pct": 3.387,
+        "symbol": "XTEN",
+        "vol_ratio": 1.713
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.128,
-        "symbol": "BNB",
-        "vol_ratio": 1.596
+        "bar_return_pct": 0.216,
+        "symbol": "TRX",
+        "vol_ratio": 1.619
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -1.842,
+        "symbol": "FARTCOIN",
+        "vol_ratio": 1.572
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -3.72,
+        "symbol": "AVNT",
+        "vol_ratio": 1.488
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 1.107,
+        "symbol": "XPL",
+        "vol_ratio": 1.433
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.955,
+        "symbol": "POPCAT",
+        "vol_ratio": 1.368
       }
     ],
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.754,
-        "symbol": "KAS",
-        "vol_ratio": 4.944
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.014,
+        "bar_return_pct": 0.678,
         "symbol": "CAKE",
-        "vol_ratio": 4.218
+        "vol_ratio": 3.523
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.474,
-        "symbol": "STX",
-        "vol_ratio": 3.072
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -1.323,
+        "bar_return_pct": 0.489,
         "symbol": "INIT",
-        "vol_ratio": 2.768
+        "vol_ratio": 3.085
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.486,
-        "symbol": "AVNT",
-        "vol_ratio": 2.182
+        "bar_return_pct": 0.274,
+        "symbol": "ONDO",
+        "vol_ratio": 2.288
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 1.871,
+        "symbol": "GRASS",
+        "vol_ratio": 2.123
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 3.387,
+        "symbol": "XTEN",
+        "vol_ratio": 1.713
       }
     ],
     "triggered": [],
@@ -5187,9 +5189,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T10:45:22Z",
+  "last_scan_utc": "2027-01-02T11:00:32Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T10:45:22Z",
+    "checked_at_utc": "2027-01-02T11:00:32Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
