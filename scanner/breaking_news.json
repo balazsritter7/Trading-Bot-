@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T13:30:56Z",
+  "updated_at": "2027-01-02T13:45:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17030",
+      "timestamp_utc": "2027-01-02T13:41:00Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran says the Strait of Hormuz is now closed.",
+      "summary_hu": "JUST IN: Iran says the Strait of Hormuz is now closed. @WatcherGuru",
+      "raw_text": "JUST IN: Iran says the Strait of Hormuz is now closed. @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17030",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-WatcherGuru-17029",
       "timestamp_utc": "2027-01-02T13:23:45Z",
@@ -401,21 +416,6 @@
       "title_hu": "Makró: ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
       "summary_hu": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
       "raw_text": "ALERT Fresh explosions heard in Dubai, Bahrain: AFP journalists",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798872577593IRGSTDCASIOUNFFIBTR",
-      "timestamp_utc": "2027-01-02T06:49:37Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
-      "summary_hu": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
-      "raw_text": "IRAN'S REVOLUTIONARY GUARDS SAY THEY DESTROYED COMMUNICATIONS AND SUPPORT INFRASTRUCTURE OF US NAVY'S FIFTH FLEET IN BAHRAIN - TASNIM",
       "tickers": [
         "USO"
       ],
