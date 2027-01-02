@@ -5175,7 +5175,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.88,
+    "btc_vs_sma20_pct": -1.004,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 66,
@@ -5238,9 +5238,9 @@
     "top10": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 14.904,
+        "bar_return_pct": 16.376,
         "symbol": "RESOLV",
-        "vol_ratio": 24.374
+        "vol_ratio": 31.673
       },
       {
         "asset_class": "crypto",
@@ -5300,9 +5300,9 @@
     "top5": [
       {
         "asset_class": "crypto",
-        "bar_return_pct": 14.904,
+        "bar_return_pct": 16.376,
         "symbol": "RESOLV",
-        "vol_ratio": 24.374
+        "vol_ratio": 31.673
       },
       {
         "asset_class": "crypto",
@@ -5337,9 +5337,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T16:15:31Z",
+  "last_scan_utc": "2027-01-02T16:30:27Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T16:15:31Z",
+    "checked_at_utc": "2027-01-02T16:30:27Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

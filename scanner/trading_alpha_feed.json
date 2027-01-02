@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:16:07Z",
+  "updated_at": "2027-01-02T16:31:01Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139397024063865259",
+      "timestamp_utc": "2027-01-02T16:22:53Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Iran's Press TV: IRGC targeted a camp housing US troops near the Al-Kharj air base in Saudi Arabia",
+      "summary": "Iran's Press TV: IRGC targeted a camp housing US troops near the Al-Kharj air base in Saudi Arabia",
+      "url": "https://x.com/FirstSquawk/status/2139397024063865259",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139396979532980575",
+      "timestamp_utc": "2027-01-02T16:22:42Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "Iran's Press TV: IRGC targeted and heavily struck the US Akrotiri base in Cyprus",
+      "summary": "Iran's Press TV: IRGC targeted and heavily struck the US Akrotiri base in Cyprus",
+      "url": "https://x.com/FirstSquawk/status/2139396979532980575",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139396319647350955",
+      "timestamp_utc": "2027-01-02T16:20:05Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UK PM Burnham on Iran crisis: Our job is to make this as short-lived as possible; I have spoken to the French President and the German Chancellor and ...",
+      "summary": "UK PM Burnham on Iran crisis: Our job is to make this as short-lived as possible; I have spoken to the French President and the German Chancellor and we are completely aligned",
+      "url": "https://x.com/FirstSquawk/status/2139396319647350955",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139395818167931212",
+      "timestamp_utc": "2027-01-02T16:18:05Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "UAE Defence Ministry: Air defences dealt with 21 ballistic missiles, six cruise missiles and 75 drones from Iran",
+      "summary": "UAE Defence Ministry: Air defences dealt with 21 ballistic missiles, six cruise missiles and 75 drones from Iran",
+      "url": "https://x.com/FirstSquawk/status/2139395818167931212",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-KobeissiLetter-2139395136039612551",
+      "timestamp_utc": "2027-01-02T16:15:23Z",
+      "author": "The Kobeissi Letter",
+      "handle": "KobeissiLetter",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "BREAKING: The 30Y Treasury yield rose +75 basis points in 2026, to 5.58%, its highest year-end close since 1999. This also marks its 6th consecutive a...",
+      "summary": "BREAKING: The 30Y Treasury yield rose +75 basis points in 2026, to 5.58%, its highest year-end close since 1999. This also marks its 6th consecutive annual increase, totaling +394 basis points. By comparison, the average annual close this century is 3.81%. Meanwhile, the 10Y Note yield surged +107 basis points last year, to 5.22%, also its highest year-end close since 1999. Since 2020, the 10Y Note yield has risen +430 basis points. The bond market selloff is entering its 7t…",
+      "url": "https://x.com/KobeissiLetter/status/2139395136039612551",
+      "source_type": "x",
+      "source_label": "X @KobeissiLetter"
+    },
+    {
       "id": "x-FirstSquawk-2139390514797703498",
       "timestamp_utc": "2027-01-02T15:57:01Z",
       "author": "First Squawk",
@@ -111,19 +176,6 @@
       "source_label": "X @FirstSquawk"
     },
     {
-      "id": "x-FirstSquawk-2139387995895824597",
-      "timestamp_utc": "2027-01-02T15:47:00Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "White House Press Secretary Waltz: Trump has said the deal with Iran is off",
-      "summary": "White House Press Secretary Waltz: Trump has said the deal with Iran is off",
-      "url": "https://x.com/FirstSquawk/status/2139387995895824597",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
       "id": "x-DeItaone-2139387936877498551",
       "timestamp_utc": "2027-01-02T15:46:46Z",
       "author": "Walter Bloomberg",
@@ -135,19 +187,6 @@
       "url": "https://x.com/DeItaone/status/2139387936877498551",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139387670312735037",
-      "timestamp_utc": "2027-01-02T15:45:43Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Iran's IRGC Navy: Six were oil tankers and two were liquefied gas carriers - Tasnim",
-      "summary": "Iran's IRGC Navy: Six were oil tankers and two were liquefied gas carriers - Tasnim",
-      "url": "https://x.com/FirstSquawk/status/2139387670312735037",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139387274211242470",
@@ -174,32 +213,6 @@
       "url": "https://x.com/DeItaone/status/2139387229923619087",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139387097496867233",
-      "timestamp_utc": "2027-01-02T15:43:26Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "Iran's IRGC Navy: Targeted eight vessels in the Gulf and Sea of Oman over the past hour - Tasnim",
-      "summary": "Iran's IRGC Navy: Targeted eight vessels in the Gulf and Sea of Oman over the past hour - Tasnim",
-      "url": "https://x.com/FirstSquawk/status/2139387097496867233",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139386993687867503",
-      "timestamp_utc": "2027-01-02T15:43:01Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "White House Press Secretary Waltz: No US casualties so far after Iran strikes - US embassies in Bahrain, Iraq, Saudi Arabia were damaged",
-      "summary": "White House Press Secretary Waltz: No US casualties so far after Iran strikes - US embassies in Bahrain, Iraq, Saudi Arabia were damaged",
-      "url": "https://x.com/FirstSquawk/status/2139386993687867503",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-DeItaone-2139384713915801831",
@@ -367,19 +380,6 @@
       "title": "BREAKING: Senior US officials say Israel has told the US that it believes Iran's Supreme Leader Mojtaba Khamenei was killed in tonight's airstrikes, p...",
       "summary": "BREAKING: Senior US officials say Israel has told the US that it believes Iran's Supreme Leader Mojtaba Khamenei was killed in tonight's airstrikes, per Axios. Israeli officials say they have \"strong indications\" that Khamenei was in the compound that was bombed.",
       "url": "https://x.com/KobeissiLetter/status/2139200335382286549",
-      "source_type": "x",
-      "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-KobeissiLetter-2139172507852656770",
-      "timestamp_utc": "2027-01-02T01:30:44Z",
-      "author": "The Kobeissi Letter",
-      "handle": "KobeissiLetter",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BREAKING: President Trump announces a press conference at Mar-a-Lago tomorrow at 9:00 AM ET to discuss US military operations against Iran.",
-      "summary": "BREAKING: President Trump announces a press conference at Mar-a-Lago tomorrow at 9:00 AM ET to discuss US military operations against Iran.",
-      "url": "https://x.com/KobeissiLetter/status/2139172507852656770",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
     },
