@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:15:55Z",
+  "updated_at": "2027-01-02T07:20:14Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,19 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139259142011507157",
+      "timestamp_utc": "2027-01-02T07:14:59Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ATTACKS ON IRAN'S MASHHAD EARLY SATURDAY KILL 6, INJURE 68, MEHR REPORTS",
+      "summary": "ATTACKS ON IRAN'S MASHHAD EARLY SATURDAY KILL 6, INJURE 68, MEHR REPORTS",
+      "url": "https://x.com/FirstSquawk/status/2139259142011507157",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139258286209904760",
       "timestamp_utc": "2027-01-02T07:11:35Z",
       "author": "First Squawk",
@@ -133,19 +146,6 @@
       "title": "QATAR'S INTERIOR MINISTRY SAYS DRONE ATTACK ON FACILITY IN WADI ABA SALEEL LOGISTICS AREA CAUSED MATERIAL DAMAGE, WITH NO INJURIES REPORTED",
       "summary": "QATAR'S INTERIOR MINISTRY SAYS DRONE ATTACK ON FACILITY IN WADI ABA SALEEL LOGISTICS AREA CAUSED MATERIAL DAMAGE, WITH NO INJURIES REPORTED",
       "url": "https://x.com/FirstSquawk/status/2139255402743423190",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139253573204799654",
-      "timestamp_utc": "2027-01-02T06:52:51Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "BAHRAIN AND US YET TO CONFIRM IRANIAN REVOLUTIONARY GUARDS' CLAIM THEY DESTROYED US FIFTH FLEET INFRASTRUCTURE IN BAHRAIN",
-      "summary": "BAHRAIN AND US YET TO CONFIRM IRANIAN REVOLUTIONARY GUARDS' CLAIM THEY DESTROYED US FIFTH FLEET INFRASTRUCTURE IN BAHRAIN",
-      "url": "https://x.com/FirstSquawk/status/2139253573204799654",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
