@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:31:10Z",
+  "updated_at": "2027-01-02T10:45:57Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,71 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139309456026673570",
+      "timestamp_utc": "2027-01-02T10:34:55Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "PEZESHKIAN WARNS ANY AGGRESSION AGAINST IRAN WILL MEET A CRUSHING RESPONSE, SAYS NATION WILL REMAIN UNBREAKABLE",
+      "summary": "PEZESHKIAN WARNS ANY AGGRESSION AGAINST IRAN WILL MEET A CRUSHING RESPONSE, SAYS NATION WILL REMAIN UNBREAKABLE",
+      "url": "https://x.com/FirstSquawk/status/2139309456026673570",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139309432995783135",
+      "timestamp_utc": "2027-01-02T10:34:49Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "QATAR'S TRANSPORT MINISTRY CALLS FOR TEMPORARY SUSPENSION OF MARITIME ACTIVITIES UNTIL FURTHER NOTICE",
+      "summary": "QATAR'S TRANSPORT MINISTRY CALLS FOR TEMPORARY SUSPENSION OF MARITIME ACTIVITIES UNTIL FURTHER NOTICE",
+      "url": "https://x.com/FirstSquawk/status/2139309432995783135",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139309409729978726",
+      "timestamp_utc": "2027-01-02T10:34:44Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "PEZESHKIAN SAYS SANCTIONS, ASSASSINATIONS, DIVISION ATTEMPTS, MILITARY AGGRESSION, BLOCKADES OR \"MOTHER OF ALL BOMBS\" WON'T GET IRAN CLOSER TO ITS GOA...",
+      "summary": "PEZESHKIAN SAYS SANCTIONS, ASSASSINATIONS, DIVISION ATTEMPTS, MILITARY AGGRESSION, BLOCKADES OR \"MOTHER OF ALL BOMBS\" WON'T GET IRAN CLOSER TO ITS GOALS",
+      "url": "https://x.com/FirstSquawk/status/2139309409729978726",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139308635272749377",
+      "timestamp_utc": "2027-01-02T10:31:39Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "NORWAY'S FOREIGN MINISTER URGES PARTIES TO DE-ESCALATE AND ENGAGE IN GENUINE NEGOTIATIONS",
+      "summary": "NORWAY'S FOREIGN MINISTER URGES PARTIES TO DE-ESCALATE AND ENGAGE IN GENUINE NEGOTIATIONS",
+      "url": "https://x.com/FirstSquawk/status/2139308635272749377",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139308613743390729",
+      "timestamp_utc": "2027-01-02T10:31:34Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "NORWAY'S FOREIGN MINISTER SAYS STRAIT OF HORMUZ AND IRAN NUCLEAR PROGRAMME ISSUES MUST BE RESOLVED THROUGH NEGOTIATIONS",
+      "summary": "NORWAY'S FOREIGN MINISTER SAYS STRAIT OF HORMUZ AND IRAN NUCLEAR PROGRAMME ISSUES MUST BE RESOLVED THROUGH NEGOTIATIONS",
+      "url": "https://x.com/FirstSquawk/status/2139308613743390729",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139308262067745277",
       "timestamp_utc": "2027-01-02T10:30:10Z",
       "author": "First Squawk",
@@ -81,19 +146,6 @@
       "title": "IRAN'S ARAQCHI WARNS OMAN'S COUNTERPART IRAN WOULD HIT US BASES, FACILITIES AND INTERESTS IF ATTACKED BY US, ISRAEL",
       "summary": "IRAN'S ARAQCHI WARNS OMAN'S COUNTERPART IRAN WOULD HIT US BASES, FACILITIES AND INTERESTS IF ATTACKED BY US, ISRAEL",
       "url": "https://x.com/FirstSquawk/status/2139308262067745277",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139308237145157831",
-      "timestamp_utc": "2027-01-02T10:30:04Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "IRANIAN STATE TV SAYS ALI BAGHERI KANI, DEPUTY SECRETARY OF IRAN'S SUPREME NATIONAL SECURITY COUNCIL FOR INTERNATIONAL AFFAIRS, WAS KILLED IN US-ISRAE...",
-      "summary": "IRANIAN STATE TV SAYS ALI BAGHERI KANI, DEPUTY SECRETARY OF IRAN'S SUPREME NATIONAL SECURITY COUNCIL FOR INTERNATIONAL AFFAIRS, WAS KILLED IN US-ISRAELI ATTACKS",
-      "url": "https://x.com/FirstSquawk/status/2139308237145157831",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
@@ -109,58 +161,6 @@
       "url": "https://x.com/DeItaone/status/2139307778053451950",
       "source_type": "x",
       "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-FirstSquawk-2139307590136017086",
-      "timestamp_utc": "2027-01-02T10:27:30Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "RUSSIAN EMBASSY IN TEHRAN DENOUNCES US-ISRAELI ATTACKS ON IRAN AS \"ANOTHER UNJUSTIFIED AND UNLAWFUL ACT OF AGGRESSION\"",
-      "summary": "RUSSIAN EMBASSY IN TEHRAN DENOUNCES US-ISRAELI ATTACKS ON IRAN AS \"ANOTHER UNJUSTIFIED AND UNLAWFUL ACT OF AGGRESSION\"",
-      "url": "https://x.com/FirstSquawk/status/2139307590136017086",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139306593447792883",
-      "timestamp_utc": "2027-01-02T10:23:32Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "AIR FRANCE SUSPENDS FLIGHTS TO AND FROM DUBAI, TEL AVIV AND BEIRUT OVER MIDDLE EAST SITUATION",
-      "summary": "AIR FRANCE SUSPENDS FLIGHTS TO AND FROM DUBAI, TEL AVIV AND BEIRUT OVER MIDDLE EAST SITUATION",
-      "url": "https://x.com/FirstSquawk/status/2139306593447792883",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139306499570893217",
-      "timestamp_utc": "2027-01-02T10:23:10Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "MISSILE THREAT AIMED AT UAE PICKED UP BY DEFENSES, ACCORDING TO THE COUNTRY",
-      "summary": "MISSILE THREAT AIMED AT UAE PICKED UP BY DEFENSES, ACCORDING TO THE COUNTRY",
-      "url": "https://x.com/FirstSquawk/status/2139306499570893217",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139303697385738415",
-      "timestamp_utc": "2027-01-02T10:12:02Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "PAKISTAN INTERNATIONAL AIRLINES TEMPORARILY HALTS FLIGHTS TO UAE, DAMMAM AND RIYADH",
-      "summary": "PAKISTAN INTERNATIONAL AIRLINES TEMPORARILY HALTS FLIGHTS TO UAE, DAMMAM AND RIYADH",
-      "url": "https://x.com/FirstSquawk/status/2139303697385738415",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
     },
     {
       "id": "x-lookonchain-2139285027456508210",

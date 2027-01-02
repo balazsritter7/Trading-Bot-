@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.236,
+    "btc_vs_sma20_pct": -0.483,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5126,15 +5126,15 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -2.257,
-        "symbol": "FOGO",
-        "vol_ratio": 1.74
+        "bar_return_pct": 0.305,
+        "symbol": "ONDO",
+        "vol_ratio": 2.117
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.25,
-        "symbol": "ONDO",
-        "vol_ratio": 1.73
+        "bar_return_pct": -2.257,
+        "symbol": "FOGO",
+        "vol_ratio": 1.74
       },
       {
         "asset_class": "crypto",
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T10:30:33Z",
+  "last_scan_utc": "2027-01-02T10:45:22Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T10:30:33Z",
+    "checked_at_utc": "2027-01-02T10:45:22Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
