@@ -1,7 +1,38 @@
 {
-  "updated_at": "2027-01-02T08:31:08Z",
+  "updated_at": "2027-01-02T08:45:55Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798878923744OSPTSTLTIWAITTTTDAOTITGTSTRR",
+      "timestamp_utc": "2027-01-02T08:35:23Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
+      "summary_hu": "OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
+      "raw_text": "OMAN'S SOHAR PORT TELLS SHIPS TO LEAVE TO INTERNATIONAL WATERS AFTER IRAN THREATENED TO TARGET TANKERS DOCKED AT OIL TERMINALS IN THE GULF - TWO SOURCES TELL REUTERS",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798878846348IO2ACWOSII",
+      "timestamp_utc": "2027-01-02T08:34:06Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
+      "summary_hu": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
+      "raw_text": "IDF: OVER 200 AIRCRAFT COMPLETED WAVE OF STRIKES IN IRAN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798878568229IMSSITMKAIFTRR",
       "timestamp_utc": "2027-01-02T08:29:28Z",
@@ -385,36 +416,6 @@
       "title_hu": "Makró: US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
       "summary_hu": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
       "raw_text": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798870545631U2AsiismlfIrrtrR",
-      "timestamp_utc": "2027-01-02T06:15:45Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-      "summary_hu": "UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-      "raw_text": "UPDATE 2-Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798870253150ADMOSMDRFDFOABITSAR",
-      "timestamp_utc": "2027-01-02T06:10:53Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
-      "summary_hu": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
-      "raw_text": "Abu Dhabi Media Office Says Debris Fall Caused Material Damage to an Administrative Building in the Sweihan Area",
       "tickers": [
         "USO"
       ],
