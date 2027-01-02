@@ -5010,7 +5010,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -0.842,
+    "btc_vs_sma20_pct": -1.051,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 63,
@@ -5059,9 +5059,27 @@
       },
       {
         "asset_class": "crypto",
+        "bar_return_pct": -1.565,
+        "symbol": "ENA",
+        "vol_ratio": 2.101
+      },
+      {
+        "asset_class": "crypto",
         "bar_return_pct": 0.729,
         "symbol": "WLFI",
         "vol_ratio": 2.022
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 2.249,
+        "symbol": "MON",
+        "vol_ratio": 1.835
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -0.258,
+        "symbol": "SUI",
+        "vol_ratio": 1.79
       },
       {
         "asset_class": "crypto",
@@ -5074,24 +5092,6 @@
         "bar_return_pct": 0.679,
         "symbol": "STRK",
         "vol_ratio": 1.64
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 2.745,
-        "symbol": "MON",
-        "vol_ratio": 1.62
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.227,
-        "symbol": "ADA",
-        "vol_ratio": 1.538
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": 0.265,
-        "symbol": "ASTER",
-        "vol_ratio": 1.451
       }
     ],
     "top5": [
@@ -5121,9 +5121,9 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.729,
-        "symbol": "WLFI",
-        "vol_ratio": 2.022
+        "bar_return_pct": -1.565,
+        "symbol": "ENA",
+        "vol_ratio": 2.101
       }
     ],
     "triggered": [],
@@ -5132,9 +5132,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T07:30:31Z",
+  "last_scan_utc": "2027-01-02T07:38:45Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T07:30:31Z",
+    "checked_at_utc": "2027-01-02T07:38:45Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,

@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T07:31:07Z",
+  "updated_at": "2027-01-02T07:39:22Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798875310300ITISOIMA",
+      "timestamp_utc": "2027-01-02T07:35:10Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
+      "summary_hu": "IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
+      "raw_text": "IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798875031369ITTEBSLUAIM",
+      "timestamp_utc": "2027-01-02T07:30:31Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
+      "summary_hu": "IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
+      "raw_text": "IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798873131399AIGstsiBO",
       "timestamp_utc": "2027-01-02T06:58:51Z",
@@ -389,36 +419,6 @@
       "title_hu": "Makró: IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
       "summary_hu": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
       "raw_text": "IDF: BEGUN STRIKES TARGETING IRAN MISSILE ARRAY, AIR DEFENSES",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798865974558IIWWTIVLP",
-      "timestamp_utc": "2027-01-02T04:59:34Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
-      "summary_hu": "IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
-      "raw_text": "IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798864349617KFMCABIOITR",
-      "timestamp_utc": "2027-01-02T04:32:29Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
-      "summary_hu": "KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
-      "raw_text": "KUWAIT FOREIGN MINISTRY CONDEMNS ATTACKS BY IRAN ON ITS TERRITORY",
       "tickers": [
         "USO"
       ],
