@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2027-01-02T00:48:08Z",
+  "updated_at_utc": "2027-01-02T00:58:43Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
+    {
+      "id": "VVV-2027-01-02T00:00:00Z-SKIPPED",
+      "timestamp_utc": "2027-01-02T00:56:37Z",
+      "signal_time_utc": "2027-01-02T00:00:00Z",
+      "bar_time_utc": "2027-01-02T00:00:00Z",
+      "symbol": "VVV",
+      "asset_class": "crypto",
+      "direction": "SHORT",
+      "grade": "FAIL",
+      "daily_trend": "UP",
+      "h4_trend": "UP",
+      "in_mid_range": true,
+      "regime": "COUNTER_TREND",
+      "skip_reason": "COOLDOWN",
+      "entry": 35.415,
+      "stop": 37.1685,
+      "tp1": 31.908,
+      "tp2": 30.1545,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": null,
+      "hypothetical_r": null,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 0
+    },
     {
       "id": "XRP-2027-01-02T00:00:00Z-SKIPPED",
       "timestamp_utc": "2027-01-02T00:45:21Z",
@@ -127,8 +153,8 @@
       "tp2": 65.7079,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.597,
-      "hypothetical_r": 0.597,
+      "r_multiple": 0.679,
+      "hypothetical_r": 0.679,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 1
@@ -153,8 +179,8 @@
       "tp2": 0.00302925,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.17,
-      "hypothetical_r": 0.17,
+      "r_multiple": 0.247,
+      "hypothetical_r": 0.247,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -179,8 +205,8 @@
       "tp2": 132.159,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.162,
-      "hypothetical_r": -0.162,
+      "r_multiple": -0.136,
+      "hypothetical_r": -0.136,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 2
@@ -205,8 +231,8 @@
       "tp2": 32.7213,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.934,
-      "hypothetical_r": 0.934,
+      "r_multiple": 1.215,
+      "hypothetical_r": 1.215,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -257,8 +283,8 @@
       "tp2": 933.259,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.596,
-      "hypothetical_r": 0.596,
+      "r_multiple": 0.768,
+      "hypothetical_r": 0.768,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -283,8 +309,8 @@
       "tp2": 0.202269,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.871,
-      "hypothetical_r": 0.871,
+      "r_multiple": 0.944,
+      "hypothetical_r": 0.944,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -309,8 +335,8 @@
       "tp2": 136.292,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.583,
-      "hypothetical_r": 0.583,
+      "r_multiple": 0.613,
+      "hypothetical_r": 0.613,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -387,8 +413,8 @@
       "tp2": 2.16986,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.601,
-      "hypothetical_r": 1.601,
+      "r_multiple": 1.638,
+      "hypothetical_r": 1.638,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -413,8 +439,8 @@
       "tp2": 0.00316407,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.827,
-      "hypothetical_r": 0.827,
+      "r_multiple": 0.908,
+      "hypothetical_r": 0.908,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -465,8 +491,8 @@
       "tp2": 2.34735,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.509,
-      "hypothetical_r": 0.509,
+      "r_multiple": 0.297,
+      "hypothetical_r": 0.297,
       "paper_trading_only": true,
       "resolved_at_utc": null,
       "bars_used": 3
@@ -2363,7 +2389,7 @@
         "total_r": -0.501
       },
       "SKIPPED": {
-        "count": 66,
+        "count": 67,
         "resolved": 51,
         "wins": 24,
         "win_rate_pct": 47.1,
@@ -2372,6 +2398,14 @@
       }
     },
     "by_grade": {
+      "FAIL": {
+        "count": 51,
+        "resolved": 38,
+        "wins": 21,
+        "win_rate_pct": 55.3,
+        "avg_r": 0.682,
+        "total_r": 25.932
+      },
       "PASS": {
         "count": 24,
         "resolved": 23,
@@ -2379,14 +2413,6 @@
         "win_rate_pct": 8.7,
         "avg_r": -0.644,
         "total_r": -14.805
-      },
-      "FAIL": {
-        "count": 50,
-        "resolved": 38,
-        "wins": 21,
-        "win_rate_pct": 55.3,
-        "avg_r": 0.682,
-        "total_r": 25.932
       },
       "WAIT": {
         "count": 15,
@@ -2407,7 +2433,7 @@
     },
     "by_skip_reason": {
       "COOLDOWN": {
-        "count": 64,
+        "count": 65,
         "resolved": 49,
         "wins": 22,
         "win_rate_pct": 44.9,
@@ -2424,6 +2450,14 @@
       }
     },
     "by_regime": {
+      "COUNTER_TREND": {
+        "count": 5,
+        "resolved": 1,
+        "wins": 1,
+        "win_rate_pct": 100.0,
+        "avg_r": 2.0,
+        "total_r": 2.0
+      },
       "ALIGNED": {
         "count": 18,
         "resolved": 15,
@@ -2439,19 +2473,11 @@
         "win_rate_pct": 42.4,
         "avg_r": 0.281,
         "total_r": 16.565
-      },
-      "COUNTER_TREND": {
-        "count": 4,
-        "resolved": 1,
-        "wins": 1,
-        "win_rate_pct": 100.0,
-        "avg_r": 2.0,
-        "total_r": 2.0
       }
     },
     "by_mid_range": {
       "mid_range": {
-        "count": 46,
+        "count": 47,
         "resolved": 37,
         "wins": 20,
         "win_rate_pct": 54.1,
@@ -2470,7 +2496,7 @@
     "filter_saved_r": 26.739,
     "missed_opportunity_r": 48.0,
     "taken_count": 24,
-    "skipped_count": 66,
+    "skipped_count": 67,
     "resolved_count": 75
   },
   "learning": {

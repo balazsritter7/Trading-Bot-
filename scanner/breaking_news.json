@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02T00:49:19Z",
+  "updated_at": "2027-01-02T00:57:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798851188777ISPMFSCRIAOFOISIIOSSR",
+      "timestamp_utc": "2027-01-02T00:53:08Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
+      "summary_hu": "IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
+      "raw_text": "IRAQI SHI'ITE POPULAR MOBILISATION FORCES SAYS CASUALTIES REPORTED IN ATTACKS ON FOUR OF ITS SITES IN IRAQ ON SATURDAY - STATEMENT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798851131758FTUUBBIICC",
+      "timestamp_utc": "2027-01-02T00:52:11Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
+      "summary_hu": "FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
+      "raw_text": "FIRST TIME US USED B1 BOMBERS IN IRAN CONFLICT: CNN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798851027087UBBCLPTISC",
+      "timestamp_utc": "2027-01-02T00:50:27Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
+      "summary_hu": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
+      "raw_text": "US B1 BOMBERS CARRYING LARGE PAYLOADS TARGETED IRAN SITES: CNN",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-lookonchainchannel-11869",
       "timestamp_utc": "2027-01-02T00:46:47Z",
@@ -353,51 +398,6 @@
       "title_hu": "Makró: ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
       "summary_hu": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
       "raw_text": "ISRAEL HAS TARGETED SENIOR IRANIAN LEADERSHIP AS PART OF THE JOINT US-ISRAELI OPERATION AGAINST IRAN, PERSON FAMILIAR WITH THE ATTACK PLAN TOLD REUTERS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798846051175ILOTDINP",
-      "timestamp_utc": "2027-01-01T23:27:31Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
-      "summary_hu": "IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
-      "raw_text": "IDF: LAUNCHED OPERATIONS TO DEGRADE IRAN'S NUCLEAR PROGRAM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845880089IACUJNN",
-      "timestamp_utc": "2027-01-01T23:24:40Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
-      "summary_hu": "IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
-      "raw_text": "IRAN'S AIRSPACE CLOSED UNTIL JAN.3: NOUR NEWS",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798845670333TIPAC",
-      "timestamp_utc": "2027-01-01T23:21:10Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
-      "summary_hu": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
-      "raw_text": "TRUMP: IRAN PLOTTED ASSASSINATION CAMPAIGN",
       "tickers": [
         "USO"
       ],

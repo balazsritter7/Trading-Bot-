@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:49:20Z",
+  "updated_at": "2027-01-02T00:57:17Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -71,6 +71,32 @@
     }
   ],
   "items": [
+    {
+      "id": "x-DeItaone-2139162604807324051",
+      "timestamp_utc": "2027-01-02T00:51:23Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S IRGC SAYS IT WILL DELIVER 'CRUSHING RESPONSE' TO THE 'AGGRESSORS'",
+      "summary": "IRAN'S IRGC SAYS IT WILL DELIVER 'CRUSHING RESPONSE' TO THE 'AGGRESSORS'",
+      "url": "https://x.com/DeItaone/status/2139162604807324051",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139162517662498886",
+      "timestamp_utc": "2027-01-02T00:51:02Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "US MILITARY: OPERATIONS ARE ONGOING",
+      "summary": "US MILITARY: OPERATIONS ARE ONGOING",
+      "url": "https://x.com/DeItaone/status/2139162517662498886",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
     {
       "id": "x-lookonchain-2139161439764115501",
       "timestamp_utc": "2027-01-02T00:46:45Z",
@@ -150,19 +176,6 @@
       "source_label": "X @DeItaone"
     },
     {
-      "id": "x-DeItaone-2139158579164979513",
-      "timestamp_utc": "2027-01-02T00:35:23Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "*US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
-      "summary": "*US STRIKE TARGETED IRANIAN LEADERS INCLUDING GHALIBAF: NYT",
-      "url": "https://x.com/DeItaone/status/2139158579164979513",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
       "id": "x-KobeissiLetter-2139158134480412795",
       "timestamp_utc": "2027-01-02T00:33:37Z",
       "author": "The Kobeissi Letter",
@@ -174,19 +187,6 @@
       "url": "https://x.com/KobeissiLetter/status/2139158134480412795",
       "source_type": "x",
       "source_label": "X @KobeissiLetter"
-    },
-    {
-      "id": "x-DeItaone-2139157231707033911",
-      "timestamp_utc": "2027-01-02T00:30:02Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "ISRAELI MILITARY OFFICIAL SAYS ISRAEL PREPARED FOR A PROLONGED, MULTIFRONT OPERATION",
-      "summary": "ISRAELI MILITARY OFFICIAL SAYS ISRAEL PREPARED FOR A PROLONGED, MULTIFRONT OPERATION",
-      "url": "https://x.com/DeItaone/status/2139157231707033911",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
     },
     {
       "id": "x-JavierBlas-2139148274678317131",
