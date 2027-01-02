@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:31:22Z",
+  "updated_at": "2027-01-02T04:46:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,32 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139220158493393132",
+      "timestamp_utc": "2027-01-02T04:40:05Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "OIL PRICES SURGE WHILE BITCOIN SLIDES AS US AND ISRAEL LAUNCH FRESH STRIKES ON IRAN Oil prices climbed sharply in offshore trading while Bitcoin fell ...",
+      "summary": "OIL PRICES SURGE WHILE BITCOIN SLIDES AS US AND ISRAEL LAUNCH FRESH STRIKES ON IRAN Oil prices climbed sharply in offshore trading while Bitcoin fell below $47,000 following renewed military strikes by the United States and Israel against Iran. Crude-oil contracts on the Hyperliquid trading platform rose more than 6% to around $85 per barrel, compared with US benchmark crude futures' previous settlement of $80.87. Meanwhile, Bitcoin declined more than 4%, reflecting growing…",
+      "url": "https://x.com/FirstSquawk/status/2139220158493393132",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139218494034268254",
+      "timestamp_utc": "2027-01-02T04:33:28Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "KUWAIT'S FOREIGN MINISTRY CONDEMNS IRANIAN ATTACKS ON ITS TERRITORY",
+      "summary": "KUWAIT'S FOREIGN MINISTRY CONDEMNS IRANIAN ATTACKS ON ITS TERRITORY",
+      "url": "https://x.com/FirstSquawk/status/2139218494034268254",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139218130497077344",
       "timestamp_utc": "2027-01-02T04:32:01Z",
       "author": "First Squawk",
@@ -120,32 +146,6 @@
       "title": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN AL KHOBAR",
       "summary": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN AL KHOBAR",
       "url": "https://x.com/FirstSquawk/status/2139217405230678327",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139217239857656315",
-      "timestamp_utc": "2027-01-02T04:28:29Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI CIVIL DEFENCE SAYS DANGER HAS PASSED IN DAMMAM",
-      "summary": "SAUDI CIVIL DEFENCE SAYS DANGER HAS PASSED IN DAMMAM",
-      "url": "https://x.com/FirstSquawk/status/2139217239857656315",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139214229072957513",
-      "timestamp_utc": "2027-01-02T04:16:31Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "QATAR WARNS THE PUBLIC OF A SECURITY THREAT IN A PUBLIC ALERT",
-      "summary": "QATAR WARNS THE PUBLIC OF A SECURITY THREAT IN A PUBLIC ALERT",
-      "url": "https://x.com/FirstSquawk/status/2139214229072957513",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },
