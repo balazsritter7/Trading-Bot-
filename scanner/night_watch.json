@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T05:49:30Z",
+  "updated_at_utc": "2027-01-02T06:04:01Z",
   "paper_trading_only": true,
   "source": "0-token Night Watch",
   "status": "OK",
@@ -10,53 +10,11 @@
     "hyperliquid": "ok",
     "yahoo": "ok",
     "scanner_state": "ok",
-    "scanner_age_minutes": 4.03
+    "scanner_age_minutes": 3.62
   },
   "daily_pnl_pct": 0.0,
-  "open_positions": 8,
+  "open_positions": 2,
   "last_marks": {
-    "hyperliquid:AVAX": {
-      "book": "hyperliquid",
-      "symbol": "AVAX",
-      "side": "SHORT",
-      "mark_px": 5.5411,
-      "stop": null
-    },
-    "hyperliquid:FARTCOIN": {
-      "book": "hyperliquid",
-      "symbol": "FARTCOIN",
-      "side": "SHORT",
-      "mark_px": 0.06039,
-      "stop": null
-    },
-    "hyperliquid:PAXG": {
-      "book": "hyperliquid",
-      "symbol": "PAXG",
-      "side": "SHORT",
-      "mark_px": 3556.0,
-      "stop": null
-    },
-    "hyperliquid:PUMP": {
-      "book": "hyperliquid",
-      "symbol": "PUMP",
-      "side": "LONG",
-      "mark_px": 0.003643,
-      "stop": null
-    },
-    "hyperliquid:STRK": {
-      "book": "hyperliquid",
-      "symbol": "STRK",
-      "side": "LONG",
-      "mark_px": 0.07916,
-      "stop": null
-    },
-    "hyperliquid:ZEC": {
-      "book": "hyperliquid",
-      "symbol": "ZEC",
-      "side": "LONG",
-      "mark_px": 1020.8232,
-      "stop": null
-    },
     "vmaster:BIL": {
       "book": "vmaster",
       "symbol": "BIL",

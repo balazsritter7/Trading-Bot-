@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2027-01-02T05:49:28Z",
+  "updated_at_utc": "2027-01-02T06:03:59Z",
   "paper_trading_only": true,
   "source": "0-token Trade & Skipped-Setup Learning Journal",
   "entries": [
+    {
+      "id": "ZEC-2027-01-02T05:00:00Z-SKIPPED",
+      "timestamp_utc": "2027-01-02T06:00:25Z",
+      "signal_time_utc": "2027-01-02T05:00:00Z",
+      "bar_time_utc": "2027-01-02T05:00:00Z",
+      "symbol": "ZEC",
+      "asset_class": "crypto",
+      "direction": "SHORT",
+      "grade": "FAIL",
+      "daily_trend": "RANGE",
+      "h4_trend": "RANGE",
+      "in_mid_range": true,
+      "regime": "MIXED",
+      "skip_reason": "FAIL",
+      "entry": 902.55,
+      "stop": 938.508,
+      "tp1": 830.634,
+      "tp2": 794.675,
+      "status": "SKIPPED",
+      "outcome": "OPEN",
+      "r_multiple": -0.051,
+      "hypothetical_r": -0.051,
+      "paper_trading_only": true,
+      "resolved_at_utc": null,
+      "bars_used": 1
+    },
     {
       "id": "VVV-2027-01-02T00:00:00Z-SKIPPED",
       "timestamp_utc": "2027-01-02T00:56:37Z",
@@ -23,11 +49,11 @@
       "tp2": 30.1545,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": -0.387,
-      "hypothetical_r": -0.387,
+      "r_multiple": -0.431,
+      "hypothetical_r": -0.431,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "XRP-2027-01-02T00:00:00Z-SKIPPED",
@@ -49,11 +75,11 @@
       "tp2": 0.686521,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.097,
-      "hypothetical_r": 0.097,
+      "r_multiple": -0.05,
+      "hypothetical_r": -0.05,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "HYPE-2027-01-02T00:00:00Z-SKIPPED",
@@ -75,11 +101,11 @@
       "tp2": 64.3931,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.566,
-      "hypothetical_r": 0.566,
+      "r_multiple": 0.451,
+      "hypothetical_r": 0.451,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "SOL-2027-01-02T00:00:00Z-SKIPPED",
@@ -101,11 +127,11 @@
       "tp2": 54.4514,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.31,
-      "hypothetical_r": 0.31,
+      "r_multiple": 0.207,
+      "hypothetical_r": 0.207,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "ENA-2027-01-02T00:00:00Z-SKIPPED",
@@ -127,11 +153,11 @@
       "tp2": 0.103723,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.226,
-      "hypothetical_r": 0.226,
+      "r_multiple": 0.232,
+      "hypothetical_r": 0.232,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 5
+      "bars_used": 6
     },
     {
       "id": "HYPE-2027-01-01T23:00:00Z-SKIPPED",
@@ -153,11 +179,11 @@
       "tp2": 65.7079,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.38,
-      "hypothetical_r": 1.38,
+      "r_multiple": 1.26,
+      "hypothetical_r": 1.26,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 6
+      "bars_used": 7
     },
     {
       "id": "PUMP-2027-01-01T22:00:00Z-SKIPPED",
@@ -179,11 +205,11 @@
       "tp2": 0.00302925,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.076,
-      "hypothetical_r": 0.076,
+      "r_multiple": 0.176,
+      "hypothetical_r": 0.176,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 7
+      "bars_used": 8
     },
     {
       "id": "TAO-2027-01-01T22:00:00Z-SKIPPED",
@@ -231,11 +257,11 @@
       "tp2": 32.7213,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.795,
-      "hypothetical_r": 0.795,
+      "r_multiple": 0.745,
+      "hypothetical_r": 0.745,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "XRP-2027-01-01T21:00:00Z-SKIPPED",
@@ -309,11 +335,11 @@
       "tp2": 0.202269,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.202,
-      "hypothetical_r": 1.202,
+      "r_multiple": 1.239,
+      "hypothetical_r": 1.239,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "TAO-2027-01-01T21:00:00Z-SKIPPED",
@@ -335,11 +361,11 @@
       "tp2": 136.292,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.021,
-      "hypothetical_r": 0.021,
+      "r_multiple": -0.05,
+      "hypothetical_r": -0.05,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "BTC-2027-01-01T21:00:00Z-SKIPPED",
@@ -439,11 +465,11 @@
       "tp2": 0.00316407,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 0.727,
-      "hypothetical_r": 0.727,
+      "r_multiple": 0.833,
+      "hypothetical_r": 0.833,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "SOL-2027-01-01T21:00:00Z-SKIPPED",
@@ -491,11 +517,11 @@
       "tp2": 2.34735,
       "status": "SKIPPED",
       "outcome": "OPEN",
-      "r_multiple": 1.792,
-      "hypothetical_r": 1.792,
+      "r_multiple": 1.716,
+      "hypothetical_r": 1.716,
       "paper_trading_only": true,
       "resolved_at_utc": null,
-      "bars_used": 8
+      "bars_used": 9
     },
     {
       "id": "ENA-2027-01-01T20:00:00Z-SKIPPED",
@@ -2389,7 +2415,7 @@
         "total_r": -0.501
       },
       "SKIPPED": {
-        "count": 67,
+        "count": 68,
         "resolved": 54,
         "wins": 26,
         "win_rate_pct": 48.1,
@@ -2399,7 +2425,7 @@
     },
     "by_grade": {
       "FAIL": {
-        "count": 51,
+        "count": 52,
         "resolved": 40,
         "wins": 22,
         "win_rate_pct": 55.0,
@@ -2433,7 +2459,7 @@
     },
     "by_skip_reason": {
       "FAIL": {
-        "count": 3,
+        "count": 4,
         "resolved": 2,
         "wins": 2,
         "win_rate_pct": 100.0,
@@ -2450,6 +2476,14 @@
       }
     },
     "by_regime": {
+      "MIXED": {
+        "count": 69,
+        "resolved": 61,
+        "wins": 27,
+        "win_rate_pct": 44.3,
+        "avg_r": 0.337,
+        "total_r": 20.565
+      },
       "COUNTER_TREND": {
         "count": 5,
         "resolved": 1,
@@ -2465,19 +2499,11 @@
         "win_rate_pct": 31.2,
         "avg_r": 0.075,
         "total_r": 1.195
-      },
-      "MIXED": {
-        "count": 68,
-        "resolved": 61,
-        "wins": 27,
-        "win_rate_pct": 44.3,
-        "avg_r": 0.337,
-        "total_r": 20.565
       }
     },
     "by_mid_range": {
       "mid_range": {
-        "count": 47,
+        "count": 48,
         "resolved": 39,
         "wins": 21,
         "win_rate_pct": 53.8,
@@ -2496,7 +2522,7 @@
     "filter_saved_r": 27.739,
     "missed_opportunity_r": 52.0,
     "taken_count": 24,
-    "skipped_count": 67,
+    "skipped_count": 68,
     "resolved_count": 78
   },
   "learning": {

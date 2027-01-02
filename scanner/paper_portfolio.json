@@ -2187,6 +2187,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T05:45:29Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T06:00:25Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4405,6 +4410,12 @@
       "reason": "FAIL",
       "symbol": "VVV",
       "type": "signal_skipped"
+    },
+    {
+      "grade": "FAIL",
+      "reason": "FAIL",
+      "symbol": "ZEC",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4447,8 +4458,27 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T05:45:29Z",
-    "skipped": [],
+    "at_utc": "2027-01-02T06:00:25Z",
+    "skipped": [
+      {
+        "asset_class": "crypto",
+        "bar_time_utc": "2027-01-02T05:00:00Z",
+        "daily_trend": "RANGE",
+        "direction": "SHORT",
+        "entry": 902.55,
+        "grade": "FAIL",
+        "h4_trend": "RANGE",
+        "in_mid_range": true,
+        "regime": "MIXED",
+        "skip_reason": "FAIL",
+        "status": "SKIPPED",
+        "stop": 938.508,
+        "symbol": "ZEC",
+        "timestamp_utc": "2027-01-02T06:00:25Z",
+        "tp1": 830.634,
+        "tp2": 794.675
+      }
+    ],
     "taken": []
   },
   "mode": "paper",
@@ -4458,5 +4488,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T05:45:29Z"
+  "updated_at_utc": "2027-01-02T06:00:25Z"
 }
