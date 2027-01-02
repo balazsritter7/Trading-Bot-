@@ -1,7 +1,53 @@
 {
-  "updated_at": "2027-01-02T08:45:55Z",
+  "updated_at": "2027-01-02T09:01:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798880084646AVIOAGCHBITICQRLAMICPSR",
+      "timestamp_utc": "2027-01-02T08:54:44Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
+      "summary_hu": "ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
+      "raw_text": "ALL VESSELS - INCLUDING OIL AND GAS CARRIERS - HAVE BEEN INSTRUCTED TO IMMEDIATELY CLEAR QATARENERGY’S RAS LAFFAN AND MESAIEED INDUSTRIAL CITY PORTS - STATEMENT",
+      "tickers": [
+        "USO",
+        "OIL"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798880036766QPOSSR",
+      "timestamp_utc": "2027-01-02T08:53:56Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
+      "summary_hu": "QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
+      "raw_text": "QATARENERGY PORT OPERATIONS SUSPENDED - STATEMENT",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798879991532AQPOS",
+      "timestamp_utc": "2027-01-02T08:53:11Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: ALL QATARENERGY PORT OPS SUSPENDED",
+      "summary_hu": "ALL QATARENERGY PORT OPS SUSPENDED",
+      "raw_text": "ALL QATARENERGY PORT OPS SUSPENDED",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798878923744OSPTSTLTIWAITTTTDAOTITGTSTRR",
       "timestamp_utc": "2027-01-02T08:35:23Z",
@@ -371,51 +417,6 @@
       "title_hu": "Makró: SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
       "summary_hu": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
       "raw_text": "SAUDIA SUSPENDS FLIGHTS TO AND FROM BAHRAIN",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798871295370USHLNIYT",
-      "timestamp_utc": "2027-01-02T06:28:15Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
-      "summary_hu": "US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
-      "raw_text": "US-ISRAELI STRIKE HITS LOCATION NEAR IRAN'S YAZD: TASNIM",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798870785916UDCCDRSIOTDDMWMJSR",
-      "timestamp_utc": "2027-01-02T06:19:45Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
-      "summary_hu": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
-      "raw_text": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE SAY IRAN'S OBJECTIVE TO DEVELOP DELIVERABLE MISSILES WITHIN MONTHS - JOINT STATEMENT",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798870669151UDCCDRAON2IHBADOCWWFDOCAR",
-      "timestamp_utc": "2027-01-02T06:17:49Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
-      "summary_hu": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
-      "raw_text": "US DNI CLAYTON & CIA DIRECTOR RATCLIFFE: AS OF NOVEMBER 2026, IRAN HAS BEEN ACCELERATING DEVELOPMENT OF CHEMICAL WEAPONS-FILLED WARHEADS FOR DELIVERY OF CHEMICAL AGENTS",
       "tickers": [
         "USO"
       ],

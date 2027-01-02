@@ -2252,6 +2252,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T08:45:21Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T09:00:26Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4554,27 +4559,8 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T08:45:21Z",
-    "skipped": [
-      {
-        "asset_class": "crypto",
-        "bar_time_utc": "2027-01-02T07:00:00Z",
-        "daily_trend": "RANGE",
-        "direction": "SHORT",
-        "entry": 0.11291,
-        "grade": "FAIL",
-        "h4_trend": "DOWN",
-        "in_mid_range": true,
-        "regime": "MIXED",
-        "skip_reason": "COOLDOWN",
-        "status": "SKIPPED",
-        "stop": 0.117142,
-        "symbol": "ENA",
-        "timestamp_utc": "2027-01-02T08:45:21Z",
-        "tp1": 0.104446,
-        "tp2": 0.100214
-      }
-    ],
+    "at_utc": "2027-01-02T09:00:26Z",
+    "skipped": [],
     "taken": []
   },
   "mode": "paper",
@@ -4584,5 +4570,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T08:45:21Z"
+  "updated_at_utc": "2027-01-02T09:00:26Z"
 }
