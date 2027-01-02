@@ -108,6 +108,7 @@ function scannerSignalModel(input: {
     valueUsd: null,
     pnlUsd: null,
     pnlPct: pnlPctFromPrices(input.side, input.entryPx, input.currentPx),
+    pnlR: null,
     stopPx: input.stopPx,
     tp1Px: input.targetPx,
     tp2Px: null,

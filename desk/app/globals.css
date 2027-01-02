@@ -403,6 +403,10 @@ select {
   margin-top: 12px;
 }
 
+.level-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .level-grid strong {
   display: block;
   margin-top: 4px;
@@ -538,6 +542,110 @@ th.num {
 .pnl-pos { color: var(--green-bright); }
 .pnl-neg { color: var(--red); }
 .pnl-flat { color: var(--muted); }
+
+.live-pnl-pill {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow: visible;
+  white-space: normal;
+}
+
+.live-pnl-pill.pos {
+  color: #052e16;
+  background: #4ade80;
+  border-color: #86efac;
+}
+
+.live-pnl-pill.neg {
+  color: #ffffff;
+  background: #b91c1c;
+  border-color: #fecaca;
+}
+
+.live-pnl-pill.flat {
+  color: #e4e4e7;
+  background: #27272a;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.live-pnl-kicker {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.live-pnl-values {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.live-pnl-risk {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+td .live-pnl-pill,
+.chart-live-pnl .live-pnl-pill,
+.position-summary .live-pnl-pill {
+  width: auto;
+  margin-top: 0;
+  justify-content: flex-end;
+}
+
+.chart-live-pnl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  align-items: stretch;
+  margin: 12px 0 0;
+}
+
+.chart-live-pnl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #09090b;
+}
+
+.chart-live-pnl .live-pnl-pill {
+  grid-column: 1 / -1;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.setup-card .live-pnl-pill {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 767px) {
+  .live-pnl-pill,
+  .live-pnl-values {
+    width: 100%;
+  }
+
+  .live-pnl-values {
+    font-size: 18px;
+  }
+}
 
 .side-long,
 .side-short {
