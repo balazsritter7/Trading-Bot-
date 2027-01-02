@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:30:59Z",
+  "updated_at": "2027-01-02T14:34:29Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tg-WatcherGuru-17034",
+      "timestamp_utc": "2027-01-02T14:30:21Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Strait of Hormuz is effectively shut down as shipping traffic has almost completely halted.",
+      "summary_hu": "JUST IN: Strait of Hormuz is effectively shut down as shipping traffic has almost completely halted. @WatcherGuru",
+      "raw_text": "JUST IN: Strait of Hormuz is effectively shut down as shipping traffic has almost completely halted. @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17034",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798898505965TID5UVVAE4UR",
       "timestamp_utc": "2027-01-02T14:01:45Z",
@@ -405,22 +420,6 @@
       ],
       "url": "https://whale-alert.io/stories/87900283020a7a/Alby-shuts-down-systems-after-hackers-breach-Bitcoin-wallet-service-and-users-report-missing-funds",
       "volume_reaction_note": "0-token figyelő · Telegram @whale_alert. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798875877711USHTSAICR",
-      "timestamp_utc": "2027-01-02T07:44:37Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US Halts Hormuz Transit Support as Iran Conflict Reignites",
-      "summary_hu": "US Halts Hormuz Transit Support as Iran Conflict Reignites",
-      "raw_text": "US Halts Hormuz Transit Support as Iran Conflict Reignites",
-      "tickers": [
-        "USO",
-        "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
   ]
 }
