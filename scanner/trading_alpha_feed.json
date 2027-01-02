@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:46:00Z",
+  "updated_at": "2027-01-02T05:01:00Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,45 @@
   ],
   "items": [
     {
+      "id": "x-FirstSquawk-2139225322298159567",
+      "timestamp_utc": "2027-01-02T05:00:36Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S IRGC SAYS IT WILL TARGET LOADING POINTS OF 'ILLICIT' VESSELS",
+      "summary": "IRAN'S IRGC SAYS IT WILL TARGET LOADING POINTS OF 'ILLICIT' VESSELS",
+      "url": "https://x.com/FirstSquawk/status/2139225322298159567",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139224989622759434",
+      "timestamp_utc": "2027-01-02T04:59:17Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "IRAN'S IRGC SAYS IT WILL HAVE NO PROBLEM FINDING 'VIOLATING' SHIPS",
+      "summary": "IRAN'S IRGC SAYS IT WILL HAVE NO PROBLEM FINDING 'VIOLATING' SHIPS",
+      "url": "https://x.com/FirstSquawk/status/2139224989622759434",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
+      "id": "x-FirstSquawk-2139223516235038952",
+      "timestamp_utc": "2027-01-02T04:53:25Z",
+      "author": "First Squawk",
+      "handle": "FirstSquawk",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "ONE KILLED, TWO INJURED AS AIR DEFENCE INTERCEPTION DEBRIS FALLS ON BUILDING IN DUBAI'S NAD AL SHEBA AREA, DUBAI MEDIA OFFICE SAYS",
+      "summary": "ONE KILLED, TWO INJURED AS AIR DEFENCE INTERCEPTION DEBRIS FALLS ON BUILDING IN DUBAI'S NAD AL SHEBA AREA, DUBAI MEDIA OFFICE SAYS",
+      "url": "https://x.com/FirstSquawk/status/2139223516235038952",
+      "source_type": "x",
+      "source_label": "X @FirstSquawk"
+    },
+    {
       "id": "x-FirstSquawk-2139220158493393132",
       "timestamp_utc": "2027-01-02T04:40:05Z",
       "author": "First Squawk",
@@ -107,45 +146,6 @@
       "title": "TAIWAN VICE PRESIDENT MAKES RARE VISIT TO AUSTRIA AMID EFFORTS TO STRENGTHEN EUROPEAN TIES Taiwan Vice President Hsiao Bi-khim made a rare visit to Au...",
       "summary": "TAIWAN VICE PRESIDENT MAKES RARE VISIT TO AUSTRIA AMID EFFORTS TO STRENGTHEN EUROPEAN TIES Taiwan Vice President Hsiao Bi-khim made a rare visit to Austria this week, accompanied by Foreign Minister Lin Chia-lung, before returning to Taipei on Saturday, according to a Taiwanese official. The visit marks her third trip to Europe since taking office in May 2024 and is considered unusual given China's opposition to official interactions between Taiwan and countries with which i…",
       "url": "https://x.com/FirstSquawk/status/2139218130497077344",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139217999504752871",
-      "timestamp_utc": "2027-01-02T04:31:30Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "US FORCES STRIKE IRANIAN ISLAND USING 'MOTHER OF ALL BOMBS', MILITARY SAYS US forces have dropped a GBU-43 Massive Ordnance Air Blast (MOAB), widely k...",
-      "summary": "US FORCES STRIKE IRANIAN ISLAND USING 'MOTHER OF ALL BOMBS', MILITARY SAYS US forces have dropped a GBU-43 Massive Ordnance Air Blast (MOAB), widely known as the \"Mother of All Bombs,\" on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), according to a statement released by the US military on January 1. The military said the operation specifically targeted the IRGC's presence on the island. The reported strike marks a further escalation in military host…",
-      "url": "https://x.com/FirstSquawk/status/2139217999504752871",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139217843422134278",
-      "timestamp_utc": "2027-01-02T04:30:53Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "DUBAI AIRPORTS REPORT FLIGHT DELAYS AND CANCELLATIONS AMID REGIONAL TENSIONS Dubai International Airport and Al Maktoum International Airport have rep...",
-      "summary": "DUBAI AIRPORTS REPORT FLIGHT DELAYS AND CANCELLATIONS AMID REGIONAL TENSIONS Dubai International Airport and Al Maktoum International Airport have reported delays and cancellations affecting some flights following the temporary partial closure of United Arab Emirates airspace. The airport authorities announced the disruption early on January 2, 2027, citing evolving regional developments. The disruption highlights the growing impact of rising tensions in the Middle East on r…",
-      "url": "https://x.com/FirstSquawk/status/2139217843422134278",
-      "source_type": "x",
-      "source_label": "X @FirstSquawk"
-    },
-    {
-      "id": "x-FirstSquawk-2139217405230678327",
-      "timestamp_utc": "2027-01-02T04:29:08Z",
-      "author": "First Squawk",
-      "handle": "FirstSquawk",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN AL KHOBAR",
-      "summary": "SAUDI CIVIL DEFENSE SAYS DANGER HAS PASSED IN AL KHOBAR",
-      "url": "https://x.com/FirstSquawk/status/2139217405230678327",
       "source_type": "x",
       "source_label": "X @FirstSquawk"
     },

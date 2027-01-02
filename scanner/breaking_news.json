@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:45:59Z",
+  "updated_at": "2027-01-02T05:00:59Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798865974558IIWWTIVLP",
+      "timestamp_utc": "2027-01-02T04:59:34Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
+      "summary_hu": "IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
+      "raw_text": "IRGC Says It Will Target Loading Points of 'Illicit' Vessels",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798864349617KFMCABIOITR",
       "timestamp_utc": "2027-01-02T04:32:29Z",
@@ -402,21 +417,6 @@
       "summary_hu": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
       "raw_text": "QATAR ALERTS PUBLIC THAT THE SECURITY THREAT HAS BEEN ELIMINATED",
       "tickers": [],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798858569292USIACOIA",
-      "timestamp_utc": "2027-01-02T02:56:09Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
-      "summary_hu": "US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
-      "raw_text": "US SAYS IRAQ ANNOUNCED CLOSURE OF IRAQI AIRSPACE",
-      "tickers": [
-        "USO"
-      ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
     }
