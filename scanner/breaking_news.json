@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T12:01:03Z",
+  "updated_at": "2027-01-02T12:16:16Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798891653881SADFIAK1P",
+      "timestamp_utc": "2027-01-02T12:07:33Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
+      "summary_hu": "SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
+      "raw_text": "SAUDI ARABIA: DEBRIS FROM IRAN ATTACK KILLS 12 PEOPLE",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7282",
       "timestamp_utc": "2027-01-02T11:50:25Z",
@@ -400,21 +415,6 @@
       "title_hu": "Makró: IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
       "summary_hu": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
       "raw_text": "IRAQ SAYS THREE SOLDIERS KILLED IN STRIKE ON ARMY SITE",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798871708564IPPSAATFINISWBNMSTOPOSMR",
-      "timestamp_utc": "2027-01-02T06:35:08Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
-      "summary_hu": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
-      "raw_text": "IRAN'S PRESIDENT PEZESHKIAN SAYS AGGRESSION AIMS TO FORCE IRANIAN NATION INTO SUBMISSION, WILL BE NO MORE SUCCESSFUL THAN ON PREVIOUS OCCASIONS - STATE MEDIA",
       "tickers": [
         "USO"
       ],
