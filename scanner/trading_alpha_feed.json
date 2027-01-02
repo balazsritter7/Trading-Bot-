@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:46:00Z",
+  "updated_at": "2027-01-02T14:51:14Z",
   "source": "0-token Trading Alpha curated feed (public X RSS bridges + category RSS)",
   "list_url": "https://x.com/i/lists/2138419801756230023",
   "handles": [
@@ -72,6 +72,58 @@
   ],
   "items": [
     {
+      "id": "x-DeItaone-2139372988331954618",
+      "timestamp_utc": "2027-01-02T14:47:22Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP: WILL KEEP GOING UNTIL ALL MILITARY OBJECTIVES ARE MET",
+      "summary": "TRUMP: WILL KEEP GOING UNTIL ALL MILITARY OBJECTIVES ARE MET",
+      "url": "https://x.com/DeItaone/status/2139372988331954618",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139372908426248373",
+      "timestamp_utc": "2027-01-02T14:47:03Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP: US MILITARY WILL CONTINUE UNTIL WE DESTROY IRAN'S WAR MACHINE",
+      "summary": "TRUMP: US MILITARY WILL CONTINUE UNTIL WE DESTROY IRAN'S WAR MACHINE",
+      "url": "https://x.com/DeItaone/status/2139372908426248373",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139372804948512771",
+      "timestamp_utc": "2027-01-02T14:46:38Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP TO DECLASSIFY ADDITIONAL INTELLIGENCE ON IRAN Trump announced that more intelligence documents will be declassified shortly and relevant congres...",
+      "summary": "TRUMP TO DECLASSIFY ADDITIONAL INTELLIGENCE ON IRAN Trump announced that more intelligence documents will be declassified shortly and relevant congressional committees will receive full briefings on Iran. He said some lawmakers had already been briefed and described their findings as shocking. The Guardian previously reported that the initial batch of documents provided limited substantive evidence supporting Trump’s justification for renewed military strikes.",
+      "url": "https://x.com/DeItaone/status/2139372804948512771",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
+      "id": "x-DeItaone-2139372560785780876",
+      "timestamp_utc": "2027-01-02T14:45:40Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "TRUMP ON IRAN: WE ARE NOT LEAVING",
+      "summary": "TRUMP ON IRAN: WE ARE NOT LEAVING",
+      "url": "https://x.com/DeItaone/status/2139372560785780876",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
+    },
+    {
       "id": "x-lookonchain-2139372410239635554",
       "timestamp_utc": "2027-01-02T14:45:04Z",
       "author": "Lookonchain",
@@ -83,6 +135,19 @@
       "url": "https://x.com/lookonchain/status/2139372410239635554",
       "source_type": "x",
       "source_label": "X @lookonchain"
+    },
+    {
+      "id": "x-DeItaone-2139372301795860522",
+      "timestamp_utc": "2027-01-02T14:44:39Z",
+      "author": "Walter Bloomberg",
+      "handle": "DeItaone",
+      "category": "makro",
+      "category_hu": "Makró",
+      "title": "*TRUMP: IRAN WAR WOULD END SOONER IF DEMOCRATS SUPPORTED IT *TRUMP CALLS ON DEMOCRATS TO SUPPORT IRAN WAR",
+      "summary": "*TRUMP: IRAN WAR WOULD END SOONER IF DEMOCRATS SUPPORTED IT *TRUMP CALLS ON DEMOCRATS TO SUPPORT IRAN WAR",
+      "url": "https://x.com/DeItaone/status/2139372301795860522",
+      "source_type": "x",
+      "source_label": "X @DeItaone"
     },
     {
       "id": "x-FirstSquawk-2139371663800356870",
@@ -159,71 +224,6 @@
       "title": "IRAN'S ARMY SAYS ATTACKS TARGETED RADAR SYSTEMS, COMMUNICATION INFRASTRUCTURE, OIL RESERVOIRS BELONGING TO THE US MILITARY - STATE MEDIA",
       "summary": "IRAN'S ARMY SAYS ATTACKS TARGETED RADAR SYSTEMS, COMMUNICATION INFRASTRUCTURE, OIL RESERVOIRS BELONGING TO THE US MILITARY - STATE MEDIA",
       "url": "https://x.com/DeItaone/status/2139371265333084570",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139370998893793517",
-      "timestamp_utc": "2027-01-02T14:39:28Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP SAYS IRANIAN PLOTS TARGETED NATO SUMMIT AND G7",
-      "summary": "TRUMP SAYS IRANIAN PLOTS TARGETED NATO SUMMIT AND G7",
-      "url": "https://x.com/DeItaone/status/2139370998893793517",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139370863925268758",
-      "timestamp_utc": "2027-01-02T14:38:56Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP CALLS IRAN'S CHEMICAL AND BIOLOGICAL ARSENAL A \"NEW THREAT\" UNKNOWN TO THE WORLD",
-      "summary": "TRUMP CALLS IRAN'S CHEMICAL AND BIOLOGICAL ARSENAL A \"NEW THREAT\" UNKNOWN TO THE WORLD",
-      "url": "https://x.com/DeItaone/status/2139370863925268758",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139370828789674040",
-      "timestamp_utc": "2027-01-02T14:38:47Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP ACCUSES IRGC OF DEVELOPING CHEMICAL AND BIOLOGICAL WEAPONS",
-      "summary": "TRUMP ACCUSES IRGC OF DEVELOPING CHEMICAL AND BIOLOGICAL WEAPONS",
-      "url": "https://x.com/DeItaone/status/2139370828789674040",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139370766454169772",
-      "timestamp_utc": "2027-01-02T14:38:32Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP: U.S. TRIED DIPLOMACY FOR TWO YEARS, BUT \"PATIENCE RUNS OUT\"",
-      "summary": "TRUMP: U.S. TRIED DIPLOMACY FOR TWO YEARS, BUT \"PATIENCE RUNS OUT\"",
-      "url": "https://x.com/DeItaone/status/2139370766454169772",
-      "source_type": "x",
-      "source_label": "X @DeItaone"
-    },
-    {
-      "id": "x-DeItaone-2139367396750299163",
-      "timestamp_utc": "2027-01-02T14:25:09Z",
-      "author": "Walter Bloomberg",
-      "handle": "DeItaone",
-      "category": "makro",
-      "category_hu": "Makró",
-      "title": "TRUMP CALLS IRAN \"NUMBER ONE STATE SPONSOR OF TERROR\" FOR 47 YEARS",
-      "summary": "TRUMP CALLS IRAN \"NUMBER ONE STATE SPONSOR OF TERROR\" FOR 47 YEARS",
-      "url": "https://x.com/DeItaone/status/2139367396750299163",
       "source_type": "x",
       "source_label": "X @DeItaone"
     },
@@ -425,7 +425,7 @@
     {
       "id": "x-tier10k-2139136346384126429",
       "timestamp_utc": "2027-01-01T23:07:02Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -451,7 +451,7 @@
     {
       "id": "x-tier10k-2139129159532359737",
       "timestamp_utc": "2027-01-01T22:38:29Z",
-      "author": "Tier10k",
+      "author": "db",
       "handle": "tier10k",
       "category": "kripto",
       "category_hu": "Kripto",
@@ -533,8 +533,8 @@
       "handle": "HyperliquidX",
       "category": "kripto",
       "category_hu": "Kripto",
-      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, e...",
-      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if you can name all the apps, teams, and communities that shaped 2026. Thank you to @Degen_Alfie for bringing the ecosystem to life once again! No single piece could fit everyone building on Hyperliquid…",
+      "title": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure la…",
+      "summary": "A year ago, nearly everything traded on Hyperliquid was crypto. Now, oil, metals, indices, and other real world assets trade onchain 24/7. Builders, exchanges, and institutions use Hyperliquid as their infrastructure layer. This year’s art piece builds upon last year’s: see if https://t.co/Xjw5ri6oW6",
       "url": "https://x.com/HyperliquidX/status/2138862718635647271",
       "source_type": "x",
       "source_label": "X @HyperliquidX"

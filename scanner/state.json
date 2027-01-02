@@ -5065,7 +5065,7 @@
   },
   "last_scan": {
     "btc_regime": "RISK-OFF",
-    "btc_vs_sma20_pct": -1.177,
+    "btc_vs_sma20_pct": -1.393,
     "crypto_evaluated": 100,
     "delivery": {
       "detected": 64,
@@ -5096,27 +5096,27 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.437,
+        "bar_return_pct": 0.878,
         "symbol": "SPX",
-        "vol_ratio": 6.398
+        "vol_ratio": 6.499
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.95,
-        "symbol": "TRUMP",
-        "vol_ratio": 3.792
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.886,
+        "bar_return_pct": -1.129,
         "symbol": "ETH",
-        "vol_ratio": 3.655
+        "vol_ratio": 3.974
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.291,
+        "bar_return_pct": -0.849,
+        "symbol": "TRUMP",
+        "vol_ratio": 3.876
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -1.002,
         "symbol": "HBAR",
-        "vol_ratio": 3.403
+        "vol_ratio": 3.482
       },
       {
         "asset_class": "crypto",
@@ -5126,27 +5126,27 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.056,
+        "bar_return_pct": 0.089,
         "symbol": "JUP",
-        "vol_ratio": 3.105
+        "vol_ratio": 3.14
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.479,
+        "bar_return_pct": -0.859,
+        "symbol": "AERO",
+        "vol_ratio": 3.08
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": 0.538,
         "symbol": "ZEN",
-        "vol_ratio": 2.984
+        "vol_ratio": 3.008
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.544,
+        "bar_return_pct": -0.706,
         "symbol": "LINK",
-        "vol_ratio": 2.827
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.331,
-        "symbol": "SUI",
-        "vol_ratio": 2.795
+        "vol_ratio": 2.863
       }
     ],
     "top5": [
@@ -5158,27 +5158,27 @@
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": 0.437,
+        "bar_return_pct": 0.878,
         "symbol": "SPX",
-        "vol_ratio": 6.398
+        "vol_ratio": 6.499
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -0.95,
-        "symbol": "TRUMP",
-        "vol_ratio": 3.792
-      },
-      {
-        "asset_class": "crypto",
-        "bar_return_pct": -0.886,
+        "bar_return_pct": -1.129,
         "symbol": "ETH",
-        "vol_ratio": 3.655
+        "vol_ratio": 3.974
       },
       {
         "asset_class": "crypto",
-        "bar_return_pct": -1.291,
+        "bar_return_pct": -0.849,
+        "symbol": "TRUMP",
+        "vol_ratio": 3.876
+      },
+      {
+        "asset_class": "crypto",
+        "bar_return_pct": -1.002,
         "symbol": "HBAR",
-        "vol_ratio": 3.403
+        "vol_ratio": 3.482
       }
     ],
     "triggered": [],
@@ -5187,9 +5187,9 @@
       "stocks": 100
     }
   },
-  "last_scan_utc": "2027-01-02T14:45:26Z",
+  "last_scan_utc": "2027-01-02T14:50:38Z",
   "position_health": {
-    "checked_at_utc": "2027-01-02T14:45:26Z",
+    "checked_at_utc": "2027-01-02T14:50:38Z",
     "guard": "flash_crash_circuit_breaker",
     "label": "Riaszt\u00e1s \u2013 nincs automatikus z\u00e1r\u00e1s",
     "open_positions": 0,
