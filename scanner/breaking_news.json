@@ -1,7 +1,67 @@
 {
-  "updated_at": "2027-01-02T14:01:00Z",
+  "updated_at": "2027-01-02T14:16:01Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798898505965TID5UVVAE4UR",
+      "timestamp_utc": "2027-01-02T14:01:45Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TESLA INC:Q4 DELIVERIES 511,037 UNITS VS VISIBLE ALPHA ESTIMATES 479,348 UNITS",
+      "summary_hu": "TESLA INC:Q4 DELIVERIES 511,037 UNITS VS VISIBLE ALPHA ESTIMATES 479,348 UNITS",
+      "raw_text": "TESLA INC:Q4 DELIVERIES 511,037 UNITS VS VISIBLE ALPHA ESTIMATES 479,348 UNITS",
+      "tickers": [
+        "TSLA"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798898458140T4DBE",
+      "timestamp_utc": "2027-01-02T14:00:58Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Tesla 4Q Deliveries Beats Estimates",
+      "summary_hu": "Tesla 4Q Deliveries Beats Estimates",
+      "raw_text": "Tesla 4Q Deliveries Beats Estimates",
+      "tickers": [
+        "TSLA"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tree-1798898455901TFM3P1E1",
+      "timestamp_utc": "2027-01-02T14:00:55Z",
+      "source_handle": "Bloomberg",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: TESLA FY MODEL 3/Y PRODUCTION 1.79M, EST. 1.67M",
+      "summary_hu": "TESLA FY MODEL 3/Y PRODUCTION 1.79M, EST. 1.67M",
+      "raw_text": "TESLA FY MODEL 3/Y PRODUCTION 1.79M, EST. 1.67M",
+      "tickers": [
+        "TSLA"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
+    {
+      "id": "tg-WatcherGuru-17033",
+      "timestamp_utc": "2027-01-02T14:00:50Z",
+      "source_handle": "@WatcherGuru",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: Iran warns it will strike energy infrastructure across the Middle East, saying the US has \"opened the door to attacks on oil refineries and petrochemical plants.\"",
+      "summary_hu": "JUST IN: 🇮🇷 🇺🇸 Iran warns it will strike energy infrastructure across the Middle East, saying the US has \"opened the door to attacks on oil refineries and petrochemical plants.\" \"A response is on the way.\" @WatcherGuru",
+      "raw_text": "JUST IN: 🇮🇷 🇺🇸 Iran warns it will strike energy infrastructure across the Middle East, saying the US has \"opened the door to attacks on oil refineries and petrochemical plants.\" \"A response is on the way.\" @WatcherGuru",
+      "tickers": [
+        "OIL"
+      ],
+      "url": "https://t.me/WatcherGuru/17033",
+      "volume_reaction_note": "0-token figyelő · Telegram @WatcherGuru. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tg-solidintel-7283",
       "timestamp_utc": "2027-01-02T13:50:55Z",
@@ -358,66 +418,6 @@
       "tickers": [
         "USO",
         "OIL"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798875860449IOBIBITFNFWSTAAMAETMLTR",
-      "timestamp_utc": "2027-01-02T07:44:20Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
-      "summary_hu": "IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
-      "raw_text": "IAEA: OFFICIALLY BEEN INFORMED BY INRA THAT FORDOW NUCLEAR FACILITY WAS “SUBJECTED TO AERIAL AND MISSILE ATTACKS” EARLY THIS MORNING LOCAL TIME",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798875310300ITISOIMA",
-      "timestamp_utc": "2027-01-02T07:35:10Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
-      "summary_hu": "IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
-      "raw_text": "IDF: TO INTENSIFY STRIKES ON IRAN'S MISSILE ARRAY",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798875031369ITTEBSLUAIM",
-      "timestamp_utc": "2027-01-02T07:30:31Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
-      "summary_hu": "IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
-      "raw_text": "IRAN TO TARGET EVERY BASE, SUPPLY LINE USED AGAINST IT: MOKHBER",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798873131399AIGstsiBO",
-      "timestamp_utc": "2027-01-02T06:58:51Z",
-      "source_handle": "Bloomberg",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: ALERT Iran Guards say targeted sites in Bahrain, Oman",
-      "summary_hu": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
-      "raw_text": "ALERT Iran Guards say targeted sites in Bahrain, Oman",
-      "tickers": [
-        "USO"
       ],
       "url": "",
       "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
