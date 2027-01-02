@@ -373,6 +373,8 @@ def _base_entry(row: dict, status: str, now: datetime) -> dict:
         "in_mid_range": row.get("in_mid_range"),
         "regime": row.get("regime") or "MIXED",
         "skip_reason": row.get("skip_reason"),
+        "skip_detail": row.get("skip_detail"),
+        "cooldown_remaining_minutes": row.get("cooldown_remaining_minutes"),
         "entry": levels["entry"],
         "stop": levels["stop"],
         "tp1": levels["tp1"],
@@ -425,7 +427,16 @@ def ingest_cycle(
                 continue
         existing = by_id.get(row["id"])
         if existing:
-            for key in ("grade", "daily_trend", "h4_trend", "in_mid_range", "regime", "skip_reason"):
+            for key in (
+                "grade",
+                "daily_trend",
+                "h4_trend",
+                "in_mid_range",
+                "regime",
+                "skip_reason",
+                "skip_detail",
+                "cooldown_remaining_minutes",
+            ):
                 if row.get(key) is not None:
                     existing[key] = row.get(key)
             continue
@@ -436,6 +447,22 @@ def ingest_cycle(
         symbol = str(skipped.get("symbol") or "").upper()
         row = _base_entry(skipped, "SKIPPED", now)
         if row["id"] in by_id:
+            continue
+        entries.append(row)
+        by_id[row["id"]] = row
+
+    for skipped in (setups or {}).get("skipped") or []:
+        if not isinstance(skipped, dict):
+            continue
+        row = _base_entry(skipped, "SKIPPED", now)
+        if row["id"] in by_id:
+            existing = by_id[row["id"]]
+            if row.get("skip_reason") and not existing.get("skip_reason"):
+                existing["skip_reason"] = row.get("skip_reason")
+            if row.get("skip_detail"):
+                existing["skip_detail"] = row.get("skip_detail")
+            if row.get("cooldown_remaining_minutes") is not None:
+                existing["cooldown_remaining_minutes"] = row.get("cooldown_remaining_minutes")
             continue
         entries.append(row)
         by_id[row["id"]] = row

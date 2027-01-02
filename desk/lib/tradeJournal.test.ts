@@ -44,6 +44,7 @@ test("normalizeTradeJournal maps skipped and taken rows", () => {
   assert.equal(feed.entries[0]?.grade, "PASS");
   assert.equal(feed.entries[1]?.skipReason, "FAIL");
   assert.equal(skipReasonLabelHu("DAILY_STOP"), "Napi -2% stop");
+  assert.equal(skipReasonLabelHu("cooldown_after_stop"), "Stop utáni cooldown");
   assert.equal(feed.learning.helpsHu, "A PASS segít.");
 });
 

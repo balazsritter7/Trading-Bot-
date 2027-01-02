@@ -271,6 +271,7 @@ export function skipReasonLabelHu(reason: string | null): string {
   if (reason === "DAILY_STOP") return "Napi -2% stop";
   if (reason === "MAX_POSITIONS") return "Max. pozíció";
   if (reason === "COOLDOWN") return "Cooldown";
+  if (reason === "cooldown_after_stop") return "Stop utáni cooldown";
   if (reason === "MAX_EXPOSURE_2X") return "2,0× kitettségi plafon";
   if (reason === "KILL_SWITCH") return "KILL kapcsoló";
   return reason;

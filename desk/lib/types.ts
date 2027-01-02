@@ -99,6 +99,16 @@ export type ScannerPaperClosedTrade = {
   assetClass: string | null;
 };
 
+export type ScannerStopCooldown = {
+  symbol: string;
+  side: string | null;
+  stoppedAtUtc: string | null;
+  untilUtc: string | null;
+  remainingMinutes: number | null;
+  skipReason: string;
+  skipDetail: string | null;
+};
+
 export type ScannerMover = {
   symbol: string;
   assetClass: string;
@@ -309,6 +319,7 @@ export type DeskPayload = {
       pendingSignals: number;
       closedTrades: number;
       updatedAtUtc: string | null;
+      stopCooldowns: ScannerStopCooldown[];
     };
     paperPositions: ScannerPaperPosition[];
     paperFills: ScannerPaperFill[];
