@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:16:01Z",
+  "updated_at": "2027-01-02T05:31:00Z",
   "source": "0-token Breaking News & Hack Feed (Tree of Alpha, Telegram, DeFiLlama)",
   "items": [
+    {
+      "id": "tree-1798867815558INCFNOWWNLNTTDVVRIOTDWVWWSTLPOTOVIMR",
+      "timestamp_utc": "2027-01-02T05:30:15Z",
+      "source_handle": "Terminal",
+      "category": "macro",
+      "severity": "high",
+      "title_hu": "Makró: IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFE…",
+      "summary_hu": "IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFENDING VESSELS.” - IRANIAN MEDIA",
+      "raw_text": "IRGC NAVY COMMAND: “FROM NOW ON, WE WILL NO LONGER NEED TO TRACK DOWN VESSELS VIOLATING REGULATIONS IN ORDER TO DEAL WITH VIOLATIONS. WE WILL STRIKE THE LOADING POINTS OF THE OFFENDING VESSELS.” - IRANIAN MEDIA",
+      "tickers": [
+        "USO"
+      ],
+      "url": "",
+      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
+    },
     {
       "id": "tree-1798866290071IIACWTI",
       "timestamp_utc": "2027-01-02T05:04:50Z",
@@ -403,21 +418,6 @@
       "title_hu": "Makró: ALERT Iran says US, Israel attacked Fordo nuclear site",
       "summary_hu": "ALERT Iran says US, Israel attacked Fordo nuclear site",
       "raw_text": "ALERT Iran says US, Israel attacked Fordo nuclear site",
-      "tickers": [
-        "USO"
-      ],
-      "url": "",
-      "volume_reaction_note": "0-token figyelő · Tree of Alpha. A desk nem kereskedik, csak jelez."
-    },
-    {
-      "id": "tree-1798859274909IAEOSFNFABUAIISTR",
-      "timestamp_utc": "2027-01-02T03:07:54Z",
-      "source_handle": "Terminal",
-      "category": "macro",
-      "severity": "high",
-      "title_hu": "Makró: IRAN ATOMIC ENERGY ORGANIZATION SAYS FORDOW NUCLEAR FACILITY ATTACKED BY US AND ISRAEL - IRAN'S STATE TV",
-      "summary_hu": "IRAN ATOMIC ENERGY ORGANIZATION SAYS FORDOW NUCLEAR FACILITY ATTACKED BY US AND ISRAEL - IRAN'S STATE TV",
-      "raw_text": "IRAN ATOMIC ENERGY ORGANIZATION SAYS FORDOW NUCLEAR FACILITY ATTACKED BY US AND ISRAEL - IRAN'S STATE TV",
       "tickers": [
         "USO"
       ],
