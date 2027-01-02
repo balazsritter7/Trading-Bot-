@@ -2067,6 +2067,11 @@
       "equity_usd": 10193.079728671866,
       "event": "mark",
       "timestamp_utc": "2027-01-02T00:00:19Z"
+    },
+    {
+      "equity_usd": 10193.079728671866,
+      "event": "mark",
+      "timestamp_utc": "2027-01-02T00:15:22Z"
     }
   ],
   "equity_usd": 10193.079728671866,
@@ -4139,6 +4144,11 @@
       "reason": "FAIL",
       "symbol": "HYPE",
       "type": "signal_skipped"
+    },
+    {
+      "reason": "COOLDOWN",
+      "symbol": "HYPE",
+      "type": "signal_skipped"
     }
   ],
   "hyrotrader_profile": {
@@ -4181,7 +4191,7 @@
   },
   "kill_switch_active": false,
   "last_cycle": {
-    "at_utc": "2027-01-02T00:00:19Z",
+    "at_utc": "2027-01-02T00:15:22Z",
     "skipped": [
       {
         "asset_class": "crypto",
@@ -4193,11 +4203,11 @@
         "h4_trend": "UP",
         "in_mid_range": true,
         "regime": "MIXED",
-        "skip_reason": "FAIL",
+        "skip_reason": "COOLDOWN",
         "status": "SKIPPED",
         "stop": 71.428,
         "symbol": "HYPE",
-        "timestamp_utc": "2027-01-02T00:00:19Z",
+        "timestamp_utc": "2027-01-02T00:15:22Z",
         "tp1": 67.1379,
         "tp2": 65.7079
       }
@@ -4211,5 +4221,5 @@
   "pending_signals": [],
   "starting_equity_usd": 10000.0,
   "strategy": "volume_spike_scanner_strategy_3",
-  "updated_at_utc": "2027-01-02T00:00:19Z"
+  "updated_at_utc": "2027-01-02T00:15:22Z"
 }
